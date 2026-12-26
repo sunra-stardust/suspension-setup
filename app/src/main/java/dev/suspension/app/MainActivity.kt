@@ -46,6 +46,7 @@ import dev.suspension.app.data.ComponentCatalog
 import dev.suspension.app.data.GarageRepository
 import dev.suspension.app.data.CUSTOM_ID
 import dev.suspension.app.data.LanguageStore
+import dev.suspension.app.data.PresetDefaults
 import dev.suspension.app.ui.BasicsScreen
 import dev.suspension.app.ui.BikesOverlay
 import dev.suspension.app.ui.displayName
@@ -217,7 +218,7 @@ private fun AppRoot(updates: UpdateViewModel?, careRequest: Int, onLanguageChang
                         language = remember { LanguageStore.get(context) },
                         onLanguageChange = onLanguageChange,
                         onReset = {
-                            garageRepo.resetValues(bike.id)
+                            garageRepo.update { PresetDefaults.reset(it, bike.id) }
                             selectedTab = AppTab.SETUP.ordinal
                         },
                     )

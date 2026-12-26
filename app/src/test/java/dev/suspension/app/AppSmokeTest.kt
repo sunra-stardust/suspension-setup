@@ -81,6 +81,18 @@ class AppSmokeTest {
     }
 
     @Test
+    fun `reset puts the riding profiles back into the presets`() {
+        compose.onNodeWithText(str(R.string.tab_basics)).performClick()
+        compose.onNode(hasScrollAction()).performScrollToNode(hasText(str(R.string.reset_button)))
+        compose.onNodeWithText(str(R.string.reset_button)).performClick()
+
+        compose.onNodeWithText(str(R.string.scenario_downhill)).performClick()
+        val expected = str(R.string.deviation_amount, "+4", str(R.string.unit_psi), str(R.string.reference_maker, "Fox"))
+        compose.onNode(verticalList).performScrollToNode(hasText(expected, substring = true))
+        compose.onNodeWithText(expected, substring = true).assertIsDisplayed()
+    }
+
+    @Test
     fun `a new preset appears as a tab and can be deleted again`() {
         compose.onNodeWithContentDescription(str(R.string.vorlage_new)).performClick()
         compose.onNodeWithContentDescription(str(R.string.name_label)).performTextInput("Nasse Wurzeln")
