@@ -66,8 +66,8 @@ class ScenarioDataTest {
         assertEquals(110.0, psi.defaults[0], "Basis = Fox FLOAT chart, 95–100 kg")
         assertEquals(122.0, psi.defaults[2], "Bikepark = Basis + 12 (owner's scenario offset)")
         assertEquals(140.0, psi.max, "Fox 38 max air pressure")
-        assertEquals(2.0, stepper(rows, "f_lsr").defaults[0], "Fox GRIP X2 LSR, 95–100 kg")
-        assertEquals(3.0, stepper(rows, "f_hsr").defaults[0], "Fox GRIP X2 HSR, 95–100 kg")
+        assertEquals(3.0, stepper(rows, "f_lsr").defaults[0], "Fox GRIP X2 LSR, 95–100 kg")
+        assertEquals(2.0, stepper(rows, "f_hsr").defaults[0], "Fox GRIP X2 HSR, 95–100 kg")
     }
 
     @Test

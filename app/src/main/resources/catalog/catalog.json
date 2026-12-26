@@ -137,14 +137,14 @@
       },
       "maxPressurePsi": { "value": 140, "source": "fox-fork-3638-2025" },
       "lsrChart": {
-        "value": [8, 7, 7, 6, 6, 5, 4, 4, 3, 2, 1, 0, 0],
-        "source": "fox-fork-3638-2025",
-        "note": "GRIP X2 rebound table, clicks from closed"
-      },
-      "hsrChart": {
         "value": [9, 8, 7, 7, 7, 7, 6, 5, 4, 3, 3, 2, 1],
         "source": "fox-fork-3638-2025",
-        "note": "GRIP X2 rebound table, clicks from closed"
+        "note": "GRIP X2 rebound table, LSR column, clicks from closed"
+      },
+      "hsrChart": {
+        "value": [8, 7, 7, 6, 6, 5, 4, 4, 3, 2, 1, 0, 0],
+        "source": "fox-fork-3638-2025",
+        "note": "GRIP X2 rebound table, HSR column, clicks from closed"
       },
       "spacersStock": { "value": 1, "source": "fox-fork-3638-2025", "note": "factory count for 180 mm travel" },
       "spacersMax": { "value": 4, "source": "fox-fork-3638-2025", "note": "180 mm travel" }
@@ -168,14 +168,14 @@
       },
       "maxPressurePsi": { "value": 120, "source": "fox-fork-3638-2025" },
       "lsrChart": {
-        "value": [8, 7, 7, 6, 6, 5, 4, 4, 3, 2, 1, 0, 0],
-        "source": "fox-fork-3638-2025",
-        "note": "GRIP X2 rebound table, clicks from closed"
-      },
-      "hsrChart": {
         "value": [9, 8, 7, 7, 7, 7, 6, 5, 4, 3, 3, 2, 1],
         "source": "fox-fork-3638-2025",
-        "note": "GRIP X2 rebound table, clicks from closed"
+        "note": "GRIP X2 rebound table, LSR column, clicks from closed"
+      },
+      "hsrChart": {
+        "value": [8, 7, 7, 6, 6, 5, 4, 4, 3, 2, 1, 0, 0],
+        "source": "fox-fork-3638-2025",
+        "note": "GRIP X2 rebound table, HSR column, clicks from closed"
       },
       "spacersStock": { "value": 1, "source": "fox-fork-3638-2025" },
       "spacersMax": { "value": 6, "source": "fox-fork-3638-2025" }

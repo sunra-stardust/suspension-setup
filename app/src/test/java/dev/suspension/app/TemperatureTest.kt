@@ -89,7 +89,7 @@ class TemperatureTest {
         val forkCold = fork(5)
         assertEquals(12.0, stepper(forkCold, "f_lsc").defaults[0], "owner's Kalt fork LSC")
         assertEquals(6.0, stepper(forkCold, "f_hsc").defaults[0], "owner's Kalt fork HSC")
-        assertEquals(3.0, stepper(forkCold, "f_lsr").defaults[0], "Fox chart LSR 2 + 1")
+        assertEquals(4.0, stepper(forkCold, "f_lsr").defaults[0], "Fox chart LSR 3 + 1")
         val shockCold = shock(5)
         assertEquals(10.0, stepper(shockCold, "s_lsc").defaults[0], "owner's Kalt shock LSC")
         assertEquals(8.0, stepper(shockCold, "s_lsr").defaults[0], "owner's Kalt shock LSR")
