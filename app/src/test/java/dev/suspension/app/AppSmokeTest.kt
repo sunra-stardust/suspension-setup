@@ -70,6 +70,17 @@ class AppSmokeTest {
     }
 
     @Test
+    fun `a stiffer spring moves the shock damping to Fox's row for it`() {
+        val stiffer = str(R.string.stepper_increase, str(R.string.label_s_rate))
+        compose.onNode(verticalList).performScrollToNode(hasContentDescription(stiffer))
+        repeat(2) { compose.onNodeWithContentDescription(stiffer).performClick() }
+
+        val expected = str(R.string.hint_s_reb_single_chart, "Fox", 550, 6)
+        compose.onNode(verticalList).performScrollToNode(hasText(expected, substring = true))
+        compose.onNodeWithText(expected, substring = true).assertIsDisplayed()
+    }
+
+    @Test
     fun `a new preset appears as a tab and can be deleted again`() {
         compose.onNodeWithContentDescription(str(R.string.vorlage_new)).performClick()
         compose.onNodeWithContentDescription(str(R.string.name_label)).performTextInput("Nasse Wurzeln")

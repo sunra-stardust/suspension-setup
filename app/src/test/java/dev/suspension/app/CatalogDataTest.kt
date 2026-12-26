@@ -6,6 +6,8 @@ import dev.suspension.app.data.ComponentCatalog
 import dev.suspension.app.data.ForkModel
 import dev.suspension.app.data.ReboundMode
 import dev.suspension.app.data.ShockModel
+import dev.suspension.app.data.SpringChart
+import dev.suspension.app.data.SpringChartRow
 import dev.suspension.app.data.SpringType
 import dev.suspension.app.data.StockPart
 import dev.suspension.app.data.WeightChart
@@ -60,8 +62,21 @@ class CatalogDataTest {
             preloadRangeResId = if (fox) R.string.range_preload_fox else R.string.range_preload_generic,
         )
 
+    /** Fox DHX2 manual 2026, rows 200–725 lbs. */
+    private val dhx2Chart2026 = SpringChart(
+        listOf(14, 14, 13, 13, 12, 11, 11, 10, 10, 9, 8, 8, 7, 6, 6, 5, 4, 4, 4, 3, 2, 2).mapIndexed { i, lsr ->
+            val lbs = 200.0 + 25 * i
+            when {
+                lbs <= 325 -> SpringChartRow(lbs, lsr, lsc = 11..12, hsc = 6..7)
+                lbs <= 500 -> SpringChartRow(lbs, lsr, lsc = 9..10, hsc = 4..5)
+                else -> SpringChartRow(lbs, lsr, lsc = 7..8, hsc = 2..3)
+            }
+        },
+    )
+
     private val expectedShocks = listOf(
-        shock("fox_dhx2_hsc_lsr", "Fox DHX2 (HSC · LSC · LSR)", 16, 8, ReboundMode.SPLIT, 16, null, lever = true, fox = true),
+        shock("fox_dhx2_hsc_lsr", "Fox DHX2 (HSC · LSC · LSR)", 16, 8, ReboundMode.SPLIT, 16, null, lever = true, fox = true)
+            .copy(dampingChart = dhx2Chart2026),
         shock("fox_dhx2_coil", "Fox DHX2 Factory", 16, 8, ReboundMode.SPLIT, 16, 8, lever = true, fox = true),
         shock("fox_dhx2_pe", "Fox DHX2 Performance Elite", 16, null, ReboundMode.SPLIT, 16, null, lever = false, fox = true),
         shock("rockshox_superdeluxe_coil", "RockShox Super Deluxe Coil Ultimate", 5, 5, ReboundMode.SINGLE, 20, null, lever = true, fox = false),

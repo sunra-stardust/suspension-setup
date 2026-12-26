@@ -88,10 +88,10 @@ fun SetupScreen(
     var vorlageDialog by rememberSaveable { mutableStateOf(VorlageDialog.NONE) }
     val switchBike = stringResource(R.string.bike_switch_hint)
 
-    val groups = remember(fork, shock, weightKg, tempC, bike) {
+    val groups = remember(fork, shock, weightKg, tempC, bike, traits, edits["f_psi"], edits["s_rate"]) {
         listOfNotNull(
-            ScenarioData.buildForkGroup(fork, weightKg, tempC),
-            ScenarioData.buildShockGroup(shock, weightKg, tempC, bike, ebike = traits.has(Trait.EBIKE)),
+            ScenarioData.buildForkGroup(fork, weightKg, tempC, edits),
+            ScenarioData.buildShockGroup(shock, weightKg, tempC, bike, ebike = traits.has(Trait.EBIKE), edits = edits),
             ScenarioData.buildTiresGroup(bike, tempC),
             ScenarioData.buildFrameGroup(bike),
         )

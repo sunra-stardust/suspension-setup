@@ -187,10 +187,10 @@ class BikeConsistencyTest {
         fun lscHint(profile: dev.suspension.app.data.BikeProfile): Int {
             val shock = ComponentCatalog.shockById(profile.stockShockId)!!
             val row = ScenarioData.buildShockGroup(shock, 90.0, 20, profile).rows.first { it.id == "s_lsc" }
-            return (row.hint as TextSpec.Res).id
+            return (row.hint as TextSpec.Format).id // Fox's table row for the installed spring
         }
-        assertEquals(R.string.hint_s_lsc, lscHint(BikeProfiles.levelRr))
-        assertEquals(R.string.hint_s_lsc_generic, lscHint(BikeProfiles.generic))
+        assertEquals(R.string.hint_s_lsc_chart, lscHint(BikeProfiles.levelRr))
+        assertEquals(R.string.hint_s_lsc_generic_chart, lscHint(BikeProfiles.generic))
     }
 
     @Test

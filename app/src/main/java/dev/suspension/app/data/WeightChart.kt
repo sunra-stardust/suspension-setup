@@ -1,5 +1,6 @@
 package dev.suspension.app.data
 
+import kotlin.math.abs
 import kotlin.math.floor
 
 /**
@@ -38,4 +39,23 @@ data class WeightChart(val values: List<Double>) {
     }
 
     fun valueFor(weightKg: Double): Double = values[WeightBrackets.indexFor(weightKg)]
+
+    /** Row whose value is closest to [value] — e.g. the pressure row matching what is in the fork. */
+    fun rowClosestTo(value: Double): Int = values.indices.minBy { abs(values[it] - value) }
+}
+
+/**
+ * One row of a coil shock's damping table: starting clicks from closed for a spring rate.
+ * Fox prints compression as a range ("9-10").
+ */
+data class SpringChartRow(val lbs: Double, val lsr: Int, val lsc: IntRange, val hsc: IntRange)
+
+/** Manufacturer damping table by installed spring rate (Fox DHX2 2026: 200–725 lbs in 25 lbs rows). */
+data class SpringChart(val rows: List<SpringChartRow>) {
+    init {
+        require(rows.isNotEmpty() && rows.zipWithNext().all { (a, b) -> a.lbs < b.lbs }) { "SpringChart rows must ascend by spring rate" }
+    }
+
+    /** Closest printed row; rates beyond the table clamp to its first/last row. */
+    fun rowFor(lbs: Double): SpringChartRow = rows.minBy { abs(it.lbs - lbs) }
 }

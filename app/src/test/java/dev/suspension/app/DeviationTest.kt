@@ -42,7 +42,9 @@ class DeviationTest {
 
     @Test
     fun `values without a manufacturer figure deviate from the starting value`() {
-        assertNull((shockRow("s_lsc") as RowSpec.Stepper).referenceMaker, "shock clicks are the app's start values")
+        assertEquals("Fox", (shockRow("s_lsc") as RowSpec.Stepper).referenceMaker, "2026 table by spring rate")
+        val factory = ComponentCatalog.shockById("fox_dhx2_coil")!!
+        assertNull((shockRow("s_lsc", shock = factory) as RowSpec.Stepper).referenceMaker, "no table in the catalog: the app's start value")
         assertNull((forkRow("f_sag") as RowSpec.Stepper).referenceMaker)
         val cs = shockRow("s_cs") as RowSpec.Toggle
         assertEquals(Deviation.Option("Offen", null), Deviation.of(cs, "Firm"))

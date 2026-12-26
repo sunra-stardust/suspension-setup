@@ -103,6 +103,17 @@ object CatalogJson {
             return WeightChart((0 until values.length()).map { values.getDouble(it) })
         }
 
+        /** `[[lbs, lsr, lscFrom, lscTo, hscFrom, hscTo], …]` */
+        fun springChartOrNull(name: String): SpringChart? {
+            if (!json.has(name)) return null
+            val rows = field(name).getJSONArray("value")
+            return SpringChart((0 until rows.length()).map { i ->
+                val r = rows.getJSONArray(i).ints()
+                require(r.size == 6) { "$id.$name: row $i needs 6 numbers, has ${r.size}" }
+                SpringChartRow(lbs = r[0].toDouble(), lsr = r[1], lsc = r[2]..r[3], hsc = r[4]..r[5])
+            })
+        }
+
         fun reboundMode(): ReboundMode = when (val v = string("reboundMode")) {
             "split" -> ReboundMode.SPLIT
             "single" -> ReboundMode.SINGLE
@@ -159,6 +170,7 @@ object CatalogJson {
             preloadHintResId = if (preloadFox) R.string.hint_s_pre_fox else R.string.hint_s_pre_generic,
             preloadRangeResId = if (preloadFox) R.string.range_preload_fox else R.string.range_preload_generic,
             maker = e.maker,
+            dampingChart = e.springChartOrNull("dampingChart"),
             modelYears = e.modelYears,
             provenance = e.provenance.toMap(),
         )

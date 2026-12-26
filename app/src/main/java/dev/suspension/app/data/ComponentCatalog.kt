@@ -82,6 +82,8 @@ data class ShockModel(
     /** Custom part prefilled from a catalog bike's stock part: the click ranges are placeholders the rider should check. */
     val needsCheck: Boolean = false,
     val spring: SpringType = SpringType.COIL,
+    /** Manufacturer damping starts by spring rate; null = no verified table for this model. */
+    val dampingChart: SpringChart? = null,
 ) {
     val isCustom: Boolean get() = id == CUSTOM_ID
     val isAir: Boolean get() = spring == SpringType.AIR

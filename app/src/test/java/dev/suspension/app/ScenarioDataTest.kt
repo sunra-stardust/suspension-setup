@@ -4,6 +4,8 @@ import dev.suspension.app.data.BikeProfiles
 import dev.suspension.app.data.ComponentCatalog
 import dev.suspension.app.data.REFERENCE_TEMP_C
 import dev.suspension.app.data.RowSpec
+import dev.suspension.app.data.RowValues
+import dev.suspension.app.data.Edit
 import dev.suspension.app.data.Scenario
 import dev.suspension.app.data.ScenarioData
 import dev.suspension.app.data.TextSpec
@@ -104,12 +106,49 @@ class ScenarioDataTest {
     }
 
     @Test
-    fun `the single rebound row keeps the owner's clicks and covers landings in its hint`() {
+    fun `the stock shock starts on Fox's 2026 row for the stock spring`() {
         val rows = ScenarioData.buildShockGroup(ComponentCatalog.shockById(bike.stockShockId)!!, 98.0, base, bike).rows
         assertEquals(listOf(7.0, 7.0, 6.0, 8.0, 7.0), stepper(rows, "s_lsr").defaults)
-        assertEquals(TextSpec.Res(R.string.hint_s_reb_single), stepper(rows, "s_lsr").hint)
-        assertEquals(listOf(8.0, 6.0, 6.0, 10.0, 4.0), stepper(rows, "s_lsc").defaults)
+        assertEquals(TextSpec.Format(R.string.hint_s_reb_single_chart, listOf("Fox", 500, 7)), stepper(rows, "s_lsr").hint)
+        assertEquals(listOf(10.0, 8.0, 8.0, 12.0, 6.0), stepper(rows, "s_lsc").defaults)
         assertEquals(listOf(5.0, 5.0, 4.0, 6.0, 5.0), stepper(rows, "s_hsc").defaults)
+        listOf("s_lsc", "s_hsc", "s_lsr").forEach { assertEquals("Fox", stepper(rows, it).referenceMaker, it) }
+    }
+
+    @Test
+    fun `a 550 lbs spring moves the shock damping but not the stock spring rate`() {
+        val shock = ComponentCatalog.shockById(bike.stockShockId)!!
+        val edits = mapOf<String, Edit>("s_rate" to Edit.Delta(50.0), "s_lsc" to Edit.Delta(-2.0))
+        val rows = ScenarioData.buildShockGroup(shock, 98.0, base, bike, edits = edits).rows
+        assertEquals(500.0, stepper(rows, "s_rate").start, "stock stays the reference")
+        assertEquals(550.0, RowValues.stepper(stepper(rows, "s_rate"), edits["s_rate"]))
+        assertEquals(6.0, stepper(rows, "s_lsr").start)
+        assertEquals(8.0, stepper(rows, "s_lsc").start)
+        assertEquals(3.0, stepper(rows, "s_hsc").start)
+        assertEquals(8.0, stepper(rows, "s_pre").start, "Fox preload does not depend on the spring")
+        assertEquals(19.5, stepper(rows, "s_sag").start, "sag target does not depend on the spring")
+        assertEquals(6.0, RowValues.stepper(stepper(rows, "s_lsc"), edits["s_lsc"]), "own clicks stay on top")
+    }
+
+    @Test
+    fun `a custom shock copied from the stock one does not inherit Fox's table`() {
+        val custom = ComponentCatalog.shockById(bike.stockShockId)!!.copy(id = "custom", maker = null)
+        val rows = ScenarioData.buildShockGroup(custom, 98.0, base, bike).rows
+        assertEquals(TextSpec.Res(R.string.hint_s_reb_single), stepper(rows, "s_lsr").hint)
+        assertEquals(8.0, stepper(rows, "s_lsc").start)
+    }
+
+    @Test
+    fun `fork rebound follows the rider's own pressure`() {
+        fun rebound(delta: Double): List<Double> {
+            val rows = ScenarioData.buildForkGroup(fox38, 98.0, base, mapOf("f_psi" to Edit.Delta(delta))).rows
+            assertEquals(110.0, stepper(rows, "f_psi").start, "Fox pressure stays the reference")
+            return listOf(stepper(rows, "f_lsr").start, stepper(rows, "f_hsr").start)
+        }
+        assertEquals(listOf(3.0, 2.0), rebound(1.0), "still the 110 psi row")
+        assertEquals(listOf(4.0, 3.0), rebound(-4.0), "106 psi row")
+        assertEquals(listOf(3.0, 1.0), rebound(4.0), "114 psi row")
+        assertEquals(listOf(1.0, 0.0), rebound(12.0), "closest to the 123 psi row")
     }
 
     @Test

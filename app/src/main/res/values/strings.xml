@@ -107,6 +107,9 @@
     <string name="hint_f_hsr">Behavior after hard hits</string>
     <string name="hint_f_lsr_chart">Calm after compressions · %1$s %2$d–%3$d kg: %4$d</string>
     <string name="hint_f_hsr_chart">after hard hits · %1$s %2$d–%3$d kg: %4$d</string>
+    <!-- %1$s = manufacturer, %2$d = the rider's own pressure, %3$d = clicks from closed -->
+    <string name="hint_f_lsr_chart_psi">Calm after compressions · %1$s at %2$d psi: %3$d</string>
+    <string name="hint_f_hsr_chart_psi">after hard hits · %1$s at %2$d psi: %3$d</string>
     <string name="hint_f_reb_single">Calm after compressions and after hard hits</string>
     <!-- %1$d = stock spring, %2$d = rider weight, %3$d = rule-of-thumb rate. -->
     <string name="hint_s_rate">Stock: %1$d · rule of thumb for %2$d kg: approx. %3$d · measure sag first</string>
@@ -118,6 +121,11 @@
     <string name="hint_s_lsr">Bucking, rear kicks up</string>
     <string name="hint_s_hsr">after big landings</string>
     <string name="hint_s_reb_single">Bucking and behavior after big landings</string>
+    <!-- %1$s = manufacturer, %2$d = spring rate, %3$d–%4$d = clicks from closed -->
+    <string name="hint_s_lsc_chart">%1$s at %2$d lbs: %3$d–%4$d · bobbing, sagging under motor load</string>
+    <string name="hint_s_lsc_generic_chart">%1$s at %2$d lbs: %3$d–%4$d · bobbing when pedaling</string>
+    <string name="hint_s_hsc_chart">%1$s at %2$d lbs: %3$d–%4$d · hard edges at the rear</string>
+    <string name="hint_s_reb_single_chart">%1$s at %2$d lbs: %3$d · bucking and behavior after big landings</string>
     <string name="hint_s_cs">Firm uphill, Open downhill</string>
     <string name="hint_t_r">27.5\" has less volume — less reserve</string>
     <string name="hint_chip">Low: −5 mm bottom bracket, −0.35°</string>

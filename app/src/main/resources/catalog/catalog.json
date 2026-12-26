@@ -375,7 +375,35 @@
       "reboundMax": { "value": 16, "source": "owner" },
       "hsrMax": { "value": null, "source": "owner", "note": "no HSR knob on the owner's shock" },
       "hasClimbLever": { "value": true, "source": "owner" },
-      "preloadGuide": { "value": "fox", "source": "fox-coil-2025", "note": "8 clicks from no play, max 2 turns" }
+      "preloadGuide": { "value": "fox", "source": "fox-coil-2025", "note": "8 clicks from no play, max 2 turns" },
+      "dampingChart": {
+        "value": [
+          [200, 14, 11, 12, 6, 7],
+          [225, 14, 11, 12, 6, 7],
+          [250, 13, 11, 12, 6, 7],
+          [275, 13, 11, 12, 6, 7],
+          [300, 12, 11, 12, 6, 7],
+          [325, 11, 11, 12, 6, 7],
+          [350, 11, 9, 10, 4, 5],
+          [375, 10, 9, 10, 4, 5],
+          [400, 10, 9, 10, 4, 5],
+          [425, 9, 9, 10, 4, 5],
+          [450, 8, 9, 10, 4, 5],
+          [475, 8, 9, 10, 4, 5],
+          [500, 7, 9, 10, 4, 5],
+          [525, 6, 7, 8, 2, 3],
+          [550, 6, 7, 8, 2, 3],
+          [575, 5, 7, 8, 2, 3],
+          [600, 4, 7, 8, 2, 3],
+          [625, 4, 7, 8, 2, 3],
+          [650, 4, 7, 8, 2, 3],
+          [675, 3, 7, 8, 2, 3],
+          [700, 2, 7, 8, 2, 3],
+          [725, 2, 7, 8, 2, 3]
+        ],
+        "source": "fox-dhx2-2026",
+        "note": "DHX2 table 'Spring rate | LSR | HSR | LSC | HSC', clicks from closed. Row = [lbs, LSR, LSC from, LSC to, HSC from, HSC to]; HSR column (Factory only) left out, this shock has no HSR. Applies to the 2026 DHX2; the 2025 manual uses other tables by frame travel."
+      }
     },
     {
       "id": "fox_dhx2_coil",

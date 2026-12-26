@@ -77,6 +77,8 @@
     <string name="hint_f_hsr">Verhalten nach harten Schlägen</string>
     <string name="hint_f_lsr_chart">Ruhe nach Kompressionen · %1$s %2$d–%3$d kg: %4$d</string>
     <string name="hint_f_hsr_chart">nach harten Schlägen · %1$s %2$d–%3$d kg: %4$d</string>
+    <string name="hint_f_lsr_chart_psi">Ruhe nach Kompressionen · %1$s bei %2$d psi: %3$d</string>
+    <string name="hint_f_hsr_chart_psi">nach harten Schlägen · %1$s bei %2$d psi: %3$d</string>
     <string name="hint_f_reb_single">Ruhe nach Kompressionen und nach harten Schlägen</string>
     <string name="hint_s_rate">Werk: %1$d · Faustregel für %2$d kg: ca. %3$d · erst Sag messen</string>
     <string name="hint_s_rate_custom">Faustregel für %1$d kg: ca. %2$d · erst Sag messen</string>
@@ -87,6 +89,10 @@
     <string name="hint_s_lsr">Schleudersitz</string>
     <string name="hint_s_hsr">nach großen Landungen</string>
     <string name="hint_s_reb_single">Schleudersitz und Verhalten nach großen Landungen</string>
+    <string name="hint_s_lsc_chart">%1$s bei %2$d lbs: %3$d–%4$d · Wippen, Einsacken unter Motorlast</string>
+    <string name="hint_s_lsc_generic_chart">%1$s bei %2$d lbs: %3$d–%4$d · Wippen beim Pedalieren</string>
+    <string name="hint_s_hsc_chart">%1$s bei %2$d lbs: %3$d–%4$d · harte Kanten am Heck</string>
+    <string name="hint_s_reb_single_chart">%1$s bei %2$d lbs: %3$d · Schleudersitz und Verhalten nach großen Landungen</string>
     <string name="hint_s_cs">bergauf Firm, bergab Offen</string>
     <string name="hint_t_r">27,5\" hat weniger Volumen — weniger Reserve</string>
     <string name="hint_chip">Low: −5 mm Tretlager, −0,35°</string>
