@@ -17,6 +17,7 @@ class DampingStringLintTest {
         "hint_f_lsr_chart", "hint_f_hsr_chart", "hint_f_lsr_chart_psi", "hint_f_hsr_chart_psi",
         "hint_s_lsc_chart", "hint_s_lsc_generic_chart", "hint_s_hsc_chart", "hint_s_reb_single_chart",
         "hint_s_lsr_chart", "hint_s_hsr_chart",
+        "hint_s_lsc_psi", "hint_s_lsc_generic_psi", "hint_s_hsc_psi", "hint_s_lsr_psi", "hint_s_hsr_psi", "hint_s_reb_psi",
         "hint_s_lsc", "hint_s_hsc", "hint_s_lsr", "hint_s_hsr", "hint_s_reb_single",
         "deviation_clicks_closer#one", "deviation_clicks_closer#other",
         "deviation_clicks_opener#one", "deviation_clicks_opener#other",

@@ -822,7 +822,7 @@
       "modelYears": [
         2026
       ],
-      "catalogId": null,
+      "catalogId": "fox_floatx_210x55",
       "fields": {
         "sizesAvailable": {
           "value": null,
@@ -979,11 +979,17 @@
               }
             ]
           },
-          "status": "single",
+          "status": "verified",
           "url": "https://tech.ridefox.com/bike/owners-manuals/3098/shock--2026-float-sl-and-float-x",
           "retrieved": "2026-09-30",
           "quote": "Air Pressure (psi) | Starting Rebound Setting | <100 10 | 100-120 10 | 120-140 9 | 140-160 8 | 160-180 7 | 180-200 6 | 200-220 5 | 220-240 4 | 240-260 3 | 260-280 2 | 280-300 1",
-          "where": "table in image img/help/page1147-Z52T/inline/FLOAT-X-rebound.jpg on the 2026 manual page (read visually); same values as text in PDF 605-00-332 p.7"
+          "where": "table in image img/help/page1147-Z52T/inline/FLOAT-X-rebound.jpg on the 2026 manual page (read visually); same values as text in PDF 605-00-332 p.7",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3098/shock--2026-float-sl-and-float-x",
+            "retrieved": "2026-12-27",
+            "quote": "Air Pressure (psi) | Starting Rebound Setting | <100 10 | 100-120 10 | 120-140 9 | 140-160 8 | 160-180 7 | 180-200 6 | 200-220 5 | 220-240 4 | 240-260 3 | 260-280 2 | 280-300 1",
+            "where": "table in image img/help/page1147-Z52T/inline/FLOAT-X-rebound.jpg on the 2026 manual page (read visually); same values as text in PDF 605-00-332 p.7 (blind second pass 2026-12-27)"
+          }
         },
         "sagPercent": {
           "value": "25-30",
@@ -1018,6 +1024,54 @@
           "quote": "Tool-free 11-click LSC and 16-click LSR adjusters.",
           "where": "ridefox.com FLOAT X Factory product page (tags: MY27), FEATURES",
           "applies": "MY27 only — do NOT use as 2026 max without confirmation"
+        },
+        "sizesCompatible": {
+          "value": [
+            "165x37.5",
+            "165x40",
+            "165x42.5",
+            "165x45",
+            "190x37.5",
+            "190x40",
+            "190x42.5",
+            "190x45",
+            "185x47.5",
+            "185x50",
+            "185x52.5",
+            "185x55",
+            "210x47.5",
+            "210x50",
+            "210x52.5",
+            "210x55",
+            "205x57.5",
+            "205x60",
+            "205x62.5",
+            "205x65",
+            "230x57.5",
+            "230x60",
+            "230x62.5",
+            "230x65",
+            "225x67.5",
+            "225x70",
+            "225x72.5",
+            "225x75",
+            "250x67.5",
+            "250x70",
+            "250x72.5",
+            "250x75"
+          ],
+          "status": "verified",
+          "url": "https://tech.ridefox.com/img/help/page1147-Z52T/inline/605-01-321_REV_A%20Instruction%20FLOAT%20X%20Volume%20Spacer%20Installation_FINAL.pdf",
+          "retrieved": "2026-12-27",
+          "quote": "165MM (A) 190MM (B) | 185MM (A) 210MM (B) | 205MM (A) 230MM (B) | 225MM (A) 250MM (B)",
+          "where": "605-01-321 REV A, compatibility tables; A = trunnion, B = standard",
+          "note": "compatibility matrix for 2022 and later FLOAT X, not a sales list",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/img/help/page1147-Z52T/inline/605-01-321_REV_A%20Instruction%20FLOAT%20X%20Volume%20Spacer%20Installation_FINAL.pdf",
+            "retrieved": "2026-12-27",
+            "quote": "165MM (A) 190MM (B) | 185MM (A) 210MM (B) | 205MM (A) 230MM (B) | 225MM (A) 250MM (B)",
+            "where": "605-01-321 REV A, compatibility tables; A = trunnion, B = standard (blind second pass)"
+          }
         }
       }
     },
@@ -1028,7 +1082,7 @@
       "modelYears": [
         2026
       ],
-      "catalogId": null,
+      "catalogId": "fox_floatx2_210x55_2026",
       "fields": {
         "sizesAvailable": {
           "value": [
@@ -1074,11 +1128,17 @@
             "Metric",
             "Metric Trunnion"
           ],
-          "status": "single",
+          "status": "verified",
           "url": "https://ridefox.com/products/float-x2-factory",
           "retrieved": "2026-09-30",
           "quote": "SHOCK STANDARD Metric ... SHOCK STANDARD Metric Trunnion",
-          "where": "product page spec blocks"
+          "where": "product page spec blocks",
+          "verifiedBy": {
+            "url": "https://ridefox.com/products/float-x2-factory",
+            "retrieved": "2026-12-27",
+            "quote": "SHOCK STANDARD Metric ... SHOCK STANDARD Metric Trunnion",
+            "where": "product page spec blocks (blind second pass 2026-12-27)"
+          }
         },
         "springType": {
           "value": "air (EVOL)",
@@ -1285,11 +1345,17 @@
               }
             ]
           },
-          "status": "single",
+          "status": "verified",
           "url": "https://tech.ridefox.com/bike/owners-manuals/3023/shock--2026-float-x2",
           "retrieved": "2026-09-30",
           "quote": "Air Pressure | LSR | HSR | LSC | HSC | <100 | 13 | 7 | 11-13 | 6-7 | ... | 280-300 | 3 | 1 | 7-8 | 2-3 | Count clicks out from fully closed (0=Closed)",
-          "where": "Recommended Damper Settings (identical values in PDF p.8)"
+          "where": "Recommended Damper Settings (identical values in PDF p.8)",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3023/shock--2026-float-x2",
+            "retrieved": "2026-12-27",
+            "quote": "Air Pressure | LSR | HSR | LSC | HSC | <100 | 13 | 7 | 11-13 | 6-7 | ... | 280-300 | 3 | 1 | 7-8 | 2-3 | Count clicks out from fully closed (0=Closed)",
+            "where": "Recommended Damper Settings (identical values in PDF p.8) (blind second pass 2026-12-27)"
+          }
         },
         "sagPercent": {
           "value": "30",
@@ -2909,7 +2975,7 @@
       "modelYears": [
         2027
       ],
-      "catalogId": null,
+      "catalogId": "fox_floatx_factory_210x55_2027",
       "fields": {
         "sizesAvailable": {
           "value": [
@@ -2955,11 +3021,17 @@
         },
         "springType": {
           "value": "air (EVOL)",
-          "status": "single",
+          "status": "verified",
           "url": "https://tech.ridefox.com/bike/owners-manuals/3173/shock--2027-float-sl-and-float-x",
           "retrieved": "2026-10-01",
           "quote": "The EVOL air sleeve comes standard on FLOAT SL and FLOAT X models.",
-          "where": "Using the EVOL Air Sleeve"
+          "where": "Using the EVOL Air Sleeve",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3173/shock--2027-float-sl-and-float-x",
+            "retrieved": "2026-12-27",
+            "quote": "The EVOL air sleeve comes standard on FLOAT SL and FLOAT X models.",
+            "where": "Using the EVOL Air Sleeve (blind second pass 2026-12-27)"
+          }
         },
         "maxPressurePsi": {
           "value": 350,
@@ -2986,20 +3058,32 @@
         },
         "lscMax": {
           "value": 11,
-          "status": "single",
+          "status": "verified",
           "url": "https://ridefox.com/products/fox-float-x-factory",
           "retrieved": "2026-10-01",
           "quote": "Tool-free 11-click LSC and 16-click LSR adjusters.",
           "where": "FLOAT X Factory product page, FEATURES (tag MY27)",
-          "note": "The 2027 manual (3173) and owner's guide PDF only show a generic 9..1 OPEN->CLOSED graphic for the LSC knob; the product page describes the new high-flow piston for MY27."
+          "note": "also on https://ridefox.com/pages/fox-float-x (\"11 clicks\" / \"16 clicks\")",
+          "verifiedBy": {
+            "url": "https://ridefox.com/products/fox-float-x-factory",
+            "retrieved": "2026-12-27",
+            "quote": "Tool-free 11-click LSC and 16-click LSR adjusters.",
+            "where": "FLOAT X Factory product page, FEATURES (tag MY27) (blind second pass 2026-12-27)"
+          }
         },
         "hscMax": {
           "value": null,
-          "status": "single",
+          "status": "verified",
           "url": "https://tech.ridefox.com/bike/owners-manuals/3173/shock--2027-float-sl-and-float-x",
           "retrieved": "2026-10-01",
           "quote": "FLOAT X Low-Speed Compression: The Low-Speed Compression knob allows for changes in low-speed compression damping.",
-          "where": "Adjusting Compression Damping: FLOAT X has only the LSC knob and a 2-position lever"
+          "where": "Adjusting Compression Damping: FLOAT X has only the LSC knob and a 2-position lever",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3173/shock--2027-float-sl-and-float-x",
+            "retrieved": "2026-12-27",
+            "quote": "FLOAT X Low-Speed Compression: The Low-Speed Compression knob allows for changes in low-speed compression damping.",
+            "where": "Adjusting Compression Damping: FLOAT X has only the LSC knob and a 2-position lever (blind second pass 2026-12-27)"
+          }
         },
         "reboundMode": {
           "value": "single",
@@ -3017,20 +3101,32 @@
         },
         "reboundMax": {
           "value": 16,
-          "status": "single",
+          "status": "verified",
           "url": "https://ridefox.com/products/fox-float-x-factory",
           "retrieved": "2026-10-01",
           "quote": "Tool-free 11-click LSC and 16-click LSR adjusters.",
           "where": "FLOAT X Factory product page, FEATURES (tag MY27)",
-          "note": "Product page says 16 clicks, but the manual's starting-rebound table only runs 10..1 and the dial graphic 9..1; not independently confirmed."
+          "note": "also on https://ridefox.com/pages/fox-float-x (\"11 clicks\" / \"16 clicks\")",
+          "verifiedBy": {
+            "url": "https://ridefox.com/products/fox-float-x-factory",
+            "retrieved": "2026-12-27",
+            "quote": "Tool-free 11-click LSC and 16-click LSR adjusters.",
+            "where": "FLOAT X Factory product page, FEATURES (tag MY27) (blind second pass 2026-12-27)"
+          }
         },
         "hsrMax": {
           "value": null,
-          "status": "single",
+          "status": "verified",
           "url": "https://tech.ridefox.com/bike/owners-manuals/3173/shock--2027-float-sl-and-float-x",
           "retrieved": "2026-10-01",
           "quote": "Rebound controls how fast the shock extends after compressing",
-          "where": "single rebound knob"
+          "where": "single rebound knob",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3173/shock--2027-float-sl-and-float-x",
+            "retrieved": "2026-12-27",
+            "quote": "Rebound controls how fast the shock extends after compressing",
+            "where": "single rebound knob (blind second pass 2026-12-27)"
+          }
         },
         "hasClimbLever": {
           "value": true,
@@ -3098,11 +3194,17 @@
               }
             ]
           },
-          "status": "single",
+          "status": "verified",
           "url": "https://serenity-foxfactory.asset.akeneo.cloud/fox_asset_family/media/605_00_332_REV_B.pdf",
           "retrieved": "2026-10-01",
           "quote": "Air Pressure (psi) | Starting Rebound Setting | <100 | 10 | REBOUND ADJUSTER | 100-120 | 10 | 120-140 | 9 | 140-160 | 8 | 160-180 | 7 | 180-200 | 6 | 200-220 | 5 | 220-240 | 4 | 240-260 | 3",
-          "where": "Owner's guide PDF p.7, REBOUND ADJUSTMENT table (rows 260-280 -> 2 and 280-300 -> 1 follow)"
+          "where": "Owner's guide PDF p.7, REBOUND ADJUSTMENT table (rows 260-280 -> 2 and 280-300 -> 1 follow)",
+          "verifiedBy": {
+            "url": "https://serenity-foxfactory.asset.akeneo.cloud/fox_asset_family/media/605_00_332_REV_B.pdf",
+            "retrieved": "2026-12-27",
+            "quote": "Air Pressure (psi) | Starting Rebound Setting | <100 | 10 | REBOUND ADJUSTER | 100-120 | 10 | 120-140 | 9 | 140-160 | 8 | 160-180 | 7 | 180-200 | 6 | 200-220 | 5 | 220-240 | 4 | 240-260 | 3",
+            "where": "Owner's guide PDF p.7, REBOUND ADJUSTMENT table (rows 260-280 -> 2 and 280-300 -> 1 follow) (blind second pass 2026-12-27)"
+          }
         },
         "sagPercent": {
           "value": "25-30",
@@ -3206,12 +3308,18 @@
         },
         "hasClimbLever": {
           "value": true,
-          "status": "single",
+          "status": "verified",
           "url": "https://tech.ridefox.com/bike/owners-manuals/3183/shock--2027-float-x2",
           "retrieved": "2026-10-01",
           "quote": "The 2-Position compression lever available on some FLOAT X2 shocks can be used to quickly switch between your pre-set High and Low speed compression settings and a Firm mode for improved climbing.",
           "where": "Using the 2-Pos Compression Lever",
-          "note": "\"some\" - optional; manual mentions \"250 mm x 75 mm with no lever\"."
+          "note": "\"some\" - optional; manual mentions \"250 mm x 75 mm with no lever\".",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3183/shock--2027-float-x2",
+            "retrieved": "2026-12-27",
+            "quote": "The 2-Position compression lever available on some FLOAT X2 shocks can be used to quickly switch between your pre-set High and Low speed compression settings and a Firm mode for improved climbing.",
+            "where": "Using the 2-Pos Compression Lever (blind second pass 2026-12-27)"
+          }
         },
         "adjusters": {
           "value": [
@@ -3311,19 +3419,31 @@
               }
             ]
           },
-          "status": "single",
+          "status": "verified",
           "url": "https://tech.ridefox.com/bike/owners-manuals/3183/shock--2027-float-x2",
           "retrieved": "2026-10-01",
           "quote": "Air Pressure | LSR | HSR | LSC | HSC | <100 | 13 | 7 | 11-13 | 6-7 | 100-120 | 12 | 7 | 11-13 | 6-7",
-          "where": "Recommended Damper Settings table"
+          "where": "Recommended Damper Settings table",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3183/shock--2027-float-x2",
+            "retrieved": "2026-12-27",
+            "quote": "Air Pressure | LSR | HSR | LSC | HSC | <100 | 13 | 7 | 11-13 | 6-7 | 100-120 | 12 | 7 | 11-13 | 6-7",
+            "where": "Recommended Damper Settings table (blind second pass 2026-12-27)"
+          }
         },
         "sagPercent": {
           "value": "30",
-          "status": "single",
+          "status": "verified",
           "url": "https://tech.ridefox.com/bike/owners-manuals/3183/shock--2027-float-x2",
           "retrieved": "2026-10-01",
           "quote": "Sag should be set to ~30% of total shock travel.",
-          "where": "Setting Shock Air Pressure"
+          "where": "Setting Shock Air Pressure",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3183/shock--2027-float-x2",
+            "retrieved": "2026-12-27",
+            "quote": "Sag should be set to ~30% of total shock travel.",
+            "where": "Setting Shock Air Pressure (blind second pass 2026-12-27)"
+          }
         },
         "manualUrl": {
           "value": "https://tech.ridefox.com/bike/owners-manuals/3183/shock--2027-float-x2",
@@ -7350,6 +7470,566 @@
           "value": null,
           "status": "missing",
           "note": "The user-spec drawing (3096) labels length and travel without numbers."
+        }
+      }
+    },
+    {
+      "id": "fox-float-x2-factory-2021-2025",
+      "name": "Fox FLOAT X2 Factory",
+      "type": "shock",
+      "modelYears": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "catalogId": "fox_floatx2_210x55",
+      "fields": {
+        "sizesAvailable": {
+          "value": [
+            "185x50",
+            "185x55",
+            "205x60",
+            "205x62.5",
+            "205x65",
+            "210x50",
+            "210x55",
+            "225x70",
+            "225x75",
+            "230x57.5",
+            "230x60",
+            "230x65",
+            "250x70",
+            "250x75"
+          ],
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2984/shock--2025-float-x2",
+          "retrieved": "2026-12-27",
+          "quote": "Shock Size | Maximum Spacer Quantity | ... | 210, 55 | 3 | ... | 250, 75 | 5",
+          "where": "volume spacer table, metric rows; identical in all five manuals",
+          "note": "also five imperial sizes",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2984/shock--2025-float-x2",
+            "retrieved": "2026-12-27",
+            "quote": "Shock Size | Maximum Spacer Quantity | ... | 210, 55 | 3 | ... | 250, 75 | 5",
+            "where": "volume spacer table, metric rows; identical in all five manuals (blind second pass)"
+          }
+        },
+        "maxPressurePsi": {
+          "value": 300,
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2984/shock--2025-float-x2",
+          "retrieved": "2026-12-27",
+          "quote": "FLOAT X2 shocks have a maximum pressure of 300psi (17.2 bar)",
+          "where": "Setting Shock Air Pressure",
+          "note": "the bar figure is Fox's slip (300 psi = 20.7 bar); psi is used",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2984/shock--2025-float-x2",
+            "retrieved": "2026-12-27",
+            "quote": "FLOAT X2 shocks have a maximum pressure of 300psi (17.2 bar)",
+            "where": "Setting Shock Air Pressure (blind second pass)"
+          }
+        },
+        "startPressure": {
+          "value": "rider weight in lbs as psi",
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2984/shock--2025-float-x2",
+          "retrieved": "2026-12-27",
+          "quote": "Start by setting the shock air pressure (psi) to match your body weight in pounds.",
+          "where": "Setting Shock Air Pressure",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2984/shock--2025-float-x2",
+            "retrieved": "2026-12-27",
+            "quote": "Start by setting the shock air pressure (psi) to match your body weight in pounds.",
+            "where": "Setting Shock Air Pressure (blind second pass)"
+          }
+        },
+        "damperStartTable": {
+          "value": {
+            "unit": "clicks out from closed (0=Closed)",
+            "pressureUnit": "psi",
+            "rows": [
+              {
+                "pressure": "90",
+                "lsr": "16-18",
+                "hsr": "7-8",
+                "lsc": "16-18",
+                "hsc": "7-8"
+              },
+              {
+                "pressure": "100",
+                "lsr": "15-17",
+                "hsr": "7-8",
+                "lsc": "16-18",
+                "hsc": "7-8"
+              },
+              {
+                "pressure": "110",
+                "lsr": "14-16",
+                "hsr": "6-7",
+                "lsc": "15-17",
+                "hsc": "7-8"
+              },
+              {
+                "pressure": "120",
+                "lsr": "13-15",
+                "hsr": "6-7",
+                "lsc": "15-17",
+                "hsc": "7-8"
+              },
+              {
+                "pressure": "130",
+                "lsr": "12-14",
+                "hsr": "5-6",
+                "lsc": "14-16",
+                "hsc": "6-7"
+              },
+              {
+                "pressure": "140",
+                "lsr": "11-13",
+                "hsr": "5-6",
+                "lsc": "14-16",
+                "hsc": "6-7"
+              },
+              {
+                "pressure": "150",
+                "lsr": "10-12",
+                "hsr": "5-6",
+                "lsc": "13-15",
+                "hsc": "6-7"
+              },
+              {
+                "pressure": "160",
+                "lsr": "9-11",
+                "hsr": "4-5",
+                "lsc": "13-15",
+                "hsc": "6-7"
+              },
+              {
+                "pressure": "170",
+                "lsr": "8-10",
+                "hsr": "4-5",
+                "lsc": "12-14",
+                "hsc": "5-6"
+              },
+              {
+                "pressure": "180",
+                "lsr": "7-9",
+                "hsr": "4-5",
+                "lsc": "11-13",
+                "hsc": "5-6"
+              },
+              {
+                "pressure": "190",
+                "lsr": "7-9",
+                "hsr": "3-4",
+                "lsc": "10-12",
+                "hsc": "5-6"
+              },
+              {
+                "pressure": "200",
+                "lsr": "6-8",
+                "hsr": "3-4",
+                "lsc": "9-11",
+                "hsc": "4-5"
+              },
+              {
+                "pressure": "210",
+                "lsr": "6-8",
+                "hsr": "3-4",
+                "lsc": "8-10",
+                "hsc": "4-5"
+              },
+              {
+                "pressure": "220",
+                "lsr": "5-7",
+                "hsr": "2-3",
+                "lsc": "7-9",
+                "hsc": "4-5"
+              },
+              {
+                "pressure": "230",
+                "lsr": "4-6",
+                "hsr": "2-3",
+                "lsc": "6-8",
+                "hsc": "4-5"
+              },
+              {
+                "pressure": "240",
+                "lsr": "3-5",
+                "hsr": "2-3",
+                "lsc": "5-7",
+                "hsc": "3-4"
+              },
+              {
+                "pressure": "250",
+                "lsr": "2-4",
+                "hsr": "2-3",
+                "lsc": "4-6",
+                "hsc": "3-4"
+              },
+              {
+                "pressure": "260",
+                "lsr": "2-4",
+                "hsr": "1-2",
+                "lsc": "2-4",
+                "hsc": "3-4"
+              },
+              {
+                "pressure": "270",
+                "lsr": "1-3",
+                "hsr": "1-2",
+                "lsc": "2-4",
+                "hsc": "3-4"
+              },
+              {
+                "pressure": "280",
+                "lsr": "1-3",
+                "hsr": "1-2",
+                "lsc": "2-4",
+                "hsc": "2-3"
+              },
+              {
+                "pressure": "290",
+                "lsr": "1-3",
+                "hsr": "0-1",
+                "lsc": "1-3",
+                "hsc": "2-3"
+              },
+              {
+                "pressure": "300",
+                "lsr": "1-2",
+                "hsr": "0-1",
+                "lsc": "1-3",
+                "hsc": "2-3"
+              }
+            ]
+          },
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2984/shock--2025-float-x2",
+          "retrieved": "2026-12-27",
+          "quote": "Air Pressure | LSR | HSR | LSC | HSC | 90 | 16-18 | 7-8 | 16-18 | 7-8 | ... | 300 | 1-2 | 0-1 | 1-3 | 2-3",
+          "where": "Recommended Damper Settings",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2984/shock--2025-float-x2",
+            "retrieved": "2026-12-27",
+            "quote": "Air Pressure | LSR | HSR | LSC | HSC | 90 | 16-18 | 7-8 | 16-18 | 7-8 | ... | 300 | 1-2 | 0-1 | 1-3 | 2-3",
+            "where": "Recommended Damper Settings (blind second pass)"
+          }
+        },
+        "hsrMax": {
+          "value": 8,
+          "status": "verified",
+          "url": "https://serenity-foxfactory.asset.akeneo.cloud/fox_asset_family/media/605_00_253_FLOAT_X2_Tuning_Guide_revA.pdf",
+          "retrieved": "2026-12-27",
+          "quote": "The HSR has 8 total clicks of adjustment.",
+          "where": "Tuning Guide 605-00-253 REV A",
+          "verifiedBy": {
+            "url": "https://serenity-foxfactory.asset.akeneo.cloud/fox_asset_family/media/605_00_253_FLOAT_X2_Tuning_Guide_revA.pdf",
+            "retrieved": "2026-12-27",
+            "quote": "The HSR has 8 total clicks of adjustment.",
+            "where": "Tuning Guide 605-00-253 REV A (blind second pass)"
+          }
+        },
+        "hscMax": {
+          "value": 8,
+          "status": "single",
+          "url": "https://ridefox.com/products/fox-float-x2-factory-my24",
+          "retrieved": "2026-12-27",
+          "quote": "Matching 8-click HSC and HSR adjustment on GRIP2 forks and X2 shocks",
+          "where": "FEATURES",
+          "note": "page names no model year; catalog: unpublished"
+        },
+        "lscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "no Fox document names a total"
+        },
+        "reboundMax": {
+          "value": null,
+          "status": "missing",
+          "note": "no Fox document names a total"
+        },
+        "hasClimbLever": {
+          "value": true,
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2984/shock--2025-float-x2",
+          "retrieved": "2026-12-27",
+          "quote": "The 2-Position compression lever available on some FLOAT X2 shocks",
+          "where": "Using the 2-Pos Compression Lever",
+          "note": "which sizes is not stated",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2984/shock--2025-float-x2",
+            "retrieved": "2026-12-27",
+            "quote": "The 2-Position compression lever available on some FLOAT X2 shocks",
+            "where": "Using the 2-Pos Compression Lever (blind second pass)"
+          }
+        }
+      }
+    },
+    {
+      "id": "fox-float-x-2022-2025",
+      "name": "Fox FLOAT X Factory / Performance Elite",
+      "type": "shock",
+      "modelYears": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "catalogId": "fox_floatx_210x55",
+      "fields": {
+        "sizesCompatible": {
+          "value": [
+            "165x37.5",
+            "165x40",
+            "165x42.5",
+            "165x45",
+            "190x37.5",
+            "190x40",
+            "190x42.5",
+            "190x45",
+            "185x47.5",
+            "185x50",
+            "185x52.5",
+            "185x55",
+            "210x47.5",
+            "210x50",
+            "210x52.5",
+            "210x55",
+            "205x57.5",
+            "205x60",
+            "205x62.5",
+            "205x65",
+            "230x57.5",
+            "230x60",
+            "230x62.5",
+            "230x65",
+            "225x67.5",
+            "225x70",
+            "225x72.5",
+            "225x75",
+            "250x67.5",
+            "250x70",
+            "250x72.5",
+            "250x75"
+          ],
+          "status": "verified",
+          "url": "https://tech.ridefox.com/img/help/page1147-Z52T/inline/605-01-321_REV_A%20Instruction%20FLOAT%20X%20Volume%20Spacer%20Installation_FINAL.pdf",
+          "retrieved": "2026-12-27",
+          "quote": "165MM (A) 190MM (B) | 185MM (A) 210MM (B) | 205MM (A) 230MM (B) | 225MM (A) 250MM (B)",
+          "where": "605-01-321 REV A, compatibility tables; A = trunnion, B = standard",
+          "note": "compatibility matrix for 2022 and later FLOAT X, not a sales list",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/img/help/page1147-Z52T/inline/605-01-321_REV_A%20Instruction%20FLOAT%20X%20Volume%20Spacer%20Installation_FINAL.pdf",
+            "retrieved": "2026-12-27",
+            "quote": "165MM (A) 190MM (B) | 185MM (A) 210MM (B) | 205MM (A) 230MM (B) | 225MM (A) 250MM (B)",
+            "where": "605-01-321 REV A, compatibility tables; A = trunnion, B = standard (blind second pass)"
+          }
+        },
+        "maxPressurePsi": {
+          "value": 350,
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2983/shock--2025-float-sl-and-float-x",
+          "retrieved": "2026-12-27",
+          "quote": "FLOAT SL EVOL and FLOAT X shocks have a maximum pressure of 350psi (24.1 bar)",
+          "where": "Setting Shock Air Pressure",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2983/shock--2025-float-sl-and-float-x",
+            "retrieved": "2026-12-27",
+            "quote": "FLOAT SL EVOL and FLOAT X shocks have a maximum pressure of 350psi (24.1 bar)",
+            "where": "Setting Shock Air Pressure (blind second pass)"
+          }
+        },
+        "reboundTable": {
+          "value": {
+            "unit": "clicks out from closed",
+            "pressureUnit": "psi",
+            "rows": [
+              {
+                "pressure": "<100",
+                "value": 10
+              },
+              {
+                "pressure": "100-120",
+                "value": 10
+              },
+              {
+                "pressure": "120-140",
+                "value": 9
+              },
+              {
+                "pressure": "140-160",
+                "value": 8
+              },
+              {
+                "pressure": "160-180",
+                "value": 7
+              },
+              {
+                "pressure": "180-200",
+                "value": 6
+              },
+              {
+                "pressure": "200-220",
+                "value": 5
+              },
+              {
+                "pressure": "220-240",
+                "value": 4
+              },
+              {
+                "pressure": "240-260",
+                "value": 3
+              },
+              {
+                "pressure": "260-280",
+                "value": 2
+              },
+              {
+                "pressure": "280-300",
+                "value": 1
+              }
+            ]
+          },
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2983/shock--2025-float-sl-and-float-x",
+          "retrieved": "2026-12-27",
+          "quote": "<100 10 | 100-120 10 | ... | 280-300 1",
+          "where": "picture FLOAT-X-rebound.jpg, same file in every manual 2022-2027",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2983/shock--2025-float-sl-and-float-x",
+            "retrieved": "2026-12-27",
+            "quote": "<100 10 | 100-120 10 | ... | 280-300 1",
+            "where": "picture FLOAT-X-rebound.jpg, same file in every manual 2022-2027 (blind second pass)"
+          }
+        },
+        "lscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "no total in the 2022-2026 manuals"
+        },
+        "reboundMax": {
+          "value": null,
+          "status": "missing",
+          "note": "no total in the 2022-2026 manuals"
+        }
+      }
+    },
+    {
+      "id": "fox-float-x-performance-elite-2027",
+      "name": "Fox FLOAT X Performance Elite",
+      "type": "shock",
+      "modelYears": [
+        2027
+      ],
+      "catalogId": "fox_floatx_pe_210x55_2027",
+      "fields": {
+        "sizesAvailable": {
+          "value": [
+            "190x45",
+            "210x50",
+            "210x55",
+            "205x65"
+          ],
+          "status": "verified",
+          "url": "https://ridefox.com/products/my27-fox-floatx-pse",
+          "retrieved": "2026-12-27",
+          "quote": "Metric / 190x45 / 2pos-Adj | Metric / 210x50 / 2pos-Adj | Metric / 210x55 / 2pos-Adj | Metric Trunnion / 205x65 / 2pos-Adj",
+          "where": "variant list",
+          "verifiedBy": {
+            "url": "https://ridefox.com/products/my27-fox-floatx-pse",
+            "retrieved": "2026-12-27",
+            "quote": "Metric / 190x45 / 2pos-Adj | Metric / 210x50 / 2pos-Adj | Metric / 210x55 / 2pos-Adj | Metric Trunnion / 205x65 / 2pos-Adj",
+            "where": "variant list (blind second pass)"
+          }
+        },
+        "lscMax": {
+          "value": 11,
+          "status": "verified",
+          "url": "https://ridefox.com/products/my27-fox-floatx-pse",
+          "retrieved": "2026-12-27",
+          "quote": "Tool-free 11-click LSC and 16-click LSR adjusters.",
+          "where": "FEATURES",
+          "verifiedBy": {
+            "url": "https://ridefox.com/products/my27-fox-floatx-pse",
+            "retrieved": "2026-12-27",
+            "quote": "Tool-free 11-click LSC and 16-click LSR adjusters.",
+            "where": "FEATURES (blind second pass)"
+          }
+        },
+        "reboundMax": {
+          "value": 16,
+          "status": "verified",
+          "url": "https://ridefox.com/products/my27-fox-floatx-pse",
+          "retrieved": "2026-12-27",
+          "quote": "Tool-free 11-click LSC and 16-click LSR adjusters.",
+          "where": "FEATURES",
+          "verifiedBy": {
+            "url": "https://ridefox.com/products/my27-fox-floatx-pse",
+            "retrieved": "2026-12-27",
+            "quote": "Tool-free 11-click LSC and 16-click LSR adjusters.",
+            "where": "FEATURES (blind second pass)"
+          }
+        }
+      }
+    },
+    {
+      "id": "fox-float-x2-performance-elite-2026",
+      "name": "Fox FLOAT X2 Performance Elite",
+      "type": "shock",
+      "modelYears": [
+        2026
+      ],
+      "catalogId": null,
+      "fields": {
+        "sizesAvailable": {
+          "value": [
+            "210x55",
+            "230x60",
+            "230x65",
+            "205x60",
+            "205x65"
+          ],
+          "status": "verified",
+          "url": "https://ridefox.com/products/float-x2-performance-elite",
+          "retrieved": "2026-12-27",
+          "quote": "Metric / 210x55 / 2pos-Adj | Metric / 230x60 / 2pos-Adj | Metric / 230x65 / 2pos-Adj | Metric Trunnion / 205x60 / 2pos-Adj | Metric Trunnion / 205x65 / 2pos-Adj",
+          "where": "variant list",
+          "verifiedBy": {
+            "url": "https://ridefox.com/products/float-x2-performance-elite",
+            "retrieved": "2026-12-27",
+            "quote": "Metric / 210x55 / 2pos-Adj | Metric / 230x60 / 2pos-Adj | Metric / 230x65 / 2pos-Adj | Metric Trunnion / 205x60 / 2pos-Adj | Metric Trunnion / 205x65 / 2pos-Adj",
+            "where": "variant list (blind second pass)"
+          }
+        },
+        "adjusters": {
+          "value": null,
+          "status": "conflict",
+          "candidates": [
+            {
+              "value": [
+                "LSC",
+                "LSR"
+              ],
+              "url": "https://tech.ridefox.com/bike/owners-manuals/3023/shock--2026-float-x2",
+              "retrieved": "2026-12-27",
+              "quote": "HSR and HSC adjustment is only available on Factory Series FLOAT X2 shocks."
+            },
+            {
+              "value": [
+                "HSC",
+                "LSC",
+                "HSR",
+                "LSR"
+              ],
+              "url": "https://ridefox.com/products/float-x2-performance-elite",
+              "retrieved": "2026-12-27",
+              "quote": "unparalleled 4-way adjustability"
+            }
+          ],
+          "issue": "https://github.com/sunra-stardust/suspension-setup/issues/25"
         }
       }
     }

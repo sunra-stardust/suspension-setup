@@ -805,6 +805,15 @@
     <string name="basics_targets_footer_generic">The fork deliberately runs less sag than the shock. That\'s normal.</string>
 
     <!-- Air shocks (no spring rate, no preload) and e-bikes with a drive other than Bosch. %1$d = start pressure in psi, %2$d = riding temperature. -->
+    <string name="hint_s_psi_maker">%1$s: starting psi = rider weight in lbs (≈ %2$d psi), then set by sag · max %3$d psi</string>
+    <string name="hint_s_psi_maker_temp">%1$s: starting psi = rider weight in lbs (≈ %2$d psi) at %4$d °C — fill at 20 °C, then set by sag · max %3$d psi</string>
+    <string name="hint_s_lsc_psi">%1$s at %2$d psi: %3$s · bobbing, sagging under motor load</string>
+    <string name="hint_s_lsc_generic_psi">%1$s at %2$d psi: %3$s · bobbing when pedaling</string>
+    <string name="hint_s_hsc_psi">%1$s at %2$d psi: %3$s · hard edges at the rear</string>
+    <string name="hint_s_lsr_psi">%1$s at %2$d psi: %3$s · bucking, rear kicks up</string>
+    <string name="hint_s_hsr_psi">%1$s at %2$d psi: %3$s · after big landings</string>
+    <string name="hint_s_reb_psi">%1$s at %2$d psi: %3$s · bucking and behavior after big landings</string>
+    <string name="hint_s_cs_optional">only shocks with the lever: Firm uphill, Open downhill</string>
     <string name="hint_s_psi_air">No manufacturer value · start ≈ rider weight in lbs (%1$d psi) · set by sag</string>
     <string name="hint_s_psi_air_temp">No manufacturer value · start ≈ rider weight in lbs (%1$d psi) at %2$d °C — fill at 20 °C · set by sag</string>
     <string name="care_task_play_check_note_ebike">Grab motor, rear triangle and headset by hand and wiggle them.</string>

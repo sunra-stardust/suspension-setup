@@ -168,24 +168,69 @@ private fun sagDefaults(fractions: List<Double>, travelMm: Double, step: Double)
  */
 object ScenarioData {
 
+    /** The app's start pressure for an air shock: the rider's weight in lbs, rounded to 5 psi. */
+    private fun airBasePsi(shock: ShockModel, weightKg: Double): Double =
+        roundToStep(weightKg * LBS_PER_KG, 5.0).coerceAtMost(shock.airMaxPsi ?: Double.MAX_VALUE)
+
+    /** Rider-entered shocks may be prefilled from a catalog one; its limit isn't theirs. */
+    private val ShockModel.airMaxPsi: Double? get() = maxPressurePsi.takeIf { !isCustom }
+
     /**
-     * Air shock: no maker publishes a pressure chart (RockShox: set by sag, frame maker first), so the
-     * start is the app's rule of thumb — rider weight with gear in lbs, rounded to 5 psi — shown as
-     * "Startwert" and corrected for the riding temperature like the fork.
+     * Air shock: no maker publishes a pressure chart. Fox says to start at the rider's weight in lbs
+     * and then set sag; for other shocks (RockShox: set by sag, frame maker first) the same start is
+     * the app's rule of thumb. Rounded, so shown as "Startwert" and never as a maker's figure;
+     * corrected for the riding temperature like the fork.
      */
-    private fun airPressureRow(weightKg: Double, tempC: Int): RowSpec.Stepper {
-        val basePsi = roundToStep(weightKg * LBS_PER_KG, 5.0)
+    private fun airPressureRow(shock: ShockModel, weightKg: Double, tempC: Int): RowSpec.Stepper {
+        val basePsi = airBasePsi(shock, weightKg)
+        val maxPsi = shock.airMaxPsi
         val fill = roundToStep(TemperatureModel.fillPressure(basePsi, tempC, TemperatureModel.ATMOSPHERE_PSI), 1.0)
-        val hint = if (tempC == REFERENCE_TEMP_C) {
-            TextSpec.Format(R.string.hint_s_psi_air, listOf(basePsi.roundToInt()))
+            .coerceAtMost(maxPsi ?: Double.MAX_VALUE)
+        val psi = basePsi.roundToInt()
+        val atBaseline = tempC == REFERENCE_TEMP_C
+        val hint = if (!shock.isCustom && shock.startsAtRiderWeight && maxPsi != null) {
+            val args = listOf(shock.maker.orEmpty(), psi, maxPsi.roundToInt())
+            if (atBaseline) TextSpec.Format(R.string.hint_s_psi_maker, args) else TextSpec.Format(R.string.hint_s_psi_maker_temp, args + tempC)
+        } else if (atBaseline) {
+            TextSpec.Format(R.string.hint_s_psi_air, listOf(psi))
         } else {
-            TextSpec.Format(R.string.hint_s_psi_air_temp, listOf(basePsi.roundToInt(), tempC))
+            TextSpec.Format(R.string.hint_s_psi_air_temp, listOf(psi, tempC))
         }
         return RowSpec.Stepper(
             id = "s_psi", labelResId = R.string.label_f_psi, unitResId = R.string.unit_psi,
-            stripe = Stripe.SPRING, step = 5.0, max = null,
+            stripe = Stripe.SPRING, step = 5.0, max = maxPsi,
             defaults = List(Scenario.count) { fill }, hint = hint,
         )
+    }
+
+    /** The maker's damping row for the installed spring or the rider's air pressure ([at], in lbs or psi). */
+    private class DampingStart(
+        val maker: String, val at: Int, val covered: Boolean, val byPressure: Boolean,
+        val lsr: IntRange, val hsr: IntRange?, val lsc: IntRange?, val hsc: IntRange?,
+    ) {
+        /** A coil table's rebound is one number, everything else is printed as a range. */
+        fun hint(byRate: Int, byPsi: Int, clicks: IntRange, single: Boolean = false): TextSpec = when {
+            byPressure -> TextSpec.Format(byPsi, listOf(maker, at, if (clicks.first == clicks.last) "${clicks.first}" else "${clicks.first}–${clicks.last}"))
+            single -> TextSpec.Format(byRate, listOf(maker, at, clicks.first))
+            else -> TextSpec.Format(byRate, listOf(maker, at, clicks.first, clicks.last))
+        }
+    }
+
+    private fun dampingStart(shock: ShockModel, rateRow: RowSpec.Stepper, psiRow: RowSpec.Stepper?, basePsi: Double, edits: Map<String, Edit>): DampingStart? {
+        // A custom shock may be prefilled from a catalog one: its clicks aren't that model's.
+        if (shock.isCustom) return null
+        val maker = shock.maker.orEmpty()
+        if (psiRow != null) {
+            // Fox: "Use your air pressure to help find your rebound setting" — at 20 °C, without the temperature correction.
+            val chart = shock.airDampingChart ?: return null
+            val psi = basePsi + RowValues.stepper(psiRow, edits[psiRow.id]) - psiRow.start
+            val row = chart.rowFor(psi)
+            return DampingStart(maker, psi.roundToInt(), chart.covers(psi), true, row.lsr, row.hsr, row.lsc, row.hsc)
+        }
+        val chart = shock.dampingChart ?: return null
+        val lbs = RowValues.stepper(rateRow, edits[rateRow.id])
+        val row = chart.rowFor(lbs)
+        return DampingStart(maker, row.lbs.roundToInt(), chart.covers(lbs), false, row.lsr..row.lsr, row.hsr?.let { it..it }, row.lsc, row.hsc)
     }
 
     /**
@@ -404,16 +449,15 @@ object ScenarioData {
             // Catalog shocks run the frame maker's stock spring; the rider's own shock and app-created bikes don't.
             referenceMaker = bike.makerName.takeIf { !shock.isCustom },
         )
-        // A custom shock may be prefilled from a catalog one: its clicks aren't that model's.
-        val fittedLbs = RowValues.stepper(rateRow, edits[rateRow.id])
-        val damping = shock.dampingChart?.takeIf { !shock.isCustom && !shock.isAir }?.rowFor(fittedLbs)
-        fun rangeHint(id: Int, row: SpringChartRow, clicks: IntRange) =
-            TextSpec.Format(id, listOf(shock.maker.orEmpty(), row.lbs.roundToInt(), clicks.first, clicks.last))
-        val dampingMaker = shock.maker.takeIf { damping != null && shock.dampingChart?.covers(fittedLbs) == true }
+        val psiRow = if (shock.isAir) airPressureRow(shock, weightKg, tempC) else null
+        val damping = dampingStart(shock, rateRow, psiRow, airBasePsi(shock, weightKg), edits)
+        val dampingMaker = shock.maker.takeIf { damping?.covered == true }
+        // Outside the printed pressures the closest row is only the app's start, so don't quote the maker there.
+        val quoted = damping?.takeIf { it.covered || !it.byPressure }
 
         val rows = buildList<RowSpec> {
-            if (shock.isAir) {
-                add(airPressureRow(weightKg, tempC))
+            if (psiRow != null) {
+                add(psiRow)
             } else {
             add(rateRow)
             add(
@@ -439,12 +483,15 @@ object ScenarioData {
                     id = "s_lsc", labelResId = R.string.label_lsc, unitResId = null,
                     stripe = Stripe.COMP, step = 1.0, max = shock.lscMax?.toDouble(),
                     // Fox prints a range for compression; the start is its more open end.
-                    defaults = damping?.let { chartClicks(it.lsc.last, SHOCK_LSC, shock.lscMax, tempC) }
+                    defaults = damping?.lsc?.let { chartClicks(it.last, SHOCK_LSC, shock.lscMax, tempC) }
                         ?: clicks(SHOCK_LSC, shock.lscMax, tempC),
                     // "Einsacken unter Motorlast" only where the app knows there is a motor.
-                    hint = damping?.let { rangeHint(if (ebike) R.string.hint_s_lsc_chart else R.string.hint_s_lsc_generic_chart, it, it.lsc) }
+                    hint = quoted?.lsc?.let {
+                        if (ebike) quoted.hint(R.string.hint_s_lsc_chart, R.string.hint_s_lsc_psi, it)
+                        else quoted.hint(R.string.hint_s_lsc_generic_chart, R.string.hint_s_lsc_generic_psi, it)
+                    }
                         ?: TextSpec.Res(if (ebike) R.string.hint_s_lsc else R.string.hint_s_lsc_generic),
-                    referenceMaker = dampingMaker,
+                    referenceMaker = dampingMaker.takeIf { damping?.lsc != null },
                 ),
             )
             if (shock.hasHsc) {
@@ -452,10 +499,10 @@ object ScenarioData {
                     RowSpec.Stepper(
                         id = "s_hsc", labelResId = R.string.label_hsc, unitResId = null,
                         stripe = Stripe.COMP, step = 1.0, max = shock.hscMax?.toDouble(),
-                        defaults = damping?.let { chartClicks(it.hsc.last, SHOCK_HSC, shock.hscMax, tempC) }
+                        defaults = damping?.hsc?.let { chartClicks(it.last, SHOCK_HSC, shock.hscMax, tempC) }
                             ?: clicks(SHOCK_HSC, shock.hscMax, tempC),
-                        hint = damping?.let { rangeHint(R.string.hint_s_hsc_chart, it, it.hsc) } ?: TextSpec.Res(R.string.hint_s_hsc),
-                        referenceMaker = dampingMaker,
+                        hint = quoted?.hsc?.let { quoted.hint(R.string.hint_s_hsc_chart, R.string.hint_s_hsc_psi, it) } ?: TextSpec.Res(R.string.hint_s_hsc),
+                        referenceMaker = dampingMaker.takeIf { damping?.hsc != null },
                     ),
                 )
             }
@@ -464,19 +511,13 @@ object ScenarioData {
                     RowSpec.Stepper(
                         id = "s_lsr", labelResId = R.string.label_lsr, unitResId = null,
                         stripe = Stripe.REB, step = 1.0, max = shock.reboundMax?.toDouble(),
-                        defaults = damping?.let { chartClicks(it.lsr, SHOCK_LSR, shock.reboundMax, tempC) }
+                        defaults = damping?.let { chartClicks(it.lsr.last, SHOCK_LSR, shock.reboundMax, tempC) }
                             ?: clicks(SHOCK_LSR, shock.reboundMax, tempC),
                         // With no HSR knob this one adjuster covers landings too.
                         hint = when {
-                            damping != null && !shock.hasHsr -> TextSpec.Format(
-                                R.string.hint_s_reb_single_chart,
-                                listOf(shock.maker.orEmpty(), damping.lbs.roundToInt(), damping.lsr),
-                            )
+                            quoted != null && !shock.hasHsr -> quoted.hint(R.string.hint_s_reb_single_chart, R.string.hint_s_reb_psi, quoted.lsr, single = true)
                             !shock.hasHsr -> TextSpec.Res(R.string.hint_s_reb_single)
-                            damping != null -> TextSpec.Format(
-                                R.string.hint_s_lsr_chart,
-                                listOf(shock.maker.orEmpty(), damping.lbs.roundToInt(), damping.lsr),
-                            )
+                            quoted != null -> quoted.hint(R.string.hint_s_lsr_chart, R.string.hint_s_lsr_psi, quoted.lsr, single = true)
                             else -> TextSpec.Res(R.string.hint_s_lsr)
                         },
                         referenceMaker = dampingMaker,
@@ -487,9 +528,9 @@ object ScenarioData {
                         RowSpec.Stepper(
                             id = "s_hsr", labelResId = R.string.label_hsr, unitResId = null,
                             stripe = Stripe.REB, step = 1.0, max = shock.hsrMax?.toDouble(),
-                            defaults = damping?.hsr?.let { chartClicks(it, SHOCK_HSR, shock.hsrMax, tempC) }
+                            defaults = damping?.hsr?.let { chartClicks(it.last, SHOCK_HSR, shock.hsrMax, tempC) }
                                 ?: clicks(SHOCK_HSR, shock.hsrMax, tempC),
-                            hint = damping?.hsr?.let { TextSpec.Format(R.string.hint_s_hsr_chart, listOf(shock.maker.orEmpty(), damping.lbs.roundToInt(), it)) }
+                            hint = quoted?.hsr?.let { quoted.hint(R.string.hint_s_hsr_chart, R.string.hint_s_hsr_psi, it, single = true) }
                                 ?: TextSpec.Res(R.string.hint_s_hsr),
                             referenceMaker = dampingMaker.takeIf { damping?.hsr != null },
                         ),
@@ -500,7 +541,11 @@ object ScenarioData {
                     RowSpec.Stepper(
                         id = "s_reb", labelResId = R.string.label_rebound, unitResId = null,
                         stripe = Stripe.REB, step = 1.0, max = shock.reboundMax?.toDouble(),
-                        defaults = clicks(SHOCK_LSR, shock.reboundMax, tempC), hint = TextSpec.Res(R.string.hint_s_reb_single),
+                        defaults = damping?.let { chartClicks(it.lsr.last, SHOCK_LSR, shock.reboundMax, tempC) }
+                            ?: clicks(SHOCK_LSR, shock.reboundMax, tempC),
+                        hint = quoted?.hint(R.string.hint_s_reb_single_chart, R.string.hint_s_reb_psi, quoted.lsr, single = true)
+                            ?: TextSpec.Res(R.string.hint_s_reb_single),
+                        referenceMaker = dampingMaker,
                     ),
                 )
             }
@@ -512,7 +557,7 @@ object ScenarioData {
                         // Stored values stay German (rollback-safe); only the label is translated.
                         optionLabels = mapOf("Offen" to R.string.option_climb_open, "Firm" to R.string.option_climb_firm),
                         defaults = listOf("Offen", "Offen", "Offen", "Offen", "Firm"),
-                        hint = TextSpec.Res(R.string.hint_s_cs),
+                        hint = TextSpec.Res(if (shock.climbLeverOptional) R.string.hint_s_cs_optional else R.string.hint_s_cs),
                     ),
                 )
             }

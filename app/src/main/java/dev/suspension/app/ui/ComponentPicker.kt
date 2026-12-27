@@ -219,6 +219,13 @@ private val forksForPicker by lazy {
     ComponentCatalog.forks.sortedWith(compareBy({ it.displayName }, { it.travelMm }, { -(it.modelYears.maxOrNull() ?: 0) }))
 }
 
+/** By name, then size, newest model year first. */
+private val shocksForPicker by lazy {
+    ComponentCatalog.shocks.sortedWith(
+        compareBy({ it.displayName }, { it.eyeToEyeMm }, { it.strokeMm }, { -(it.modelYears.maxOrNull() ?: 0) }),
+    )
+}
+
 /** Explains the "?" of [clickSummary] once for the whole list. */
 @Composable
 private fun UnpublishedNote() {
@@ -370,7 +377,7 @@ fun ShockPickerOverlay(
 
     PickerScaffold(title = stringResource(R.string.picker_title_shock), onDismiss = onDismiss) {
         UnpublishedNote()
-        ByMakerList(ComponentCatalog.shocks, maker = { it.maker }, name = { it.displayName }) { shock ->
+        ByMakerList(shocksForPicker, maker = { it.maker }, name = { it.displayName }) { shock ->
             val details = buildList {
                 modelYearsText(shock.modelYears)?.let(::add)
                 add(clickSummary(shock.lscMax, shock.hscMax, shock.hasHsc, shock.reboundMode, shock.reboundMax, shock.hsrMax, shock.hasHsr))

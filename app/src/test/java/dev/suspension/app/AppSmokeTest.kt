@@ -200,6 +200,23 @@ class AppSmokeTest {
     }
 
     @Test
+    fun `an air shock can be picked and shows pressure instead of a spring rate`() {
+        val repo = GarageRepository.get(compose.activity)
+        val bike = repo.state.value.selectedBike.id
+        val heading = str(R.string.change_component_hint)
+        compose.onNode(verticalList).performScrollToNode(hasText("DHX2", substring = true) and hasText(heading, substring = true))
+        compose.onNode(hasText("DHX2", substring = true) and hasText(heading, substring = true)).performClick()
+        compose.onNodeWithContentDescription(str(R.string.picker_search_label)).performTextReplacement("x2 factory")
+        compose.onNodeWithText("Fox Float X2 Factory — ${str(R.string.picker_stroke, 210, "52.5")}", substring = true).performScrollTo().performClick()
+        compose.waitForIdle()
+
+        assertEquals("fox_floatx2_210x525_2026", repo.state.value.bikes.first { it.id == bike }.shockId)
+        val hint = str(R.string.hint_s_psi_maker, "Fox", 215, 350).substringBefore("(")
+        compose.onNode(verticalList).performScrollToNode(hasText(hint, substring = true))
+        compose.onAllNodesWithText(str(R.string.label_s_rate)).assertCountEquals(0)
+    }
+
+    @Test
     fun `rotating the phone keeps the open form and what was typed`() {
         val heading = str(R.string.change_component_hint)
         compose.onNode(verticalList).performScrollToNode(hasText(heading, substring = true))
@@ -218,8 +235,10 @@ class AppSmokeTest {
     @Test
     fun `a failed save is shown until it works`() {
         val blocker = java.io.File(compose.activity.filesDir, "${GarageRepository.FILE_NAME}.tmp")
-        blocker.mkdirs()
         val repo = GarageRepository.get(compose.activity)
+        // The very first start still writes the garage; its temporary file would be in the blocker's place.
+        kotlinx.coroutines.runBlocking { repo.awaitSaved() }
+        assertTrue(blocker.mkdirs())
         repo.setWeight(80.0)
         kotlinx.coroutines.runBlocking { repo.awaitSaved() }
         compose.waitForIdle()
