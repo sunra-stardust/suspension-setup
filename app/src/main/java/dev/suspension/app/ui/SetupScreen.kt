@@ -71,6 +71,7 @@ fun SetupScreen(
     onOpenForkPicker: () -> Unit,
     onOpenShockPicker: () -> Unit,
     onOpenBikes: () -> Unit,
+    onOpenRideLog: () -> Unit,
     onAddVorlage: (name: String) -> Unit,
     onRenameVorlage: (Vorlage, name: String) -> Unit,
     onDeleteVorlage: (Vorlage) -> Unit,
@@ -142,7 +143,10 @@ fun SetupScreen(
             contentPadding = PaddingValues(vertical = 16.dp),
         ) {
             item {
-                ConditionsCard(weightKg, onWeightChange, tempC, onTempChange)
+                Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    ConditionsCard(weightKg, onWeightChange, tempC, onTempChange)
+                    ApplyButton(stringResource(R.string.log_open), onClick = onOpenRideLog)
+                }
             }
             items(state.groups) { group ->
                 Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {

@@ -808,4 +808,47 @@
     <string name="diag_action_13_air">More air pressure in the shock</string>
     <string name="diag_explanation_13_air">More pressure, less sag. Go in 5 psi steps and measure again.</string>
 
+
+    <!-- Ride log and backup. log_conditions: preset · weight · temperature. backup_import_confirm: date, number of bikes. -->
+    <string name="log_title">Ride log</string>
+    <string name="log_open">Ride log: note a ride, go back to a setup</string>
+    <string name="log_intro">Every ride keeps the setup you rode it with. If a change was wrong, go back to an earlier one.</string>
+    <string name="log_add">Log a ride</string>
+    <string name="log_empty">No rides yet.</string>
+    <string name="log_auto_show">Show copies made by the app (%1$d)</string>
+    <string name="log_auto_hide">Hide copies made by the app (%1$d)</string>
+    <string name="log_auto_reset">before the reset</string>
+    <string name="log_auto_part">before the change of fork or shock</string>
+    <string name="log_auto_restored">before going back</string>
+    <string name="log_conditions">%1$s · %2$d kg · %3$d °C</string>
+    <string name="log_value_changed">%1$s (now %2$s)</string>
+    <string name="log_restore">Go back to this setup</string>
+    <string name="log_restore_action">Go back</string>
+    <string name="log_restore_confirm">Fork, shock and the values of all presets go back to this state. Weight and temperature stay as they are now. The current state is kept in the ride log.</string>
+    <string name="log_restored_message">Earlier setup restored.</string>
+    <string name="log_edit">Edit ride</string>
+    <string name="log_form_hint">The current values are kept with it. Preset ridden: %1$s.</string>
+    <string name="log_track">Where did you ride?</string>
+    <string name="log_track_hint">e.g. home trail, wet</string>
+    <string name="log_rating">How did the suspension feel?</string>
+    <string name="log_rating_value">%1$d of 5 stars</string>
+    <string name="log_note">Note</string>
+    <string name="log_note_hint">e.g. front dived in the steep section</string>
+    <string name="part_changed_message">Another part, so its values start fresh.</string>
+    <string name="reset_message">Values reset.</string>
+    <string name="backup_title">Backup</string>
+    <string name="backup_body">Saves bikes, presets, ride log and maintenance in one file, for example before you change phones. You choose where it goes.</string>
+    <string name="backup_export">Save backup</string>
+    <string name="backup_import">Import backup</string>
+    <string name="backup_import_action">Import</string>
+    <string name="backup_exported">Backup saved.</string>
+    <string name="backup_export_failed">The backup could not be saved. Try another place.</string>
+    <string name="backup_unreadable">This file is not a Fahrwerk backup, or it is damaged. Nothing was changed.</string>
+    <string name="backup_too_new">This backup comes from a newer version of the app. Update the app first. Nothing was changed.</string>
+    <string name="backup_imported">Backup imported.</string>
+    <string name="backup_import_failed">Import failed: the current state could not be kept first. Is the storage full?</string>
+    <plurals name="backup_import_confirm">
+        <item quantity="one">Import the backup from %1$s with %2$d bike? It replaces everything in the app. You can undo this right afterwards.</item>
+        <item quantity="other">Import the backup from %1$s with %2$d bikes? It replaces everything in the app. You can undo this right afterwards.</item>
+    </plurals>
 </resources>

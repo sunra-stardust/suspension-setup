@@ -739,4 +739,46 @@
     <string name="diag_action_13_air">Mehr Luftdruck im Dämpfer</string>
     <string name="diag_explanation_13_air">Mehr Druck, weniger Sag. In 5-psi-Schritten, danach neu messen.</string>
 
+
+    <string name="log_title">Fahrtenbuch</string>
+    <string name="log_open">Fahrtenbuch: Fahrt notieren, altes Setup zurückholen</string>
+    <string name="log_intro">Jede Fahrt merkt sich das Setup, mit dem du gefahren bist. War eine Änderung falsch, holst du ein früheres zurück.</string>
+    <string name="log_add">Fahrt eintragen</string>
+    <string name="log_empty">Noch keine Fahrten.</string>
+    <string name="log_auto_show">Automatische Kopien zeigen (%1$d)</string>
+    <string name="log_auto_hide">Automatische Kopien ausblenden (%1$d)</string>
+    <string name="log_auto_reset">vor dem Zurücksetzen</string>
+    <string name="log_auto_part">vor dem Wechsel von Gabel oder Dämpfer</string>
+    <string name="log_auto_restored">vor dem Zurückholen</string>
+    <string name="log_conditions">%1$s · %2$d kg · %3$d °C</string>
+    <string name="log_value_changed">%1$s (jetzt %2$s)</string>
+    <string name="log_restore">Dieses Setup zurückholen</string>
+    <string name="log_restore_action">Zurückholen</string>
+    <string name="log_restore_confirm">Gabel, Dämpfer und die Werte aller Vorlagen gehen auf diesen Stand zurück. Gewicht und Temperatur bleiben wie jetzt. Der aktuelle Stand bleibt im Fahrtenbuch.</string>
+    <string name="log_restored_message">Früheres Setup zurückgeholt.</string>
+    <string name="log_edit">Fahrt bearbeiten</string>
+    <string name="log_form_hint">Die aktuellen Werte werden dazu gespeichert. Gefahrene Vorlage: %1$s.</string>
+    <string name="log_track">Wo bist du gefahren?</string>
+    <string name="log_track_hint">z. B. Hausrunde, nass</string>
+    <string name="log_rating">Wie hat sich das Fahrwerk angefühlt?</string>
+    <string name="log_rating_value">%1$d von 5 Sternen</string>
+    <string name="log_note">Notiz</string>
+    <string name="log_note_hint">z. B. vorne im Steilen weggetaucht</string>
+    <string name="part_changed_message">Anderes Teil, seine Werte beginnen neu.</string>
+    <string name="reset_message">Werte zurückgesetzt.</string>
+    <string name="backup_title">Sicherung</string>
+    <string name="backup_body">Speichert Bikes, Vorlagen, Fahrtenbuch und Pflege in einer Datei, zum Beispiel vor einem Handywechsel. Wohin, bestimmst du.</string>
+    <string name="backup_export">Sicherung speichern</string>
+    <string name="backup_import">Sicherung einspielen</string>
+    <string name="backup_import_action">Einspielen</string>
+    <string name="backup_exported">Sicherung gespeichert.</string>
+    <string name="backup_export_failed">Die Sicherung konnte nicht gespeichert werden. Versuch einen anderen Ort.</string>
+    <string name="backup_unreadable">Diese Datei ist keine Fahrwerk-Sicherung oder beschädigt. Es wurde nichts geändert.</string>
+    <string name="backup_too_new">Diese Sicherung stammt aus einer neueren App-Version. Aktualisiere zuerst die App. Es wurde nichts geändert.</string>
+    <string name="backup_imported">Sicherung eingespielt.</string>
+    <string name="backup_import_failed">Einspielen fehlgeschlagen: Der aktuelle Stand ließ sich vorher nicht aufheben. Ist der Speicher voll?</string>
+    <plurals name="backup_import_confirm">
+        <item quantity="one">Sicherung vom %1$s mit %2$d Bike einspielen? Sie ersetzt alles in der App. Direkt danach kannst du es rückgängig machen.</item>
+        <item quantity="other">Sicherung vom %1$s mit %2$d Bikes einspielen? Sie ersetzt alles in der App. Direkt danach kannst du es rückgängig machen.</item>
+    </plurals>
 </resources>

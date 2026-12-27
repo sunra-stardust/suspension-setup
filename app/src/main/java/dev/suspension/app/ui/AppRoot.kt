@@ -36,11 +36,13 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 import dev.suspension.app.R
 import dev.suspension.app.care.CareRepository
 import dev.suspension.app.data.AppLanguage
+import dev.suspension.app.data.BackupStore
 import dev.suspension.app.data.BikeState
 import dev.suspension.app.data.BikeTraits
 import dev.suspension.app.data.Garage
 import dev.suspension.app.data.GarageRepository
 import dev.suspension.app.data.LanguageStore
+import dev.suspension.app.data.RideLogRepository
 import dev.suspension.app.ui.care.CareActions
 import dev.suspension.app.ui.care.CareScreen
 import dev.suspension.app.ui.care.ServiceEntryScreen
@@ -51,7 +53,7 @@ import dev.suspension.app.update.UpdateViewModel
 import kotlinx.coroutines.delay
 import java.time.LocalDate
 
-private enum class Overlay { NONE, FORK, SHOCK, BIKES }
+private enum class Overlay { NONE, FORK, SHOCK, BIKES, RIDE_LOG }
 
 /**
  * The app below the safe-mode decision: notices, the selected tab, its overlays, the bottom bar.
@@ -62,9 +64,10 @@ fun AppRoot(updates: UpdateViewModel?, careRequest: Int, onLanguageChange: (AppL
     val context = LocalContext.current
     val app = context.applicationContext
     val messages = viewModel { MessagesViewModel() }
-    val setup = viewModel { SetupViewModel(GarageRepository.get(app)) }
+    val setup = viewModel { SetupViewModel(GarageRepository.get(app), RideLogRepository.get(app), messages) }
     val diagnose = viewModel { DiagnoseViewModel(GarageRepository.get(app)) }
-    val basics = viewModel { BasicsViewModel(GarageRepository.get(app)) }
+    val basics = viewModel { BasicsViewModel(GarageRepository.get(app), RideLogRepository.get(app), BackupStore(app), messages) }
+    val rideLog = viewModel { RideLogViewModel(GarageRepository.get(app), RideLogRepository.get(app), messages) }
     val care = viewModel { CareViewModel(CareRepository.get(app), GarageRepository.get(app), messages, createSavedStateHandle(), app) }
 
     var selectedTab by rememberSaveable { mutableIntStateOf(AppTab.SETUP.ordinal) }
@@ -97,11 +100,13 @@ fun AppRoot(updates: UpdateViewModel?, careRequest: Int, onLanguageChange: (AppL
                     language = remember { LanguageStore.get(context) },
                     onLanguageChange = onLanguageChange,
                     onReset = { basics.reset(); selectedTab = AppTab.SETUP.ordinal },
+                    backup = { BackupSection(basics) },
                 )
                 AppTab.CARE -> CareTab(care, state.traits)
             }
             CareEntryOverlay(care, state.traits)
             SetupOverlay(overlay, setup, state, onClose = { overlay = Overlay.NONE })
+            if (overlay == Overlay.RIDE_LOG) RideLogOverlay(rideLog, state, onDismiss = { overlay = Overlay.NONE })
             MessageLine(messages, modifier = Modifier.align(Alignment.BottomCenter))
         }
         BottomNavBar(selected = AppTab.entries[selectedTab], onSelect = { selectedTab = it.ordinal })
@@ -124,12 +129,14 @@ private fun StorageNotices() {
     val context = LocalContext.current
     val garage = remember { GarageRepository.get(context) }
     val care = remember { CareRepository.get(context) }
+    val rides = remember { RideLogRepository.get(context) }
     val garageProblem by garage.problem.collectAsState()
     val careProblem by care.problem.collectAsState()
+    val ridesProblem by rides.problem.collectAsState()
     StorageNotice(
-        problem = garageProblem ?: careProblem,
-        onRetry = { garage.retrySave(); care.retrySave() },
-        onDismiss = { garage.dismissProblem(); care.dismissProblem() },
+        problem = garageProblem ?: careProblem ?: ridesProblem,
+        onRetry = { garage.retrySave(); care.retrySave(); rides.retrySave() },
+        onDismiss = { garage.dismissProblem(); care.dismissProblem(); rides.dismissProblem() },
     )
 }
 
@@ -147,6 +154,7 @@ private fun SetupTab(model: SetupViewModel, state: BikeState, onOpen: (Overlay) 
         onOpenForkPicker = { onOpen(Overlay.FORK) },
         onOpenShockPicker = { onOpen(Overlay.SHOCK) },
         onOpenBikes = { onOpen(Overlay.BIKES) },
+        onOpenRideLog = { onOpen(Overlay.RIDE_LOG) },
         onAddVorlage = model::addVorlage,
         onRenameVorlage = model::renameVorlage,
         onDeleteVorlage = model::deleteVorlage,
@@ -180,7 +188,7 @@ private fun SetupOverlay(overlay: Overlay, model: SetupViewModel, state: BikeSta
             onDelete = model::deleteBike,
             onDismiss = onClose,
         )
-        Overlay.NONE -> Unit
+        Overlay.RIDE_LOG, Overlay.NONE -> Unit
     }
 }
 

@@ -85,6 +85,25 @@ class GarageRepository private constructor(context: Context) {
         saver.changed()
     }
 
+    /** An independent copy of the whole document, unknown fields included (backup, ride log). */
+    fun copyOfDocument(): JSONObject = synchronized(this) { JSONObject(doc.toString()) }
+
+    /**
+     * Replaces the garage with [imported] (from a backup). What this device knows about its own old
+     * storage stays: it describes the device, not the garage.
+     */
+    fun replaceWith(imported: JSONObject) {
+        GarageJson.parse(imported) // must be readable before anything is touched
+        val copy = JSONObject(imported.toString())
+        update { target ->
+            val legacy = target.opt("legacy")
+            target.keys().asSequence().toList().forEach(target::remove)
+            copy.keys().forEach { target.put(it, copy.get(it)) }
+            target.remove("legacy")
+            legacy?.let { target.put("legacy", it) }
+        }
+    }
+
     /** Suspends until every change made so far is on disk (or reported as not saved). */
     suspend fun awaitSaved() = saver.awaitSaved()
     fun retrySave() = saver.retry()

@@ -8,6 +8,7 @@ import dev.suspension.app.data.GarageRepository
 import dev.suspension.app.data.JsonFile
 import dev.suspension.app.data.JsonSaver
 import dev.suspension.app.data.StorageProblem
+import dev.suspension.app.data.replaceContentWith
 import org.json.JSONObject
 import java.time.LocalDate
 import java.util.UUID
@@ -45,6 +46,16 @@ class CareRepository private constructor(context: Context, legacyBikeId: () -> S
         }
         saver.changed()
         return result
+    }
+
+    /** An independent copy of the whole document (backup). */
+    fun copyOfDocument(): JSONObject = synchronized(this) { JSONObject(doc.toString()) }
+
+    /** Replaces the calendar (from a backup). Whether reminders are on stays this device's choice: it needs the permission here. */
+    fun replaceWith(imported: JSONObject) = update { target ->
+        val reminders = CareJson.parseStore(target).remindersEnabled
+        target.replaceContentWith(imported)
+        CareJson.setReminders(target, reminders)
     }
 
     /** Suspends until every change made so far is on disk (or reported as not saved). */

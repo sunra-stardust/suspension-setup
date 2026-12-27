@@ -73,6 +73,7 @@ fun BasicsScreen(
     language: AppLanguage,
     onLanguageChange: (AppLanguage) -> Unit,
     onReset: () -> Unit,
+    backup: @Composable () -> Unit,
 ) {
     val colors = AppTheme.colors
     val type = AppTheme.type
@@ -246,6 +247,9 @@ fun BasicsScreen(
                     }
                 }
             }
+        }
+        item {
+            BasicsCard(stringResource(R.string.backup_title)) { backup() }
         }
         item {
             BasicsCard(stringResource(R.string.basics_app_title)) {

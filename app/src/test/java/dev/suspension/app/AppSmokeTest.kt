@@ -268,6 +268,48 @@ class AppSmokeTest {
         assertEquals(dev.suspension.app.data.Edit.Delta(-1.0), repo.state.value.selectedBike.editsFor("basis")["f_lsc"])
     }
 
+    @Test
+    fun `a ride is logged with its setup and brought back later`() {
+        val repo = GarageRepository.get(compose.activity)
+        val bikeId = repo.state.value.selectedBike.id
+        repo.setEdit(bikeId, "basis", "f_lsc", dev.suspension.app.data.Edit.Delta(-2.0))
+        compose.waitForIdle()
+        compose.onNodeWithText(str(R.string.log_open)).performClick()
+        compose.onNodeWithText(str(R.string.log_add)).performClick()
+        compose.onNodeWithContentDescription(str(R.string.log_track)).performTextInput("Hausrunde")
+        compose.onNodeWithContentDescription(str(R.string.log_rating_value, 4)).performClick()
+        compose.onNodeWithText(str(R.string.action_save)).performScrollTo().performClick()
+        compose.waitForIdle()
+
+        repo.setEdit(bikeId, "basis", "f_lsc", null)
+        compose.waitForIdle()
+        compose.onNodeWithText("Hausrunde", substring = true).performClick()
+        compose.onNodeWithText(str(R.string.log_restore)).performScrollTo().performClick()
+        compose.onNodeWithText(str(R.string.log_restore_action)).performClick()
+        compose.waitForIdle()
+        assertEquals(dev.suspension.app.data.Edit.Delta(-2.0), repo.state.value.selectedBike.editsFor("basis")["f_lsc"])
+        compose.onNodeWithText(str(R.string.action_undo)).performClick()
+        compose.waitForIdle()
+        assertTrue(repo.state.value.selectedBike.editsFor("basis").isEmpty())
+    }
+
+    @Test
+    fun `another fork can be undone with its values`() {
+        val repo = GarageRepository.get(compose.activity)
+        val bike = repo.state.value.selectedBike
+        repo.setEdit(bike.id, "basis", "f_lsc", dev.suspension.app.data.Edit.Delta(-2.0))
+        compose.waitForIdle()
+        compose.onNode(hasScrollToNodeAction() and hasAnyDescendant(hasText(str(R.string.group_conditions)))).performScrollToNode(hasText("Fox 38", substring = true))
+        compose.onNodeWithText("Fox 38", substring = true).performClick()
+        compose.onNodeWithText("Fox 36", substring = true).performScrollTo().performClick()
+        compose.waitForIdle()
+        assertEquals("fox36_gripx2", repo.state.value.selectedBike.forkId)
+        compose.onNodeWithText(str(R.string.action_undo)).performClick()
+        compose.waitForIdle()
+        assertEquals(bike.forkId, repo.state.value.selectedBike.forkId)
+        assertEquals(dev.suspension.app.data.Edit.Delta(-2.0), repo.state.value.selectedBike.editsFor("basis")["f_lsc"])
+    }
+
     private fun hasClickLabel(label: String) = androidx.compose.ui.test.SemanticsMatcher("click label '$label'") {
         it.config.getOrNull(androidx.compose.ui.semantics.SemanticsActions.OnClick)?.label == label
     }
