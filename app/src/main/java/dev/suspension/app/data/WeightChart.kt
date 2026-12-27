@@ -45,6 +45,18 @@ data class WeightChart(val values: List<Double>) {
 }
 
 /**
+ * One row of a maker's table that prints pressure ranges for two air chambers (Öhlins). Shown as
+ * printed and never averaged: a single number would be the app's invention.
+ */
+data class PressureRangeRow(val kg: IntRange, val mainPsi: IntRange, val rampUpPsi: IntRange)
+
+/** Rows from light to heavy. A weight on the border of two rows gets the heavier one. */
+data class PressureRanges(val rows: List<PressureRangeRow>) {
+    /** Null = the maker prints nothing for this weight. */
+    fun rowFor(weightKg: Double): PressureRangeRow? = rows.lastOrNull { weightKg >= it.kg.first && weightKg <= it.kg.last }
+}
+
+/**
  * One row of a coil shock's damping table: starting clicks from closed for a spring rate.
  * Fox prints compression as a range ("9-10").
  */

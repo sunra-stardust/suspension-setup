@@ -68,6 +68,8 @@
     <string name="hint_f_psi_chart_temp">%1$s %2$d–%3$d kg: Ziel %4$d psi bei %6$d °C — bei 20 °C füllen · max. %5$d</string>
     <string name="hint_f_psi_decal">Vom Aufkleber am Casting, für dein Gewicht – ändert es sich, neu ablesen</string>
     <string name="hint_f_psi_decal_temp">Aufkleber-Druck ist das Ziel bei %1$d °C — bei 20 °C füllen</string>
+    <string name="hint_f_psi_range_unknown">%1$s für %2$d–%3$d kg: Hauptkammer %4$d–%5$d psi, Ramp-up-Kammer %6$d–%7$d psi. Trag den Hauptkammer-Wert vom Aufkleber am Casting ein.</string>
+    <string name="hint_f_psi_range">%1$s für %2$d–%3$d kg: Hauptkammer %4$d–%5$d psi, Ramp-up-Kammer %6$d–%7$d psi. Dein Hauptkammer-Wert stammt vom Aufkleber.</string>
     <string name="hint_f_psi_unknown">Keine Herstellertabelle in der App – Druck für dein Gewicht vom Aufkleber am Casting ablesen</string>
     <string name="hint_f_psi_uncovered">%1$s-Tabelle gilt für %2$d–%3$d kg · nächste Zeile: %4$d psi · per Sag einstellen</string>
     <string name="hint_f_psi_uncovered_temp">%1$s-Tabelle gilt für %2$d–%3$d kg · nächste Zeile: %4$d psi bei %5$d °C – bei 20 °C füllen · per Sag einstellen</string>

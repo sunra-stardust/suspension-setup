@@ -97,6 +97,8 @@
     <string name="hint_f_psi_chart_temp">%1$s %2$d–%3$d kg: target %4$d psi at %6$d °C — fill at 20 °C · max %5$d</string>
     <string name="hint_f_psi_decal">From the sticker on the lower leg, for your weight — read it again if your weight changes</string>
     <string name="hint_f_psi_decal_temp">Sticker pressure is the target at %1$d °C — fill at 20 °C</string>
+    <string name="hint_f_psi_range_unknown">%1$s for %2$d–%3$d kg: main chamber %4$d–%5$d psi, ramp-up chamber %6$d–%7$d psi. Enter the main chamber value from the sticker on the lower leg.</string>
+    <string name="hint_f_psi_range">%1$s for %2$d–%3$d kg: main chamber %4$d–%5$d psi, ramp-up chamber %6$d–%7$d psi. Your value for the main chamber is from the sticker.</string>
     <string name="hint_f_psi_unknown">No chart from the maker in the app — read the pressure for your weight off the sticker on the lower leg</string>
     <string name="hint_f_psi_uncovered">%1$s\'s chart covers %2$d–%3$d kg · closest row: %4$d psi · set by sag</string>
     <string name="hint_f_psi_uncovered_temp">%1$s\'s chart covers %2$d–%3$d kg · closest row: %4$d psi at %5$d °C — fill at 20 °C · set by sag</string>

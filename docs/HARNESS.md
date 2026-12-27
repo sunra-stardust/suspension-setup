@@ -137,7 +137,7 @@ The `[catalog-review]` marker becomes a special case of "wait for owner".
 |---|---|
 | ✅ `./gradlew verify` (unit + Robolectric, both flavors) | logic and UI regressions |
 | ✅ `research.py check` | malformed research data |
-| Android Lint (`lintGithubRelease`, `lintPlayRelease`) with baseline | API misuse, missing translations, accessibility |
+| ✅ Android Lint (`lintGithubDebug`, `lintPlayDebug`, part of `verify`; errors fail, no baseline) | API misuse, missing translations, accessibility |
 | ktlint/detekt | style drift, complexity hot spots |
 | **Permission diff**: merged manifest of each flavor vs. pinned list in `app/permissions.txt` | new permissions (H5); `play` flavor must never contain INTERNET / REQUEST_INSTALL_PACKAGES |
 | **Screenshot tests** (Roborazzi on Robolectric) for main screens, EN + DE | unintended UI changes; reviewer sees image diffs in the PR |
@@ -148,7 +148,7 @@ The `[catalog-review]` marker becomes a special case of "wait for owner".
 | **Release notes lint** (same script as the hook) | G7 |
 | Gradle wrapper validation + dependency verification (`verification-metadata.xml`) | tampered wrapper/dependencies |
 | CodeQL (Kotlin), Dependabot alerts, secret scanning (GitHub settings) | known CVEs, leaked secrets |
-| Actions pinned by commit SHA, Dependabot for actions | tag hijacking of third-party actions (the pipeline holds the signing key) |
+| ✅ Actions pinned by commit SHA (Dependabot for actions still open: until then updates are manual) | tag hijacking of third-party actions (the pipeline holds the signing key) |
 
 ### 6.3 R3 pull request template
 Body lists: risk class and why, data-format impact (additive? migration + test?), rollback

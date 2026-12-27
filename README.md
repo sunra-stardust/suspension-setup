@@ -11,15 +11,19 @@ Update-Prüfung; die Play-Variante hat keine Berechtigungen.
 
 ## Screens
 
-- **Setup** — fünf Gelände-Szenarien (Basis, Downhill, Bikepark, Tour, Uphill). Karte
+- **Setup** — Vorlagen (Basis, Downhill, Bikepark, Tour, Uphill und eigene) je Bike. Karte
   „Bedingungen": Fahrergewicht (mit Ausrüstung) und Fahrtemperatur (Basis 20 °C) gelten für alle
-  Szenarien; der Header zeigt sie als Erinnerung. Gabel- und Dämpfer-Modell über die
-  Gruppenüberschrift wählbar. Dämpfungskreise (LSC/HSC/LSR/HSR bzw. einzelne Zugstufe) nutzen
-  ↺/↻-Drehrichtungs-Buttons, alle Mengenwerte `+`/`−` (siehe „Drehrichtung").
-- **Diagnose** — Symptom-Suche mit Handlungsempfehlung und Drehrichtungs-Chip.
-- **Basics** — Referenzkarten (Drehrichtung, Reihenfolge, Sag messen, Zielwerte, Temperatur,
-  Druckstufe, Serie ab Werk, Einstellbereiche), Karte „App" (Version, „Nach Updates suchen") +
-  Reset auf Startwerte. Zielwerte und Einstellbereiche folgen dem gewählten Gabel-/Dämpfermodell.
+  Vorlagen. Gabel und Dämpfer über die Gruppenüberschrift wählbar. Dämpfungskreise nutzen
+  ↺/↻-Drehrichtungs-Buttons, Mengenwerte `+`/`−` (siehe „Drehrichtung"); Halten zählt weiter, Tippen
+  auf die Zahl öffnet die Eingabe. Kennt die App keinen Druck, bleibt das Feld leer statt geraten.
+- **Fahrtenbuch** (aus dem Setup) — Fahrt mit Strecke, Bewertung, Notiz und dem gefahrenen Setup;
+  jedes frühere Setup lässt sich zurückholen. Vor Zurücksetzen, Teilewechsel und Zurückholen legt
+  die App selbst eine Kopie an und bietet „Rückgängig".
+- **Diagnose** — Symptom-Suche mit Handlungsempfehlung, nur für Einsteller, die das Bike hat; ein
+  Vorschlag lässt sich direkt in die gewählte Vorlage übernehmen.
+- **Pflege** — Wartungskalender, km-Stand und Erinnerungen je Bike.
+- **Basics** — Referenzkarten, Sicherung (alles in eine Datei speichern / einspielen), App-Version,
+  Updates, Sprache, Zurücksetzen.
 
 ## Woher die Zahlen kommen
 
@@ -56,14 +60,15 @@ jeder Wert nennt seine Quelle (Dokument, Modelljahr, Abrufdatum). `owner` = am e
 
 Eine Gabel kommt in den Katalog, wenn der Hersteller ihre Regler und Klickbereiche belegt. Eine
 Drucktabelle ist optional: Ohne Tabelle in den Gewichtszeilen der App (z. B. Öhlins RXF38 – zwei
-Kammern, Bereiche je 10 kg, kein Maximaldruck) gilt der Startdruck vom Aufkleber. RockShox-**Gabeln**
+Kammern, Bereiche je 10 kg, kein Maximaldruck) gilt der Startdruck vom Aufkleber; die gedruckten
+Bereiche stehen als Hinweis daneben und werden nie zu einem Einzelwert gemittelt. RockShox-**Gabeln**
 fehlen weiterhin, weil RockShox keine Gesamtzahl der Rebound-Klicks nennt; sie laufen über
 „Eigenes Modell".
 
-**Katalog-Recherche 2026-09 (Stichprobe):** Öhlins RXF38 m.2 / m.3 Air 170
+**Katalog-Recherche 2026-09 (Stichprobe):** Öhlins RXF38 m.2 / m.3 Air 160 / 170 / 180
 ([m.2](https://www.ohlins.com/en-us/mountain-bike/front-forks/am-rxf38-m-2-air-ttx18-29-44-160),
 [m.3](https://www.ohlins.com/en-us/mountain-bike/front-forks/am-rxf38-m-3-air-ttx18-29-44-160):
-LSC 16, HSC 3 Positionen, Rebound 16) und die Serienteile von Canyon Spectral CF 8 / Torque AL 8,
+LSC 16, HSC 3 Positionen, Rebound 16; Druckbereiche je Fahrergewicht: Handbuch S. 9) und die Serienteile von Canyon Spectral CF 8 / Torque AL 8,
 Santa Cruz Megatower 90, Trek Slash 9.8 XT Di2 Gen 6, Cube Stereo C:62 SLT und YT Capra MX Core 3 CF
 (inkl. Federraten je Größe) — jeder Wert in zwei unabhängigen Durchgängen bestätigt, Details in
 [`research/`](research/README.md). Die Dämpfer dieser Bikes sind nicht im Katalog (Luftdämpfer oder
@@ -84,14 +89,11 @@ andere. `↻` (zudrehen) senkt die Zahl, `↺` (aufdrehen) erhöht sie.
 
 Regeln für Agents und Menschen: [`CLAUDE.md`](CLAUDE.md) und die Skills unter `.claude/skills/`.
 
-- **Neues Gabel-/Dämpfermodell:** ein Eintrag in `data/ComponentCatalog.kt`. Nur verifizierte
-  Herstellerdaten eintragen; was fehlt, bleibt `null` — die App zeigt dann neutrale Hinweise statt
-  erfundener Werte. `ScenarioDataTest` sichert die Werte ab.
-- **Neues Bike:** ein `BikeProfile` in `data/BikeProfile.kt` (Serienteile, Feder, Faustregel,
-  Flip-Chip, Sattelstütze, „Serie ab Werk"-Texte) und `BikeProfiles.current` darauf zeigen lassen.
-  Die übrige App kennt kein Bike beim Namen.
-- **Texte:** alles in `res/values/strings.xml`. Eine englische Übersetzung wäre ein
-  `values-en/strings.xml` — nötig, bevor die App öffentlich wird.
+- **Neues Gabel-/Dämpfermodell oder Bike:** ein Eintrag in `app/src/main/resources/catalog/catalog.json`
+  mit Quelle je Wert (Skill `catalog-data`). Nur verifizierte Herstellerdaten; was fehlt, bleibt leer —
+  die App zeigt dann neutrale Hinweise statt erfundener Werte. `CatalogDataTest` sichert die Werte ab.
+- **Rahmenspezifisches** (Flip-Chip, Sattelstütze, Federregel): `data/BikeProfile.kt`.
+- **Texte:** `res/values/strings.xml` (Englisch) und `res/values-de/strings.xml` (Deutsch), Skill `ui-text`.
 
 ## Toolchain
 
@@ -105,7 +107,7 @@ Regeln für Agents und Menschen: [`CLAUDE.md`](CLAUDE.md) und die Skills unter `
 ## Bauen & Testen
 
 ```powershell
-.\scripts\verify.ps1   # = gradlew verify: Unit- + UI-Tests (Robolectric), beide Varianten, Debug-APKs
+.\scripts\verify.ps1   # = gradlew verify: Unit- + UI-Tests (Robolectric), Android Lint, beide Varianten, Debug-APKs
 ```
 
 Varianten: `github` (Sideload, eigener Updater) und `play` (Google Play, ohne Updater — Play
@@ -140,14 +142,13 @@ Notfall-Modus mit Update-Prüfung. Details: `.claude/skills/ship/SKILL.md`.
 
 ## Persistenz
 
-Jeder editierte Wert wird unter `"<paramId>:<szenarioIndex>"` gespeichert. Nicht editierte Werte
-folgen den Standardwerten — ändert sich die Herstellertabelle, das Gewicht, die Temperatur oder
-das Modell, ziehen unveränderte Werte automatisch nach; **selbst verstellte Werte bleiben fest**.
-Ein Modellwechsel löscht die Overrides dieser Komponente.
+Alles liegt auf dem Gerät: `files/garage.json` (Bikes, Vorlagen, Bedingungen, eigene Werte),
+`files/care.json` (Pflege), `files/history.json` (Fahrtenbuch). Geschrieben wird atomar; dazu gibt es
+eine Kopie vom letzten Start. Geht etwas schief, sagt die App es, statt still neu anzufangen.
 
-Migration: Die früheren Szenarien „Kalt"/„Warm" (Index 5/6) gibt es nicht mehr — Temperatur ist
-eine globale Einstellung. Ihre gespeicherten Overrides werden beim Start entfernt
-(`ValueRepository.dropScenarioIndicesFrom`); die Indizes 0–4 bleiben unverändert.
+Eigene Änderungen werden **relativ zum Startwert** gespeichert („+12 psi"): Gewicht und Temperatur
+verschieben den Startwert, die eigene Abweichung bleibt. Der alte Speicher (vor `garage.json`) wird
+beim allerersten Start einmal übernommen und danach nie mehr geschrieben oder gelöscht.
 
 ## Lizenzen
 

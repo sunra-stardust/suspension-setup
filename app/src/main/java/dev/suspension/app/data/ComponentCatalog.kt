@@ -46,6 +46,8 @@ data class ForkModel(
     val provenance: Map<String, Provenance> = emptyMap(),
     /** Custom part prefilled from a catalog bike's stock part: the click ranges are placeholders the rider should check. */
     val needsCheck: Boolean = false,
+    /** Maker's table with ranges instead of values: a hint for the rider, never a preselected pressure. */
+    val pressureRanges: PressureRanges? = null,
 ) {
     val isCustom: Boolean get() = id == CUSTOM_ID
 }

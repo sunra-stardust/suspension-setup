@@ -12,6 +12,7 @@ import dev.suspension.app.data.PresetDefaults
 import dev.suspension.app.data.RowSpec
 import dev.suspension.app.data.RowValues
 import dev.suspension.app.data.ScenarioData
+import dev.suspension.app.data.TextSpec
 import org.json.JSONObject
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Assertions.assertFalse
@@ -133,5 +134,16 @@ class StartingValueTest {
         GarageDoc.selectFork(doc, "b-1", CUSTOM_ID, own.copy(baselinePsi = 100.0, needsCheck = true))
         assertNull(psi(doc))
         assertFalse(GarageDoc.bikeJson(doc, "b-1").has("forkPsi"))
+    }
+
+    @Test
+    fun `a printed pressure range is only a hint, never a value`() {
+        val fork = ComponentCatalog.forkById(ohlins)!!
+        fun row(kg: Double) = ScenarioData.buildForkGroup(fork, kg, 20).rows.first { it.id == "f_psi" } as RowSpec.Stepper
+        assertFalse(row(98.0).startKnown)
+        assertNull(row(98.0).referenceMaker)
+        assertEquals(TextSpec.Format(R.string.hint_f_psi_range_unknown, listOf("Öhlins", 90, 100, 110, 120, 200, 210)), row(98.0).hint)
+        assertEquals(TextSpec.Res(R.string.hint_f_psi_unknown), row(45.0).hint)
+        assertEquals(80..90, fork.pressureRanges!!.rowFor(80.0)!!.kg)
     }
 }

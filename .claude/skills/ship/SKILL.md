@@ -10,7 +10,7 @@ description: How a change reaches the owner's phone (push → tests → signed A
 ```
 push main / claude/<topic>
   └─ ship.yml → pipeline.yml
-       verify       ./gradlew verify (unit + Robolectric UI tests, both flavors)
+       verify       ./gradlew verify (unit + Robolectric UI tests + Android Lint, both flavors)
        build        signed githubRelease APK, version, release notes, latest.json (+ SHA-256)
        device-test  emulator: previous release → monkey → install new over it → start + 500 random taps;
                     then fresh install → start + 500 random taps. Any crash = red.

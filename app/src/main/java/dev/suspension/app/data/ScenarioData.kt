@@ -217,7 +217,12 @@ object ScenarioData {
             val fill = TemperatureModel.fillPressure(basePsi + delta, tempC, TemperatureModel.ATMOSPHERE_PSI)
             roundToStep(fill, 1.0).coerceIn(0.0, maxPsi ?: Double.MAX_VALUE)
         }
+        val range = fork.pressureRanges?.rowFor(weightKg)
         val psiHint = when {
+            range != null && (atBaseline || knownPsi == null) -> TextSpec.Format(
+                if (knownPsi == null) R.string.hint_f_psi_range_unknown else R.string.hint_f_psi_range,
+                listOf(source, range.kg.first, range.kg.last, range.mainPsi.first, range.mainPsi.last, range.rampUpPsi.first, range.rampUpPsi.last),
+            )
             knownPsi == null -> TextSpec.Res(R.string.hint_f_psi_unknown)
             fork.pressureChart != null && !covered && atBaseline ->
                 TextSpec.Format(R.string.hint_f_psi_uncovered, listOf(source, tableLow, tableHigh, basePsi.roundToInt()))
