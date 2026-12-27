@@ -67,7 +67,8 @@ enum class SpringType { COIL, AIR }
  * A rear shock's tuning envelope. There's deliberately no spring-rate-by-weight table here:
  * the right rate depends on the frame's leverage ratio (RockShox says so explicitly), so the
  * recommendation lives in [BikeProfile.springRule], calibrated per frame. Air shocks have no
- * pressure chart either (RockShox: set by sag, frame maker first).
+ * pressure chart either (Fox: start at the rider's weight in lbs, then set by sag; RockShox: set
+ * by sag, frame maker first).
  */
 data class ShockModel(
     val id: String,
@@ -98,6 +99,14 @@ data class ShockModel(
     val spring: SpringType = SpringType.COIL,
     /** Manufacturer damping starts by spring rate; null = no verified table for this model. */
     val dampingChart: SpringChart? = null,
+    /** Air shocks: manufacturer damping starts by air pressure. */
+    val airDampingChart: AirDampingChart? = null,
+    /** Air shocks: the maker's maximum pressure. */
+    val maxPressurePsi: Double? = null,
+    /** Air shocks: the maker itself says to start with the rider's weight in lbs as psi. */
+    val startsAtRiderWeight: Boolean = false,
+    /** The maker documents the climb lever for some units of this model only. */
+    val climbLeverOptional: Boolean = false,
     /** The adjuster exists, but its number of clicks isn't published: [hscMax]/[hsrMax] are null. */
     val hscUnpublished: Boolean = false,
     val hsrUnpublished: Boolean = false,
@@ -111,7 +120,7 @@ data class ShockModel(
 const val CUSTOM_ID = "custom"
 
 /**
- * Verified fork and coil-shock catalog, read from `catalog/catalog.json` (model year, source and
+ * Verified fork and shock catalog, read from `catalog/catalog.json` (model year, source and
  * retrieval date per value — rules in `.claude/skills/catalog-data/SKILL.md`). Deliberately
  * small: a wrong number here is worse than a missing model, and the custom-model entry covers
  * everything else.

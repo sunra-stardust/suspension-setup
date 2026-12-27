@@ -189,4 +189,61 @@ class StartingValueTest {
         assertEquals(listOf(7.0, 3.0, 10.0, 5.0), listOf("s_lsr", "s_hsr", "s_lsc", "s_hsc").map { rows.getValue(it).start })
         assertTrue(listOf("s_lsr", "s_hsr", "s_lsc", "s_hsc").all { rows.getValue(it).referenceMaker == "Fox" && rows.getValue(it).max == null })
     }
+
+    private fun airRows(id: String, kg: Double, temp: Int = 20, edits: Map<String, Edit> = emptyMap()) =
+        ScenarioData.buildShockGroup(ComponentCatalog.shockById(id)!!, kg, temp, profile, edits = edits).rows.filterIsInstance<RowSpec.Stepper>().associateBy { it.id }
+
+    @Test
+    fun `a fox air shock starts at the rider's weight and takes its clicks from Fox's pressure table`() {
+        val rows = airRows("fox_floatx2_210x55_2026", 80.0) // 176 lbs -> 175 psi
+        assertFalse("s_rate" in rows || "s_pre" in rows)
+        assertEquals(175.0, rows.getValue("s_psi").start)
+        assertEquals(350.0, rows.getValue("s_psi").max)
+        assertNull(rows.getValue("s_psi").referenceMaker, "rounded, so not shown as Fox's figure")
+        assertEquals(TextSpec.Format(R.string.hint_s_psi_maker, listOf("Fox", 175, 350)), rows.getValue("s_psi").hint)
+        assertEquals(listOf(9.0, 5.0, 10.0, 5.0), listOf("s_lsr", "s_hsr", "s_lsc", "s_hsc").map { rows.getValue(it).start })
+        assertTrue(listOf("s_lsr", "s_hsr", "s_lsc", "s_hsc").all { rows.getValue(it).referenceMaker == "Fox" })
+        assertEquals(TextSpec.Format(R.string.hint_s_hsr_psi, listOf("Fox", 175, "5")), rows.getValue("s_hsr").hint)
+    }
+
+    @Test
+    fun `the rider's own shock pressure picks the damping row`() {
+        val own = airRows("fox_floatx_210x55", 80.0, edits = mapOf("s_psi" to Edit.Delta(50.0)))
+        assertEquals(4.0, own.getValue("s_reb").start, "225 psi")
+        assertEquals("Fox", own.getValue("s_reb").referenceMaker)
+        assertEquals(7.0, airRows("fox_floatx_210x55", 80.0).getValue("s_reb").start, "175 psi")
+        assertNull(own.getValue("s_reb").max)
+    }
+
+    @Test
+    fun `outside Fox's pressure table no click is called a Fox value`() {
+        val high = airRows("fox_floatx2_210x55_2026", 80.0, edits = mapOf("s_psi" to Edit.Delta(150.0)))
+        assertNull(high.getValue("s_lsr").referenceMaker)
+        assertEquals(TextSpec.Res(R.string.hint_s_lsr), high.getValue("s_lsr").hint)
+        val light = airRows("fox_floatx2_210x55", 36.0) // 80 psi, the table starts at 90
+        assertNull(light.getValue("s_lsr").referenceMaker)
+    }
+
+    @Test
+    fun `the shock pressure never exceeds Fox's maximum`() {
+        val psi = airRows("fox_floatx2_210x55", 150.0, temp = -10).getValue("s_psi")
+        assertTrue(psi.start <= 300.0, "start ${psi.start}")
+    }
+
+    @Test
+    fun `a printed range starts at its more open end, a border belongs to the lower band`() {
+        val rows = airRows("fox_floatx2_210x55", 81.6) // 180 psi
+        assertEquals(listOf(9.0, 5.0, 13.0, 6.0), listOf("s_lsr", "s_hsr", "s_lsc", "s_hsc").map { rows.getValue(it).start })
+        assertEquals(TextSpec.Format(R.string.hint_s_lsr_psi, listOf("Fox", 180, "7–9")), rows.getValue("s_lsr").hint)
+        assertEquals(7.0, airRows("fox_floatx_210x55", 81.6).getValue("s_reb").start, "180 psi: row 160-180")
+    }
+
+    @Test
+    fun `an own air shock keeps the app's rule and gets no Fox clicks`() {
+        val own = ComponentCatalog.shockById("fox_floatx2_210x55_2026")!!.copy(id = dev.suspension.app.data.CUSTOM_ID)
+        val rows = ScenarioData.buildShockGroup(own, 80.0, 20, profile).rows.filterIsInstance<RowSpec.Stepper>().associateBy { it.id }
+        assertEquals(TextSpec.Format(R.string.hint_s_psi_air, listOf(175)), rows.getValue("s_psi").hint)
+        assertNull(rows.getValue("s_psi").max)
+        assertNull(rows.getValue("s_lsr").referenceMaker)
+    }
 }

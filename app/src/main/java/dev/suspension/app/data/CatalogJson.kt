@@ -132,6 +132,29 @@ object CatalogJson {
             })
         }
 
+        /**
+         * `[[psiFrom, psiTo, lsrFrom, lsrTo], …]`, with four adjusters followed by
+         * `hsrFrom, hsrTo, lscFrom, lscTo, hscFrom, hscTo`. A single printed number is given twice.
+         */
+        fun airDampingChartOrNull(name: String): AirDampingChart? {
+            if (!json.has(name)) return null
+            val rows = field(name).getJSONArray("value")
+            return AirDampingChart((0 until rows.length()).map { i ->
+                val r = rows.getJSONArray(i).ints()
+                require(r.size == 4 || r.size == 10) { "$id.$name: row $i needs 4 or 10 numbers, has ${r.size}" }
+                fun range(at: Int) = if (r.size > at) r[at]..r[at + 1] else null
+                AirDampingRow(psi = r[0]..r[1], lsr = r[2]..r[3], hsr = range(4), lsc = range(6), hsc = range(8))
+            })
+        }
+
+        fun spring(): SpringType = if (!json.has("spring")) SpringType.COIL else when (val v = string("spring")) {
+            "air" -> SpringType.AIR
+            "coil" -> SpringType.COIL
+            else -> error("$id.spring: expected air|coil, was $v")
+        }
+
+        fun isOptional(name: String): Boolean = json.getJSONObject(name).optBoolean("optional", false)
+
         /** `[[kgFrom, kgTo, mainFrom, mainTo, rampUpFrom, rampUpTo], …]`; forks with one air chamber leave out the last two. */
         fun pressureRangesOrNull(name: String): PressureRanges? {
             if (!json.has(name)) return null
@@ -188,6 +211,14 @@ object CatalogJson {
             "generic" -> false
             else -> error("${e.id}.preloadGuide: expected fox|generic, was $guide")
         }
+        val spring = e.spring()
+        val airOnly = listOf("airDampingChart", "maxPressurePsi", "startPressure").filter { e.json.has(it) }
+        require(spring == SpringType.AIR || airOnly.isEmpty()) { "${e.id}: $airOnly only fit an air shock" }
+        require(spring == SpringType.COIL || !e.json.has("dampingChart")) { "${e.id}: dampingChart is by spring rate, use airDampingChart" }
+        if (e.json.has("startPressure")) {
+            val rule = e.string("startPressure")
+            require(rule == "riderWeightLbs") { "${e.id}.startPressure: expected riderWeightLbs, was $rule" }
+        }
         return ShockModel(
             id = e.id,
             displayName = e.name,
@@ -202,7 +233,12 @@ object CatalogJson {
             preloadHintResId = if (preloadFox) R.string.hint_s_pre_fox else R.string.hint_s_pre_generic,
             preloadRangeResId = if (preloadFox) R.string.range_preload_fox else R.string.range_preload_generic,
             maker = e.maker,
+            spring = spring,
             dampingChart = e.springChartOrNull("dampingChart"),
+            airDampingChart = e.airDampingChartOrNull("airDampingChart"),
+            maxPressurePsi = if (e.json.has("maxPressurePsi")) e.double("maxPressurePsi") else null,
+            startsAtRiderWeight = e.json.has("startPressure"),
+            climbLeverOptional = e.isOptional("hasClimbLever"),
             hscUnpublished = e.isUnpublished("hscMax"),
             hsrUnpublished = e.isUnpublished("hsrMax"),
             modelYears = e.modelYears,

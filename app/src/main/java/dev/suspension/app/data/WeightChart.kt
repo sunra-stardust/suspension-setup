@@ -74,3 +74,24 @@ data class SpringChart(val rows: List<SpringChartRow>) {
     /** Whether the maker printed values for this rate; beyond it [rowFor] is only the closest guess. */
     fun covers(lbs: Double): Boolean = lbs >= rows.first().lbs && lbs <= rows.last().lbs
 }
+
+/**
+ * One row of an air shock's damping table: starting clicks from closed for an air pressure (Fox
+ * prints either single pressures or bands). `null` = the table has no column for that adjuster.
+ */
+data class AirDampingRow(val psi: IntRange, val lsr: IntRange, val hsr: IntRange? = null, val lsc: IntRange? = null, val hsc: IntRange? = null)
+
+/** Manufacturer damping table by air pressure (Fox FLOAT X, FLOAT X2). */
+data class AirDampingChart(val rows: List<AirDampingRow>) {
+    init {
+        require(rows.isNotEmpty() && rows.zipWithNext().all { (a, b) -> a.psi.first < b.psi.first && a.psi.last <= b.psi.first }) {
+            "AirDampingChart rows must ascend by pressure"
+        }
+    }
+
+    /** The row that contains [psi], else the closest one; on a border the lower row, as Fox prints both ("100-120", "120-140"). */
+    fun rowFor(psi: Double): AirDampingRow = rows.minBy { maxOf(it.psi.first - psi, psi - it.psi.last, 0.0) }
+
+    /** Whether the maker printed values for this pressure. */
+    fun covers(psi: Double): Boolean = psi >= rows.first().psi.first && psi <= rows.last().psi.last
+}

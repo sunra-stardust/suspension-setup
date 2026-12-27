@@ -25,6 +25,8 @@ The research routine (register of all bike + suspension makers, data in `researc
 - Bikes as sold (maker, model, trim, year, stock parts, spring per size) live in `catalog.json` → `bikes`, same value/source format. Frame features that need code (flip chip, dropper, spring rule) stay in `data/BikeProfile.kt` with a code comment, linked via the bike's `profile`; README → "Woher die Zahlen kommen" stays the human-readable summary.
 - A click total (`lscMax`, `hscMax`, `reboundMax`, `hsrMax`) the maker does not publish, or on which its documents disagree: `"value": null, "unpublished": true` plus a `note` why (owner decision 2026-12-27). The app then shows "not published or unclear" and stops only at closed. `null` without the flag means the adjuster does not exist.
 - One source entry may stand for several model years' manuals only if every used value is identical in each of them; list the other documents in `otherUrls`.
+- Air shocks: `"spring": "air"`, `maxPressurePsi`, `startPressure` (`riderWeightLbs`, only if the maker says so) and `airDampingChart` (rows `[psiFrom, psiTo, lsrFrom, lsrTo]`, with four adjusters plus `hsrFrom, hsrTo, lscFrom, lscTo, hscFrom, hscTo`; a single number twice; copied as printed). A climb lever only some units have: `"optional": true` on `hasClimbLever`.
+- Shock sizes: the maker's product page or a size table in its manual. A compatibility table is acceptable if it names model and years; say so in the `note`.
 - A maker's table that prints ranges (Öhlins, Fox 40) goes into `pressureRanges` as printed — a hint in the app, never averaged into a value.
 
 ## Model years

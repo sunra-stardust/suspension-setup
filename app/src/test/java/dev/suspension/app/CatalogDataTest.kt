@@ -1,6 +1,8 @@
 package dev.suspension.app
 
 import dev.suspension.app.data.BikeProfiles
+import dev.suspension.app.data.AirDampingChart
+import dev.suspension.app.data.AirDampingRow
 import dev.suspension.app.data.CatalogJson
 import dev.suspension.app.data.ComponentCatalog
 import dev.suspension.app.data.ForkModel
@@ -145,6 +147,70 @@ class CatalogDataTest {
         },
     )
 
+    private fun airRow(psi: IntRange, lsr: IntRange, hsr: IntRange? = null, lsc: IntRange? = null, hsc: IntRange? = null) = AirDampingRow(psi, lsr, hsr, lsc, hsc)
+
+    /** Fox FLOAT X2 manuals 2021–2025: single pressures, every column a range. */
+    private val floatX2Chart2021 = AirDampingChart(
+        listOf(
+            airRow(90..90, 16..18, 7..8, 16..18, 7..8), airRow(100..100, 15..17, 7..8, 16..18, 7..8),
+            airRow(110..110, 14..16, 6..7, 15..17, 7..8), airRow(120..120, 13..15, 6..7, 15..17, 7..8),
+            airRow(130..130, 12..14, 5..6, 14..16, 6..7), airRow(140..140, 11..13, 5..6, 14..16, 6..7),
+            airRow(150..150, 10..12, 5..6, 13..15, 6..7), airRow(160..160, 9..11, 4..5, 13..15, 6..7),
+            airRow(170..170, 8..10, 4..5, 12..14, 5..6), airRow(180..180, 7..9, 4..5, 11..13, 5..6),
+            airRow(190..190, 7..9, 3..4, 10..12, 5..6), airRow(200..200, 6..8, 3..4, 9..11, 4..5),
+            airRow(210..210, 6..8, 3..4, 8..10, 4..5), airRow(220..220, 5..7, 2..3, 7..9, 4..5),
+            airRow(230..230, 4..6, 2..3, 6..8, 4..5), airRow(240..240, 3..5, 2..3, 5..7, 3..4),
+            airRow(250..250, 2..4, 2..3, 4..6, 3..4), airRow(260..260, 2..4, 1..2, 2..4, 3..4),
+            airRow(270..270, 1..3, 1..2, 2..4, 3..4), airRow(280..280, 1..3, 1..2, 2..4, 2..3),
+            airRow(290..290, 1..3, 0..1, 1..3, 2..3), airRow(300..300, 1..2, 0..1, 1..3, 2..3),
+        ),
+    )
+
+    /** Fox FLOAT X2 manual 2026: pressure bands. */
+    private val floatX2Chart2026 = AirDampingChart(
+        listOf(
+            airRow(0..100, 13..13, 7..7, 11..13, 6..7), airRow(100..120, 12..12, 7..7, 11..13, 6..7),
+            airRow(120..140, 11..11, 6..6, 11..13, 6..7), airRow(140..160, 10..10, 6..6, 9..10, 4..5),
+            airRow(160..180, 9..9, 5..5, 9..10, 4..5), airRow(180..200, 8..8, 4..4, 9..10, 4..5),
+            airRow(200..220, 7..7, 4..4, 9..10, 4..5), airRow(220..240, 6..6, 3..3, 9..10, 4..5),
+            airRow(240..260, 5..5, 2..2, 7..8, 2..3), airRow(260..280, 4..4, 2..2, 7..8, 2..3),
+            airRow(280..300, 3..3, 1..1, 7..8, 2..3),
+        ),
+    )
+
+    /** Fox FLOAT X manuals 2022–2027: rebound only. */
+    private val floatXChart = AirDampingChart(
+        listOf(
+            airRow(0..100, 10..10), airRow(100..120, 10..10), airRow(120..140, 9..9), airRow(140..160, 8..8), airRow(160..180, 7..7),
+            airRow(180..200, 6..6), airRow(200..220, 5..5), airRow(220..240, 4..4), airRow(240..260, 3..3), airRow(260..280, 2..2), airRow(280..300, 1..1),
+        ),
+    )
+
+    private fun sizes(text: String) = text.split(" ").map { size -> size.split("x").let { it[0].toInt() to it[1].toDouble() } }
+    private fun sizeId(eye: Int, stroke: Double) = "${eye}x" + stroke.toString().removeSuffix(".0").replace(".", "")
+
+    private fun airShock(id: String, name: String, eye: Int, stroke: Double, mode: ReboundMode, clicks: List<Int?>, lever: Boolean, max: Double, chart: AirDampingChart) =
+        shock(id, name, clicks[0], clicks[1], mode, clicks[2], clicks[3], lever, fox = false)
+            .copy(eyeToEyeMm = eye, strokeMm = stroke, spring = SpringType.AIR, maxPressurePsi = max, startsAtRiderWeight = true, airDampingChart = chart)
+
+    private val expectedAirShocks: List<ShockModel> =
+        sizes("185x50 185x55 205x60 205x62.5 205x65 210x50 210x55 225x70 225x75 230x57.5 230x60 230x65 250x70 250x75").map { (eye, stroke) ->
+            airShock("fox_floatx2_${sizeId(eye, stroke)}", "Fox Float X2 Factory", eye, stroke, ReboundMode.SPLIT, listOf(null, null, null, 8), true, 300.0, floatX2Chart2021)
+                .copy(hscUnpublished = true, climbLeverOptional = true)
+        } + sizes("185x55 205x60 205x65 210x50 210x52.5 210x55 225x75 230x60 230x62.5 230x65 250x75").map { (eye, stroke) ->
+            val lever = eye != 225 && eye != 250
+            airShock("fox_floatx2_${sizeId(eye, stroke)}_2026", "Fox Float X2 Factory", eye, stroke, ReboundMode.SPLIT, listOf(16, 8, 16, 8), lever, 350.0, floatX2Chart2026)
+        } + sizes(
+            "165x37.5 165x40 165x42.5 165x45 190x37.5 190x40 190x42.5 190x45 185x47.5 185x50 185x52.5 185x55 210x47.5 210x50 210x52.5 210x55 " +
+                "205x57.5 205x60 205x62.5 205x65 230x57.5 230x60 230x62.5 230x65 225x67.5 225x70 225x72.5 225x75 250x67.5 250x70 250x72.5 250x75",
+        ).map { (eye, stroke) ->
+            airShock("fox_floatx_${sizeId(eye, stroke)}", "Fox Float X Factory / Performance Elite", eye, stroke, ReboundMode.SINGLE, listOf(null, null, null, null), true, 350.0, floatXChart)
+        } + sizes("185x55 190x45 205x60 205x62.5 205x65 210x50 210x52.5 210x55 230x60 230x65").map { (eye, stroke) ->
+            airShock("fox_floatx_factory_${sizeId(eye, stroke)}_2027", "Fox Float X Factory", eye, stroke, ReboundMode.SINGLE, listOf(11, null, 16, null), true, 350.0, floatXChart)
+        } + sizes("190x45 205x65 210x50 210x55").map { (eye, stroke) ->
+            airShock("fox_floatx_pe_${sizeId(eye, stroke)}_2027", "Fox Float X Performance Elite", eye, stroke, ReboundMode.SINGLE, listOf(11, null, 16, null), true, 350.0, floatXChart)
+        }
+
     /** The same table with its HSR column (Factory Series only). */
     private val dhx2FactoryChart2026 = SpringChart(
         dhx2Chart2026.rows.zip(listOf(8, 8, 7, 7, 7, 6, 6, 5, 5, 5, 4, 4, 3, 3, 2, 2, 2, 1, 1, 1, 1, 0)) { row, hsr -> row.copy(hsr = hsr) },
@@ -157,6 +223,7 @@ class CatalogDataTest {
         shock("fox_dhx2_factory_2026", "Fox DHX2 Factory", null, null, ReboundMode.SPLIT, null, null, lever = true, fox = true)
             .copy(dampingChart = dhx2FactoryChart2026, hscUnpublished = true, hsrUnpublished = true),
         shock("fox_dhx2_pe", "Fox DHX2 Performance Elite", 16, null, ReboundMode.SPLIT, 16, null, lever = false, fox = true),
+    ) + expectedAirShocks + listOf(
         shock("rockshox_superdeluxe_coil", "RockShox Super Deluxe Coil Ultimate", 5, 5, ReboundMode.SINGLE, 20, null, lever = true, fox = false),
         shock("rockshox_vivid_coil", "RockShox Vivid Coil Ultimate", 5, 5, ReboundMode.SINGLE, 20, null, lever = true, fox = false),
     )
@@ -192,6 +259,11 @@ class CatalogDataTest {
                 assertTrue(fork.modelYears.all { it in source.modelYears }, "${fork.id}.$chart: source ${source.id} does not cover ${fork.modelYears}")
             }
         }
+        for (shock in ComponentCatalog.shocks.filter { it.isAir }) {
+            for ((field, from) in shock.provenance) {
+                assertTrue(from.source.url != null && shock.modelYears.all { it in from.source.modelYears }, "${shock.id}.$field: ${from.source.id} does not cover ${shock.modelYears}")
+            }
+        }
     }
 
     @Test
@@ -200,6 +272,10 @@ class CatalogDataTest {
             .flatMap { f -> f.modelYears.map { year -> Triple(f.displayName, f.travelMm, year) } }
             .groupBy { it }.filter { it.value.size > 1 }.keys
         assertTrue(clashes.isEmpty(), "Two entries for the same fork: $clashes")
+        val shockClashes = ComponentCatalog.shocks.filter { it.isAir }
+            .flatMap { s -> s.modelYears.map { year -> listOf(s.displayName, s.eyeToEyeMm, s.strokeMm, year) } }
+            .groupBy { it }.filter { it.value.size > 1 }.keys
+        assertTrue(shockClashes.isEmpty(), "Two entries for the same shock: $shockClashes")
         fun years(prefix: String) = ComponentCatalog.forks.filter { it.id.startsWith(prefix) }.flatMap { it.modelYears }.toSortedSet().toList()
         for (size in listOf(36, 38, 40)) {
             assertEquals(listOf(2021, 2022, 2023, 2024), years("fox${size}_grip2"))
@@ -267,7 +343,7 @@ class CatalogDataTest {
     fun `bikes from the 2026-09 research sample keep their verified stock parts`() {
         fun part(id: String, fork: Boolean) = ComponentCatalog.bikeById(id)!!.let { if (fork) it.stockFork else it.stockShock }
         assertEquals(StockPart(null, "Fox 36 Performance Elite", travelMm = 150), part("canyon_spectral_cf_8_2027", fork = true))
-        assertEquals(StockPart(null, "Fox Float X Performance Elite", eyeToEyeMm = 210, strokeMm = 55.0, spring = SpringType.AIR), part("canyon_spectral_cf_8_2027", fork = false))
+        assertEquals(StockPart("fox_floatx_pe_210x55_2027", "Fox Float X Performance Elite", eyeToEyeMm = 210, strokeMm = 55.0, spring = SpringType.AIR), part("canyon_spectral_cf_8_2027", fork = false))
         assertEquals(StockPart(null, "RockShox ZEB Select+", travelMm = 180), part("canyon_torque_al_8_2027", fork = true))
         assertEquals(StockPart(null, "RockShox Vivid Select+", eyeToEyeMm = 250, strokeMm = 70.0, spring = SpringType.AIR), part("canyon_torque_al_8_2027", fork = false))
         assertEquals(StockPart(null, "Fox 38 Float Performance Grip", travelMm = 170), part("santacruz_megatower_90_2026", fork = true))
@@ -275,7 +351,7 @@ class CatalogDataTest {
         assertEquals(StockPart(null, "RockShox ZEB Select+", travelMm = 170), part("trek_slash_98_xt_di2_gen6", fork = true))
         assertEquals(StockPart(null, "RockShox Vivid Select+", eyeToEyeMm = 230, strokeMm = 65.0, spring = SpringType.AIR), part("trek_slash_98_xt_di2_gen6", fork = false))
         assertEquals(StockPart("fox36_gripx2_150_2026", "Fox 36 Float Factory GRIP X2", travelMm = 150), part("cube_stereo_c62_slt_2027", fork = true))
-        assertEquals(StockPart(null, "Fox Float X Factory", eyeToEyeMm = 210, strokeMm = 55.0, spring = SpringType.AIR), part("cube_stereo_c62_slt_2027", fork = false))
+        assertEquals(StockPart("fox_floatx_factory_210x55_2027", "Fox Float X Factory", eyeToEyeMm = 210, strokeMm = 55.0, spring = SpringType.AIR), part("cube_stereo_c62_slt_2027", fork = false))
         assertEquals(StockPart("ohlins_rxf38_m2_170", "Öhlins RXF38 m.2", travelMm = 170), part("yt_capra_mx_core3_cf", fork = true))
         assertEquals(StockPart(null, "Öhlins TTX22 m.2", eyeToEyeMm = 230, strokeMm = 65.0), part("yt_capra_mx_core3_cf", fork = false))
 
