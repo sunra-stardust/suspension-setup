@@ -34,7 +34,8 @@ Neustart, nur für die Pflege-Erinnerungen.
 | Gabel-Zugstufe LSR/HSR (Basis) | Fox-Zugstufentabelle 36/38 GRIP X2 nach Fahrergewicht; bei selbst geändertem Luftdruck die Zeile mit dem nächstliegenden Druck (Fox: „Use your air pressure to find your rebound setting") |
 | Gabel LSC 10 / HSC 5 (Basis) | Fox-Startempfehlung „Klicks ab zu" (Handbuch 2025, GRIP X2: „back them out … 5 clicks for High-speed and 10 clicks for Low-speed compression") |
 | Abweichungsanzeige | „Fox-Empfehlung" / „Mondraker-Empfehlung" nur, wo der Startwert eine Herstellerangabe ist (Drucktabelle, Zugstufentabelle, LSC/HSC-Start, Spacer ab Werk, Serienfeder, Fox-Vorspannung); sonst „Startwert" |
-| Spacer, Maximaldruck | Fox-Handbuch (38/180 mm: 1 ab Werk, max. 4, max. 140 psi) |
+| Spacer, Maximaldruck | Fox-Handbuch (38/180 mm: 1 ab Werk, max. 4, max. 140 psi). Widersprechen sich die Fox-Unterlagen (Maximaldruck 38 MY27, Spacer ab Werk 36 mit 150/160 mm ab MY26), nennt die App keine Zahl |
+| Klickbereich „nicht veröffentlicht oder unklar" | Fox nennt für GRIP2 / GRIP X2 / DHX2 in den Handbüchern keine Gesamtzahl der Klicks (GRIP2: nur LSC 16 im Bild; HSC widersprüchlich, [#23](https://github.com/sunra-stardust/suspension-setup/issues/23)). Die Startklicks kommen trotzdem von Fox, begrenzt ist der Regler dann nur bei „ganz zu" |
 | Szenario-Abweichungen (Bikepark +12 psi …) | Eigene Abstimmung des Besitzers (Spec §6), als Offsets auf den Herstellerwert |
 | Federrate | Verbaute Feder (ab Werk 500 lbs, Gr. L/XL). Empfehlung im Hinweis per Faustregel, kalibriert auf diesen Rahmen (97,5 kg → 550 lbs, ±5 lbs/kg) — für Federraten gibt es keine Herstellertabelle, sie hängt vom Übersetzungsverhältnis des Rahmens ab |
 | Dämpfer LSC/HSC/LSR (eigener DHX2, „HSC · LSC · LSR") | Fox-DHX2-Tabelle 2026 nach **eingestellter Federrate** (500 lbs: LSR 7, LSC 9–10, HSC 4–5; 550 lbs: LSR 6, LSC 7–8, HSC 2–3). Bei Bereichen startet die App am offeneren Ende. Der Standard der Feder bleibt die Serienfeder, eigene Klicks bleiben als Abweichung erhalten |
@@ -51,20 +52,24 @@ jeder Wert nennt seine Quelle (Dokument, Modelljahr, Abrufdatum). `owner` = am e
 
 **Quellen (Stand 2026):**
 - [Fox 36/38 Handbuch 2025](https://tech.ridefox.com/bike/owners-manuals/2979/fork--2025-36mm-or-38mm) — Drucktabellen, Zugstufentabelle, Spacer, Maximaldruck, Klick-Anzahlen, Sag 15–20 %
+- Fox 36/38 mit GRIP2, Handbücher [2021](https://tech.ridefox.com/bike/owners-manuals/1082/fork--2021-36mm-or-38mm), [2022](https://tech.ridefox.com/bike/owners-manuals/1144/fork--2022-36mm-or-38mm), [2023](https://tech.ridefox.com/bike/owners-manuals/2830/fork--2023-36mm-or-38mm), [2024](https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm) — in allen vier Jahren dieselben Werte
+- Fox 36 mit GRIP X2: [2026](https://tech.ridefox.com/bike/owners-manuals/3089/fork--2026-36mm), [2027](https://tech.ridefox.com/bike/owners-manuals/3164/fork--2027-36mm); Fox 38: [2026](https://tech.ridefox.com/bike/owners-manuals/3103/fork--2026-38mm), [2027](https://tech.ridefox.com/bike/owners-manuals/3166/fork--2027-38mm) — **2027 mit neuer, deutlich niedrigerer Drucktabelle** (54–104 statt 72–123 psi)
+- Fox 40: [2021](https://tech.ridefox.com/bike/owners-manuals/1083/fork--2021-40mm), [2022](https://tech.ridefox.com/bike/owners-manuals/1145/fork--2022-40mm), [2023](https://tech.ridefox.com/bike/owners-manuals/2831/fork--2023-40mm), [2024](https://tech.ridefox.com/bike/owners-manuals/2929/fork--2024-40mm), [2025](https://tech.ridefox.com/bike/owners-manuals/2980/fork--2025-40mm), [2026](https://tech.ridefox.com/bike/owners-manuals/3102/fork--2026-40mm), [2027](https://tech.ridefox.com/bike/owners-manuals/3167/fork--2027-40mm) — Druck nur als Bereich für vier Gewichtsklassen, deshalb Hinweis statt Vorauswahl
 - [Fox Coil-Dämpfer 2025 (DHX2)](https://tech.ridefox.com/bike/owners-manuals/2981/shock--2025-all-coil-shocks-(dhx2-and-dhx-models)) — Factory vs. Performance Elite, Vorspannung (8 Klicks ab spielfrei, max. 2 Umdrehungen), Sag ~30 %
-- [Fox DHX2 2026](https://tech.ridefox.com/bike/owners-manuals/3090/shock--2026-dhx2)
+- [Fox DHX2 2026](https://tech.ridefox.com/bike/owners-manuals/3090/shock--2026-dhx2) — Klicktabelle nach Federrate, beim Factory mit HSR-Spalte
 - [Mondraker Level RR](https://mondraker.com/us/en/level-rr1750250055) — 205×65, Federraten je Größe, OnOff Pija. Mondraker nennt ab Werk den DHX2 Performance Elite mit Klicks nur für LSC/LSR ([Setup-Guide 2026](https://mondraker.com/storage/resources/product_group/file/68b5a8ed56c17847278558-level-rr-2026-suspension-setup-guide.pdf)); Fox führt HSC und HSR im Handbuch als „Factory Series only". Der eigene Dämpfer des Besitzers hat aber am Rad geprüft **HSC + LSC und nur einen Rebound-Regler (kein HSR)** — dafür gibt es einen eigenen Katalogeintrag („Fox DHX2 (HSC · LSC · LSR)") als Standard, bewusst ohne Serienname. Factory (alle vier Regler) und Performance Elite (nur LSC/LSR) bleiben im Picker wählbar
 - [Blister: Mondraker Level](https://blisterreview.com/gear-reviews/mondraker-level) — Flip-Chip: −5 mm Tretlager, −0,35°
 - [OnOff Pija Anleitung](https://www.onoffcomponents.com/uploads/maintances/pija-seatpost-20211130093117-es.pdf) — 280–300 psi, nie über 300, alle 10 h prüfen
 - [SRAM Charger 3 Setup](https://www.sram.com/en/rockshox/learn/charger-3-setup), [Super Deluxe Coil Ultimate](https://www.sram.com/en/rockshox/models/rs-sdlc-ult-b1), [Vivid Coil Ultimate](https://www.sram.com/en/rockshox/models/rs-vivc-ult-c1) — RockShox-Klicks und Hebel
 - [Pinkbike: Temperatur und Fahrwerk](https://www.pinkbike.com/news/nerding-out-how-temperature-affects-your-suspension.html), [NSMB: Cold Weather Suspension](https://nsmb.com/articles/cold-weather-mountain-bike-suspension/), [Singletracks: Cold-Weather Tuning](https://www.singletracks.com/mtb-gear/tuning-your-mountain-bike-fork-and-shock-for-cold-weather-riding/) — Öl-Viskosität, Klick-Richtung, Druck bei Fahrtemperatur prüfen
 
-Eine Gabel kommt in den Katalog, wenn der Hersteller ihre Regler und Klickbereiche belegt. Eine
-Drucktabelle ist optional: Ohne Tabelle in den Gewichtszeilen der App (z. B. Öhlins RXF38 – zwei
+Eine Gabel kommt in den Katalog, wenn der Hersteller ihre Regler belegt und Startwerte oder Bereiche
+nennt. Fehlt die Gesamtzahl der Klicks, steht im Katalog `"value": null, "unpublished": true` und die
+App zeigt „nicht veröffentlicht oder unklar" (Entscheidung 2026-12-27). Eine Drucktabelle ist optional: Ohne Tabelle in den Gewichtszeilen der App (z. B. Öhlins RXF38 – zwei
 Kammern, Bereiche je 10 kg, kein Maximaldruck) gilt der Startdruck vom Aufkleber; die gedruckten
 Bereiche stehen als Hinweis daneben und werden nie zu einem Einzelwert gemittelt. RockShox-**Gabeln**
-fehlen weiterhin, weil RockShox keine Gesamtzahl der Rebound-Klicks nennt; sie laufen über
-„Eigenes Modell".
+sind noch nicht erfasst und laufen über „Eigenes Modell"; mit der Regel oben stünde die fehlende
+Gesamtzahl der Rebound-Klicks nicht mehr im Weg.
 
 **Katalog-Recherche 2026-09 (Stichprobe):** Öhlins RXF38 m.2 / m.3 Air 160 / 170 / 180
 ([m.2](https://www.ohlins.com/en-us/mountain-bike/front-forks/am-rxf38-m-2-air-ttx18-29-44-160),

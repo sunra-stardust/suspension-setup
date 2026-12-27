@@ -73,6 +73,10 @@
     <string name="hint_f_psi_unknown">Keine Herstellertabelle in der App – Druck für dein Gewicht vom Aufkleber am Casting ablesen</string>
     <string name="hint_f_psi_uncovered">%1$s-Tabelle gilt für %2$d–%3$d kg · nächste Zeile: %4$d psi · per Sag einstellen</string>
     <string name="hint_f_psi_uncovered_temp">%1$s-Tabelle gilt für %2$d–%3$d kg · nächste Zeile: %4$d psi bei %5$d °C – bei 20 °C füllen · per Sag einstellen</string>
+    <string name="hint_f_psi_one_range">%1$s für %2$d–%3$d kg: %4$d–%5$d psi. Diesen Wert hast du selbst eingetragen.</string>
+    <string name="hint_f_psi_one_range_unknown">%1$s für %2$d–%3$d kg: %4$d–%5$d psi. Trag deinen Druck ein und stell ihn dann über den Sag fein ein.</string>
+    <string name="hint_f_psi_chart_no_max_temp">%1$s %2$d–%3$d kg: Ziel %4$d psi bei %5$d °C — bei 20 °C füllen · Maximum: siehe Gabel, die Unterlagen von %1$s widersprechen sich</string>
+    <string name="hint_f_psi_chart_no_max">%1$s-Tabelle %2$d–%3$d kg: %4$d psi · Maximum: siehe Gabel, die Unterlagen von %1$s widersprechen sich</string>
     <string name="psi_enter">Eintragen</string>
     <string name="psi_change">Aufkleber-Druck: %1$d psi – ändern</string>
     <string name="psi_dialog_title">Druck vom Aufkleber</string>
@@ -101,6 +105,8 @@
     <string name="hint_s_hsc">harte Kanten am Heck</string>
     <string name="hint_s_lsr">Schleudersitz</string>
     <string name="hint_s_hsr">nach großen Landungen</string>
+    <string name="hint_s_hsr_chart">%1$s bei %2$d lbs: %3$d · nach großen Landungen</string>
+    <string name="hint_s_lsr_chart">%1$s bei %2$d lbs: %3$d · Schleudersitz</string>
     <string name="hint_s_reb_single">Schleudersitz und Verhalten nach großen Landungen</string>
     <string name="hint_s_lsc_chart">%1$s bei %2$d lbs: %3$d–%4$d · Wippen, Einsacken unter Motorlast</string>
     <string name="hint_s_lsc_generic_chart">%1$s bei %2$d lbs: %3$d–%4$d · Wippen beim Pedalieren</string>
@@ -297,6 +303,7 @@
     <string name="range_preload_fox">ab spielfrei, max. 2 Umdrehungen</string>
     <string name="range_preload_generic">laut Hersteller</string>
     <string name="basics_ranges_footer">Klick-Anzahlen laut Herstellerhandbuch — am eigenen Rad gegenprüfen.</string>
+    <string name="basics_ranges_unpublished">nicht veröffentlicht oder unklar</string>
 
     <string name="bike_generic_name">Bike</string>
     <string name="hint_s_rate_generic">Verbaute Feder · erst Sag messen</string>
@@ -351,7 +358,8 @@
     <string name="picker_title_shock">Dämpfer wählen</string>
     <string name="picker_close">Schließen</string>
     <string name="picker_travel">%1$d mm Federweg</string>
-    <string name="picker_clicks_summary">LSC %1$d · HSC %2$s · Zugstufe %3$s</string>
+    <string name="picker_clicks_summary">LSC %1$s · HSC %2$s · Zugstufe %3$s</string>
+    <string name="picker_unpublished_note">\? = Klick-Anzahl nicht veröffentlicht oder unklar</string>
     <string name="picker_has_chart">Druck und Zugstufe aus der Herstellertabelle</string>
     <string name="picker_has_lever">mit Kletterhebel</string>
     <plurals name="picker_model_years">

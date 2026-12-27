@@ -8,7 +8,7 @@
       "modelYears": [
         2026
       ],
-      "catalogId": null,
+      "catalogId": "fox36_gripx2_160_2026",
       "fields": {
         "travelMm": {
           "value": [
@@ -449,11 +449,17 @@
               }
             ]
           },
-          "status": "single",
+          "status": "verified",
           "url": "https://tech.ridefox.com/bike/owners-manuals/3089/fork--2026-36mm",
-          "retrieved": "2026-09-30",
-          "quote": "Rider Weight (lbs) | Rider Weight (kgs) | 36 GRIP | 36 GRIP X | 36 GRIP X2 LSR | HSR | 120-130 | 54-59 | 13 | 16 | 9 | 8 | ... | 240-250 | 109-113 | 1 | 1 | 1 | 0",
-          "where": "Adjusting Rebound table, 36 GRIP X2 LSR/HSR columns (rowspan/colspan checked in HTML). PDF p.15 gives the same values keyed by pressure (66 psi ... 117 psi)."
+          "retrieved": "2026-12-27",
+          "quote": "120-130 | 9 | 8; 130-140 | 8 | 7; 140-150 | 7 | 7; 150-160 | 7 | 6; 160-170 | 7 | 6; 170-180 | 7 | 5; 180-190 | 6 | 4; 190-200 | 5 | 4; 200-210 | 4 | 3; 210-220 | 3 | 2; 220-230 | 3 | 1; 230-240 | 2 | 0; 240-250 | 1 | 0",
+          "where": "Adjusting Rebound table, 36 GRIP X2 LSR | HSR",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3089/fork--2026-36mm",
+            "retrieved": "2026-12-27",
+            "quote": "Column header \"36 GRIP X2\" with sub-columns LSR / HSR; \"back it out (counter-clockwise) to the number of clicks shown in the table below\"",
+            "where": "Adjusting Rebound"
+          }
         },
         "manualUrl": {
           "value": "https://tech.ridefox.com/bike/owners-manuals/3089/fork--2026-36mm",
@@ -1316,7 +1322,7 @@
       "modelYears": [
         2027
       ],
-      "catalogId": null,
+      "catalogId": "fox36_gripx2_160_2026",
       "fields": {
         "travelMm": {
           "value": [
@@ -1324,12 +1330,17 @@
             150,
             160
           ],
-          "status": "single",
+          "status": "verified",
           "url": "https://tech.ridefox.com/bike/owners-manuals/3164/fork--2027-36mm",
-          "retrieved": "2026-10-01",
-          "quote": "36mm Volume Spacer Configurations | Travel | Volume Spacers Factory Installed | *Max Volume Spacers | 140 | 4 | 8 | 150 | 2 | 7 | 160 | 1 | 6",
-          "where": "Adjusting Fork Compression Ratio with Air Volume Spacers; sag table lists 140/150/160 mm",
-          "note": "Manual lists 140/150/160 mm; the MY27 Factory product page offers 150 and 160 mm (variants \"160mm / Shiny Orange\", \"160mm / Shiny Black\", \"150mm / Shiny Black\")."
+          "retrieved": "2026-12-27",
+          "quote": "140mm / 150mm / 160mm",
+          "where": "Volume Spacer Configurations table, Travel column",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3164/fork--2027-36mm",
+            "retrieved": "2026-12-27",
+            "quote": "36mm Volume Spacer Configurations: Travel | Volume Spacers Factory Installed | *Max Volume Spacers",
+            "where": "Air volume spacers section"
+          }
         },
         "wheelSize": {
           "value": [
@@ -1440,19 +1451,31 @@
         },
         "lscStart": {
           "value": 10,
-          "status": "single",
+          "status": "verified",
           "url": "https://tech.ridefox.com/bike/owners-manuals/3164/fork--2027-36mm",
-          "retrieved": "2026-10-01",
-          "quote": "Then back them out (counterclockwise) 5 clicks for High-speed and 10 clicks for Low-speed compression.",
-          "where": "Adjusting Grip X2 Compression Damping"
+          "retrieved": "2026-12-27",
+          "quote": "Turn your compression adjusters to the closed position (full clockwise) until they stop. Then back them out (counterclockwise) 5 clicks for High-speed and 10 clicks for Low-speed compression.",
+          "where": "Low-speed compression starting point",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3164/fork--2027-36mm",
+            "retrieved": "2026-12-27",
+            "quote": "Turn your compression adjusters to the closed position (full clockwise) until they stop. Then back them out (counterclockwise) 5 clicks for High-speed and 10 clicks for Low-speed compression.",
+            "where": "#  Adjusting Grip X2 Compression Damping"
+          }
         },
         "hscStart": {
           "value": 5,
-          "status": "single",
+          "status": "verified",
           "url": "https://tech.ridefox.com/bike/owners-manuals/3164/fork--2027-36mm",
-          "retrieved": "2026-10-01",
-          "quote": "Then back them out (counterclockwise) 5 clicks for High-speed and 10 clicks for Low-speed compression.",
-          "where": "Adjusting Grip X2 Compression Damping"
+          "retrieved": "2026-12-27",
+          "quote": "Turn your compression adjusters to the closed position (full clockwise) until they stop. Then back them out (counterclockwise) 5 clicks for High-speed and 10 clicks for Low-speed compression.",
+          "where": "High-speed compression starting point",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3164/fork--2027-36mm",
+            "retrieved": "2026-12-27",
+            "quote": "Turn your compression adjusters to the closed position (full clockwise) until they stop. Then back them out (counterclockwise) 5 clicks for High-speed and 10 clicks for Low-speed compression.",
+            "where": "#  Adjusting Grip X2 Compression Damping"
+          }
         },
         "maxPressurePsi": {
           "value": 120,
@@ -1508,11 +1531,17 @@
             "150": 7,
             "160": 6
           },
-          "status": "single",
+          "status": "verified",
           "url": "https://tech.ridefox.com/bike/owners-manuals/3164/fork--2027-36mm",
-          "retrieved": "2026-10-01",
-          "quote": "36mm Volume Spacer Configurations | Travel | Volume Spacers Factory Installed | *Max Volume Spacers | 140 | 4 | 8 | 150 | 2 | 7 | 160 | 1 | 6",
-          "where": "Adjusting Fork Compression Ratio with Air Volume Spacers"
+          "retrieved": "2026-12-27",
+          "quote": "140 | 4 | 8; 150 | 2 | 7; 160 | 1 | 6",
+          "where": "Volume Spacer Configurations table, max column",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3164/fork--2027-36mm",
+            "retrieved": "2026-12-27",
+            "quote": "36mm Volume Spacer Configurations: Travel | Volume Spacers Factory Installed | *Max Volume Spacers",
+            "where": "Air volume spacers section"
+          }
         },
         "sagPercent": {
           "value": "15-20",
@@ -1587,12 +1616,17 @@
               }
             ]
           },
-          "status": "single",
+          "status": "verified",
           "url": "https://tech.ridefox.com/bike/owners-manuals/3164/fork--2027-36mm",
-          "retrieved": "2026-10-01",
-          "quote": "Suggested Starting Points For Setting Sag 36mm | Rider Weight (lbs) | Rider Weight (kgs) | 36 FLOAT Pressure (psi) | 36 FLOAT E-Bike+ Pressure (psi) | 120-130 | 54-59 | 66 | 71 | ... | 240-250 | 109-113 | 117 | 120",
-          "where": "Setting Fork Air Pressure table, \"36 FLOAT Pressure (psi)\" column",
-          "bracketsNote": "Rows are exactly Fox's 13 rider-weight brackets 120-130 lb ... 240-250 lb."
+          "retrieved": "2026-12-27",
+          "quote": "120-130 | 66; 130-140 | 70; 140-150 | 74; 150-160 | 78; 160-170 | 82; 170-180 | 86; 180-190 | 89; 190-200 | 94; 200-210 | 99; 210-220 | 105; 220-230 | 109; 230-240 | 113; 240-250 | 117",
+          "where": "Suggested Starting Points For Setting Sag 36mm, FLOAT column",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3164/fork--2027-36mm",
+            "retrieved": "2026-12-27",
+            "quote": "Suggested Starting Points For Setting Sag 36mm - column \"36 FLOAT Pressure (psi)\"",
+            "where": "Setting Fork Air Pressure"
+          }
         },
         "pressureTableEbike": {
           "value": {
@@ -1732,11 +1766,17 @@
               }
             ]
           },
-          "status": "single",
+          "status": "verified",
           "url": "https://tech.ridefox.com/bike/owners-manuals/3164/fork--2027-36mm",
-          "retrieved": "2026-10-01",
-          "quote": "Rider Weight (lbs) | Rider Weight (kgs) | 36 GRIP | 36 GRIP X | 36 GRIP X2 | LSR | HSR | 120-130 | 54-59 | 13 | 16 | 9 | 8",
-          "where": "Adjusting Rebound table, 36 GRIP X2 LSR/HSR columns"
+          "retrieved": "2026-12-27",
+          "quote": "120-130 | 9 | 8; 130-140 | 8 | 7; 140-150 | 7 | 7; 150-160 | 7 | 6; 160-170 | 7 | 6; 170-180 | 7 | 5; 180-190 | 6 | 4; 190-200 | 5 | 4; 200-210 | 4 | 3; 210-220 | 3 | 2; 220-230 | 3 | 1; 230-240 | 2 | 0; 240-250 | 1 | 0",
+          "where": "Adjusting Rebound table, 36 GRIP X2 LSR | HSR",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3164/fork--2027-36mm",
+            "retrieved": "2026-12-27",
+            "quote": "Column header \"36 GRIP X2\" with sub-columns LSR / HSR; \"back it out (counter-clockwise) to the number of clicks shown in the table below\"",
+            "where": "Adjusting Rebound"
+          }
         },
         "gripXStartClicks": {
           "value": {
@@ -1773,7 +1813,7 @@
       "modelYears": [
         2027
       ],
-      "catalogId": null,
+      "catalogId": "fox38_gripx2_180_2027",
       "fields": {
         "travelMm": {
           "value": [
@@ -1849,8 +1889,21 @@
         },
         "lscMax": {
           "value": null,
-          "status": "missing",
-          "note": "Documents disagree (no data-conflict issue opened yet): ridefox.com/pages/fox-38 GRIP X2 table says \"Low-speed compression | 18 clicks\"; the 2027 38 owner's guide PDF (605-00-330 REV A, p.11 GRIP X2 diagram) shows \"16 CLICKS\" for the LSC dial. Same pattern as the 36 (issue #9)."
+          "status": "conflict",
+          "issue": "https://github.com/sunra-stardust/suspension-setup/issues/17",
+          "note": "Product page and owner's guide disagree.",
+          "candidates": [
+            {
+              "value": 18,
+              "url": "https://ridefox.com/pages/fox-38",
+              "quote": "Low-speed compression | 18 clicks"
+            },
+            {
+              "value": 16,
+              "url": "https://serenity-foxfactory.asset.akeneo.cloud/fox_asset_family/media/605_00_330REVA_2027FOX38FLOATOwner_sGuide.pdf",
+              "quote": "LSC dial: 16 CLICKS"
+            }
+          ]
         },
         "hscMax": {
           "value": 8,
@@ -1893,24 +1946,49 @@
         },
         "lscStart": {
           "value": 10,
-          "status": "single",
+          "status": "verified",
           "url": "https://tech.ridefox.com/bike/owners-manuals/3166/fork--2027-38mm",
-          "retrieved": "2026-10-01",
-          "quote": "Then back them out (counterclockwise) 5 clicks for High-speed and 10 clicks for Low-speed compression.",
-          "where": "Adjusting Grip X2 Compression Damping"
+          "retrieved": "2026-12-27",
+          "quote": "Turn your compression adjusters to the closed position (full clockwise) until they stop. Then back them out (counterclockwise) 5 clicks for High-speed and 10 clicks for Low-speed compression.",
+          "where": "Low-speed compression starting point",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3166/fork--2027-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "Turn your compression adjusters to the closed position (full clockwise) until they stop. Then back them out (counterclockwise) 5 clicks for High-speed and 10 clicks for Low-speed compression.",
+            "where": "#  Adjusting Grip X2 Compression Damping"
+          }
         },
         "hscStart": {
           "value": 5,
-          "status": "single",
+          "status": "verified",
           "url": "https://tech.ridefox.com/bike/owners-manuals/3166/fork--2027-38mm",
-          "retrieved": "2026-10-01",
-          "quote": "Then back them out (counterclockwise) 5 clicks for High-speed and 10 clicks for Low-speed compression.",
-          "where": "Adjusting Grip X2 Compression Damping"
+          "retrieved": "2026-12-27",
+          "quote": "Turn your compression adjusters to the closed position (full clockwise) until they stop. Then back them out (counterclockwise) 5 clicks for High-speed and 10 clicks for Low-speed compression.",
+          "where": "High-speed compression starting point",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3166/fork--2027-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "Turn your compression adjusters to the closed position (full clockwise) until they stop. Then back them out (counterclockwise) 5 clicks for High-speed and 10 clicks for Low-speed compression.",
+            "where": "#  Adjusting Grip X2 Compression Damping"
+          }
         },
         "maxPressurePsi": {
           "value": null,
-          "status": "missing",
-          "note": "Documents disagree (no data-conflict issue opened yet): the 2027 38 web manual (3166) says \"2026 38 FLOAT/E-Bike+ maximum air pressure is 140psi (9.6 bar)\" (text still labelled 2026); the 2027 owner's guide PDF (605-00-330 REV A) says \"38 FLOAT/E-Bike+ maximum air pressure is 120 psi (8.3 bar)\" (p.4 and p.8)."
+          "status": "conflict",
+          "issue": "https://github.com/sunra-stardust/suspension-setup/issues/17",
+          "note": "The web manual still prints the 2026 line.",
+          "candidates": [
+            {
+              "value": 140,
+              "url": "https://tech.ridefox.com/bike/owners-manuals/3166/fork--2027-38mm",
+              "quote": "2026 38 FLOAT/E-Bike+ maximum air pressure is 140psi (9.6 bar)"
+            },
+            {
+              "value": 120,
+              "url": "https://serenity-foxfactory.asset.akeneo.cloud/fox_asset_family/media/605_00_330REVA_2027FOX38FLOATOwner_sGuide.pdf",
+              "quote": "38 FLOAT/E-Bike+ maximum air pressure is 120 psi (8.3 bar)"
+            }
+          ]
         },
         "minPressurePsi": {
           "value": 40,
@@ -1922,38 +2000,48 @@
         },
         "spacersStock": {
           "value": {
-            "160": {
-              "cc10": 1,
+            "180": {
+              "cc10": 0,
               "cc5": 1
             },
             "170": {
               "cc10": 1,
               "cc5": 0
             },
-            "180": {
-              "cc10": 0,
+            "160": {
+              "cc10": 1,
               "cc5": 1
             }
           },
-          "status": "single",
+          "status": "verified",
           "url": "https://tech.ridefox.com/bike/owners-manuals/3166/fork--2027-38mm",
-          "retrieved": "2026-10-01",
-          "quote": "38 FLOAT Volume Spacer Configurations | | Travel | Volume Spacers Factory Installed | *Max Total Volume Spacers | 10cc | 5cc | 180 | 0 | 1 | 4 | 170 | 1 | 0 | 5 | 160 | 1 | 1 | 6",
-          "where": "Adjusting Fork Compression Ratio with Air Volume Spacers (factory-installed 10cc / 5cc spacers per travel)",
-          "note": "PDF p.14 agrees: 160 mm 1x10cc + 1x5cc (15), 170 mm 1x10cc (10), 180 mm 1x5cc (5)."
+          "retrieved": "2026-12-27",
+          "quote": "180 | 0 | 1 | 4; 170 | 1 | 0 | 5; 160 | 1 | 1 | 6",
+          "where": "Volume Spacer Configurations table",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3166/fork--2027-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "38 FLOAT Volume Spacer Configurations: Travel | Volume Spacers Factory Installed (10cc | 5cc) | *Max Total Volume Spacers",
+            "where": "Air volume spacers section"
+          }
         },
         "spacersMax": {
           "value": {
-            "160": 6,
+            "180": 4,
             "170": 5,
-            "180": 4
+            "160": 6
           },
-          "status": "single",
+          "status": "verified",
           "url": "https://tech.ridefox.com/bike/owners-manuals/3166/fork--2027-38mm",
-          "retrieved": "2026-10-01",
-          "quote": "*Max Total Volume Spacers | 10cc | 5cc | 180 | 0 | 1 | 4 | 170 | 1 | 0 | 5 | 160 | 1 | 1 | 6",
-          "where": "Adjusting Fork Compression Ratio with Air Volume Spacers",
-          "note": "Maximum number of spacers (10cc/5cc combined); PDF p.14 agrees (160 mm 6, 170 mm 5, 180 mm 4)."
+          "retrieved": "2026-12-27",
+          "quote": "180 | 0 | 1 | 4; 170 | 1 | 0 | 5; 160 | 1 | 1 | 6",
+          "where": "Volume Spacer Configurations table, max column",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3166/fork--2027-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "38 FLOAT Volume Spacer Configurations: Travel | Volume Spacers Factory Installed (10cc | 5cc) | *Max Total Volume Spacers",
+            "where": "Air volume spacers section"
+          }
         },
         "sagPercent": {
           "value": "15-20",
@@ -2028,13 +2116,17 @@
               }
             ]
           },
-          "status": "single",
+          "status": "verified",
           "url": "https://tech.ridefox.com/bike/owners-manuals/3166/fork--2027-38mm",
-          "retrieved": "2026-10-01",
-          "quote": "Suggested Starting Points For Setting Sag 38mm | Rider Weight (lbs) | Rider Weight (kgs) | FLOAT/E-Bike+ Pressure (psi) | RHYTHM Pressure (psi) | RHYTHM E-Bike+ Pressure (psi) | 120-130 | 54-59 | 54 | 59 | 54",
-          "where": "Setting Fork Air Pressure table, \"FLOAT/E-Bike+ Pressure (psi)\" column",
-          "bracketsNote": "Rows are exactly Fox's 13 rider-weight brackets 120-130 lb ... 240-250 lb.",
-          "note": "Values differ from the 2026 38 manual (3103), which listed 72 psi at 120-130 lb."
+          "retrieved": "2026-12-27",
+          "quote": "120-130 | 54; 130-140 | 58; 140-150 | 62; 150-160 | 67; 160-170 | 71; 170-180 | 75; 180-190 | 80; 190-200 | 84; 200-210 | 88; 210-220 | 93; 220-230 | 97; 230-240 | 100; 240-250 | 104",
+          "where": "Suggested Starting Points For Setting Sag 38mm, FLOAT column",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3166/fork--2027-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "Suggested Starting Points For Setting Sag 38mm - column \"FLOAT/E-Bike+ Pressure (psi)\"",
+            "where": "Setting Fork Air Pressure"
+          }
         },
         "reboundTable": {
           "value": {
@@ -2108,11 +2200,17 @@
               }
             ]
           },
-          "status": "single",
+          "status": "verified",
           "url": "https://tech.ridefox.com/bike/owners-manuals/3166/fork--2027-38mm",
-          "retrieved": "2026-10-01",
-          "quote": "Rider Weight (lbs) | Rider Weight (kgs) | 38 GRIP | 38 GRIP X | 38 GRIP X2 | LSR | HSR | 120-130 | 54-59 | 13 | 16 | 9 | 8",
-          "where": "Adjusting Rebound table, 38 GRIP X2 LSR/HSR columns"
+          "retrieved": "2026-12-27",
+          "quote": "120-130 | 9 | 8; 130-140 | 8 | 7; 140-150 | 7 | 7; 150-160 | 7 | 6; 160-170 | 7 | 6; 170-180 | 7 | 5; 180-190 | 6 | 4; 190-200 | 5 | 4; 200-210 | 4 | 3; 210-220 | 3 | 2; 220-230 | 3 | 1; 230-240 | 2 | 0; 240-250 | 1 | 0",
+          "where": "Adjusting Rebound table, 38 GRIP X2 LSR | HSR",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3166/fork--2027-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "Column header \"38 GRIP X2\" with sub-columns LSR / HSR; \"back it out (counter-clockwise) to the number of clicks shown in the table below\"",
+            "where": "Adjusting Rebound"
+          }
         },
         "manualUrl": {
           "value": "https://tech.ridefox.com/bike/owners-manuals/3166/fork--2027-38mm",
@@ -2137,7 +2235,7 @@
       "modelYears": [
         2027
       ],
-      "catalogId": null,
+      "catalogId": "fox40_gripx2_203",
       "fields": {
         "travelMm": {
           "value": [
@@ -2212,8 +2310,21 @@
         },
         "lscMax": {
           "value": null,
-          "status": "missing",
-          "note": "Documents disagree (no data-conflict issue opened yet): ridefox.com/pages/fox-40 GRIP X2 table says \"Low-speed compression | 18 clicks\"; the 2027 40 owner's guide PDF (605-00-329 REV A, p.10 GRIP X2 diagram) shows \"16 CLICKS\" for the LSC dial. Same pattern as the 36 (issue #9)."
+          "status": "conflict",
+          "issue": "https://github.com/sunra-stardust/suspension-setup/issues/17",
+          "note": "Product page and owner's guide disagree.",
+          "candidates": [
+            {
+              "value": 18,
+              "url": "https://ridefox.com/pages/fox-40",
+              "quote": "Low-speed compression | 18 clicks"
+            },
+            {
+              "value": 16,
+              "url": "https://serenity-foxfactory.asset.akeneo.cloud/fox_asset_family/media/605_00_329REVA_2027FOX40FLOATOwner_sGuide.pdf",
+              "quote": "LSC dial: 16 CLICKS"
+            }
+          ]
         },
         "hscMax": {
           "value": 8,
@@ -2256,19 +2367,31 @@
         },
         "lscStart": {
           "value": 10,
-          "status": "single",
+          "status": "verified",
           "url": "https://tech.ridefox.com/bike/owners-manuals/3167/fork--2027-40mm",
-          "retrieved": "2026-10-01",
-          "quote": "Then back them out (counterclockwise) 5 clicks for High-speed and 10 clicks for Low-speed compression.",
-          "where": "Adjusting Grip X2 Compression Damping"
+          "retrieved": "2026-12-27",
+          "quote": "Turn your compression adjusters to the closed position (full clockwise) until they stop. Then back them out (counterclockwise) 5 clicks for High-speed and 10 clicks for Low-speed compression.",
+          "where": "Low-speed compression starting point",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3167/fork--2027-40mm",
+            "retrieved": "2026-12-27",
+            "quote": "Turn your compression adjusters to the closed position (full clockwise) until they stop. Then back them out (counterclockwise) 5 clicks for High-speed and 10 clicks for Low-speed compression.",
+            "where": "#  Adjusting Grip X2 Compression Damping"
+          }
         },
         "hscStart": {
           "value": 5,
-          "status": "single",
+          "status": "verified",
           "url": "https://tech.ridefox.com/bike/owners-manuals/3167/fork--2027-40mm",
-          "retrieved": "2026-10-01",
-          "quote": "Then back them out (counterclockwise) 5 clicks for High-speed and 10 clicks for Low-speed compression.",
-          "where": "Adjusting Grip X2 Compression Damping"
+          "retrieved": "2026-12-27",
+          "quote": "Turn your compression adjusters to the closed position (full clockwise) until they stop. Then back them out (counterclockwise) 5 clicks for High-speed and 10 clicks for Low-speed compression.",
+          "where": "High-speed compression starting point",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3167/fork--2027-40mm",
+            "retrieved": "2026-12-27",
+            "quote": "Turn your compression adjusters to the closed position (full clockwise) until they stop. Then back them out (counterclockwise) 5 clicks for High-speed and 10 clicks for Low-speed compression.",
+            "where": "#  Adjusting Grip X2 Compression Damping"
+          }
         },
         "maxPressurePsi": {
           "value": 120,
@@ -2298,22 +2421,34 @@
             "203": 2,
             "190": 3
           },
-          "status": "single",
+          "status": "verified",
           "url": "https://tech.ridefox.com/bike/owners-manuals/3167/fork--2027-40mm",
-          "retrieved": "2026-10-01",
-          "quote": "40 FLOAT Volume Spacer Configurations | Travel | Volume Spacers Factory Installed | *Max Volume Spacers | 203 | 2 | 5 | 190 | 3 | 7",
-          "where": "Adjusting Fork Compression Ratio with Air Volume Spacers"
+          "retrieved": "2026-12-27",
+          "quote": "203 | 2 | 5; 190 | 3 | 7",
+          "where": "Volume Spacer Configurations table",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3167/fork--2027-40mm",
+            "retrieved": "2026-12-27",
+            "quote": "40 FLOAT Volume Spacer Configurations: Travel | Volume Spacers Factory Installed | *Max Volume Spacers",
+            "where": "Air volume spacers section"
+          }
         },
         "spacersMax": {
           "value": {
             "203": 5,
             "190": 7
           },
-          "status": "single",
+          "status": "verified",
           "url": "https://tech.ridefox.com/bike/owners-manuals/3167/fork--2027-40mm",
-          "retrieved": "2026-10-01",
-          "quote": "40 FLOAT Volume Spacer Configurations | Travel | Volume Spacers Factory Installed | *Max Volume Spacers | 203 | 2 | 5 | 190 | 3 | 7",
-          "where": "Adjusting Fork Compression Ratio with Air Volume Spacers"
+          "retrieved": "2026-12-27",
+          "quote": "203 | 2 | 5; 190 | 3 | 7",
+          "where": "Volume Spacer Configurations table, max column",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3167/fork--2027-40mm",
+            "retrieved": "2026-12-27",
+            "quote": "40 FLOAT Volume Spacer Configurations: Travel | Volume Spacers Factory Installed | *Max Volume Spacers",
+            "where": "Air volume spacers section"
+          }
         },
         "sagPercent": {
           "value": "15-20",
@@ -2337,35 +2472,37 @@
               {
                 "rider": "120-150",
                 "riderKg": "54-68",
-                "value": "52-64",
-                "bar": "3.6-4.4"
+                "value": "52-64"
               },
               {
                 "rider": "150-180",
                 "riderKg": "68-82",
-                "value": "64-76",
-                "bar": "4.4-5.2"
+                "value": "64-76"
               },
               {
                 "rider": "180-210",
                 "riderKg": "82-95",
-                "value": "76-87",
-                "bar": "5.2-6.0"
+                "value": "76-87"
               },
               {
                 "rider": "210-250",
                 "riderKg": "95-113",
-                "value": "87-101",
-                "bar": "6.0-7.0"
+                "value": "87-101"
               }
             ]
           },
-          "status": "single",
+          "status": "verified",
           "url": "https://tech.ridefox.com/bike/owners-manuals/3167/fork--2027-40mm",
-          "retrieved": "2026-10-01",
-          "quote": "Suggested Starting Points for Setting Sag- 40mm FLOAT Forks | Rider Weight | Air Pressure | (lbs) | (kg) | (psi) | (bar) | 120-150 | 54-68 | 52-64 | 3.6-4.4 | 150-180 | 68-82 | 64-76 | 4.4-5.2 | 180-210 | 82-95 | 76-87 | 5.2-6.0 | 210-250 | 95-113 | 87-101 | 6.0-7.0",
-          "where": "Setting Fork Air Pressure table (4 rider-weight bands, psi given as a range)",
-          "tableNote": "Only 4 bands with psi ranges, not Fox's 13 brackets: stored as printed, not as pressureChart."
+          "retrieved": "2026-12-27",
+          "quote": "120-150 | 52-64; 150-180 | 64-76; 180-210 | 76-87; 210-250 | 87-101",
+          "where": "Suggested Starting Points For Setting Sag 40mm, FLOAT column",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3167/fork--2027-40mm",
+            "retrieved": "2026-12-27",
+            "quote": "Suggested Starting Points for Setting Sag- 40mm FLOAT Forks - column \"Rider Weight (lbs)/(kg) | Air Pressure (psi)\"",
+            "where": "Setting Fork Air Pressure"
+          },
+          "note": "The 2027 fork has a new air spring (FLOAT NA3 per Fox's rebuild page), the manual repeats the 2021-2026 table unchanged."
         },
         "reboundTable": {
           "value": {
@@ -2374,89 +2511,82 @@
             "rows": [
               {
                 "rider": "120-130",
-                "grip": 13,
                 "lsr": 10,
                 "hsr": 10
               },
               {
                 "rider": "130-140",
-                "grip": 12,
                 "lsr": 9,
                 "hsr": 9
               },
               {
                 "rider": "140-150",
-                "grip": 11,
                 "lsr": 8,
                 "hsr": 8
               },
               {
                 "rider": "150-160",
-                "grip": 10,
                 "lsr": 8,
                 "hsr": 8
               },
               {
                 "rider": "160-170",
-                "grip": 9,
                 "lsr": 7,
                 "hsr": 7
               },
               {
                 "rider": "170-180",
-                "grip": 8,
                 "lsr": 7,
                 "hsr": 7
               },
               {
                 "rider": "180-190",
-                "grip": 7,
                 "lsr": 6,
                 "hsr": 6
               },
               {
                 "rider": "190-200",
-                "grip": 6,
                 "lsr": 5,
                 "hsr": 5
               },
               {
                 "rider": "200-210",
-                "grip": 5,
                 "lsr": 5,
                 "hsr": 5
               },
               {
                 "rider": "210-220",
-                "grip": 4,
                 "lsr": 4,
                 "hsr": 4
               },
               {
                 "rider": "220-230",
-                "grip": 3,
                 "lsr": 3,
                 "hsr": 3
               },
               {
                 "rider": "230-240",
-                "grip": 2,
                 "lsr": 3,
                 "hsr": 3
               },
               {
                 "rider": "240-250",
-                "grip": 1,
                 "lsr": 2,
                 "hsr": 2
               }
             ]
           },
-          "status": "single",
+          "status": "verified",
           "url": "https://tech.ridefox.com/bike/owners-manuals/3167/fork--2027-40mm",
-          "retrieved": "2026-10-01",
-          "quote": "Rider Weight (lbs) | Rider Weight (kgs) | 40 GRIP | 40 GRIP X2 | LSR | HSR | 120-130 | 54-59 | 13 | 10 | 10",
-          "where": "Adjusting Rebound table (40 GRIP; 40 GRIP X2 LSR/HSR)"
+          "retrieved": "2026-12-27",
+          "quote": "120-130 | 10 | 10; 130-140 | 9 | 9; 140-150 | 8 | 8; 150-160 | 8 | 8; 160-170 | 7 | 7; 170-180 | 7 | 7; 180-190 | 6 | 6; 190-200 | 5 | 5; 200-210 | 5 | 5; 210-220 | 4 | 4; 220-230 | 3 | 3; 230-240 | 3 | 3; 240-250 | 2 | 2",
+          "where": "Adjusting Rebound table, 40 GRIP X2 LSR | HSR",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3167/fork--2027-40mm",
+            "retrieved": "2026-12-27",
+            "quote": "Column header \"40 GRIP X2\" with sub-columns LSR / HSR; \"back it out (counter-clockwise) to the number of clicks shown in the table below\"",
+            "where": "Adjusting Rebound"
+          }
         },
         "manualUrl": {
           "value": "https://tech.ridefox.com/bike/owners-manuals/3167/fork--2027-40mm",
@@ -3443,11 +3573,17 @@
               }
             ]
           },
-          "status": "single",
+          "status": "verified",
           "url": "https://tech.ridefox.com/bike/owners-manuals/3171/shock--2027-dhx2",
-          "retrieved": "2026-10-01",
-          "quote": "SRING RATE | LSR | HSR | LSC | HSC | 200 | 14 | 8 | 11-12 | 6-7 | 225 | 14 | 8 | 11-12 | 6-7 | 250 | 13 | 7 | 11-12 | 6-7",
-          "where": "Recommended damper settings table by spring rate (manual heading typo \"SRING RATE\")"
+          "retrieved": "2026-12-27",
+          "quote": "200 | 14 | 8 | 11-12 | 6-7; 225 | 14 | 8 | 11-12 | 6-7; 250 | 13 | 7 | 11-12 | 6-7; 275 | 13 | 7 | 11-12 | 6-7; 300 | 12 | 7 | 11-12 | 6-7; 325 | 11 | 6 | 11-12 | 6-7; 350 | 11 | 6 | 9-10 | 4-5; 375 | 10 | 5 | 9-10 | 4-5; 400 | 10 | 5 | 9-10 | 4-5; 425 | 9 | 5 | 9-10 | 4-5; 450 | 8 | 4 | 9-10 | 4-5; 475 | 8 | 4 | 9-10 | 4-5; 500 | 7 | 3 | 9-10 | 4-5; 525 | 6 | 3 | 7-8 | 2-3; 550 | 6 | 2 | 7-8 | 2-3; 575 | 5 | 2 | 7-8 | 2-3; 600 | 4 | 2 | 7-8 | 2-3; 625 | 4 | 1 | 7-8 | 2-3; 650 | 4 | 1 | 7-8 | 2-3; 675 | 3 | 1 | 7-8 | 2-3; 700 | 2 | 1 | 7-8 | 2-3; 725 | 2 | 0 | 7-8 | 2-3",
+          "where": "Recommended Starting Damper Settings (DHX2), 'SRING RATE | LSR | HSR | LSC | HSC'",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3171/shock--2027-dhx2",
+            "retrieved": "2026-12-27",
+            "quote": "Header as printed: \"SRING RATE | LSR | HSR | LSC | HSC\" (no unit printed)",
+            "where": "Recommended Starting Damper Settings (DHX2)"
+          }
         },
         "sagPercent": {
           "value": "30",
@@ -4746,6 +4882,2474 @@
           "retrieved": "2026-11-01",
           "quote": "FORK- 2027 36SL",
           "where": "owner's manual page title"
+        }
+      }
+    },
+    {
+      "id": "fox-36-grip2-2021-2024",
+      "name": "Fox 36 GRIP2 (Factory / Performance Elite)",
+      "type": "fork",
+      "modelYears": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "catalogId": "fox36_grip2_160",
+      "fields": {
+        "travelMm": {
+          "value": [
+            130,
+            140,
+            150,
+            160,
+            170
+          ],
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "170mm / 160mm / 150mm / 140mm / 130mm",
+          "where": "Volume Spacer Configurations table, Travel column",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "36 FLOAT Volume Spacer Configurations: Travel | Volume Spacers Factory Installed | *Max Volume Spacers",
+            "where": "Adjusting Fork Compression Ratio with Air Volume Spacers, table"
+          },
+          "note": "Same values in every model year's own manual: 2021 https://tech.ridefox.com/bike/owners-manuals/1082/fork--2021-36mm-or-38mm, 2022 https://tech.ridefox.com/bike/owners-manuals/1144/fork--2022-36mm-or-38mm, 2023 https://tech.ridefox.com/bike/owners-manuals/2830/fork--2023-36mm-or-38mm, 2024 https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm"
+        },
+        "pressureTable": {
+          "value": {
+            "unit": "psi",
+            "riderUnit": "lbs",
+            "rows": [
+              {
+                "rider": "120-130",
+                "value": 66
+              },
+              {
+                "rider": "130-140",
+                "value": 70
+              },
+              {
+                "rider": "140-150",
+                "value": 74
+              },
+              {
+                "rider": "150-160",
+                "value": 78
+              },
+              {
+                "rider": "160-170",
+                "value": 82
+              },
+              {
+                "rider": "170-180",
+                "value": 86
+              },
+              {
+                "rider": "180-190",
+                "value": 89
+              },
+              {
+                "rider": "190-200",
+                "value": 94
+              },
+              {
+                "rider": "200-210",
+                "value": 99
+              },
+              {
+                "rider": "210-220",
+                "value": 105
+              },
+              {
+                "rider": "220-230",
+                "value": 109
+              },
+              {
+                "rider": "230-240",
+                "value": 113
+              },
+              {
+                "rider": "240-250",
+                "value": 117
+              }
+            ]
+          },
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "120-130 | 66; 130-140 | 70; 140-150 | 74; 150-160 | 78; 160-170 | 82; 170-180 | 86; 180-190 | 89; 190-200 | 94; 200-210 | 99; 210-220 | 105; 220-230 | 109; 230-240 | 113; 240-250 | 117",
+          "where": "Suggested Starting Points For Setting Sag 36mm, FLOAT column",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "Suggested Starting Points For Setting Sag 36mm | column \"FLOAT Pressure (psi)\"",
+            "where": "Setting Fork Air Pressure, table"
+          },
+          "note": "Same values in every model year's own manual: 2021 https://tech.ridefox.com/bike/owners-manuals/1082/fork--2021-36mm-or-38mm, 2022 https://tech.ridefox.com/bike/owners-manuals/1144/fork--2022-36mm-or-38mm, 2023 https://tech.ridefox.com/bike/owners-manuals/2830/fork--2023-36mm-or-38mm, 2024 https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm"
+        },
+        "reboundTable": {
+          "value": {
+            "unit": "clicks out from closed",
+            "riderUnit": "lbs",
+            "rows": [
+              {
+                "rider": "120-130",
+                "lsr": 9,
+                "hsr": 8
+              },
+              {
+                "rider": "130-140",
+                "lsr": 8,
+                "hsr": 7
+              },
+              {
+                "rider": "140-150",
+                "lsr": 7,
+                "hsr": 6
+              },
+              {
+                "rider": "150-160",
+                "lsr": 7,
+                "hsr": 6
+              },
+              {
+                "rider": "160-170",
+                "lsr": 6,
+                "hsr": 5
+              },
+              {
+                "rider": "170-180",
+                "lsr": 6,
+                "hsr": 5
+              },
+              {
+                "rider": "180-190",
+                "lsr": 5,
+                "hsr": 4
+              },
+              {
+                "rider": "190-200",
+                "lsr": 4,
+                "hsr": 3
+              },
+              {
+                "rider": "200-210",
+                "lsr": 4,
+                "hsr": 3
+              },
+              {
+                "rider": "210-220",
+                "lsr": 3,
+                "hsr": 2
+              },
+              {
+                "rider": "220-230",
+                "lsr": 2,
+                "hsr": 1
+              },
+              {
+                "rider": "230-240",
+                "lsr": 2,
+                "hsr": 1
+              },
+              {
+                "rider": "240-250",
+                "lsr": 1,
+                "hsr": 0
+              }
+            ]
+          },
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "120-130 | 9 | 8; 130-140 | 8 | 7; 140-150 | 7 | 6; 150-160 | 7 | 6; 160-170 | 6 | 5; 170-180 | 6 | 5; 180-190 | 5 | 4; 190-200 | 4 | 3; 200-210 | 4 | 3; 210-220 | 3 | 2; 220-230 | 2 | 1; 230-240 | 2 | 1; 240-250 | 1 | 0",
+          "where": "Adjusting Rebound table, 36/38 GRIP2 LSR | HSR",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "36/38 GRIP2 | LSR; \"Turn your rebound knob to the closed position (full clockwise) until it stops. Then back it out (counter-clockwise) to the number of clicks shown in the table below.\"",
+            "where": "Adjusting Rebound, table"
+          },
+          "note": "Same values in every model year's own manual: 2021 https://tech.ridefox.com/bike/owners-manuals/1082/fork--2021-36mm-or-38mm, 2022 https://tech.ridefox.com/bike/owners-manuals/1144/fork--2022-36mm-or-38mm, 2023 https://tech.ridefox.com/bike/owners-manuals/2830/fork--2023-36mm-or-38mm, 2024 https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm"
+        },
+        "maxPressurePsi": {
+          "value": 120,
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "2023 36 FLOAT maximum air pressure is 120psi (8.3 bar)",
+          "where": "Setting Fork Air Pressure",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "2023 36 FLOAT maximum air pressure is 120psi (8.3 bar)",
+            "where": "Setting Fork Air Pressure"
+          },
+          "note": "Same values in every model year's own manual: 2021 https://tech.ridefox.com/bike/owners-manuals/1082/fork--2021-36mm-or-38mm, 2022 https://tech.ridefox.com/bike/owners-manuals/1144/fork--2022-36mm-or-38mm, 2023 https://tech.ridefox.com/bike/owners-manuals/2830/fork--2023-36mm-or-38mm, 2024 https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm"
+        },
+        "spacersStock": {
+          "value": {
+            "170": 0,
+            "160": 1,
+            "150": 2,
+            "140": 4,
+            "130": 5
+          },
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "170 | 0 | 5; 160 | 1 | 6; 150 | 2 | 7; 140 | 4 | 8; 130 | 5 | 9",
+          "where": "Volume Spacer Configurations table",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "36 FLOAT Volume Spacer Configurations: Travel | Volume Spacers Factory Installed | *Max Volume Spacers",
+            "where": "Adjusting Fork Compression Ratio with Air Volume Spacers, table"
+          },
+          "note": "Same values in every model year's own manual: 2021 https://tech.ridefox.com/bike/owners-manuals/1082/fork--2021-36mm-or-38mm, 2022 https://tech.ridefox.com/bike/owners-manuals/1144/fork--2022-36mm-or-38mm, 2023 https://tech.ridefox.com/bike/owners-manuals/2830/fork--2023-36mm-or-38mm, 2024 https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm"
+        },
+        "spacersMax": {
+          "value": {
+            "170": 5,
+            "160": 6,
+            "150": 7,
+            "140": 8,
+            "130": 9
+          },
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "170 | 0 | 5; 160 | 1 | 6; 150 | 2 | 7; 140 | 4 | 8; 130 | 5 | 9",
+          "where": "Volume Spacer Configurations table, max column",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "36 FLOAT Volume Spacer Configurations: Travel | Volume Spacers Factory Installed | *Max Volume Spacers",
+            "where": "Adjusting Fork Compression Ratio with Air Volume Spacers, table"
+          },
+          "note": "Same values in every model year's own manual: 2021 https://tech.ridefox.com/bike/owners-manuals/1082/fork--2021-36mm-or-38mm, 2022 https://tech.ridefox.com/bike/owners-manuals/1144/fork--2022-36mm-or-38mm, 2023 https://tech.ridefox.com/bike/owners-manuals/2830/fork--2023-36mm-or-38mm, 2024 https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm"
+        },
+        "lscStart": {
+          "value": 10,
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "FOX recommends beginning with the High-speed compression set 5 clicks out (counter-clockwise) and Low-speed compression set 10 clicks out (counter-clockwise) from closed (full clockwise).",
+          "where": "Low-speed compression starting point",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "FOX recommends beginning with the High-speed compression set 5 clicks out (counter-clockwise) and Low-speed compression set 10 clicks out (counter-clockwise) from closed (full clockwise).",
+            "where": "Factory and Performance-Elite Series GRIP2 Compression Adjusters"
+          },
+          "note": "Same values in every model year's own manual: 2021 https://tech.ridefox.com/bike/owners-manuals/1082/fork--2021-36mm-or-38mm, 2022 https://tech.ridefox.com/bike/owners-manuals/1144/fork--2022-36mm-or-38mm, 2023 https://tech.ridefox.com/bike/owners-manuals/2830/fork--2023-36mm-or-38mm, 2024 https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm"
+        },
+        "hscStart": {
+          "value": 5,
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "FOX recommends beginning with the High-speed compression set 5 clicks out (counter-clockwise) and Low-speed compression set 10 clicks out (counter-clockwise) from closed (full clockwise).",
+          "where": "High-speed compression starting point",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "FOX recommends beginning with the High-speed compression set 5 clicks out (counter-clockwise) and Low-speed compression set 10 clicks out (counter-clockwise) from closed (full clockwise).",
+            "where": "Factory and Performance-Elite Series GRIP2 Compression Adjusters"
+          },
+          "note": "Same values in every model year's own manual: 2021 https://tech.ridefox.com/bike/owners-manuals/1082/fork--2021-36mm-or-38mm, 2022 https://tech.ridefox.com/bike/owners-manuals/1144/fork--2022-36mm-or-38mm, 2023 https://tech.ridefox.com/bike/owners-manuals/2830/fork--2023-36mm-or-38mm, 2024 https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm"
+        },
+        "reboundMode": {
+          "value": "split",
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "LSR | HSR",
+          "where": "Adjusting Rebound table",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "36/38 GRIP2 | LSR; \"Turn your rebound knob to the closed position (full clockwise) until it stops. Then back it out (counter-clockwise) to the number of clicks shown in the table below.\"",
+            "where": "Adjusting Rebound, table"
+          },
+          "note": "Same values in every model year's own manual: 2021 https://tech.ridefox.com/bike/owners-manuals/1082/fork--2021-36mm-or-38mm, 2022 https://tech.ridefox.com/bike/owners-manuals/1144/fork--2022-36mm-or-38mm, 2023 https://tech.ridefox.com/bike/owners-manuals/2830/fork--2023-36mm-or-38mm, 2024 https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm"
+        },
+        "damper": {
+          "value": "GRIP2",
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "GRIP2 Compression Adjusters",
+          "where": "section heading of the compression chapter",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "FOX recommends beginning with the High-speed compression set 5 clicks out (counter-clockwise) and Low-speed compression set 10 clicks out (counter-clockwise) from closed (full clockwise).",
+            "where": "Factory and Performance-Elite Series GRIP2 Compression Adjusters"
+          },
+          "note": "Same values in every model year's own manual: 2021 https://tech.ridefox.com/bike/owners-manuals/1082/fork--2021-36mm-or-38mm, 2022 https://tech.ridefox.com/bike/owners-manuals/1144/fork--2022-36mm-or-38mm, 2023 https://tech.ridefox.com/bike/owners-manuals/2830/fork--2023-36mm-or-38mm, 2024 https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm"
+        },
+        "lscMax": {
+          "value": 16,
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "OPEN 16 CLICKS ... LOW-SPEED COMPRESSION (LSC)",
+          "where": "picture 40-grip2.jpg in the GRIP2 compression section; the text names no LSC total",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "Picture: \"OPEN 16 CLICKS\", \"10 CLICKS OUT\", \"LOW-SPEED COMPRESSION (LSC)\"; the text gives no LSC total",
+            "where": "Factory and Performance-Elite Series GRIP2 Compression Adjusters, picture img/help/page1082-FKDJ/inline/40-grip2.jpg"
+          },
+          "note": "Same values in every model year's own manual: 2021 https://tech.ridefox.com/bike/owners-manuals/1082/fork--2021-36mm-or-38mm, 2022 https://tech.ridefox.com/bike/owners-manuals/1144/fork--2022-36mm-or-38mm, 2023 https://tech.ridefox.com/bike/owners-manuals/2830/fork--2023-36mm-or-38mm, 2024 https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm"
+        },
+        "hscMax": {
+          "value": null,
+          "status": "conflict",
+          "issue": "https://github.com/sunra-stardust/suspension-setup/issues/23",
+          "note": "Text and picture of the same manuals disagree.",
+          "candidates": [
+            {
+              "value": 16,
+              "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+              "quote": "Any High-Speed Compression settings beyond 16 clicks out from fully closed do not change damping."
+            },
+            {
+              "value": 8,
+              "url": "https://tech.ridefox.com/img/help/page1082-FKDJ/inline/40-grip2.jpg",
+              "quote": "OPEN 8 CLICKS ... HIGH-SPEED COMPRESSION (HSC)"
+            }
+          ]
+        },
+        "reboundMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count in the text or pictures of the manual (both passes)."
+        },
+        "hsrMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count in the text or pictures of the manual (both passes)."
+        }
+      }
+    },
+    {
+      "id": "fox-38-grip2-2021-2024",
+      "name": "Fox 38 GRIP2 (Factory / Performance Elite)",
+      "type": "fork",
+      "modelYears": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "catalogId": "fox38_grip2_170",
+      "fields": {
+        "travelMm": {
+          "value": [
+            150,
+            160,
+            170,
+            180
+          ],
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "180mm / 170mm / 160mm / 150mm",
+          "where": "Volume Spacer Configurations table, Travel column",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "38 FLOAT Volume Spacer Configurations: Travel | Volume Spacers Factory Installed | *Max Volume Spacers",
+            "where": "Adjusting Fork Compression Ratio with Air Volume Spacers, table"
+          },
+          "note": "Same values in every model year's own manual: 2021 https://tech.ridefox.com/bike/owners-manuals/1082/fork--2021-36mm-or-38mm, 2022 https://tech.ridefox.com/bike/owners-manuals/1144/fork--2022-36mm-or-38mm, 2023 https://tech.ridefox.com/bike/owners-manuals/2830/fork--2023-36mm-or-38mm, 2024 https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm"
+        },
+        "pressureTable": {
+          "value": {
+            "unit": "psi",
+            "riderUnit": "lbs",
+            "rows": [
+              {
+                "rider": "120-130",
+                "value": 72
+              },
+              {
+                "rider": "130-140",
+                "value": 76
+              },
+              {
+                "rider": "140-150",
+                "value": 80
+              },
+              {
+                "rider": "150-160",
+                "value": 84
+              },
+              {
+                "rider": "160-170",
+                "value": 89
+              },
+              {
+                "rider": "170-180",
+                "value": 93
+              },
+              {
+                "rider": "180-190",
+                "value": 97
+              },
+              {
+                "rider": "190-200",
+                "value": 102
+              },
+              {
+                "rider": "200-210",
+                "value": 106
+              },
+              {
+                "rider": "210-220",
+                "value": 110
+              },
+              {
+                "rider": "220-230",
+                "value": 114
+              },
+              {
+                "rider": "230-240",
+                "value": 119
+              },
+              {
+                "rider": "240-250",
+                "value": 123
+              }
+            ]
+          },
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "120-130 | 72; 130-140 | 76; 140-150 | 80; 150-160 | 84; 160-170 | 89; 170-180 | 93; 180-190 | 97; 190-200 | 102; 200-210 | 106; 210-220 | 110; 220-230 | 114; 230-240 | 119; 240-250 | 123",
+          "where": "Suggested Starting Points For Setting Sag 38mm, FLOAT column",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "Suggested Starting Points For Setting Sag 38mm | column \"FLOAT Pressure (psi)\"",
+            "where": "Setting Fork Air Pressure, table"
+          },
+          "note": "Same values in every model year's own manual: 2021 https://tech.ridefox.com/bike/owners-manuals/1082/fork--2021-36mm-or-38mm, 2022 https://tech.ridefox.com/bike/owners-manuals/1144/fork--2022-36mm-or-38mm, 2023 https://tech.ridefox.com/bike/owners-manuals/2830/fork--2023-36mm-or-38mm, 2024 https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm"
+        },
+        "reboundTable": {
+          "value": {
+            "unit": "clicks out from closed",
+            "riderUnit": "lbs",
+            "rows": [
+              {
+                "rider": "120-130",
+                "lsr": 9,
+                "hsr": 8
+              },
+              {
+                "rider": "130-140",
+                "lsr": 8,
+                "hsr": 7
+              },
+              {
+                "rider": "140-150",
+                "lsr": 7,
+                "hsr": 6
+              },
+              {
+                "rider": "150-160",
+                "lsr": 7,
+                "hsr": 6
+              },
+              {
+                "rider": "160-170",
+                "lsr": 6,
+                "hsr": 5
+              },
+              {
+                "rider": "170-180",
+                "lsr": 6,
+                "hsr": 5
+              },
+              {
+                "rider": "180-190",
+                "lsr": 5,
+                "hsr": 4
+              },
+              {
+                "rider": "190-200",
+                "lsr": 4,
+                "hsr": 3
+              },
+              {
+                "rider": "200-210",
+                "lsr": 4,
+                "hsr": 3
+              },
+              {
+                "rider": "210-220",
+                "lsr": 3,
+                "hsr": 2
+              },
+              {
+                "rider": "220-230",
+                "lsr": 2,
+                "hsr": 1
+              },
+              {
+                "rider": "230-240",
+                "lsr": 2,
+                "hsr": 1
+              },
+              {
+                "rider": "240-250",
+                "lsr": 1,
+                "hsr": 0
+              }
+            ]
+          },
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "120-130 | 9 | 8; 130-140 | 8 | 7; 140-150 | 7 | 6; 150-160 | 7 | 6; 160-170 | 6 | 5; 170-180 | 6 | 5; 180-190 | 5 | 4; 190-200 | 4 | 3; 200-210 | 4 | 3; 210-220 | 3 | 2; 220-230 | 2 | 1; 230-240 | 2 | 1; 240-250 | 1 | 0",
+          "where": "Adjusting Rebound table, 36/38 GRIP2 LSR | HSR",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "36/38 GRIP2 | LSR; \"Turn your rebound knob to the closed position (full clockwise) until it stops. Then back it out (counter-clockwise) to the number of clicks shown in the table below.\"",
+            "where": "Adjusting Rebound, table"
+          },
+          "note": "Same values in every model year's own manual: 2021 https://tech.ridefox.com/bike/owners-manuals/1082/fork--2021-36mm-or-38mm, 2022 https://tech.ridefox.com/bike/owners-manuals/1144/fork--2022-36mm-or-38mm, 2023 https://tech.ridefox.com/bike/owners-manuals/2830/fork--2023-36mm-or-38mm, 2024 https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm"
+        },
+        "maxPressurePsi": {
+          "value": 140,
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "2023 38 FLOAT maximum air pressure is 140psi (9.6 bar)",
+          "where": "Setting Fork Air Pressure",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "2023 38 FLOAT maximum air pressure is 140psi (9.6 bar)",
+            "where": "Setting Fork Air Pressure"
+          },
+          "note": "Same values in every model year's own manual: 2021 https://tech.ridefox.com/bike/owners-manuals/1082/fork--2021-36mm-or-38mm, 2022 https://tech.ridefox.com/bike/owners-manuals/1144/fork--2022-36mm-or-38mm, 2023 https://tech.ridefox.com/bike/owners-manuals/2830/fork--2023-36mm-or-38mm, 2024 https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm"
+        },
+        "spacersStock": {
+          "value": {
+            "180": 1,
+            "170": 2,
+            "160": 3,
+            "150": 4
+          },
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "180 | 1 | 4; 170 | 2 | 5; 160 | 3 | 6; 150 | 4 | 6",
+          "where": "Volume Spacer Configurations table",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "38 FLOAT Volume Spacer Configurations: Travel | Volume Spacers Factory Installed | *Max Volume Spacers",
+            "where": "Adjusting Fork Compression Ratio with Air Volume Spacers, table"
+          },
+          "note": "Same values in every model year's own manual: 2021 https://tech.ridefox.com/bike/owners-manuals/1082/fork--2021-36mm-or-38mm, 2022 https://tech.ridefox.com/bike/owners-manuals/1144/fork--2022-36mm-or-38mm, 2023 https://tech.ridefox.com/bike/owners-manuals/2830/fork--2023-36mm-or-38mm, 2024 https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm"
+        },
+        "spacersMax": {
+          "value": {
+            "180": 4,
+            "170": 5,
+            "160": 6,
+            "150": 6
+          },
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "180 | 1 | 4; 170 | 2 | 5; 160 | 3 | 6; 150 | 4 | 6",
+          "where": "Volume Spacer Configurations table, max column",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "38 FLOAT Volume Spacer Configurations: Travel | Volume Spacers Factory Installed | *Max Volume Spacers",
+            "where": "Adjusting Fork Compression Ratio with Air Volume Spacers, table"
+          },
+          "note": "Same values in every model year's own manual: 2021 https://tech.ridefox.com/bike/owners-manuals/1082/fork--2021-36mm-or-38mm, 2022 https://tech.ridefox.com/bike/owners-manuals/1144/fork--2022-36mm-or-38mm, 2023 https://tech.ridefox.com/bike/owners-manuals/2830/fork--2023-36mm-or-38mm, 2024 https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm"
+        },
+        "lscStart": {
+          "value": 10,
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "FOX recommends beginning with the High-speed compression set 5 clicks out (counter-clockwise) and Low-speed compression set 10 clicks out (counter-clockwise) from closed (full clockwise).",
+          "where": "Low-speed compression starting point",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "FOX recommends beginning with the High-speed compression set 5 clicks out (counter-clockwise) and Low-speed compression set 10 clicks out (counter-clockwise) from closed (full clockwise).",
+            "where": "Factory and Performance-Elite Series GRIP2 Compression Adjusters"
+          },
+          "note": "Same values in every model year's own manual: 2021 https://tech.ridefox.com/bike/owners-manuals/1082/fork--2021-36mm-or-38mm, 2022 https://tech.ridefox.com/bike/owners-manuals/1144/fork--2022-36mm-or-38mm, 2023 https://tech.ridefox.com/bike/owners-manuals/2830/fork--2023-36mm-or-38mm, 2024 https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm"
+        },
+        "hscStart": {
+          "value": 5,
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "FOX recommends beginning with the High-speed compression set 5 clicks out (counter-clockwise) and Low-speed compression set 10 clicks out (counter-clockwise) from closed (full clockwise).",
+          "where": "High-speed compression starting point",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "FOX recommends beginning with the High-speed compression set 5 clicks out (counter-clockwise) and Low-speed compression set 10 clicks out (counter-clockwise) from closed (full clockwise).",
+            "where": "Factory and Performance-Elite Series GRIP2 Compression Adjusters"
+          },
+          "note": "Same values in every model year's own manual: 2021 https://tech.ridefox.com/bike/owners-manuals/1082/fork--2021-36mm-or-38mm, 2022 https://tech.ridefox.com/bike/owners-manuals/1144/fork--2022-36mm-or-38mm, 2023 https://tech.ridefox.com/bike/owners-manuals/2830/fork--2023-36mm-or-38mm, 2024 https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm"
+        },
+        "reboundMode": {
+          "value": "split",
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "LSR | HSR",
+          "where": "Adjusting Rebound table",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "36/38 GRIP2 | LSR; \"Turn your rebound knob to the closed position (full clockwise) until it stops. Then back it out (counter-clockwise) to the number of clicks shown in the table below.\"",
+            "where": "Adjusting Rebound, table"
+          },
+          "note": "Same values in every model year's own manual: 2021 https://tech.ridefox.com/bike/owners-manuals/1082/fork--2021-36mm-or-38mm, 2022 https://tech.ridefox.com/bike/owners-manuals/1144/fork--2022-36mm-or-38mm, 2023 https://tech.ridefox.com/bike/owners-manuals/2830/fork--2023-36mm-or-38mm, 2024 https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm"
+        },
+        "damper": {
+          "value": "GRIP2",
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "GRIP2 Compression Adjusters",
+          "where": "section heading of the compression chapter",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "FOX recommends beginning with the High-speed compression set 5 clicks out (counter-clockwise) and Low-speed compression set 10 clicks out (counter-clockwise) from closed (full clockwise).",
+            "where": "Factory and Performance-Elite Series GRIP2 Compression Adjusters"
+          },
+          "note": "Same values in every model year's own manual: 2021 https://tech.ridefox.com/bike/owners-manuals/1082/fork--2021-36mm-or-38mm, 2022 https://tech.ridefox.com/bike/owners-manuals/1144/fork--2022-36mm-or-38mm, 2023 https://tech.ridefox.com/bike/owners-manuals/2830/fork--2023-36mm-or-38mm, 2024 https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm"
+        },
+        "lscMax": {
+          "value": 16,
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "OPEN 16 CLICKS ... LOW-SPEED COMPRESSION (LSC)",
+          "where": "picture 40-grip2.jpg in the GRIP2 compression section; the text names no LSC total",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "Picture: \"OPEN 16 CLICKS\", \"10 CLICKS OUT\", \"LOW-SPEED COMPRESSION (LSC)\"; the text gives no LSC total",
+            "where": "Factory and Performance-Elite Series GRIP2 Compression Adjusters, picture img/help/page1082-FKDJ/inline/40-grip2.jpg"
+          },
+          "note": "Same values in every model year's own manual: 2021 https://tech.ridefox.com/bike/owners-manuals/1082/fork--2021-36mm-or-38mm, 2022 https://tech.ridefox.com/bike/owners-manuals/1144/fork--2022-36mm-or-38mm, 2023 https://tech.ridefox.com/bike/owners-manuals/2830/fork--2023-36mm-or-38mm, 2024 https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm"
+        },
+        "hscMax": {
+          "value": null,
+          "status": "conflict",
+          "issue": "https://github.com/sunra-stardust/suspension-setup/issues/23",
+          "note": "Text and picture of the same manuals disagree.",
+          "candidates": [
+            {
+              "value": 16,
+              "url": "https://tech.ridefox.com/bike/owners-manuals/2930/fork--2024-36mm-or-38mm",
+              "quote": "Any High-Speed Compression settings beyond 16 clicks out from fully closed do not change damping."
+            },
+            {
+              "value": 8,
+              "url": "https://tech.ridefox.com/img/help/page1082-FKDJ/inline/40-grip2.jpg",
+              "quote": "OPEN 8 CLICKS ... HIGH-SPEED COMPRESSION (HSC)"
+            }
+          ]
+        },
+        "reboundMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count in the text or pictures of the manual (both passes)."
+        },
+        "hsrMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count in the text or pictures of the manual (both passes)."
+        }
+      }
+    },
+    {
+      "id": "fox-40-grip2-2021-2024",
+      "name": "Fox 40 GRIP2 (Factory / Performance Elite)",
+      "type": "fork",
+      "modelYears": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "catalogId": "fox40_grip2_203",
+      "fields": {
+        "travelMm": {
+          "value": [
+            190,
+            203
+          ],
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2929/fork--2024-40mm",
+          "retrieved": "2026-12-27",
+          "quote": "203mm / 190mm",
+          "where": "Volume Spacer Configurations table, Travel column",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2929/fork--2024-40mm",
+            "retrieved": "2026-12-27",
+            "quote": "40 FLOAT Volume Spacer Configurations: Travel | Volume Spacers Factory Installed | *Max Volume Spacers",
+            "where": "Air volume spacers section"
+          },
+          "note": "Same values in every model year's own manual: 2021 https://tech.ridefox.com/bike/owners-manuals/1083/fork--2021-40mm, 2022 https://tech.ridefox.com/bike/owners-manuals/1145/fork--2022-40mm, 2023 https://tech.ridefox.com/bike/owners-manuals/2831/fork--2023-40mm, 2024 https://tech.ridefox.com/bike/owners-manuals/2929/fork--2024-40mm"
+        },
+        "pressureTable": {
+          "value": {
+            "unit": "psi",
+            "riderUnit": "lbs",
+            "rows": [
+              {
+                "rider": "120-150",
+                "riderKg": "54-68",
+                "value": "52-64"
+              },
+              {
+                "rider": "150-180",
+                "riderKg": "68-82",
+                "value": "64-76"
+              },
+              {
+                "rider": "180-210",
+                "riderKg": "82-95",
+                "value": "76-87"
+              },
+              {
+                "rider": "210-250",
+                "riderKg": "95-113",
+                "value": "87-101"
+              }
+            ]
+          },
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2929/fork--2024-40mm",
+          "retrieved": "2026-12-27",
+          "quote": "120-150 | 52-64; 150-180 | 64-76; 180-210 | 76-87; 210-250 | 87-101",
+          "where": "Suggested Starting Points For Setting Sag 40mm, FLOAT column",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2929/fork--2024-40mm",
+            "retrieved": "2026-12-27",
+            "quote": "Suggested Starting Points for Setting Sag- 40mm FLOAT Forks - column \"Rider Weight (lbs)/(kg) | Air Pressure (psi)\"",
+            "where": "Setting Fork Air Pressure"
+          },
+          "note": "Same values in every model year's own manual: 2021 https://tech.ridefox.com/bike/owners-manuals/1083/fork--2021-40mm, 2022 https://tech.ridefox.com/bike/owners-manuals/1145/fork--2022-40mm, 2023 https://tech.ridefox.com/bike/owners-manuals/2831/fork--2023-40mm, 2024 https://tech.ridefox.com/bike/owners-manuals/2929/fork--2024-40mm"
+        },
+        "reboundTable": {
+          "value": {
+            "unit": "clicks out from closed",
+            "riderUnit": "lbs",
+            "rows": [
+              {
+                "rider": "120-130",
+                "lsr": 10,
+                "hsr": 10
+              },
+              {
+                "rider": "130-140",
+                "lsr": 9,
+                "hsr": 9
+              },
+              {
+                "rider": "140-150",
+                "lsr": 8,
+                "hsr": 8
+              },
+              {
+                "rider": "150-160",
+                "lsr": 8,
+                "hsr": 8
+              },
+              {
+                "rider": "160-170",
+                "lsr": 7,
+                "hsr": 7
+              },
+              {
+                "rider": "170-180",
+                "lsr": 7,
+                "hsr": 7
+              },
+              {
+                "rider": "180-190",
+                "lsr": 6,
+                "hsr": 6
+              },
+              {
+                "rider": "190-200",
+                "lsr": 5,
+                "hsr": 5
+              },
+              {
+                "rider": "200-210",
+                "lsr": 5,
+                "hsr": 5
+              },
+              {
+                "rider": "210-220",
+                "lsr": 4,
+                "hsr": 4
+              },
+              {
+                "rider": "220-230",
+                "lsr": 3,
+                "hsr": 3
+              },
+              {
+                "rider": "230-240",
+                "lsr": 3,
+                "hsr": 3
+              },
+              {
+                "rider": "240-250",
+                "lsr": 2,
+                "hsr": 2
+              }
+            ]
+          },
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2929/fork--2024-40mm",
+          "retrieved": "2026-12-27",
+          "quote": "120-130 | 10 | 10; 130-140 | 9 | 9; 140-150 | 8 | 8; 150-160 | 8 | 8; 160-170 | 7 | 7; 170-180 | 7 | 7; 180-190 | 6 | 6; 190-200 | 5 | 5; 200-210 | 5 | 5; 210-220 | 4 | 4; 220-230 | 3 | 3; 230-240 | 3 | 3; 240-250 | 2 | 2",
+          "where": "Adjusting Rebound table, 40 GRIP2 LSR | HSR",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2929/fork--2024-40mm",
+            "retrieved": "2026-12-27",
+            "quote": "Column header \"40 GRIP X2\" with sub-columns LSR / HSR; \"back it out (counter-clockwise) to the number of clicks shown in the table below\"",
+            "where": "Adjusting Rebound"
+          },
+          "note": "Same values in every model year's own manual: 2021 https://tech.ridefox.com/bike/owners-manuals/1083/fork--2021-40mm, 2022 https://tech.ridefox.com/bike/owners-manuals/1145/fork--2022-40mm, 2023 https://tech.ridefox.com/bike/owners-manuals/2831/fork--2023-40mm, 2024 https://tech.ridefox.com/bike/owners-manuals/2929/fork--2024-40mm"
+        },
+        "maxPressurePsi": {
+          "value": 120,
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2929/fork--2024-40mm",
+          "retrieved": "2026-12-27",
+          "quote": "40 FLOAT maximum air pressure is 120psi/ 8.3 bar",
+          "where": "Setting Fork Air Pressure",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2929/fork--2024-40mm",
+            "retrieved": "2026-12-27",
+            "quote": "40 FLOAT maximum air pressure is 120psi/ 8.3 bar",
+            "where": "Setting Fork Air Pressure"
+          },
+          "note": "Same values in every model year's own manual: 2021 https://tech.ridefox.com/bike/owners-manuals/1083/fork--2021-40mm, 2022 https://tech.ridefox.com/bike/owners-manuals/1145/fork--2022-40mm, 2023 https://tech.ridefox.com/bike/owners-manuals/2831/fork--2023-40mm, 2024 https://tech.ridefox.com/bike/owners-manuals/2929/fork--2024-40mm"
+        },
+        "spacersStock": {
+          "value": {
+            "203": 2,
+            "190": 3
+          },
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2929/fork--2024-40mm",
+          "retrieved": "2026-12-27",
+          "quote": "203 | 2 | 5; 190 | 3 | 7",
+          "where": "Volume Spacer Configurations table",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2929/fork--2024-40mm",
+            "retrieved": "2026-12-27",
+            "quote": "40 FLOAT Volume Spacer Configurations: Travel | Volume Spacers Factory Installed | *Max Volume Spacers",
+            "where": "Air volume spacers section"
+          },
+          "note": "Same values in every model year's own manual: 2021 https://tech.ridefox.com/bike/owners-manuals/1083/fork--2021-40mm, 2022 https://tech.ridefox.com/bike/owners-manuals/1145/fork--2022-40mm, 2023 https://tech.ridefox.com/bike/owners-manuals/2831/fork--2023-40mm, 2024 https://tech.ridefox.com/bike/owners-manuals/2929/fork--2024-40mm"
+        },
+        "spacersMax": {
+          "value": {
+            "203": 5,
+            "190": 7
+          },
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2929/fork--2024-40mm",
+          "retrieved": "2026-12-27",
+          "quote": "203 | 2 | 5; 190 | 3 | 7",
+          "where": "Volume Spacer Configurations table, max column",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2929/fork--2024-40mm",
+            "retrieved": "2026-12-27",
+            "quote": "40 FLOAT Volume Spacer Configurations: Travel | Volume Spacers Factory Installed | *Max Volume Spacers",
+            "where": "Air volume spacers section"
+          },
+          "note": "Same values in every model year's own manual: 2021 https://tech.ridefox.com/bike/owners-manuals/1083/fork--2021-40mm, 2022 https://tech.ridefox.com/bike/owners-manuals/1145/fork--2022-40mm, 2023 https://tech.ridefox.com/bike/owners-manuals/2831/fork--2023-40mm, 2024 https://tech.ridefox.com/bike/owners-manuals/2929/fork--2024-40mm"
+        },
+        "lscStart": {
+          "value": 10,
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2929/fork--2024-40mm",
+          "retrieved": "2026-12-27",
+          "quote": "FOX recommends beginning with the High-speed compression set 5 clicks out (counter-clockwise) and Low-speed compression set 10 clicks out (counter-clockwise) from closed (full clockwise).",
+          "where": "Low-speed compression starting point",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2929/fork--2024-40mm",
+            "retrieved": "2026-12-27",
+            "quote": "FOX recommends beginning with the High-speed compression set 5 clicks out (counter-clockwise) and Low-speed compression set 10 clicks out (counter-clockwise) from closed (full clockwise).",
+            "where": "#  Adjusting Grip2 Compression Damping"
+          },
+          "note": "Same values in every model year's own manual: 2021 https://tech.ridefox.com/bike/owners-manuals/1083/fork--2021-40mm, 2022 https://tech.ridefox.com/bike/owners-manuals/1145/fork--2022-40mm, 2023 https://tech.ridefox.com/bike/owners-manuals/2831/fork--2023-40mm, 2024 https://tech.ridefox.com/bike/owners-manuals/2929/fork--2024-40mm"
+        },
+        "hscStart": {
+          "value": 5,
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2929/fork--2024-40mm",
+          "retrieved": "2026-12-27",
+          "quote": "FOX recommends beginning with the High-speed compression set 5 clicks out (counter-clockwise) and Low-speed compression set 10 clicks out (counter-clockwise) from closed (full clockwise).",
+          "where": "High-speed compression starting point",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2929/fork--2024-40mm",
+            "retrieved": "2026-12-27",
+            "quote": "FOX recommends beginning with the High-speed compression set 5 clicks out (counter-clockwise) and Low-speed compression set 10 clicks out (counter-clockwise) from closed (full clockwise).",
+            "where": "#  Adjusting Grip2 Compression Damping"
+          },
+          "note": "Same values in every model year's own manual: 2021 https://tech.ridefox.com/bike/owners-manuals/1083/fork--2021-40mm, 2022 https://tech.ridefox.com/bike/owners-manuals/1145/fork--2022-40mm, 2023 https://tech.ridefox.com/bike/owners-manuals/2831/fork--2023-40mm, 2024 https://tech.ridefox.com/bike/owners-manuals/2929/fork--2024-40mm"
+        },
+        "reboundMode": {
+          "value": "split",
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2929/fork--2024-40mm",
+          "retrieved": "2026-12-27",
+          "quote": "LSR | HSR",
+          "where": "Adjusting Rebound table",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2929/fork--2024-40mm",
+            "retrieved": "2026-12-27",
+            "quote": "Column header \"40 GRIP X2\" with sub-columns LSR / HSR; \"back it out (counter-clockwise) to the number of clicks shown in the table below\"",
+            "where": "Adjusting Rebound"
+          },
+          "note": "Same values in every model year's own manual: 2021 https://tech.ridefox.com/bike/owners-manuals/1083/fork--2021-40mm, 2022 https://tech.ridefox.com/bike/owners-manuals/1145/fork--2022-40mm, 2023 https://tech.ridefox.com/bike/owners-manuals/2831/fork--2023-40mm, 2024 https://tech.ridefox.com/bike/owners-manuals/2929/fork--2024-40mm"
+        },
+        "damper": {
+          "value": "GRIP2",
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2929/fork--2024-40mm",
+          "retrieved": "2026-12-27",
+          "quote": "GRIP2 Compression Adjusters",
+          "where": "section heading of the compression chapter",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2929/fork--2024-40mm",
+            "retrieved": "2026-12-27",
+            "quote": "FOX recommends beginning with the High-speed compression set 5 clicks out (counter-clockwise) and Low-speed compression set 10 clicks out (counter-clockwise) from closed (full clockwise).",
+            "where": "#  Adjusting Grip2 Compression Damping"
+          },
+          "note": "The 2024 manual heads the rebound column \"40 GRIP X2\" but its compression chapter is GRIP2; the numbers equal 2021-2023."
+        },
+        "lscMax": {
+          "value": 16,
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2929/fork--2024-40mm",
+          "retrieved": "2026-12-27",
+          "quote": "OPEN 16 CLICKS ... LOW-SPEED COMPRESSION (LSC)",
+          "where": "picture 40-grip2.jpg in the GRIP2 compression section; the text names no LSC total",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2929/fork--2024-40mm",
+            "retrieved": "2026-12-27",
+            "quote": "Picture 40-grip2.jpg: bar HIGH-SPEED COMPRESSION (HSC) \"OPEN 8 CLICKS\", \"5 CLICKS OUT\"; bar LOW-SPEED COMPRESSION (LSC) \"OPEN 16 CLICKS\", \"10 CLICKS OUT\"",
+            "where": "#  Adjusting Grip2 Compression Damping (picture; text gives no LSC total)"
+          },
+          "note": "Same values in every model year's own manual: 2021 https://tech.ridefox.com/bike/owners-manuals/1083/fork--2021-40mm, 2022 https://tech.ridefox.com/bike/owners-manuals/1145/fork--2022-40mm, 2023 https://tech.ridefox.com/bike/owners-manuals/2831/fork--2023-40mm, 2024 https://tech.ridefox.com/bike/owners-manuals/2929/fork--2024-40mm"
+        },
+        "hscMax": {
+          "value": null,
+          "status": "conflict",
+          "issue": "https://github.com/sunra-stardust/suspension-setup/issues/23",
+          "note": "Text and picture of the same manuals disagree.",
+          "candidates": [
+            {
+              "value": 16,
+              "url": "https://tech.ridefox.com/bike/owners-manuals/2929/fork--2024-40mm",
+              "quote": "Any High-Speed Compression settings beyond 16 clicks out from fully closed do not change damping."
+            },
+            {
+              "value": 8,
+              "url": "https://tech.ridefox.com/img/help/page1083-M5XJ/inline/40-grip2.jpg",
+              "quote": "OPEN 8 CLICKS ... HIGH-SPEED COMPRESSION (HSC)"
+            }
+          ]
+        },
+        "reboundMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count in the text or pictures of the manual (both passes)."
+        },
+        "hsrMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count in the text or pictures of the manual (both passes)."
+        }
+      }
+    },
+    {
+      "id": "fox-36-factory-grip-x2-2025",
+      "name": "Fox 36 Factory GRIP X2",
+      "type": "fork",
+      "modelYears": [
+        2025
+      ],
+      "catalogId": "fox36_gripx2",
+      "fields": {
+        "travelMm": {
+          "value": [
+            130,
+            140,
+            150,
+            160,
+            170
+          ],
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2979/fork--2025-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "170mm / 160mm / 150mm / 140mm / 130mm",
+          "where": "Volume Spacer Configurations table, Travel column",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2979/fork--2025-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "36 FLOAT Volume Spacer Configurations: Travel | Volume Spacers Factory Installed | *Max Volume Spacers",
+            "where": "Adjusting Fork Compression Ratio with Air Volume Spacers, table"
+          }
+        },
+        "pressureTable": {
+          "value": {
+            "unit": "psi",
+            "riderUnit": "lbs",
+            "rows": [
+              {
+                "rider": "120-130",
+                "value": 66
+              },
+              {
+                "rider": "130-140",
+                "value": 70
+              },
+              {
+                "rider": "140-150",
+                "value": 74
+              },
+              {
+                "rider": "150-160",
+                "value": 78
+              },
+              {
+                "rider": "160-170",
+                "value": 82
+              },
+              {
+                "rider": "170-180",
+                "value": 86
+              },
+              {
+                "rider": "180-190",
+                "value": 89
+              },
+              {
+                "rider": "190-200",
+                "value": 94
+              },
+              {
+                "rider": "200-210",
+                "value": 99
+              },
+              {
+                "rider": "210-220",
+                "value": 105
+              },
+              {
+                "rider": "220-230",
+                "value": 109
+              },
+              {
+                "rider": "230-240",
+                "value": 113
+              },
+              {
+                "rider": "240-250",
+                "value": 117
+              }
+            ]
+          },
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2979/fork--2025-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "120-130 | 66; 130-140 | 70; 140-150 | 74; 150-160 | 78; 160-170 | 82; 170-180 | 86; 180-190 | 89; 190-200 | 94; 200-210 | 99; 210-220 | 105; 220-230 | 109; 230-240 | 113; 240-250 | 117",
+          "where": "Suggested Starting Points For Setting Sag 36mm, FLOAT column",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2979/fork--2025-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "Suggested Starting Points For Setting Sag 36mm | column \"FLOAT Pressure (psi)\"",
+            "where": "Setting Fork Air Pressure, table"
+          }
+        },
+        "reboundTable": {
+          "value": {
+            "unit": "clicks out from closed",
+            "riderUnit": "lbs",
+            "rows": [
+              {
+                "rider": "120-130",
+                "lsr": 9,
+                "hsr": 8
+              },
+              {
+                "rider": "130-140",
+                "lsr": 8,
+                "hsr": 7
+              },
+              {
+                "rider": "140-150",
+                "lsr": 7,
+                "hsr": 7
+              },
+              {
+                "rider": "150-160",
+                "lsr": 7,
+                "hsr": 6
+              },
+              {
+                "rider": "160-170",
+                "lsr": 7,
+                "hsr": 6
+              },
+              {
+                "rider": "170-180",
+                "lsr": 7,
+                "hsr": 5
+              },
+              {
+                "rider": "180-190",
+                "lsr": 6,
+                "hsr": 4
+              },
+              {
+                "rider": "190-200",
+                "lsr": 5,
+                "hsr": 4
+              },
+              {
+                "rider": "200-210",
+                "lsr": 4,
+                "hsr": 3
+              },
+              {
+                "rider": "210-220",
+                "lsr": 3,
+                "hsr": 2
+              },
+              {
+                "rider": "220-230",
+                "lsr": 3,
+                "hsr": 1
+              },
+              {
+                "rider": "230-240",
+                "lsr": 2,
+                "hsr": 0
+              },
+              {
+                "rider": "240-250",
+                "lsr": 1,
+                "hsr": 0
+              }
+            ]
+          },
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2979/fork--2025-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "120-130 | 9 | 8; 130-140 | 8 | 7; 140-150 | 7 | 7; 150-160 | 7 | 6; 160-170 | 7 | 6; 170-180 | 7 | 5; 180-190 | 6 | 4; 190-200 | 5 | 4; 200-210 | 4 | 3; 210-220 | 3 | 2; 220-230 | 3 | 1; 230-240 | 2 | 0; 240-250 | 1 | 0",
+          "where": "Adjusting Rebound table, 36/38 GRIP X2 LSR | HSR",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2979/fork--2025-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "36/38 GRIP X2 | LSR; \"Turn your rebound knob to the closed position (full clockwise) until it stops. Then back it out (counter-clockwise) to the number of clicks shown in the table below.\"",
+            "where": "Adjusting Rebound, table"
+          }
+        },
+        "maxPressurePsi": {
+          "value": 120,
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2979/fork--2025-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "2025 36 FLOAT/Rhythm/E-bike+ maximum air pressure is 120psi (8.3 bar)",
+          "where": "Setting Fork Air Pressure",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2979/fork--2025-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "2025 36 FLOAT/Rhythm/E-bike+ maximum air pressure is 120psi (8.3 bar)",
+            "where": "Setting Fork Air Pressure"
+          }
+        },
+        "spacersStock": {
+          "value": {
+            "170": 0,
+            "160": 1,
+            "150": 2,
+            "140": 4,
+            "130": 5
+          },
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2979/fork--2025-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "170 | 0 | 5; 160 | 1 | 6; 150 | 2 | 7; 140 | 4 | 8; 130 | 5 | 9",
+          "where": "Volume Spacer Configurations table",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2979/fork--2025-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "36 FLOAT Volume Spacer Configurations: Travel | Volume Spacers Factory Installed | *Max Volume Spacers",
+            "where": "Adjusting Fork Compression Ratio with Air Volume Spacers, table"
+          }
+        },
+        "spacersMax": {
+          "value": {
+            "170": 5,
+            "160": 6,
+            "150": 7,
+            "140": 8,
+            "130": 9
+          },
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2979/fork--2025-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "170 | 0 | 5; 160 | 1 | 6; 150 | 2 | 7; 140 | 4 | 8; 130 | 5 | 9",
+          "where": "Volume Spacer Configurations table, max column",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2979/fork--2025-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "36 FLOAT Volume Spacer Configurations: Travel | Volume Spacers Factory Installed | *Max Volume Spacers",
+            "where": "Adjusting Fork Compression Ratio with Air Volume Spacers, table"
+          }
+        },
+        "lscStart": {
+          "value": 10,
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2979/fork--2025-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "Then back them out (counterclockwise) 5 clicks for High-speed and 10 clicks for Low-speed compression.",
+          "where": "Low-speed compression starting point",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2979/fork--2025-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "Then back them out (counterclockwise) 5 clicks for High-speed and 10 clicks for Low-speed compression.",
+            "where": "Adjusting Grip X2 Compression Damping"
+          }
+        },
+        "hscStart": {
+          "value": 5,
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2979/fork--2025-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "Then back them out (counterclockwise) 5 clicks for High-speed and 10 clicks for Low-speed compression.",
+          "where": "High-speed compression starting point",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2979/fork--2025-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "Then back them out (counterclockwise) 5 clicks for High-speed and 10 clicks for Low-speed compression.",
+            "where": "Adjusting Grip X2 Compression Damping"
+          }
+        },
+        "reboundMode": {
+          "value": "split",
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2979/fork--2025-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "LSR | HSR",
+          "where": "Adjusting Rebound table",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2979/fork--2025-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "36/38 GRIP X2 | LSR; \"Turn your rebound knob to the closed position (full clockwise) until it stops. Then back it out (counter-clockwise) to the number of clicks shown in the table below.\"",
+            "where": "Adjusting Rebound, table"
+          }
+        },
+        "lscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count in the text or pictures of the manual (both passes)."
+        },
+        "hscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count in the text or pictures of the manual (both passes)."
+        },
+        "reboundMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count in the text or pictures of the manual (both passes)."
+        },
+        "hsrMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count in the text or pictures of the manual (both passes)."
+        }
+      }
+    },
+    {
+      "id": "fox-38-factory-grip-x2-2025",
+      "name": "Fox 38 Factory GRIP X2",
+      "type": "fork",
+      "modelYears": [
+        2025
+      ],
+      "catalogId": "fox38_gripx2",
+      "fields": {
+        "travelMm": {
+          "value": [
+            150,
+            160,
+            170,
+            180
+          ],
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2979/fork--2025-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "180mm / 170mm / 160mm / 150mm",
+          "where": "Volume Spacer Configurations table, Travel column",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2979/fork--2025-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "38 FLOAT Volume Spacer Configurations: Travel | Volume Spacers Factory Installed | *Max Volume Spacers",
+            "where": "Adjusting Fork Compression Ratio with Air Volume Spacers, table"
+          }
+        },
+        "pressureTable": {
+          "value": {
+            "unit": "psi",
+            "riderUnit": "lbs",
+            "rows": [
+              {
+                "rider": "120-130",
+                "value": 72
+              },
+              {
+                "rider": "130-140",
+                "value": 76
+              },
+              {
+                "rider": "140-150",
+                "value": 80
+              },
+              {
+                "rider": "150-160",
+                "value": 84
+              },
+              {
+                "rider": "160-170",
+                "value": 89
+              },
+              {
+                "rider": "170-180",
+                "value": 93
+              },
+              {
+                "rider": "180-190",
+                "value": 97
+              },
+              {
+                "rider": "190-200",
+                "value": 102
+              },
+              {
+                "rider": "200-210",
+                "value": 106
+              },
+              {
+                "rider": "210-220",
+                "value": 110
+              },
+              {
+                "rider": "220-230",
+                "value": 114
+              },
+              {
+                "rider": "230-240",
+                "value": 119
+              },
+              {
+                "rider": "240-250",
+                "value": 123
+              }
+            ]
+          },
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2979/fork--2025-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "120-130 | 72; 130-140 | 76; 140-150 | 80; 150-160 | 84; 160-170 | 89; 170-180 | 93; 180-190 | 97; 190-200 | 102; 200-210 | 106; 210-220 | 110; 220-230 | 114; 230-240 | 119; 240-250 | 123",
+          "where": "Suggested Starting Points For Setting Sag 38mm, FLOAT column",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2979/fork--2025-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "Suggested Starting Points For Setting Sag 38mm | column \"FLOAT Pressure (psi)\"",
+            "where": "Setting Fork Air Pressure, table"
+          }
+        },
+        "reboundTable": {
+          "value": {
+            "unit": "clicks out from closed",
+            "riderUnit": "lbs",
+            "rows": [
+              {
+                "rider": "120-130",
+                "lsr": 9,
+                "hsr": 8
+              },
+              {
+                "rider": "130-140",
+                "lsr": 8,
+                "hsr": 7
+              },
+              {
+                "rider": "140-150",
+                "lsr": 7,
+                "hsr": 7
+              },
+              {
+                "rider": "150-160",
+                "lsr": 7,
+                "hsr": 6
+              },
+              {
+                "rider": "160-170",
+                "lsr": 7,
+                "hsr": 6
+              },
+              {
+                "rider": "170-180",
+                "lsr": 7,
+                "hsr": 5
+              },
+              {
+                "rider": "180-190",
+                "lsr": 6,
+                "hsr": 4
+              },
+              {
+                "rider": "190-200",
+                "lsr": 5,
+                "hsr": 4
+              },
+              {
+                "rider": "200-210",
+                "lsr": 4,
+                "hsr": 3
+              },
+              {
+                "rider": "210-220",
+                "lsr": 3,
+                "hsr": 2
+              },
+              {
+                "rider": "220-230",
+                "lsr": 3,
+                "hsr": 1
+              },
+              {
+                "rider": "230-240",
+                "lsr": 2,
+                "hsr": 0
+              },
+              {
+                "rider": "240-250",
+                "lsr": 1,
+                "hsr": 0
+              }
+            ]
+          },
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2979/fork--2025-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "120-130 | 9 | 8; 130-140 | 8 | 7; 140-150 | 7 | 7; 150-160 | 7 | 6; 160-170 | 7 | 6; 170-180 | 7 | 5; 180-190 | 6 | 4; 190-200 | 5 | 4; 200-210 | 4 | 3; 210-220 | 3 | 2; 220-230 | 3 | 1; 230-240 | 2 | 0; 240-250 | 1 | 0",
+          "where": "Adjusting Rebound table, 36/38 GRIP X2 LSR | HSR",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2979/fork--2025-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "36/38 GRIP X2 | LSR; \"Turn your rebound knob to the closed position (full clockwise) until it stops. Then back it out (counter-clockwise) to the number of clicks shown in the table below.\"",
+            "where": "Adjusting Rebound, table"
+          }
+        },
+        "maxPressurePsi": {
+          "value": 140,
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2979/fork--2025-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "2025 38 FLOAT/E-Bike+ maximum air pressure is 140psi (9.6 bar)",
+          "where": "Setting Fork Air Pressure",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2979/fork--2025-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "2025 38 FLOAT/E-Bike+ maximum air pressure is 140psi (9.6 bar)",
+            "where": "Setting Fork Air Pressure"
+          }
+        },
+        "spacersStock": {
+          "value": {
+            "180": 1,
+            "170": 2,
+            "160": 3,
+            "150": 4
+          },
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2979/fork--2025-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "180 | 1 | 4; 170 | 2 | 5; 160 | 3 | 6; 150 | 4 | 6",
+          "where": "Volume Spacer Configurations table",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2979/fork--2025-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "38 FLOAT Volume Spacer Configurations: Travel | Volume Spacers Factory Installed | *Max Volume Spacers",
+            "where": "Adjusting Fork Compression Ratio with Air Volume Spacers, table"
+          }
+        },
+        "spacersMax": {
+          "value": {
+            "180": 4,
+            "170": 5,
+            "160": 6,
+            "150": 6
+          },
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2979/fork--2025-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "180 | 1 | 4; 170 | 2 | 5; 160 | 3 | 6; 150 | 4 | 6",
+          "where": "Volume Spacer Configurations table, max column",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2979/fork--2025-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "38 FLOAT Volume Spacer Configurations: Travel | Volume Spacers Factory Installed | *Max Volume Spacers",
+            "where": "Adjusting Fork Compression Ratio with Air Volume Spacers, table"
+          }
+        },
+        "lscStart": {
+          "value": 10,
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2979/fork--2025-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "Then back them out (counterclockwise) 5 clicks for High-speed and 10 clicks for Low-speed compression.",
+          "where": "Low-speed compression starting point",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2979/fork--2025-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "Then back them out (counterclockwise) 5 clicks for High-speed and 10 clicks for Low-speed compression.",
+            "where": "Adjusting Grip X2 Compression Damping"
+          }
+        },
+        "hscStart": {
+          "value": 5,
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2979/fork--2025-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "Then back them out (counterclockwise) 5 clicks for High-speed and 10 clicks for Low-speed compression.",
+          "where": "High-speed compression starting point",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2979/fork--2025-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "Then back them out (counterclockwise) 5 clicks for High-speed and 10 clicks for Low-speed compression.",
+            "where": "Adjusting Grip X2 Compression Damping"
+          }
+        },
+        "reboundMode": {
+          "value": "split",
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/2979/fork--2025-36mm-or-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "LSR | HSR",
+          "where": "Adjusting Rebound table",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/2979/fork--2025-36mm-or-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "36/38 GRIP X2 | LSR; \"Turn your rebound knob to the closed position (full clockwise) until it stops. Then back it out (counter-clockwise) to the number of clicks shown in the table below.\"",
+            "where": "Adjusting Rebound, table"
+          }
+        },
+        "lscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count in the text or pictures of the manual (both passes)."
+        },
+        "hscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count in the text or pictures of the manual (both passes)."
+        },
+        "reboundMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count in the text or pictures of the manual (both passes)."
+        },
+        "hsrMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count in the text or pictures of the manual (both passes)."
+        }
+      }
+    },
+    {
+      "id": "fox-38-factory-grip-x2-2026",
+      "name": "Fox 38 Factory GRIP X2",
+      "type": "fork",
+      "modelYears": [
+        2026
+      ],
+      "catalogId": "fox38_gripx2_180_2026",
+      "fields": {
+        "travelMm": {
+          "value": [
+            150,
+            160,
+            170,
+            180
+          ],
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/3103/fork--2026-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "180mm / 170mm / 160mm / 150mm",
+          "where": "Volume Spacer Configurations table, Travel column",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3103/fork--2026-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "38 FLOAT Volume Spacer Configurations: Travel | Volume Spacers Factory Installed | *Max Volume Spacers",
+            "where": "Air volume spacers section"
+          }
+        },
+        "pressureTable": {
+          "value": {
+            "unit": "psi",
+            "riderUnit": "lbs",
+            "rows": [
+              {
+                "rider": "120-130",
+                "value": 72
+              },
+              {
+                "rider": "130-140",
+                "value": 76
+              },
+              {
+                "rider": "140-150",
+                "value": 80
+              },
+              {
+                "rider": "150-160",
+                "value": 84
+              },
+              {
+                "rider": "160-170",
+                "value": 89
+              },
+              {
+                "rider": "170-180",
+                "value": 93
+              },
+              {
+                "rider": "180-190",
+                "value": 97
+              },
+              {
+                "rider": "190-200",
+                "value": 102
+              },
+              {
+                "rider": "200-210",
+                "value": 106
+              },
+              {
+                "rider": "210-220",
+                "value": 110
+              },
+              {
+                "rider": "220-230",
+                "value": 114
+              },
+              {
+                "rider": "230-240",
+                "value": 119
+              },
+              {
+                "rider": "240-250",
+                "value": 123
+              }
+            ]
+          },
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/3103/fork--2026-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "120-130 | 72; 130-140 | 76; 140-150 | 80; 150-160 | 84; 160-170 | 89; 170-180 | 93; 180-190 | 97; 190-200 | 102; 200-210 | 106; 210-220 | 110; 220-230 | 114; 230-240 | 119; 240-250 | 123",
+          "where": "Suggested Starting Points For Setting Sag 38mm, FLOAT column",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3103/fork--2026-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "Suggested Starting Points For Setting Sag 38mm - column \"FLOAT Pressure (psi)\"",
+            "where": "Setting Fork Air Pressure"
+          }
+        },
+        "reboundTable": {
+          "value": {
+            "unit": "clicks out from closed",
+            "riderUnit": "lbs",
+            "rows": [
+              {
+                "rider": "120-130",
+                "lsr": 9,
+                "hsr": 8
+              },
+              {
+                "rider": "130-140",
+                "lsr": 8,
+                "hsr": 7
+              },
+              {
+                "rider": "140-150",
+                "lsr": 7,
+                "hsr": 7
+              },
+              {
+                "rider": "150-160",
+                "lsr": 7,
+                "hsr": 6
+              },
+              {
+                "rider": "160-170",
+                "lsr": 7,
+                "hsr": 6
+              },
+              {
+                "rider": "170-180",
+                "lsr": 7,
+                "hsr": 5
+              },
+              {
+                "rider": "180-190",
+                "lsr": 6,
+                "hsr": 4
+              },
+              {
+                "rider": "190-200",
+                "lsr": 5,
+                "hsr": 4
+              },
+              {
+                "rider": "200-210",
+                "lsr": 4,
+                "hsr": 3
+              },
+              {
+                "rider": "210-220",
+                "lsr": 3,
+                "hsr": 2
+              },
+              {
+                "rider": "220-230",
+                "lsr": 3,
+                "hsr": 1
+              },
+              {
+                "rider": "230-240",
+                "lsr": 2,
+                "hsr": 0
+              },
+              {
+                "rider": "240-250",
+                "lsr": 1,
+                "hsr": 0
+              }
+            ]
+          },
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/3103/fork--2026-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "120-130 | 9 | 8; 130-140 | 8 | 7; 140-150 | 7 | 7; 150-160 | 7 | 6; 160-170 | 7 | 6; 170-180 | 7 | 5; 180-190 | 6 | 4; 190-200 | 5 | 4; 200-210 | 4 | 3; 210-220 | 3 | 2; 220-230 | 3 | 1; 230-240 | 2 | 0; 240-250 | 1 | 0",
+          "where": "Adjusting Rebound table, 38 GRIP X2 LSR | HSR",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3103/fork--2026-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "Column header \"38 GRIP X2\" with sub-columns LSR / HSR; \"back it out (counter-clockwise) to the number of clicks shown in the table below\"",
+            "where": "Adjusting Rebound"
+          }
+        },
+        "maxPressurePsi": {
+          "value": 140,
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/3103/fork--2026-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "2026 38 FLOAT/E-Bike+ maximum air pressure is 140psi (9.6 bar)",
+          "where": "Setting Fork Air Pressure",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3103/fork--2026-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "2026 38 FLOAT/E-Bike+ maximum air pressure is 140psi (9.6 bar)",
+            "where": "Setting Fork Air Pressure"
+          }
+        },
+        "spacersStock": {
+          "value": {
+            "180": 1,
+            "170": 2,
+            "160": 3,
+            "150": 4
+          },
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/3103/fork--2026-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "180 | 1 | 4; 170 | 2 | 5; 160 | 3 | 6; 150 | 4 | 6",
+          "where": "Volume Spacer Configurations table",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3103/fork--2026-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "38 FLOAT Volume Spacer Configurations: Travel | Volume Spacers Factory Installed | *Max Volume Spacers",
+            "where": "Air volume spacers section"
+          }
+        },
+        "spacersMax": {
+          "value": {
+            "180": 4,
+            "170": 5,
+            "160": 6,
+            "150": 6
+          },
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/3103/fork--2026-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "180 | 1 | 4; 170 | 2 | 5; 160 | 3 | 6; 150 | 4 | 6",
+          "where": "Volume Spacer Configurations table, max column",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3103/fork--2026-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "38 FLOAT Volume Spacer Configurations: Travel | Volume Spacers Factory Installed | *Max Volume Spacers",
+            "where": "Air volume spacers section"
+          }
+        },
+        "lscStart": {
+          "value": 10,
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/3103/fork--2026-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "Turn your compression adjusters to the closed position (full clockwise) until they stop. Then back them out (counterclockwise) 5 clicks for High-speed and 10 clicks for Low-speed compression.",
+          "where": "Low-speed compression starting point",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3103/fork--2026-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "Turn your compression adjusters to the closed position (full clockwise) until they stop. Then back them out (counterclockwise) 5 clicks for High-speed and 10 clicks for Low-speed compression.",
+            "where": "#  Adjusting Grip X2 Compression Damping"
+          }
+        },
+        "hscStart": {
+          "value": 5,
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/3103/fork--2026-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "Turn your compression adjusters to the closed position (full clockwise) until they stop. Then back them out (counterclockwise) 5 clicks for High-speed and 10 clicks for Low-speed compression.",
+          "where": "High-speed compression starting point",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3103/fork--2026-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "Turn your compression adjusters to the closed position (full clockwise) until they stop. Then back them out (counterclockwise) 5 clicks for High-speed and 10 clicks for Low-speed compression.",
+            "where": "#  Adjusting Grip X2 Compression Damping"
+          }
+        },
+        "reboundMode": {
+          "value": "split",
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/3103/fork--2026-38mm",
+          "retrieved": "2026-12-27",
+          "quote": "LSR | HSR",
+          "where": "Adjusting Rebound table",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3103/fork--2026-38mm",
+            "retrieved": "2026-12-27",
+            "quote": "Column header \"38 GRIP X2\" with sub-columns LSR / HSR; \"back it out (counter-clockwise) to the number of clicks shown in the table below\"",
+            "where": "Adjusting Rebound"
+          }
+        },
+        "lscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count in the text or pictures of the manual (both passes)."
+        },
+        "hscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count in the text or pictures of the manual (both passes)."
+        },
+        "reboundMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count in the text or pictures of the manual (both passes)."
+        },
+        "hsrMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count in the text or pictures of the manual (both passes)."
+        }
+      }
+    },
+    {
+      "id": "fox-40-factory-grip-x2-2025-2026",
+      "name": "Fox 40 Factory GRIP X2",
+      "type": "fork",
+      "modelYears": [
+        2025,
+        2026
+      ],
+      "catalogId": "fox40_gripx2_203",
+      "fields": {
+        "travelMm": {
+          "value": [
+            190,
+            203
+          ],
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/3102/fork--2026-40mm",
+          "retrieved": "2026-12-27",
+          "quote": "203mm / 190mm",
+          "where": "Volume Spacer Configurations table, Travel column",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3102/fork--2026-40mm",
+            "retrieved": "2026-12-27",
+            "quote": "40 FLOAT Volume Spacer Configurations: Travel | Volume Spacers Factory Installed | *Max Volume Spacers",
+            "where": "Air volume spacers section"
+          },
+          "note": "Same values in every model year's own manual: 2025 https://tech.ridefox.com/bike/owners-manuals/2980/fork--2025-40mm, 2026 https://tech.ridefox.com/bike/owners-manuals/3102/fork--2026-40mm"
+        },
+        "pressureTable": {
+          "value": {
+            "unit": "psi",
+            "riderUnit": "lbs",
+            "rows": [
+              {
+                "rider": "120-150",
+                "riderKg": "54-68",
+                "value": "52-64"
+              },
+              {
+                "rider": "150-180",
+                "riderKg": "68-82",
+                "value": "64-76"
+              },
+              {
+                "rider": "180-210",
+                "riderKg": "82-95",
+                "value": "76-87"
+              },
+              {
+                "rider": "210-250",
+                "riderKg": "95-113",
+                "value": "87-101"
+              }
+            ]
+          },
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/3102/fork--2026-40mm",
+          "retrieved": "2026-12-27",
+          "quote": "120-150 | 52-64; 150-180 | 64-76; 180-210 | 76-87; 210-250 | 87-101",
+          "where": "Suggested Starting Points For Setting Sag 40mm, FLOAT column",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3102/fork--2026-40mm",
+            "retrieved": "2026-12-27",
+            "quote": "Suggested Starting Points for Setting Sag- 40mm FLOAT Forks - column \"Rider Weight (lbs)/(kg) | Air Pressure (psi)\"",
+            "where": "Setting Fork Air Pressure"
+          },
+          "note": "Same values in every model year's own manual: 2025 https://tech.ridefox.com/bike/owners-manuals/2980/fork--2025-40mm, 2026 https://tech.ridefox.com/bike/owners-manuals/3102/fork--2026-40mm"
+        },
+        "reboundTable": {
+          "value": {
+            "unit": "clicks out from closed",
+            "riderUnit": "lbs",
+            "rows": [
+              {
+                "rider": "120-130",
+                "lsr": 10,
+                "hsr": 10
+              },
+              {
+                "rider": "130-140",
+                "lsr": 9,
+                "hsr": 9
+              },
+              {
+                "rider": "140-150",
+                "lsr": 8,
+                "hsr": 8
+              },
+              {
+                "rider": "150-160",
+                "lsr": 8,
+                "hsr": 8
+              },
+              {
+                "rider": "160-170",
+                "lsr": 7,
+                "hsr": 7
+              },
+              {
+                "rider": "170-180",
+                "lsr": 7,
+                "hsr": 7
+              },
+              {
+                "rider": "180-190",
+                "lsr": 6,
+                "hsr": 6
+              },
+              {
+                "rider": "190-200",
+                "lsr": 5,
+                "hsr": 5
+              },
+              {
+                "rider": "200-210",
+                "lsr": 5,
+                "hsr": 5
+              },
+              {
+                "rider": "210-220",
+                "lsr": 4,
+                "hsr": 4
+              },
+              {
+                "rider": "220-230",
+                "lsr": 3,
+                "hsr": 3
+              },
+              {
+                "rider": "230-240",
+                "lsr": 3,
+                "hsr": 3
+              },
+              {
+                "rider": "240-250",
+                "lsr": 2,
+                "hsr": 2
+              }
+            ]
+          },
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/3102/fork--2026-40mm",
+          "retrieved": "2026-12-27",
+          "quote": "120-130 | 10 | 10; 130-140 | 9 | 9; 140-150 | 8 | 8; 150-160 | 8 | 8; 160-170 | 7 | 7; 170-180 | 7 | 7; 180-190 | 6 | 6; 190-200 | 5 | 5; 200-210 | 5 | 5; 210-220 | 4 | 4; 220-230 | 3 | 3; 230-240 | 3 | 3; 240-250 | 2 | 2",
+          "where": "Adjusting Rebound table, 40 GRIP X2 LSR | HSR",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3102/fork--2026-40mm",
+            "retrieved": "2026-12-27",
+            "quote": "Column header \"40 GRIP X2\" with sub-columns LSR / HSR; \"back it out (counter-clockwise) to the number of clicks shown in the table below\"",
+            "where": "Adjusting Rebound"
+          },
+          "note": "Same values in every model year's own manual: 2025 https://tech.ridefox.com/bike/owners-manuals/2980/fork--2025-40mm, 2026 https://tech.ridefox.com/bike/owners-manuals/3102/fork--2026-40mm"
+        },
+        "maxPressurePsi": {
+          "value": 120,
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/3102/fork--2026-40mm",
+          "retrieved": "2026-12-27",
+          "quote": "40 FLOAT maximum air pressure is 120psi/ 8.3 bar",
+          "where": "Setting Fork Air Pressure",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3102/fork--2026-40mm",
+            "retrieved": "2026-12-27",
+            "quote": "40 FLOAT maximum air pressure is 120psi/ 8.3 bar",
+            "where": "Setting Fork Air Pressure"
+          },
+          "note": "Same values in every model year's own manual: 2025 https://tech.ridefox.com/bike/owners-manuals/2980/fork--2025-40mm, 2026 https://tech.ridefox.com/bike/owners-manuals/3102/fork--2026-40mm"
+        },
+        "spacersStock": {
+          "value": {
+            "203": 2,
+            "190": 3
+          },
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/3102/fork--2026-40mm",
+          "retrieved": "2026-12-27",
+          "quote": "203 | 2 | 5; 190 | 3 | 7",
+          "where": "Volume Spacer Configurations table",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3102/fork--2026-40mm",
+            "retrieved": "2026-12-27",
+            "quote": "40 FLOAT Volume Spacer Configurations: Travel | Volume Spacers Factory Installed | *Max Volume Spacers",
+            "where": "Air volume spacers section"
+          },
+          "note": "Same values in every model year's own manual: 2025 https://tech.ridefox.com/bike/owners-manuals/2980/fork--2025-40mm, 2026 https://tech.ridefox.com/bike/owners-manuals/3102/fork--2026-40mm"
+        },
+        "spacersMax": {
+          "value": {
+            "203": 5,
+            "190": 7
+          },
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/3102/fork--2026-40mm",
+          "retrieved": "2026-12-27",
+          "quote": "203 | 2 | 5; 190 | 3 | 7",
+          "where": "Volume Spacer Configurations table, max column",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3102/fork--2026-40mm",
+            "retrieved": "2026-12-27",
+            "quote": "40 FLOAT Volume Spacer Configurations: Travel | Volume Spacers Factory Installed | *Max Volume Spacers",
+            "where": "Air volume spacers section"
+          },
+          "note": "Same values in every model year's own manual: 2025 https://tech.ridefox.com/bike/owners-manuals/2980/fork--2025-40mm, 2026 https://tech.ridefox.com/bike/owners-manuals/3102/fork--2026-40mm"
+        },
+        "lscStart": {
+          "value": 10,
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/3102/fork--2026-40mm",
+          "retrieved": "2026-12-27",
+          "quote": "Turn your compression adjusters to the closed position (full clockwise) until they stop. Then back them out (counterclockwise) 5 clicks for High-speed and 10 clicks for Low-speed compression.",
+          "where": "Low-speed compression starting point",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3102/fork--2026-40mm",
+            "retrieved": "2026-12-27",
+            "quote": "Turn your compression adjusters to the closed position (full clockwise) until they stop. Then back them out (counterclockwise) 5 clicks for High-speed and 10 clicks for Low-speed compression.",
+            "where": "#  Adjusting Grip X2 Compression Damping"
+          },
+          "note": "Same values in every model year's own manual: 2025 https://tech.ridefox.com/bike/owners-manuals/2980/fork--2025-40mm, 2026 https://tech.ridefox.com/bike/owners-manuals/3102/fork--2026-40mm"
+        },
+        "hscStart": {
+          "value": 5,
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/3102/fork--2026-40mm",
+          "retrieved": "2026-12-27",
+          "quote": "Turn your compression adjusters to the closed position (full clockwise) until they stop. Then back them out (counterclockwise) 5 clicks for High-speed and 10 clicks for Low-speed compression.",
+          "where": "High-speed compression starting point",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3102/fork--2026-40mm",
+            "retrieved": "2026-12-27",
+            "quote": "Turn your compression adjusters to the closed position (full clockwise) until they stop. Then back them out (counterclockwise) 5 clicks for High-speed and 10 clicks for Low-speed compression.",
+            "where": "#  Adjusting Grip X2 Compression Damping"
+          },
+          "note": "Same values in every model year's own manual: 2025 https://tech.ridefox.com/bike/owners-manuals/2980/fork--2025-40mm, 2026 https://tech.ridefox.com/bike/owners-manuals/3102/fork--2026-40mm"
+        },
+        "reboundMode": {
+          "value": "split",
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/3102/fork--2026-40mm",
+          "retrieved": "2026-12-27",
+          "quote": "LSR | HSR",
+          "where": "Adjusting Rebound table",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3102/fork--2026-40mm",
+            "retrieved": "2026-12-27",
+            "quote": "Column header \"40 GRIP X2\" with sub-columns LSR / HSR; \"back it out (counter-clockwise) to the number of clicks shown in the table below\"",
+            "where": "Adjusting Rebound"
+          },
+          "note": "Same values in every model year's own manual: 2025 https://tech.ridefox.com/bike/owners-manuals/2980/fork--2025-40mm, 2026 https://tech.ridefox.com/bike/owners-manuals/3102/fork--2026-40mm"
+        },
+        "lscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count in the text or pictures of the manual (both passes)."
+        },
+        "hscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count in the text or pictures of the manual (both passes)."
+        },
+        "reboundMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count in the text or pictures of the manual (both passes)."
+        },
+        "hsrMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count in the text or pictures of the manual (both passes)."
+        }
+      }
+    },
+    {
+      "id": "fox-dhx2-factory-2026",
+      "name": "Fox DHX2 Factory",
+      "type": "shock",
+      "modelYears": [
+        2026
+      ],
+      "catalogId": "fox_dhx2_factory_2026",
+      "fields": {
+        "springType": {
+          "value": "coil",
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/3090/shock--2026-dhx2",
+          "retrieved": "2026-12-27",
+          "quote": "Setting Coil Spring Preload",
+          "where": "section heading",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3090/shock--2026-dhx2",
+            "retrieved": "2026-12-27",
+            "quote": "Tighten the preload adjuster just until the spring no longer moves, then turn the preload 8 clicks. / WARNING: Tighten the preload adjuster just until the spring no longer moves, then preload no more than 2 full turns. Preloading the spring more than 2 full turns may cause the spring to coil bind when the shock is bottomed out. This can cause damage to the shock which could lead to a loss of control resulting in SERIOUS INJURY OR DEATH.",
+            "where": "Changing Coil Springs (installing) / Setting Coil Spring Preload (warning)"
+          }
+        },
+        "damperStartTable": {
+          "value": {
+            "unit": "clicks out from closed",
+            "springRateUnit": "lbs/in",
+            "rows": [
+              {
+                "springRate": 200,
+                "lsr": 14,
+                "hsr": 8,
+                "lsc": "11-12",
+                "hsc": "6-7"
+              },
+              {
+                "springRate": 225,
+                "lsr": 14,
+                "hsr": 8,
+                "lsc": "11-12",
+                "hsc": "6-7"
+              },
+              {
+                "springRate": 250,
+                "lsr": 13,
+                "hsr": 7,
+                "lsc": "11-12",
+                "hsc": "6-7"
+              },
+              {
+                "springRate": 275,
+                "lsr": 13,
+                "hsr": 7,
+                "lsc": "11-12",
+                "hsc": "6-7"
+              },
+              {
+                "springRate": 300,
+                "lsr": 12,
+                "hsr": 7,
+                "lsc": "11-12",
+                "hsc": "6-7"
+              },
+              {
+                "springRate": 325,
+                "lsr": 11,
+                "hsr": 6,
+                "lsc": "11-12",
+                "hsc": "6-7"
+              },
+              {
+                "springRate": 350,
+                "lsr": 11,
+                "hsr": 6,
+                "lsc": "9-10",
+                "hsc": "4-5"
+              },
+              {
+                "springRate": 375,
+                "lsr": 10,
+                "hsr": 5,
+                "lsc": "9-10",
+                "hsc": "4-5"
+              },
+              {
+                "springRate": 400,
+                "lsr": 10,
+                "hsr": 5,
+                "lsc": "9-10",
+                "hsc": "4-5"
+              },
+              {
+                "springRate": 425,
+                "lsr": 9,
+                "hsr": 5,
+                "lsc": "9-10",
+                "hsc": "4-5"
+              },
+              {
+                "springRate": 450,
+                "lsr": 8,
+                "hsr": 4,
+                "lsc": "9-10",
+                "hsc": "4-5"
+              },
+              {
+                "springRate": 475,
+                "lsr": 8,
+                "hsr": 4,
+                "lsc": "9-10",
+                "hsc": "4-5"
+              },
+              {
+                "springRate": 500,
+                "lsr": 7,
+                "hsr": 3,
+                "lsc": "9-10",
+                "hsc": "4-5"
+              },
+              {
+                "springRate": 525,
+                "lsr": 6,
+                "hsr": 3,
+                "lsc": "7-8",
+                "hsc": "2-3"
+              },
+              {
+                "springRate": 550,
+                "lsr": 6,
+                "hsr": 2,
+                "lsc": "7-8",
+                "hsc": "2-3"
+              },
+              {
+                "springRate": 575,
+                "lsr": 5,
+                "hsr": 2,
+                "lsc": "7-8",
+                "hsc": "2-3"
+              },
+              {
+                "springRate": 600,
+                "lsr": 4,
+                "hsr": 2,
+                "lsc": "7-8",
+                "hsc": "2-3"
+              },
+              {
+                "springRate": 625,
+                "lsr": 4,
+                "hsr": 1,
+                "lsc": "7-8",
+                "hsc": "2-3"
+              },
+              {
+                "springRate": 650,
+                "lsr": 4,
+                "hsr": 1,
+                "lsc": "7-8",
+                "hsc": "2-3"
+              },
+              {
+                "springRate": 675,
+                "lsr": 3,
+                "hsr": 1,
+                "lsc": "7-8",
+                "hsc": "2-3"
+              },
+              {
+                "springRate": 700,
+                "lsr": 2,
+                "hsr": 1,
+                "lsc": "7-8",
+                "hsc": "2-3"
+              },
+              {
+                "springRate": 725,
+                "lsr": 2,
+                "hsr": 0,
+                "lsc": "7-8",
+                "hsc": "2-3"
+              }
+            ]
+          },
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/3090/shock--2026-dhx2",
+          "retrieved": "2026-12-27",
+          "quote": "200 | 14 | 8 | 11-12 | 6-7; 225 | 14 | 8 | 11-12 | 6-7; 250 | 13 | 7 | 11-12 | 6-7; 275 | 13 | 7 | 11-12 | 6-7; 300 | 12 | 7 | 11-12 | 6-7; 325 | 11 | 6 | 11-12 | 6-7; 350 | 11 | 6 | 9-10 | 4-5; 375 | 10 | 5 | 9-10 | 4-5; 400 | 10 | 5 | 9-10 | 4-5; 425 | 9 | 5 | 9-10 | 4-5; 450 | 8 | 4 | 9-10 | 4-5; 475 | 8 | 4 | 9-10 | 4-5; 500 | 7 | 3 | 9-10 | 4-5; 525 | 6 | 3 | 7-8 | 2-3; 550 | 6 | 2 | 7-8 | 2-3; 575 | 5 | 2 | 7-8 | 2-3; 600 | 4 | 2 | 7-8 | 2-3; 625 | 4 | 1 | 7-8 | 2-3; 650 | 4 | 1 | 7-8 | 2-3; 675 | 3 | 1 | 7-8 | 2-3; 700 | 2 | 1 | 7-8 | 2-3; 725 | 2 | 0 | 7-8 | 2-3",
+          "where": "Recommended Starting Damper Settings (DHX2), 'SRING RATE | LSR | HSR | LSC | HSC'",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3090/shock--2026-dhx2",
+            "retrieved": "2026-12-27",
+            "quote": "Header as printed: \"SRING RATE | LSR | HSR | LSC | HSC\" (no unit printed)",
+            "where": "Recommended Starting Damper Settings (DHX2)"
+          }
+        },
+        "reboundMode": {
+          "value": "split",
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/3090/shock--2026-dhx2",
+          "retrieved": "2026-12-27",
+          "quote": "LSR | HSR",
+          "where": "damper table",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3090/shock--2026-dhx2",
+            "retrieved": "2026-12-27",
+            "quote": "\"*High-speed Rebound (HSR) ... *DHX2 Factory Series only\"; \"*High-speed Compression (HSC) ... *Factory Series only\"; LSR and LSC without asterisk",
+            "where": "Adjusting Rebound / Adjusting Compression Damping (DHX2 Factory and Performance Elite Series); pictures label all four, LSC 3 mm hex, HSC 6 mm hex"
+          }
+        },
+        "adjusters": {
+          "value": [
+            "HSC",
+            "LSC",
+            "HSR",
+            "LSR"
+          ],
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/3090/shock--2026-dhx2",
+          "retrieved": "2026-12-27",
+          "quote": "*DHX2 Factory Series only",
+          "where": "footnotes on HSC and HSR",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3090/shock--2026-dhx2",
+            "retrieved": "2026-12-27",
+            "quote": "\"*High-speed Rebound (HSR) ... *DHX2 Factory Series only\"; \"*High-speed Compression (HSC) ... *Factory Series only\"; LSR and LSC without asterisk",
+            "where": "Adjusting Rebound / Adjusting Compression Damping (DHX2 Factory and Performance Elite Series); pictures label all four, LSC 3 mm hex, HSC 6 mm hex"
+          }
+        },
+        "hasClimbLever": {
+          "value": true,
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/3090/shock--2026-dhx2",
+          "retrieved": "2026-12-27",
+          "quote": "The 2-Position compression lever available on some DHX2 and DHX shocks",
+          "where": "Using the 2-Pos Compression Lever",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3090/shock--2026-dhx2",
+            "retrieved": "2026-12-27",
+            "quote": "The 2-Position compression lever available on some DHX2 and DHX shocks can be used to quickly switch between your pre-set High and Low speed compression settings and a Firm mode for improved climbing.",
+            "where": "Using the 2-Pos Compression Lever (Factory and Performance Elite Series)"
+          },
+          "note": "only on some DHX2 shocks"
+        },
+        "preloadClicks": {
+          "value": 8,
+          "status": "verified",
+          "url": "https://tech.ridefox.com/bike/owners-manuals/3090/shock--2026-dhx2",
+          "retrieved": "2026-12-27",
+          "quote": "then turn the preload 8 clicks",
+          "where": "Setting Coil Spring Preload; no more than 2 full turns",
+          "verifiedBy": {
+            "url": "https://tech.ridefox.com/bike/owners-manuals/3090/shock--2026-dhx2",
+            "retrieved": "2026-12-27",
+            "quote": "Tighten the preload adjuster just until the spring no longer moves, then turn the preload 8 clicks. / WARNING: Tighten the preload adjuster just until the spring no longer moves, then preload no more than 2 full turns. Preloading the spring more than 2 full turns may cause the spring to coil bind when the shock is bottomed out. This can cause damage to the shock which could lead to a loss of control resulting in SERIOUS INJURY OR DEATH.",
+            "where": "Changing Coil Springs (installing) / Setting Coil Spring Preload (warning)"
+          }
+        },
+        "lscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "Total not stated in the manual; ridefox.com/pages/fox-dhx2 names no model year."
+        },
+        "hscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "Total not stated in the manual; ridefox.com/pages/fox-dhx2 names no model year."
+        },
+        "reboundMax": {
+          "value": null,
+          "status": "missing",
+          "note": "Total not stated in the manual; ridefox.com/pages/fox-dhx2 names no model year."
+        },
+        "hsrMax": {
+          "value": null,
+          "status": "missing",
+          "note": "Total not stated in the manual; ridefox.com/pages/fox-dhx2 names no model year."
+        },
+        "sizesAvailable": {
+          "value": null,
+          "status": "missing",
+          "note": "The user-spec drawing (3096) labels length and travel without numbers."
         }
       }
     }

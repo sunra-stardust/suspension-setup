@@ -181,6 +181,25 @@ class AppSmokeTest {
     }
 
     @Test
+    fun `a fork without published click totals can be picked and says so`() {
+        val heading = str(R.string.change_component_hint)
+        compose.onNode(verticalList).performScrollToNode(hasText(heading, substring = true))
+        compose.onAllNodesWithText(heading, substring = true).onFirst().performClick()
+        compose.onNodeWithContentDescription(str(R.string.picker_search_label)).performTextReplacement("38 Factory")
+        compose.onNodeWithText(str(R.string.picker_unpublished_note)).assertExists()
+        compose.onNodeWithText("Fox 38 Factory GRIP X2 — ${str(R.string.picker_travel, 150)}", substring = true).performScrollTo().performClick()
+        compose.waitForIdle()
+
+        // The adjuster has no known upper end, so opening it further must stay possible.
+        val hsc = "${str(R.string.prefix_gabel)} ${str(R.string.label_hsc)}"
+        val open = str(R.string.rotation_ccw_description, hsc, str(R.string.rotation_caption_softer))
+        compose.onNode(verticalList).performScrollToNode(hasContentDescription(open))
+        repeat(2) { compose.onNodeWithContentDescription(open).performClick() }
+        val expected = compose.activity.resources.getQuantityString(R.plurals.deviation_clicks_opener, 2, 2, str(R.string.reference_maker, "Fox"))
+        compose.onNode(verticalList).performScrollToNode(hasText(expected, substring = true))
+    }
+
+    @Test
     fun `rotating the phone keeps the open form and what was typed`() {
         val heading = str(R.string.change_component_hint)
         compose.onNode(verticalList).performScrollToNode(hasText(heading, substring = true))
@@ -301,9 +320,9 @@ class AppSmokeTest {
         compose.waitForIdle()
         compose.onNode(hasScrollToNodeAction() and hasAnyDescendant(hasText(str(R.string.group_conditions)))).performScrollToNode(hasText("Fox 38", substring = true))
         compose.onNodeWithText("Fox 38", substring = true).performClick()
-        compose.onNodeWithText("Fox 36", substring = true).performScrollTo().performClick()
+        compose.onNodeWithText("Fox 36 Factory GRIP X2 — ${str(R.string.picker_travel, 130)}", substring = true).performScrollTo().performClick()
         compose.waitForIdle()
-        assertEquals("fox36_gripx2", repo.state.value.selectedBike.forkId)
+        assertEquals("fox36_gripx2_130_2025", repo.state.value.selectedBike.forkId)
         compose.onNodeWithText(str(R.string.action_undo)).performClick()
         compose.waitForIdle()
         assertEquals(bike.forkId, repo.state.value.selectedBike.forkId)

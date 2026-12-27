@@ -102,6 +102,10 @@
     <string name="hint_f_psi_unknown">No chart from the maker in the app — read the pressure for your weight off the sticker on the lower leg</string>
     <string name="hint_f_psi_uncovered">%1$s\'s chart covers %2$d–%3$d kg · closest row: %4$d psi · set by sag</string>
     <string name="hint_f_psi_uncovered_temp">%1$s\'s chart covers %2$d–%3$d kg · closest row: %4$d psi at %5$d °C — fill at 20 °C · set by sag</string>
+    <string name="hint_f_psi_one_range">%1$s for %2$d–%3$d kg: %4$d–%5$d psi. You entered this value yourself.</string>
+    <string name="hint_f_psi_one_range_unknown">%1$s for %2$d–%3$d kg: %4$d–%5$d psi. Enter your pressure, then fine-tune it by sag.</string>
+    <string name="hint_f_psi_chart_no_max_temp">%1$s %2$d–%3$d kg: target %4$d psi at %5$d °C — fill at 20 °C · max: see the fork, %1$s\'s documents disagree</string>
+    <string name="hint_f_psi_chart_no_max">%1$s chart %2$d–%3$d kg: %4$d psi · max: see the fork, %1$s\'s documents disagree</string>
     <string name="psi_enter">Enter</string>
     <string name="psi_change">Sticker pressure: %1$d psi — change</string>
     <string name="psi_dialog_title">Pressure from the sticker</string>
@@ -133,6 +137,8 @@
     <string name="hint_s_hsc">hard edges at the rear</string>
     <string name="hint_s_lsr">Bucking, rear kicks up</string>
     <string name="hint_s_hsr">after big landings</string>
+    <string name="hint_s_hsr_chart">%1$s at %2$d lbs: %3$d · after big landings</string>
+    <string name="hint_s_lsr_chart">%1$s at %2$d lbs: %3$d · bucking, rear kicks up</string>
     <string name="hint_s_reb_single">Bucking and behavior after big landings</string>
     <!-- %1$s = manufacturer, %2$d = spring rate, %3$d–%4$d = clicks from closed -->
     <string name="hint_s_lsc_chart">%1$s at %2$d lbs: %3$d–%4$d · bobbing, sagging under motor load</string>
@@ -349,6 +355,7 @@
     <string name="range_preload_generic">per manufacturer</string>
     <string name="range_post_onoff" translatable="false">280–300 psi</string>
     <string name="basics_ranges_footer">Click counts from the manufacturer\'s manual — check them on your own bike.</string>
+    <string name="basics_ranges_unpublished">not published or unclear</string>
 
     <!-- Bikes and Vorlagen (phase 3.3). A "Vorlage" is called "preset" in English. -->
     <string name="bike_generic_name">Bike</string>
@@ -414,9 +421,11 @@
     <string name="picker_close">Close</string>
     <string name="picker_travel">%1$d mm travel</string>
     <string name="picker_stroke" translatable="false">%1$d×%2$s mm</string>
-    <string name="picker_clicks_summary">LSC %1$d · HSC %2$s · rebound %3$s</string>
+    <string name="picker_clicks_summary">LSC %1$s · HSC %2$s · rebound %3$s</string>
+    <string name="picker_unpublished_note">\? = number of clicks not published or unclear</string>
+    <string name="picker_unpublished" translatable="false">\?</string>
     <string name="picker_none" translatable="false">–</string>
-    <string name="picker_split_rebound" translatable="false">LSR %1$d / HSR %2$d</string>
+    <string name="picker_split_rebound" translatable="false">LSR %1$s / HSR %2$s</string>
     <string name="picker_has_chart">Pressure and rebound from the manufacturer chart</string>
     <string name="picker_has_lever">with climb lever</string>
     <!-- Model years the catalog's source documents cover. %1$s = "2025" or "2025, 2026". -->

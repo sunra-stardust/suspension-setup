@@ -16,11 +16,14 @@ data class ForkModel(
     val id: String,
     val displayName: String,
     val travelMm: Int,
-    val lscMax: Int,
+    /** Clicks from closed to fully open; null = the maker publishes no total, or its documents disagree. */
+    val lscMax: Int?,
+    /** Null = no HSC adjuster, unless [hscUnpublished]. */
     val hscMax: Int?,
     val reboundMode: ReboundMode,
-    /** LSR max when [ReboundMode.SPLIT], the single rebound max otherwise. */
-    val reboundMax: Int,
+    /** LSR max when [ReboundMode.SPLIT], the single rebound max otherwise; null = not published. */
+    val reboundMax: Int?,
+    /** Null = no HSR adjuster, unless [hsrUnpublished]. */
     val hsrMax: Int?,
     /** Manufacturer air-pressure chart by rider weight; null = no verified chart (custom). */
     val pressureChart: WeightChart?,
@@ -48,8 +51,13 @@ data class ForkModel(
     val needsCheck: Boolean = false,
     /** Maker's table with ranges instead of values: a hint for the rider, never a preselected pressure. */
     val pressureRanges: PressureRanges? = null,
+    /** The adjuster exists, but its number of clicks isn't published: [hscMax]/[hsrMax] are null. */
+    val hscUnpublished: Boolean = false,
+    val hsrUnpublished: Boolean = false,
 ) {
     val isCustom: Boolean get() = id == CUSTOM_ID
+    val hasHsc: Boolean get() = hscMax != null || hscUnpublished
+    val hasHsr: Boolean get() = hsrMax != null || hsrUnpublished
 }
 
 /** How a rear shock is sprung: coil (spring rate in lbs) or air (pressure in psi). */
@@ -67,10 +75,11 @@ data class ShockModel(
     /** Stroke in mm; can be fractional (e.g. 62.5). */
     val strokeMm: Double,
     val eyeToEyeMm: Int,
-    val lscMax: Int,
+    /** Click totals as in [ForkModel]: null = not published. */
+    val lscMax: Int?,
     val hscMax: Int?,
     val reboundMode: ReboundMode,
-    val reboundMax: Int,
+    val reboundMax: Int?,
     val hsrMax: Int?,
     val hasClimbLever: Boolean,
     /** Installed spring for custom shocks; catalog shocks use the bike's stock spring. */
@@ -89,8 +98,13 @@ data class ShockModel(
     val spring: SpringType = SpringType.COIL,
     /** Manufacturer damping starts by spring rate; null = no verified table for this model. */
     val dampingChart: SpringChart? = null,
+    /** The adjuster exists, but its number of clicks isn't published: [hscMax]/[hsrMax] are null. */
+    val hscUnpublished: Boolean = false,
+    val hsrUnpublished: Boolean = false,
 ) {
     val isCustom: Boolean get() = id == CUSTOM_ID
+    val hasHsc: Boolean get() = hscMax != null || hscUnpublished
+    val hasHsr: Boolean get() = hsrMax != null || hsrUnpublished
     val isAir: Boolean get() = spring == SpringType.AIR
 }
 

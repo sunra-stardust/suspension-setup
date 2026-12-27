@@ -29,6 +29,61 @@ class CatalogDataTest {
     private val gripX2Lsr = WeightChart(listOf(9.0, 8.0, 7.0, 7.0, 7.0, 7.0, 6.0, 5.0, 4.0, 3.0, 3.0, 2.0, 1.0))
     private val gripX2Hsr = WeightChart(listOf(8.0, 7.0, 7.0, 6.0, 6.0, 5.0, 4.0, 4.0, 3.0, 2.0, 1.0, 0.0, 0.0))
 
+    private val grip2Lsr = WeightChart(listOf(9.0, 8.0, 7.0, 7.0, 6.0, 6.0, 5.0, 4.0, 4.0, 3.0, 2.0, 2.0, 1.0))
+    private val grip2Hsr = WeightChart(listOf(8.0, 7.0, 6.0, 6.0, 5.0, 5.0, 4.0, 3.0, 3.0, 2.0, 1.0, 1.0, 0.0))
+    private val fox40Rebound = WeightChart(listOf(10.0, 9.0, 8.0, 8.0, 7.0, 7.0, 6.0, 5.0, 5.0, 4.0, 3.0, 3.0, 2.0))
+    private val fox36Psi = WeightChart(listOf(66.0, 70.0, 74.0, 78.0, 82.0, 86.0, 89.0, 94.0, 99.0, 105.0, 109.0, 113.0, 117.0))
+    private val fox38Psi = WeightChart(listOf(72.0, 76.0, 80.0, 84.0, 89.0, 93.0, 97.0, 102.0, 106.0, 110.0, 114.0, 119.0, 123.0))
+    private val fox38Psi2027 = WeightChart(listOf(54.0, 58.0, 62.0, 67.0, 71.0, 75.0, 80.0, 84.0, 88.0, 93.0, 97.0, 100.0, 104.0))
+
+    /** Fox 40: ranges for four weight bands, one air chamber. */
+    private val fox40Ranges = PressureRanges(
+        listOf(
+            PressureRangeRow(54..68, 52..64),
+            PressureRangeRow(68..82, 64..76),
+            PressureRangeRow(82..95, 76..87),
+            PressureRangeRow(95..113, 87..101),
+        ),
+    )
+
+    /** Forks from Fox's manuals: starting values and tables, but no click totals (GRIP2: LSC only). */
+    private fun foxManualFork(
+        id: String, name: String, travelMm: Int, psi: WeightChart?, maxPsi: Double?, lsr: WeightChart, hsr: WeightChart,
+        spacersStock: Int?, spacersMax: Int,
+    ) = ForkModel(
+        id = id, displayName = name, travelMm = travelMm,
+        lscMax = if ("grip2" in id) 16 else null, hscMax = null, reboundMode = ReboundMode.SPLIT, reboundMax = null, hsrMax = null,
+        pressureChart = psi, maxPressurePsi = maxPsi, lsrChart = lsr, hsrChart = hsr,
+        spacersStock = spacersStock, spacersMax = spacersMax, chartSource = "Fox", lscStart = 10, hscStart = 5,
+        pressureRanges = if (psi == null) fox40Ranges else null, hscUnpublished = true, hsrUnpublished = true,
+    )
+
+    private fun fox36Grip2(mm: Int, stock: Int, max: Int) =
+        foxManualFork("fox36_grip2_$mm", "Fox 36 GRIP2", mm, fox36Psi, 120.0, grip2Lsr, grip2Hsr, stock, max)
+    private fun fox38Grip2(mm: Int, stock: Int, max: Int) =
+        foxManualFork("fox38_grip2_$mm", "Fox 38 GRIP2", mm, fox38Psi, 140.0, grip2Lsr, grip2Hsr, stock, max)
+    private fun fox36X2(id: String, mm: Int, stock: Int?, max: Int) =
+        foxManualFork("fox36_gripx2_$id", "Fox 36 Factory GRIP X2", mm, fox36Psi, 120.0, gripX2Lsr, gripX2Hsr, stock, max)
+    private fun fox38X2(id: String, mm: Int, stock: Int, max: Int) =
+        foxManualFork("fox38_gripx2_$id", "Fox 38 Factory GRIP X2", mm, fox38Psi, 140.0, gripX2Lsr, gripX2Hsr, stock, max)
+    /** 2027: new, lower pressure table; max pressure disputed (issue #17). */
+    private fun fox38X2in2027(mm: Int, stock: Int, max: Int) =
+        foxManualFork("fox38_gripx2_${mm}_2027", "Fox 38 Factory GRIP X2", mm, fox38Psi2027, null, gripX2Lsr, gripX2Hsr, stock, max)
+    private fun fox40(id: String, name: String, mm: Int, stock: Int, max: Int) =
+        foxManualFork(id, name, mm, null, 120.0, fox40Rebound, fox40Rebound, stock, max)
+
+    private val foxManualForks = listOf(
+        fox36Grip2(130, 5, 9), fox36Grip2(140, 4, 8), fox36Grip2(150, 2, 7), fox36Grip2(160, 1, 6), fox36Grip2(170, 0, 5),
+        fox38Grip2(150, 4, 6), fox38Grip2(160, 3, 6), fox38Grip2(170, 2, 5), fox38Grip2(180, 1, 4),
+        fox40("fox40_grip2_190", "Fox 40 GRIP2", 190, 3, 7), fox40("fox40_grip2_203", "Fox 40 GRIP2", 203, 2, 5),
+        fox36X2("130_2025", 130, 5, 9), fox36X2("150_2025", 150, 2, 7), fox36X2("170_2025", 170, 0, 5), fox36X2("140", 140, 4, 8),
+        // 150/160 mm from 2026: Fox's documents swap the factory spacer counts (issue #9)
+        fox36X2("150_2026", 150, null, 7), fox36X2("160_2026", 160, null, 6),
+        fox38X2("150", 150, 4, 6), fox38X2("160", 160, 3, 6), fox38X2("170", 170, 2, 5), fox38X2("180_2026", 180, 1, 4),
+        fox38X2in2027(160, 2, 6), fox38X2in2027(170, 1, 5), fox38X2in2027(180, 1, 4),
+        fox40("fox40_gripx2_190", "Fox 40 Factory GRIP X2", 190, 3, 7), fox40("fox40_gripx2_203", "Fox 40 Factory GRIP X2", 203, 2, 5),
+    )
+
     private val expectedForks = listOf(
         ForkModel(
             id = "fox38_gripx2", displayName = "Fox 38 Factory GRIP X2", travelMm = 180,
@@ -44,7 +99,7 @@ class CatalogDataTest {
             maxPressurePsi = 120.0, lsrChart = gripX2Lsr, hsrChart = gripX2Hsr,
             spacersStock = 1, spacersMax = 6, chartSource = "Fox", lscStart = 10, hscStart = 5,
         ),
-    ) + listOf("m2" to "m.2", "m3" to "m.3").flatMap { (id, name) ->
+    ) + foxManualForks + listOf("m2" to "m.2", "m3" to "m.3").flatMap { (id, name) ->
         listOf(160, 170, 180).map { ohlinsRxf38("ohlins_rxf38_${id}_$it", "Öhlins RXF38 $name Air $it", it) }
     }
 
@@ -70,7 +125,7 @@ class CatalogDataTest {
         pressureRanges = rxf38Ranges,
     )
 
-    private fun shock(id: String, name: String, lsc: Int, hsc: Int?, mode: ReboundMode, reb: Int, hsr: Int?, lever: Boolean, fox: Boolean) =
+    private fun shock(id: String, name: String, lsc: Int?, hsc: Int?, mode: ReboundMode, reb: Int?, hsr: Int?, lever: Boolean, fox: Boolean) =
         ShockModel(
             id = id, displayName = name, strokeMm = 65.0, eyeToEyeMm = 205,
             lscMax = lsc, hscMax = hsc, reboundMode = mode, reboundMax = reb, hsrMax = hsr, hasClimbLever = lever,
@@ -90,10 +145,17 @@ class CatalogDataTest {
         },
     )
 
+    /** The same table with its HSR column (Factory Series only). */
+    private val dhx2FactoryChart2026 = SpringChart(
+        dhx2Chart2026.rows.zip(listOf(8, 8, 7, 7, 7, 6, 6, 5, 5, 5, 4, 4, 3, 3, 2, 2, 2, 1, 1, 1, 1, 0)) { row, hsr -> row.copy(hsr = hsr) },
+    )
+
     private val expectedShocks = listOf(
         shock("fox_dhx2_hsc_lsr", "Fox DHX2 (HSC · LSC · LSR)", 16, 8, ReboundMode.SPLIT, 16, null, lever = true, fox = true)
             .copy(dampingChart = dhx2Chart2026),
         shock("fox_dhx2_coil", "Fox DHX2 Factory", 16, 8, ReboundMode.SPLIT, 16, 8, lever = true, fox = true),
+        shock("fox_dhx2_factory_2026", "Fox DHX2 Factory", null, null, ReboundMode.SPLIT, null, null, lever = true, fox = true)
+            .copy(dampingChart = dhx2FactoryChart2026, hscUnpublished = true, hsrUnpublished = true),
         shock("fox_dhx2_pe", "Fox DHX2 Performance Elite", 16, null, ReboundMode.SPLIT, 16, null, lever = false, fox = true),
         shock("rockshox_superdeluxe_coil", "RockShox Super Deluxe Coil Ultimate", 5, 5, ReboundMode.SINGLE, 20, null, lever = true, fox = false),
         shock("rockshox_vivid_coil", "RockShox Vivid Coil Ultimate", 5, 5, ReboundMode.SINGLE, 20, null, lever = true, fox = false),
@@ -117,7 +179,7 @@ class CatalogDataTest {
         val missing = ComponentCatalog.forks.flatMap { f -> (forkFields - f.provenance.keys).map { "${f.id}.$it" } } +
             ComponentCatalog.shocks.flatMap { s -> (shockFields - s.provenance.keys).map { "${s.id}.$it" } }
         assertTrue(missing.isEmpty(), "Fields without source: $missing")
-        val foxWithoutChart = ComponentCatalog.forks.filter { it.chartSource == "Fox" && (it.pressureChart == null || it.maxPressurePsi == null) }
+        val foxWithoutChart = ComponentCatalog.forks.filter { it.chartSource == "Fox" && it.pressureChart == null && it.pressureRanges == null }
         assertTrue(foxWithoutChart.isEmpty(), "Fox forks lost their chart: ${foxWithoutChart.map { it.id }}")
     }
 
@@ -130,6 +192,34 @@ class CatalogDataTest {
                 assertTrue(fork.modelYears.all { it in source.modelYears }, "${fork.id}.$chart: source ${source.id} does not cover ${fork.modelYears}")
             }
         }
+    }
+
+    @Test
+    fun `every model year of a Fox fork finds exactly one entry per travel`() {
+        val clashes = ComponentCatalog.forks.filter { it.chartSource == "Fox" }
+            .flatMap { f -> f.modelYears.map { year -> Triple(f.displayName, f.travelMm, year) } }
+            .groupBy { it }.filter { it.value.size > 1 }.keys
+        assertTrue(clashes.isEmpty(), "Two entries for the same fork: $clashes")
+        fun years(prefix: String) = ComponentCatalog.forks.filter { it.id.startsWith(prefix) }.flatMap { it.modelYears }.toSortedSet().toList()
+        for (size in listOf(36, 38, 40)) {
+            assertEquals(listOf(2021, 2022, 2023, 2024), years("fox${size}_grip2"))
+            assertEquals(listOf(2025, 2026, 2027), years("fox${size}_gripx2"))
+        }
+    }
+
+    @Test
+    fun `a click total without a value must say it is unpublished`() {
+        fun json(lsc: String) = """
+            {"schemaVersion":1,"sources":{"s":{"title":"t","url":"u","modelYears":[2025],"retrieved":"2026-01-01"}},
+             "forks":[{"id":"x","name":"X","maker":"M","modelYears":[2025],
+               "travelMm":{"value":150,"source":"s"},"lscMax":$lsc,"hscMax":{"value":null,"source":"s"},
+               "reboundMode":{"value":"single","source":"s"},"reboundMax":{"value":10,"source":"s"},"hsrMax":{"value":null,"unpublished":true,"source":"s"}
+             }],"shocks":[]}
+        """.trimIndent()
+        assertThrows<IllegalArgumentException> { CatalogJson.parse(json("""{"value":null,"source":"s"}""")) }
+        assertThrows<IllegalArgumentException> { CatalogJson.parse(json("""{"value":9,"unpublished":true,"source":"s"}""")) }
+        val fork = CatalogJson.parse(json("""{"value":null,"unpublished":true,"source":"s"}""")).forks.single()
+        assertEquals(listOf(null, false, true), listOf(fork.lscMax, fork.hasHsc, fork.hasHsr))
     }
 
     @Test
@@ -184,7 +274,7 @@ class CatalogDataTest {
         assertEquals(StockPart(null, "Fox Float X Performance", eyeToEyeMm = 230, strokeMm = 65.0, spring = SpringType.AIR), part("santacruz_megatower_90_2026", fork = false))
         assertEquals(StockPart(null, "RockShox ZEB Select+", travelMm = 170), part("trek_slash_98_xt_di2_gen6", fork = true))
         assertEquals(StockPart(null, "RockShox Vivid Select+", eyeToEyeMm = 230, strokeMm = 65.0, spring = SpringType.AIR), part("trek_slash_98_xt_di2_gen6", fork = false))
-        assertEquals(StockPart(null, "Fox 36 Float Factory GRIP X2", travelMm = 150), part("cube_stereo_c62_slt_2027", fork = true))
+        assertEquals(StockPart("fox36_gripx2_150_2026", "Fox 36 Float Factory GRIP X2", travelMm = 150), part("cube_stereo_c62_slt_2027", fork = true))
         assertEquals(StockPart(null, "Fox Float X Factory", eyeToEyeMm = 210, strokeMm = 55.0, spring = SpringType.AIR), part("cube_stereo_c62_slt_2027", fork = false))
         assertEquals(StockPart("ohlins_rxf38_m2_170", "Öhlins RXF38 m.2", travelMm = 170), part("yt_capra_mx_core3_cf", fork = true))
         assertEquals(StockPart(null, "Öhlins TTX22 m.2", eyeToEyeMm = 230, strokeMm = 65.0), part("yt_capra_mx_core3_cf", fork = false))

@@ -67,7 +67,8 @@ value and **not** the URL. It finds the maker's document itself and answers valu
 ## 4. Promote into the app catalog
 
 Only for forks and shocks whose fields needed by `catalog.json` (see `CatalogJson.kt`,
-`CatalogDataTest`) are all `verified`: add or update the catalog entry per skill `catalog-data`
+`CatalogDataTest`) are all `verified` — click totals may be `missing` or `conflict`, they go in as
+"unpublished" (skill `catalog-data`): add or update the catalog entry per skill `catalog-data`
 (sources, model years, notes; `CatalogDataTest` pins the new values; README source table),
 set `catalogId`.
 

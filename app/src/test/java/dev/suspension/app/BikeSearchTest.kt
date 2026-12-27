@@ -47,7 +47,7 @@ class BikeSearchTest {
 
         val rockShox = groupByMaker(ComponentCatalog.shocks, "rockshox", { it.maker }, { it.displayName })
         assertEquals(listOf("RockShox"), rockShox.map { it.first })
-        assertEquals(listOf("Fox DHX2 Factory"), groupByMaker(ComponentCatalog.shocks, "dhx2 factory", { it.maker }, { it.displayName }).flatMap { g -> g.second.map { it.displayName } })
+        assertEquals(listOf("Fox DHX2 Factory", "Fox DHX2 Factory"), groupByMaker(ComponentCatalog.shocks, "dhx2 factory", { it.maker }, { it.displayName }).flatMap { g -> g.second.map { it.displayName } })
         assertEquals(emptyList<Any>(), groupByMaker(ComponentCatalog.shocks, "Öhlins", { it.maker }, { it.displayName }))
     }
 }

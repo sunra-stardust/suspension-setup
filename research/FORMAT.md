@@ -41,7 +41,8 @@ Check and regenerate: `python3 scripts/research.py check && python3 scripts/rese
 ```
 
 Bike files use `"models"` instead of `"products"`, without `type`/`catalogId`.
-`catalogId` links a product to its `catalog.json` entry once promoted (else `null`).
+`catalogId` links a product to its `catalog.json` entry once promoted (else `null`); with one catalog
+entry per travel it names one of them.
 
 ## Value object — every field
 
