@@ -7,10 +7,13 @@ plugins {
 
 tasks.register("verify") {
     group = "verification"
-    description = "Full check: unit + UI tests (both flavors) and debug builds. Must pass before every push."
+    description = "Full check: unit + UI tests and Android Lint (both flavors), debug builds. Must pass before every push."
     dependsOn(
         ":app:testGithubDebugUnitTest",
         ":app:testPlayDebugUnitTest",
+        // Errors fail the build, warnings are only reported.
+        ":app:lintGithubDebug",
+        ":app:lintPlayDebug",
         ":app:assembleGithubDebug",
         ":app:assemblePlayDebug",
     )

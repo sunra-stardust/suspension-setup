@@ -307,6 +307,7 @@ private fun MyBikeCard(data: CareData, today: LocalDate, bike: BikeTraits, actio
     }
     val showDenied = CareReminders.needsPermission() && !permissionGranted && (denied || data.remindersEnabled)
 
+    val clearDate = stringResource(R.string.care_date_clear)
     CareCardFrame(stringResource(R.string.care_bike_title), null) {
         GroupCard {
             ValueRow(
@@ -318,7 +319,7 @@ private fun MyBikeCard(data: CareData, today: LocalDate, bike: BikeTraits, actio
                         context = context,
                         initial = data.purchaseDate ?: today,
                         max = today,
-                        clearLabel = context.getString(R.string.care_date_clear),
+                        clearLabel = clearDate,
                         onClear = if (data.purchaseDate != null) ({ actions.onPurchaseDate(null) }) else null,
                         onPicked = { actions.onPurchaseDate(it) },
                     )

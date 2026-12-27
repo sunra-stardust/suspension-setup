@@ -311,7 +311,7 @@
     <string name="basics_targets_row_5_label">Shock descending</string>
     <string name="basics_targets_row_6_label">Spring too soft from</string>
     <string name="basics_targets_value" translatable="false">%1$s mm · %2$d %%</string>
-    <string name="basics_targets_footer">Fox recommends 15–20 % sag on the fork and about 30 % on a coil shock — the fork deliberately runs less sag. That\'s normal.</string>
+    <string name="basics_targets_footer" formatted="false">Fox recommends 15–20 % sag on the fork and about 30 % on a coil shock — the fork deliberately runs less sag. That\'s normal.</string>
 
     <string name="basics_temp_title">Temperature</string>
     <string name="basics_temp_setup">In Setup you set the riding temperature (base 20 °C). Air pressure and tires then show the fill pressure at 20 °C that reaches the target at that temperature — if you pump up outside, take the target from the hint. Clicks follow the oil: cold = opened further, warm = closed further.</string>

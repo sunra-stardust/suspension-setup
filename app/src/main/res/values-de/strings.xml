@@ -264,7 +264,7 @@
     <string name="basics_targets_row_4_label">Dämpfer Klettern</string>
     <string name="basics_targets_row_5_label">Dämpfer Abfahrt</string>
     <string name="basics_targets_row_6_label">Feder zu weich ab</string>
-    <string name="basics_targets_footer">Fox empfiehlt 15–20 % Sag an der Gabel und rund 30 % am Coil-Dämpfer — die Gabel läuft bewusst mit weniger Sag. Das ist normal.</string>
+    <string name="basics_targets_footer" formatted="false">Fox empfiehlt 15–20 % Sag an der Gabel und rund 30 % am Coil-Dämpfer — die Gabel läuft bewusst mit weniger Sag. Das ist normal.</string>
 
     <string name="basics_temp_title">Temperatur</string>
     <string name="basics_temp_setup">In Setup stellst du die Fahrtemperatur ein (Basis 20 °C). Luftdruck und Reifen zeigen dann den Fülldruck bei 20 °C, mit dem du bei dieser Temperatur auf den Zielwert kommst — wer draußen pumpt, nimmt den Zielwert aus dem Hinweis. Die Klicks folgen dem Öl: kalt = weiter aufgedreht, warm = weiter zugedreht.</string>
