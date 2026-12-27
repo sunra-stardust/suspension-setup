@@ -150,7 +150,7 @@ private fun AppRoot(updates: UpdateViewModel?, careRequest: Int, onLanguageChang
     val fork = BikeParts.fork(bike, profile).let { if (it.isCustom) it.copy(displayName = it.displayName.ifBlank { customForkName }) else it }
     val shock = BikeParts.shock(bike, profile).let { if (it.isCustom) it.copy(displayName = it.displayName.ifBlank { customShockName }) else it }
 
-    var overlay by remember { mutableStateOf(PickerOverlay.NONE) }
+    var overlay by rememberSaveable { mutableStateOf(PickerOverlay.NONE) }
 
     // What the app knows about this bike's parts: texts that name a motor, maker or part follow it.
     val traits = BikeTraits.of(profile, fork, shock, bike.catalogBikeId?.let(ComponentCatalog::bikeById))

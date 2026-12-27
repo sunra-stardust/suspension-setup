@@ -100,7 +100,7 @@
 
     <string name="sag_percent_hint">%1$s %% Sag</string>
 
-    <string name="setup_footer_note">Wo eine Herstellertabelle existiert, kommen Luftdruck und Gabel-Zugstufe daraus — passend zu deinem Gewicht. Temperatur und Gewicht ändern nur Werte, die du nicht selbst verstellt hast: eigene Änderungen bleiben fest. Alle übrigen Klickwerte sind Startwerte; die Werksempfehlung für deine Einheit liefert der Hersteller (Fox: 4-stellige ID auf ridefox.com).</string>
+    <string name="setup_footer_note">Wo eine Herstellertabelle existiert, kommen Luftdruck und Gabel-Zugstufe daraus — passend zu deinem Gewicht. Eigene Änderungen gelten als Abstand zum Startwert: Verschieben Temperatur oder Gewicht den Startwert, wandert dein Wert mit. Alle übrigen Klickwerte sind Startwerte; die Werksempfehlung für deine Einheit liefert der Hersteller (Fox: 4-stellige ID auf ridefox.com).</string>
 
     <string name="diagnose_search_placeholder">Symptom suchen — z. B. nervös, taucht, springt</string>
 
@@ -201,6 +201,8 @@
     <string name="safe_mode_continue">Trotzdem starten</string>
 
     <string name="reset_button">Alle Werte auf Startwerte zurücksetzen</string>
+    <string name="reset_confirm">Alle Werte dieses Bikes in jeder Vorlage zurücksetzen? Basis bekommt die Startwerte, die anderen Vorlagen ihr Fahrprofil. Deine eigenen Änderungen gehen verloren.</string>
+    <string name="reset_confirm_action">Zurücksetzen</string>
     <string name="basics_persistence_note">Änderungen werden nur auf diesem Gerät gespeichert.</string>
 
     <string name="basics_language_title">Sprache</string>
@@ -691,7 +693,7 @@
     <string name="diag_explanation_11_generic">Stimmt der Sag, regelt die Progression der Luftfeder den Durchschlagschutz. Luftdruck nur so weit anheben, dass der Sag im Zielbereich bleibt.</string>
     <string name="diag_explanation_12_generic">Vorspannung ist nur zur Sag-Feinjustage da und ersetzt keine Federrate.</string>
     <string name="diag_explanation_13_generic">Lässt sich der Sag mit der Vorspannung nicht erreichen, braucht es eine andere Feder.</string>
-    <string name="setup_footer_note_generic">Wo eine Herstellertabelle existiert, kommen Luftdruck und Gabel-Zugstufe daraus — passend zu deinem Gewicht. Temperatur und Gewicht ändern nur Werte, die du nicht selbst verstellt hast: eigene Änderungen bleiben fest. Alle übrigen Klickwerte sind Startwerte; die Werksempfehlung für deine Einheit liefert der Hersteller.</string>
+    <string name="setup_footer_note_generic">Wo eine Herstellertabelle existiert, kommen Luftdruck und Gabel-Zugstufe daraus — passend zu deinem Gewicht. Eigene Änderungen gelten als Abstand zum Startwert: Verschieben Temperatur oder Gewicht den Startwert, wandert dein Wert mit. Alle übrigen Klickwerte sind Startwerte; die Werksempfehlung für deine Einheit liefert der Hersteller.</string>
     <string name="basics_targets_footer_generic">Die Gabel läuft bewusst mit weniger Sag als der Dämpfer. Das ist normal.</string>
 
     <!-- Air shocks (no spring rate, no preload) and e-bikes with a drive other than Bosch. %1$d = start pressure in psi, %2$d = riding temperature. -->

@@ -35,6 +35,16 @@ object ReleaseManifests {
         )
     }.getOrNull()?.takeIf { it.isValid() }
 
+    /** The same format [parse] reads; used to remember an available update across app starts. */
+    fun toJson(manifest: ReleaseManifest): String = JSONObject()
+        .put("versionCode", manifest.versionCode)
+        .put("versionName", manifest.versionName)
+        .put("tag", manifest.tag)
+        .put("apkAssetName", manifest.apkAssetName)
+        .put("sha256", manifest.sha256)
+        .put("notes", manifest.notes)
+        .toString()
+
     private fun ReleaseManifest.isValid(): Boolean =
         versionCode > 0 &&
             versionName.isNotBlank() &&

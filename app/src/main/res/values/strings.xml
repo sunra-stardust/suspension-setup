@@ -134,7 +134,7 @@
     <!-- %% escapes the literal percent sign in a format string. -->
     <string name="sag_percent_hint">%1$s %% sag</string>
 
-    <string name="setup_footer_note">Where a manufacturer chart exists, air pressure and fork rebound come from it — matched to your weight. Temperature and weight only change values you haven\'t adjusted yourself: your own changes stay put. All other click values are starting points; the factory recommendation for your unit comes from the manufacturer (Fox: 4-digit ID on ridefox.com).</string>
+    <string name="setup_footer_note">Where a manufacturer chart exists, air pressure and fork rebound come from it — matched to your weight. Your own changes are kept as a difference to the starting value: when temperature or weight move the starting value, your value moves with it. All other click values are starting points; the factory recommendation for your unit comes from the manufacturer (Fox: 4-digit ID on ridefox.com).</string>
 
     <string name="diagnose_search_placeholder">Search symptom — e.g. nervous, dives, bucks</string>
 
@@ -240,6 +240,8 @@
     <string name="safe_mode_continue">Start anyway</string>
 
     <string name="reset_button">Reset all values to starting values</string>
+    <string name="reset_confirm">Reset all values of this bike in every preset? Base goes back to the starting values, the other presets to their riding profile. Your own changes are lost.</string>
+    <string name="reset_confirm_action">Reset</string>
     <string name="basics_persistence_note">Changes are saved on this device only.</string>
 
     <!-- Language choice on Basics. Language names are written in their own language. -->
@@ -760,7 +762,7 @@
     <string name="diag_explanation_11_generic">Once sag is right, the air spring\'s progression sets bottom-out resistance. Only add air pressure as far as sag stays in the target range.</string>
     <string name="diag_explanation_12_generic">Preload is only for fine-tuning sag and doesn\'t replace spring rate.</string>
     <string name="diag_explanation_13_generic">If preload can\'t reach the sag, you need a different spring.</string>
-    <string name="setup_footer_note_generic">Where a manufacturer chart exists, air pressure and fork rebound come from it — matched to your weight. Temperature and weight only change values you haven\'t adjusted yourself: your own changes stay put. All other click values are starting points; the factory recommendation for your unit comes from the manufacturer.</string>
+    <string name="setup_footer_note_generic">Where a manufacturer chart exists, air pressure and fork rebound come from it — matched to your weight. Your own changes are kept as a difference to the starting value: when temperature or weight move the starting value, your value moves with it. All other click values are starting points; the factory recommendation for your unit comes from the manufacturer.</string>
     <string name="basics_targets_footer_generic">The fork deliberately runs less sag than the shock. That\'s normal.</string>
 
     <!-- Air shocks (no spring rate, no preload) and e-bikes with a drive other than Bosch. %1$d = start pressure in psi, %2$d = riding temperature. -->

@@ -18,7 +18,9 @@ import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.assertCountEquals
 import androidx.compose.ui.test.onLast
 import androidx.compose.ui.test.onNodeWithContentDescription
+import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performTextInput
+import androidx.compose.ui.test.performTextReplacement
 import androidx.test.core.app.ActivityScenario
 import androidx.test.core.app.ApplicationProvider
 import dev.suspension.app.data.AppLanguage
@@ -85,6 +87,9 @@ class AppSmokeTest {
         compose.onNodeWithText(str(R.string.tab_basics)).performClick()
         compose.onNode(hasScrollAction()).performScrollToNode(hasText(str(R.string.reset_button)))
         compose.onNodeWithText(str(R.string.reset_button)).performClick()
+        // Nothing happens before the rider confirms.
+        compose.onNodeWithText(str(R.string.reset_confirm)).assertIsDisplayed()
+        compose.onNodeWithText(str(R.string.reset_confirm_action)).performClick()
 
         compose.onNodeWithText(str(R.string.scenario_downhill)).performClick()
         val expected = str(R.string.deviation_amount, "+4", str(R.string.unit_psi), str(R.string.reference_maker, "Fox"))
@@ -145,6 +150,42 @@ class AppSmokeTest {
         compose.onNodeWithText(str(R.string.picker_close)).performClick()
 
         compose.onNodeWithText(str(R.string.app_header_title, "Strive"), substring = true).assertIsDisplayed()
+    }
+
+    @Test
+    fun `Back leaves the pickers one step at a time instead of closing the app`() {
+        fun back() {
+            compose.activity.runOnUiThread { compose.activity.onBackPressedDispatcher.onBackPressed() }
+            compose.waitForIdle()
+        }
+        val title = str(R.string.app_header_title, str(R.string.bike_level_rr_name))
+        compose.onNodeWithText(title, substring = true).performClick()
+        compose.onNodeWithText(str(R.string.bike_new)).performClick()
+        compose.onNodeWithText("Canyon").performClick()
+
+        back()
+        compose.onNodeWithText("Mondraker").assertExists() // the list of makers again
+        back()
+        compose.onNodeWithText(str(R.string.bikes_title)).assertIsDisplayed()
+        back()
+        compose.onNodeWithText(title, substring = true).assertIsDisplayed()
+        assertEquals(false, compose.activity.isFinishing)
+    }
+
+    @Test
+    fun `rotating the phone keeps the open form and what was typed`() {
+        val heading = str(R.string.change_component_hint)
+        compose.onNode(verticalList).performScrollToNode(hasText(heading, substring = true))
+        compose.onAllNodesWithText(heading, substring = true).onFirst().performClick()
+        val name = str(R.string.picker_custom_name_label)
+        compose.onNodeWithContentDescription(name).performScrollTo().performTextReplacement("Lyrik 2025")
+
+        compose.activityRule.scenario.recreate()
+        compose.waitForIdle()
+
+        compose.onNodeWithText(str(R.string.picker_title_fork)).assertExists()
+        compose.onNodeWithContentDescription(name).performScrollTo()
+        compose.onNodeWithText("Lyrik 2025").assertExists()
     }
 
     @Test

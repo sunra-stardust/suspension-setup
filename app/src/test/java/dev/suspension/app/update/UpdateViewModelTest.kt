@@ -24,7 +24,7 @@ class UpdateViewModelTest {
         var downloadResult: Result<File> = Result.success(File("app.apk")),
         var installResult: InstallStart = InstallStart.STARTED,
     ) : Updater {
-        override val installedVersionCode = 19L
+        override var installedVersionCode = 19L
         var installs = 0
         override suspend fun fetchLatest() = latest.getOrThrow()
         override suspend fun download(manifest: ReleaseManifest, onProgress: (Float) -> Unit): File {
@@ -83,6 +83,45 @@ class UpdateViewModelTest {
         now += 60_000
         vm.autoCheck()
         assertEquals(UpdateState.Available(manifest), vm.state.value, "second check within 12 h is skipped")
+    }
+
+    @Test
+    fun `a found update is still offered after a restart within the interval`() {
+        val prefs = FakePrefs()
+        val now = 50_000_000_000L
+        val updater = FakeUpdater(Result.success(manifest))
+        UpdateViewModel(updater, prefs, clock = { now }).autoCheck()
+
+        updater.latest = Result.failure(IllegalStateException("must not be called"))
+        val restarted = UpdateViewModel(updater, prefs, clock = { now + 60_000 })
+        restarted.autoCheck()
+        assertEquals(UpdateState.Available(manifest), restarted.state.value)
+    }
+
+    @Test
+    fun `a stored update that is installed by now is no longer offered`() {
+        val prefs = FakePrefs()
+        val now = 50_000_000_000L
+        val updater = FakeUpdater(Result.success(manifest))
+        UpdateViewModel(updater, prefs, clock = { now }).autoCheck()
+
+        updater.installedVersionCode = manifest.versionCode
+        val restarted = UpdateViewModel(updater, prefs, clock = { now + 60_000 })
+        restarted.autoCheck()
+        assertEquals(UpdateState.Idle, restarted.state.value)
+    }
+
+    @Test
+    fun `an offline start does not block the next check`() {
+        val prefs = FakePrefs()
+        val now = 50_000_000_000L
+        val updater = FakeUpdater(Result.failure(IOException("offline")))
+        UpdateViewModel(updater, prefs, clock = { now }).autoCheck()
+
+        updater.latest = Result.success(manifest)
+        val online = UpdateViewModel(updater, prefs, clock = { now + 60_000 })
+        online.autoCheck()
+        assertEquals(UpdateState.Available(manifest), online.state.value)
     }
 
     @Test

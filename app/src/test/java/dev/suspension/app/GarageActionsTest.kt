@@ -185,4 +185,40 @@ class GarageActionsTest {
         assertFalse(saved.needsCheck)
         assertEquals(20, saved.lscMax)
     }
+
+    // --- Choosing parts ------------------------------------------------------------------------
+
+    private fun editsAfter(change: (org.json.JSONObject) -> Unit): Map<String, Map<String, Edit>> {
+        val d = doc()
+        change(d)
+        return GarageJson.parse(d).selectedBike.edits
+    }
+
+    @Test
+    fun `choosing the part that is already fitted keeps every value`() {
+        val before = GarageJson.parse(doc()).selectedBike.edits
+        assertEquals(before, editsAfter { GarageDoc.selectFork(it, "b-1", BikeProfiles.levelRr.stockForkId) })
+        assertEquals(before, editsAfter { GarageDoc.selectShock(it, "b-1", BikeProfiles.levelRr.stockShockId) })
+    }
+
+    @Test
+    fun `another part drops only that part's values`() {
+        val edits = editsAfter { GarageDoc.selectFork(it, "b-1", "fox36_gripx2") }
+        assertEquals(mapOf("basis" to mapOf("s_rate" to Edit.Delta(50.0))), edits)
+    }
+
+    @Test
+    fun `renaming or correcting the own part keeps its values, a different own part drops them`() {
+        val d = doc()
+        val own = ComponentCatalog.forks.first().copy(id = CUSTOM_ID, displayName = "Meine Gabel", pressureChart = null)
+        GarageDoc.selectFork(d, "b-1", CUSTOM_ID, own)
+        GarageDoc.setEdit(d, "b-1", "basis", "f_lsc", Edit.Delta(-2.0))
+
+        GarageDoc.selectFork(d, "b-1", CUSTOM_ID, own.copy(displayName = "Lyrik"))
+        assertEquals(Edit.Delta(-2.0), GarageJson.parse(d).selectedBike.editsFor("basis")["f_lsc"], "only renamed")
+        GarageDoc.selectFork(d, "b-1", CUSTOM_ID, own.copy(displayName = "Lyrik", lscMax = 15))
+        assertEquals(Edit.Delta(-2.0), GarageJson.parse(d).selectedBike.editsFor("basis")["f_lsc"], "click range corrected")
+        GarageDoc.selectFork(d, "b-1", CUSTOM_ID, own.copy(displayName = "ZEB", lscMax = 12))
+        assertNull(GarageJson.parse(d).selectedBike.editsFor("basis")["f_lsc"], "another fork")
+    }
 }

@@ -268,19 +268,45 @@ object GarageDoc {
         }
     }
 
+    /** Fits a fork. The fork's values are dropped only when it really is another one ([changesFork]). */
     fun selectFork(doc: JSONObject, bikeId: String, forkId: String, custom: ForkModel? = null) {
+        val otherPart = changesFork(doc, bikeId, forkId, custom)
         val bike = bikeJson(doc, bikeId)
         bike.put("forkId", forkId)
         if (custom != null) bike.put("customFork", GarageJson.customForkJson(custom))
-        clearEdits(doc, bikeId, "f_")
+        if (otherPart) clearEdits(doc, bikeId, "f_")
     }
 
     fun selectShock(doc: JSONObject, bikeId: String, shockId: String, custom: ShockModel? = null) {
+        val otherPart = changesShock(doc, bikeId, shockId, custom)
         val bike = bikeJson(doc, bikeId)
         bike.put("shockId", shockId)
         if (custom != null) bike.put("customShock", GarageJson.customShockJson(custom))
-        clearEdits(doc, bikeId, "s_")
+        if (otherPart) clearEdits(doc, bikeId, "s_")
     }
+
+    /**
+     * Whether this choice puts another fork on the bike. Tapping the fitted fork again doesn't; the
+     * rider's own fork counts as the same one while its name or its adjusters stay (a rename or a
+     * corrected click range is still the same part).
+     */
+    fun changesFork(doc: JSONObject, bikeId: String, forkId: String, custom: ForkModel? = null): Boolean {
+        val bike = bikeJson(doc, bikeId)
+        if (bike.getString("forkId") != forkId) return true
+        val old = bike.optJSONObject("customFork") ?: return false
+        return custom != null && isOtherOwnPart(old, GarageJson.customForkJson(custom))
+    }
+
+    fun changesShock(doc: JSONObject, bikeId: String, shockId: String, custom: ShockModel? = null): Boolean {
+        val bike = bikeJson(doc, bikeId)
+        if (bike.getString("shockId") != shockId) return true
+        val old = bike.optJSONObject("customShock") ?: return false
+        return custom != null && isOtherOwnPart(old, GarageJson.customShockJson(custom))
+    }
+
+    private fun isOtherOwnPart(old: JSONObject, new: JSONObject): Boolean =
+        old.optString("name").trim() != new.optString("name").trim() &&
+            listOf("lscMax", "hscMax", "reboundSplit", "reboundMax", "hsrMax", "spring").any { old.opt(it)?.toString() != new.opt(it)?.toString() }
 
     // --- Bikes ---------------------------------------------------------------------------------
 

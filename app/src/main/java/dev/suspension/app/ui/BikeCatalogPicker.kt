@@ -46,7 +46,15 @@ fun BikeCatalogOverlay(
     var modelId by rememberSaveable { mutableStateOf<String?>(null) }
     val model = modelId?.let(ComponentCatalog::bikeById)
 
-    PickerScaffold(title = stringResource(R.string.bike_catalog_title), onDismiss = onDismiss) {
+    val stepBack = {
+        when {
+            modelId != null -> modelId = null
+            maker != null -> maker = null
+            query.isNotEmpty() -> query = ""
+            else -> onDismiss()
+        }
+    }
+    PickerScaffold(title = stringResource(R.string.bike_catalog_title), onDismiss = onDismiss, onBack = stepBack) {
         Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
             when {
                 model != null -> {
