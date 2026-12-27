@@ -11,7 +11,22 @@ data class DiagnoseEntry(
     val direction: RotationDirection?,
     /** Shown only for bikes with these traits (motor, maker attribution, flip chip). */
     val cond: List<Cond> = emptyList(),
+    /**
+     * Setup rows the advice is about, with the change to try. Damping rows move one click in
+     * [direction]. Empty = nothing to set in the app (parts, checks).
+     */
+    val targets: List<String> = emptyList(),
+    /** Change for quantity rows in [targets] (tyre bar, shock psi); null for damping rows. */
+    val quantityStep: Double? = null,
+    /** False: [targets] only decide whether the bike has these adjusters, nothing is offered to apply. */
+    val applicable: Boolean = true,
+    /** Replaces [actionResId] on bikes that have none of these rows (one rebound dial instead of LSR/HSR …). */
+    val withoutRows: Set<String> = emptySet(),
+    val withoutRowsActionResId: Int? = null,
 )
+
+/** "Gabel LSC: du stehst bei 10, probiere 9" — [proposed] is null when the dial is already at its end. */
+data class DiagnoseSuggestion(val row: RowSpec.Stepper, val component: ComponentKind?, val current: Double, val proposed: Double?)
 
 /**
  * Spec §9 table, in document order; `direction` per Change 01 §6. Entries that mention the motor,
@@ -29,17 +44,17 @@ object DiagnoseData {
     private val levelChip = listOf(has(Trait.FLIP_CHIP), has(Trait.FRAME_MONDRAKER_LEVEL))
 
     val entries: List<DiagnoseEntry> = listOf(
-        DiagnoseEntry(R.string.diag_symptom_1, R.string.diag_action_1, R.string.diag_explanation_1, Stripe.COMP, RotationDirection.CLOCKWISE),
-        DiagnoseEntry(R.string.diag_symptom_2, R.string.diag_action_2, R.string.diag_explanation_2, Stripe.COMP, RotationDirection.CLOCKWISE),
-        DiagnoseEntry(R.string.diag_symptom_3, R.string.diag_action_3, R.string.diag_explanation_3, Stripe.COMP, RotationDirection.COUNTER_CLOCKWISE),
-        DiagnoseEntry(R.string.diag_symptom_4, R.string.diag_action_4, R.string.diag_explanation_4, Stripe.COMP, RotationDirection.COUNTER_CLOCKWISE),
-        DiagnoseEntry(R.string.diag_symptom_5, R.string.diag_action_5, R.string.diag_explanation_5, Stripe.COMP, RotationDirection.COUNTER_CLOCKWISE),
-        DiagnoseEntry(R.string.diag_symptom_6, R.string.diag_action_6, R.string.diag_explanation_6, Stripe.COMP, RotationDirection.COUNTER_CLOCKWISE),
-        DiagnoseEntry(R.string.diag_symptom_7, R.string.diag_action_7, R.string.diag_explanation_7, Stripe.COMP, RotationDirection.CLOCKWISE, ebike),
-        DiagnoseEntry(R.string.diag_symptom_7_generic, R.string.diag_action_7, R.string.diag_explanation_7_generic, Stripe.COMP, RotationDirection.CLOCKWISE, noEbike),
-        DiagnoseEntry(R.string.diag_symptom_8, R.string.diag_action_8, R.string.diag_explanation_8, Stripe.REB, RotationDirection.CLOCKWISE),
-        DiagnoseEntry(R.string.diag_symptom_9, R.string.diag_action_9, R.string.diag_explanation_9, Stripe.REB, RotationDirection.CLOCKWISE),
-        DiagnoseEntry(R.string.diag_symptom_10, R.string.diag_action_10, R.string.diag_explanation_10, Stripe.REB, RotationDirection.COUNTER_CLOCKWISE),
+        DiagnoseEntry(R.string.diag_symptom_1, R.string.diag_action_1, R.string.diag_explanation_1, Stripe.COMP, RotationDirection.CLOCKWISE, targets = listOf("f_lsc")),
+        DiagnoseEntry(R.string.diag_symptom_2, R.string.diag_action_2, R.string.diag_explanation_2, Stripe.COMP, RotationDirection.CLOCKWISE, targets = listOf("f_lsc", "s_lsc")),
+        DiagnoseEntry(R.string.diag_symptom_3, R.string.diag_action_3, R.string.diag_explanation_3, Stripe.COMP, RotationDirection.COUNTER_CLOCKWISE, targets = listOf("f_lsc")),
+        DiagnoseEntry(R.string.diag_symptom_4, R.string.diag_action_4, R.string.diag_explanation_4, Stripe.COMP, RotationDirection.COUNTER_CLOCKWISE, targets = listOf("f_hsc")),
+        DiagnoseEntry(R.string.diag_symptom_5, R.string.diag_action_5, R.string.diag_explanation_5, Stripe.COMP, RotationDirection.COUNTER_CLOCKWISE, targets = listOf("f_hsc", "s_hsc")),
+        DiagnoseEntry(R.string.diag_symptom_6, R.string.diag_action_6, R.string.diag_explanation_6, Stripe.COMP, RotationDirection.COUNTER_CLOCKWISE, targets = listOf("s_hsc")),
+        DiagnoseEntry(R.string.diag_symptom_7, R.string.diag_action_7, R.string.diag_explanation_7, Stripe.COMP, RotationDirection.CLOCKWISE, ebike, targets = listOf("s_lsc")),
+        DiagnoseEntry(R.string.diag_symptom_7_generic, R.string.diag_action_7, R.string.diag_explanation_7_generic, Stripe.COMP, RotationDirection.CLOCKWISE, noEbike, targets = listOf("s_lsc")),
+        DiagnoseEntry(R.string.diag_symptom_8, R.string.diag_action_8, R.string.diag_explanation_8, Stripe.REB, RotationDirection.CLOCKWISE, targets = listOf("s_lsr"), withoutRows = setOf("s_lsr"), withoutRowsActionResId = R.string.diag_action_8_single),
+        DiagnoseEntry(R.string.diag_symptom_9, R.string.diag_action_9, R.string.diag_explanation_9, Stripe.REB, RotationDirection.CLOCKWISE, targets = listOf("f_hsr", "s_hsr"), withoutRows = setOf("f_hsr", "s_hsr"), withoutRowsActionResId = R.string.diag_action_9_single),
+        DiagnoseEntry(R.string.diag_symptom_10, R.string.diag_action_10, R.string.diag_explanation_10, Stripe.REB, RotationDirection.COUNTER_CLOCKWISE, targets = listOf("f_lsr", "f_hsr", "s_lsr", "s_hsr"), withoutRows = setOf("f_lsr", "s_lsr"), withoutRowsActionResId = R.string.diag_action_10_single),
         DiagnoseEntry(R.string.diag_symptom_11, R.string.diag_action_11, R.string.diag_explanation_11, Stripe.SPRING, null, foxFork),
         DiagnoseEntry(R.string.diag_symptom_11, R.string.diag_action_11, R.string.diag_explanation_11_generic, Stripe.SPRING, null, otherFork),
         DiagnoseEntry(R.string.diag_symptom_12, R.string.diag_action_12, R.string.diag_explanation_12, Stripe.SPRING, null, foxShock),
@@ -47,15 +62,50 @@ object DiagnoseData {
         DiagnoseEntry(R.string.diag_symptom_12, R.string.diag_action_11, R.string.diag_explanation_12_air, Stripe.SPRING, null, airShock),
         DiagnoseEntry(R.string.diag_symptom_13, R.string.diag_action_13, R.string.diag_explanation_13, Stripe.SPRING, null, foxShock),
         DiagnoseEntry(R.string.diag_symptom_13, R.string.diag_action_13, R.string.diag_explanation_13_generic, Stripe.SPRING, null, otherShock),
-        DiagnoseEntry(R.string.diag_symptom_13_air, R.string.diag_action_13_air, R.string.diag_explanation_13_air, Stripe.SPRING, null, airShock),
+        DiagnoseEntry(R.string.diag_symptom_13_air, R.string.diag_action_13_air, R.string.diag_explanation_13_air, Stripe.SPRING, null, airShock, targets = listOf("s_psi"), quantityStep = 5.0),
         // Flip-chip advice and the 5 mm figure are the Level RR's geometry.
         DiagnoseEntry(R.string.diag_symptom_14, R.string.diag_action_14, R.string.diag_explanation_14, Stripe.NEUTRAL, null, levelChip),
         DiagnoseEntry(R.string.diag_symptom_15, R.string.diag_action_15, R.string.diag_explanation_15, Stripe.NEUTRAL, null, levelChip),
-        DiagnoseEntry(R.string.diag_symptom_16, R.string.diag_action_16, R.string.diag_explanation_16, Stripe.NEUTRAL, null),
+        DiagnoseEntry(R.string.diag_symptom_16, R.string.diag_action_16, R.string.diag_explanation_16, Stripe.NEUTRAL, null, targets = listOf("t_f", "t_r"), quantityStep = -0.1),
         DiagnoseEntry(R.string.diag_symptom_17, R.string.diag_action_17, R.string.diag_explanation_17, Stripe.NEUTRAL, null),
-        DiagnoseEntry(R.string.diag_symptom_18, R.string.diag_action_18, R.string.diag_explanation_18, Stripe.COMP, RotationDirection.COUNTER_CLOCKWISE),
+        DiagnoseEntry(R.string.diag_symptom_18, R.string.diag_action_18, R.string.diag_explanation_18, Stripe.COMP, RotationDirection.COUNTER_CLOCKWISE, targets = listOf("f_lsc", "f_hsc", "s_lsc", "s_hsc"), applicable = false, withoutRows = setOf("f_hsc", "s_hsc"), withoutRowsActionResId = R.string.diag_action_18_lsc),
         DiagnoseEntry(R.string.diag_symptom_19, R.string.diag_action_19, R.string.diag_explanation_19, Stripe.SPRING, null),
     )
 
+    /** Forks and shocks with a single rebound dial have this row instead of LSR/HSR. */
+    private val singleRebound = mapOf("f_lsr" to "f_reb", "f_hsr" to "f_reb", "s_lsr" to "s_reb", "s_hsr" to "s_reb")
+
     fun forBike(bike: BikeTraits): List<DiagnoseEntry> = entries.filter { bike.allows(it.cond) }
+
+    /** Only advice the rider can follow: entries about adjusters this bike lacks are left out or reworded. */
+    fun forBike(bike: BikeTraits, rows: List<RowSpec>): List<DiagnoseEntry> {
+        val ids = rows.map { it.id }.toSet()
+        return forBike(bike).mapNotNull { entry ->
+            when {
+                entry.targets.isNotEmpty() && presentTargets(entry, ids).isEmpty() -> null
+                entry.withoutRowsActionResId != null && entry.withoutRows.none { it in ids } -> entry.copy(actionResId = entry.withoutRowsActionResId)
+                else -> entry
+            }
+        }
+    }
+
+    private fun presentTargets(entry: DiagnoseEntry, ids: Set<String>): List<String> =
+        entry.targets.mapNotNull { id -> id.takeIf { it in ids } ?: singleRebound[id]?.takeIf { it in ids } }.distinct()
+
+    /** Where the rider stands on each adjuster [entry] is about, and the next value to try. */
+    fun suggestions(entry: DiagnoseEntry, groups: List<Group>, edits: Map<String, Edit>): List<DiagnoseSuggestion> {
+        if (!entry.applicable) return emptyList()
+        val rows = groups.flatMap { group -> group.rows.filterIsInstance<RowSpec.Stepper>().map { it to group.component } }
+        return presentTargets(entry, rows.map { it.first.id }.toSet()).mapNotNull { id ->
+            val (row, component) = rows.first { it.first.id == id }
+            if (!row.startKnown) return@mapNotNull null
+            val current = RowValues.stepper(row, edits[id])
+            val next = when {
+                entry.quantityStep != null -> RowValues.clamp(row, current + entry.quantityStep)
+                entry.direction != null -> RotationLogic.nextValue(entry.direction, current, row.max ?: Double.MAX_VALUE)
+                else -> return@mapNotNull null
+            }
+            DiagnoseSuggestion(row, component, current, next.takeIf { it != current })
+        }
+    }
 }

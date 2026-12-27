@@ -13,6 +13,7 @@ import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.test.SemanticsMatcher
 import androidx.compose.ui.test.hasContentDescription
 import androidx.compose.ui.test.hasScrollAction
+import androidx.compose.ui.test.hasClickAction
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.v2.createAndroidComposeRule
 import androidx.compose.ui.test.junit4.v2.createEmptyComposeRule
@@ -253,6 +254,18 @@ class AppSmokeTest {
         compose.waitForIdle()
         assertEquals(85.0, repo.state.value.selectedBike.forkPsi!!, 0.0)
         compose.onAllNodesWithText(str(R.string.psi_enter)).assertCountEquals(0)
+    }
+
+    @Test
+    fun `Diagnose sets the suggested value in the selected preset`() {
+        val repo = GarageRepository.get(compose.activity)
+        compose.onNodeWithText(str(R.string.tab_diagnose)).performClick()
+        compose.onNodeWithText(str(R.string.diag_symptom_1)).performClick()
+        compose.waitForIdle()
+        val fork = str(R.string.prefix_gabel) + " " + str(R.string.label_lsc)
+        compose.onNodeWithText(str(R.string.diag_apply, "$fork 9")).performClick()
+        compose.waitForIdle()
+        assertEquals(dev.suspension.app.data.Edit.Delta(-1.0), repo.state.value.selectedBike.editsFor("basis")["f_lsc"])
     }
 
     private fun hasClickLabel(label: String) = androidx.compose.ui.test.SemanticsMatcher("click label '$label'") {

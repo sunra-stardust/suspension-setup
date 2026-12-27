@@ -40,6 +40,7 @@
     <string name="custom_shock_default_name">Custom shock</string>
     <string name="prefix_gabel">Fork</string>
     <string name="prefix_daempfer">Shock</string>
+    <string name="prefix_tire">Tire</string>
 
     <string name="label_f_psi">Air pressure</string>
     <string name="label_f_sp">Volume spacers</string>
@@ -220,11 +221,19 @@
 
     <string name="diag_symptom_18">Suspension dull and sluggish in winter</string>
     <string name="diag_action_18">Open LSC and HSC 1–2 clicks</string>
-    <string name="diag_explanation_18">Cold oil is thicker and damps more.</string>
+    <string name="diag_explanation_18">Cold oil is thicker and damps more. Set the temperature under Setup and the starting values allow for it.</string>
 
     <string name="diag_symptom_19">Fork sits lower in winter</string>
     <string name="diag_action_19">Set pressure again at riding temperature</string>
     <string name="diag_explanation_19">Air pressure follows absolute temperature: at about 110 psi, 20 → 0 °C costs roughly 8 psi.</string>
+    <string name="diag_action_8_single">Close shock rebound</string>
+    <string name="diag_action_9_single">Close rebound</string>
+    <string name="diag_action_10_single">Open rebound</string>
+    <string name="diag_action_18_lsc">Open LSC 1–2 clicks</string>
+    <string name="diag_try">%1$s: you are at %2$s, try %3$s</string>
+    <string name="diag_at_end">%1$s: already at the end of its range (%2$s)</string>
+    <string name="diag_apply">Set %1$s</string>
+    <string name="diag_apply_note">Applies to the preset “%1$s”. Change one thing, then ride the same section again.</string>
 
     <!-- App card on Basics + update banner (GitHub build). %1$s = version name. -->
     <string name="basics_app_title">App</string>
@@ -372,6 +381,7 @@
     <string name="action_copy">Copy</string>
     <string name="action_delete">Delete</string>
     <string name="action_save">Save</string>
+    <string name="action_undo">Undo</string>
     <string name="action_cancel">Cancel</string>
     <string name="name_label">Name</string>
 

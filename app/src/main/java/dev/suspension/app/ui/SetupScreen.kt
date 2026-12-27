@@ -18,7 +18,6 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -26,20 +25,15 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import dev.suspension.app.R
-import dev.suspension.app.data.BikeTraits
-import dev.suspension.app.data.Trait
-import dev.suspension.app.data.BikeProfile
+import dev.suspension.app.data.BikeState
 import dev.suspension.app.data.ComponentKind
 import dev.suspension.app.data.Deviation
 import dev.suspension.app.data.Edit
-import dev.suspension.app.data.ForkModel
 import dev.suspension.app.data.Group
 import dev.suspension.app.data.RotationDirection
 import dev.suspension.app.data.RotationLogic
 import dev.suspension.app.data.RowSpec
 import dev.suspension.app.data.RowValues
-import dev.suspension.app.data.ScenarioData
-import dev.suspension.app.data.ShockModel
 import dev.suspension.app.data.Stripe
 import dev.suspension.app.data.MAX_TEMP_C
 import dev.suspension.app.data.MAX_WEIGHT_KG
@@ -66,28 +60,16 @@ import kotlin.math.roundToInt
 
 @Composable
 fun SetupScreen(
-    vorlagen: List<Vorlage>,
-    selectedVorlage: Vorlage,
-    onVorlageSelected: (Vorlage) -> Unit,
-    /** The rider's edits for this bike in [selectedVorlage], by row id. */
-    edits: Map<String, Edit>,
-    onEdit: (rowId: String, edit: Edit?) -> Unit,
-    /** False while a fork without a chart still runs on the former default instead of its sticker's pressure. */
-    forkPsiEntered: Boolean,
-    onForkPsi: (Double) -> Unit,
+    state: BikeState,
     listState: LazyListState,
-    bike: BikeProfile,
-    fork: ForkModel,
-    shock: ShockModel,
-    weightKg: Double,
+    bikeName: String,
+    onVorlageSelected: (Vorlage) -> Unit,
+    onEdit: (rowId: String, edit: Edit?) -> Unit,
+    onForkPsi: (Double) -> Unit,
     onWeightChange: (Double) -> Unit,
-    tempC: Int,
     onTempChange: (Int) -> Unit,
     onOpenForkPicker: () -> Unit,
     onOpenShockPicker: () -> Unit,
-    bikeName: String,
-    /** What the app knows about this bike's parts (motor, Fox, air shock). */
-    traits: BikeTraits,
     onOpenBikes: () -> Unit,
     onAddVorlage: (name: String) -> Unit,
     onRenameVorlage: (Vorlage, name: String) -> Unit,
@@ -95,18 +77,14 @@ fun SetupScreen(
 ) {
     val colors = AppTheme.colors
     val type = AppTheme.type
+    val (weightKg, tempC, vorlagen) = state.garage
+    val selectedVorlage = state.vorlage
+    val edits = state.edits
+    val fork = state.fork
+    val shock = state.shock
     var askForkPsi by rememberSaveable { mutableStateOf(false) }
     var vorlageDialog by rememberSaveable { mutableStateOf(VorlageDialog.NONE) }
     val switchBike = stringResource(R.string.bike_switch_hint)
-
-    val groups = remember(fork, shock, weightKg, tempC, bike, traits, edits["f_psi"], edits["s_rate"]) {
-        listOfNotNull(
-            ScenarioData.buildForkGroup(fork, weightKg, tempC, edits),
-            ScenarioData.buildShockGroup(shock, weightKg, tempC, bike, ebike = traits.has(Trait.EBIKE), edits = edits),
-            ScenarioData.buildTiresGroup(bike, tempC),
-            ScenarioData.buildFrameGroup(bike),
-        )
-    }
 
     Column(modifier = Modifier.fillMaxSize()) {
         // Sticky header — belongs to Setup only (spec §5).
@@ -166,7 +144,7 @@ fun SetupScreen(
             item {
                 ConditionsCard(weightKg, onWeightChange, tempC, onTempChange)
             }
-            items(groups) { group ->
+            items(state.groups) { group ->
                 Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     val openPicker = when (group.component) {
                         ComponentKind.FORK -> onOpenForkPicker
@@ -196,7 +174,7 @@ fun SetupScreen(
                     val stickerPsi = fork.baselinePsi
                     if (group.component == ComponentKind.FORK && fork.pressureChart == null && stickerPsi != null) {
                         TextAction(
-                            if (forkPsiEntered) stringResource(R.string.psi_change, stickerPsi.roundToInt())
+                            if (state.forkPsiEntered) stringResource(R.string.psi_change, stickerPsi.roundToInt())
                             else stringResource(R.string.psi_dialog_title),
                         ) { askForkPsi = true }
                     }
@@ -206,7 +184,7 @@ fun SetupScreen(
                 Text(
                     text = stringResource(
                         // The ridefox.com tip only helps when there is a Fox part on the bike.
-                        if (traits.foxOnBike) R.string.setup_footer_note
+                        if (state.traits.foxOnBike) R.string.setup_footer_note
                         else R.string.setup_footer_note_generic,
                     ),
                     style = type.rowHint,
@@ -221,7 +199,7 @@ fun SetupScreen(
             title = stringResource(R.string.psi_dialog_title),
             label = stringResource(R.string.unit_psi),
             hint = stringResource(R.string.psi_dialog_hint),
-            initial = fork.baselinePsi?.takeIf { forkPsiEntered }?.roundToInt()?.toString().orEmpty(),
+            initial = fork.baselinePsi?.takeIf { state.forkPsiEntered }?.roundToInt()?.toString().orEmpty(),
             min = MIN_FORK_PSI,
             max = fork.maxPressurePsi ?: MAX_FORK_PSI,
             step = 1.0,

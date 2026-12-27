@@ -27,6 +27,7 @@
     <string name="custom_shock_default_name">Eigener Dämpfer</string>
     <string name="prefix_gabel">Gabel</string>
     <string name="prefix_daempfer">Dämpfer</string>
+    <string name="prefix_tire">Reifen</string>
 
     <string name="label_f_psi">Luftdruck</string>
     <string name="label_f_sp">Volumenspacer</string>
@@ -184,11 +185,19 @@
 
     <string name="diag_symptom_18">Fahrwerk im Winter stumpf und träge</string>
     <string name="diag_action_18">LSC und HSC 1–2 Klicks aufdrehen</string>
-    <string name="diag_explanation_18">Kaltes Öl ist zäher und dämpft stärker.</string>
+    <string name="diag_explanation_18">Kaltes Öl ist zäher und dämpft stärker. Stell unter Setup die Temperatur ein, dann berücksichtigen es die Startwerte.</string>
 
     <string name="diag_symptom_19">Gabel steht im Winter tiefer</string>
     <string name="diag_action_19">Druck bei Fahrtemperatur neu einstellen</string>
     <string name="diag_explanation_19">Der Luftdruck folgt der absoluten Temperatur: bei ca. 110 psi kosten 20 → 0 °C rund 8 psi.</string>
+    <string name="diag_action_8_single">Dämpfer Zugstufe zudrehen</string>
+    <string name="diag_action_9_single">Zugstufe zudrehen</string>
+    <string name="diag_action_10_single">Zugstufe aufdrehen</string>
+    <string name="diag_action_18_lsc">LSC 1–2 Klicks aufdrehen</string>
+    <string name="diag_try">%1$s: du stehst bei %2$s, probiere %3$s</string>
+    <string name="diag_at_end">%1$s: schon am Ende des Bereichs (%2$s)</string>
+    <string name="diag_apply">%1$s einstellen</string>
+    <string name="diag_apply_note">Gilt für die Vorlage „%1$s“. Immer nur eins ändern, dann dieselbe Strecke nochmal fahren.</string>
 
     <string name="basics_app_title">App</string>
     <string name="app_version">Version %1$s</string>
@@ -315,6 +324,7 @@
     <string name="action_copy">Kopieren</string>
     <string name="action_delete">Löschen</string>
     <string name="action_save">Speichern</string>
+    <string name="action_undo">Rückgängig</string>
     <string name="action_cancel">Abbrechen</string>
     <string name="name_label">Name</string>
 
