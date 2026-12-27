@@ -146,4 +146,47 @@ class StartingValueTest {
         assertEquals(TextSpec.Res(R.string.hint_f_psi_unknown), row(45.0).hint)
         assertEquals(80..90, fork.pressureRanges!!.rowFor(80.0)!!.kg)
     }
+
+    private fun rowOf(forkId: String, id: String, kg: Double = 80.0, temp: Int = 20) =
+        ScenarioData.buildForkGroup(ComponentCatalog.forkById(forkId)!!, kg, temp).rows.first { it.id == id } as RowSpec.Stepper
+
+    @Test
+    fun `without a published click total the start is Fox's and only closed is a stop`() {
+        val lsc = rowOf("fox38_gripx2_170", "f_lsc")
+        assertNull(lsc.max)
+        assertEquals(10.0, lsc.start)
+        assertEquals("Fox", lsc.referenceMaker)
+        val hsc = rowOf("fox38_gripx2_170", "f_hsc")
+        assertNull(hsc.max)
+        assertEquals(5.0, hsc.start)
+        val hsr = rowOf("fox36_grip2_160", "f_hsr", kg = 112.0, temp = 30)
+        assertTrue(hsr.defaults.all { it >= 0.0 }, "clicks never go below closed: ${hsr.defaults}")
+        assertEquals(16.0, rowOf("fox36_grip2_160", "f_lsc").max)
+    }
+
+    @Test
+    fun `the 2027 fox 38 starts on its own lower table and names no maximum`() {
+        assertEquals(93.0, rowOf("fox38_gripx2_170", "f_psi").start)
+        val psi = rowOf("fox38_gripx2_170_2027", "f_psi")
+        assertEquals(75.0, psi.start)
+        assertNull(psi.max)
+        assertEquals(TextSpec.Format(R.string.hint_f_psi_chart_no_max, listOf("Fox", 77, 82, 75)), psi.hint)
+    }
+
+    @Test
+    fun `the fox 40 shows Fox's range and never a pressure of its own`() {
+        val psi = rowOf("fox40_gripx2_203", "f_psi")
+        assertFalse(psi.startKnown)
+        assertNull(psi.referenceMaker)
+        assertEquals(TextSpec.Format(R.string.hint_f_psi_one_range_unknown, listOf("Fox", 68, 82, 64, 76)), psi.hint)
+        assertEquals(7.0, rowOf("fox40_gripx2_203", "f_lsr").start)
+    }
+
+    @Test
+    fun `the 2026 dhx2 factory starts all four clicks on Fox's row for the spring`() {
+        val shock = ComponentCatalog.shockById("fox_dhx2_factory_2026")!!
+        val rows = ScenarioData.buildShockGroup(shock, 98.0, 20, profile).rows.filterIsInstance<RowSpec.Stepper>().associateBy { it.id }
+        assertEquals(listOf(7.0, 3.0, 10.0, 5.0), listOf("s_lsr", "s_hsr", "s_lsc", "s_hsc").map { rows.getValue(it).start })
+        assertTrue(listOf("s_lsr", "s_hsr", "s_lsc", "s_hsc").all { rows.getValue(it).referenceMaker == "Fox" && rows.getValue(it).max == null })
+    }
 }

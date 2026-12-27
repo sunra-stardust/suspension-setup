@@ -23,7 +23,9 @@ The research routine (register of all bike + suspension makers, data in `researc
 - `source: "owner"` = checked on the owner's bike, not a manufacturer document. `source: "legacy"` = entered before per-value sourcing and not yet traced — replace it with a real source when you verify the value, never add new `legacy` values.
 - An entry's `modelYears` must be covered by the sources of its charts (`CatalogDataTest` enforces it).
 - Bikes as sold (maker, model, trim, year, stock parts, spring per size) live in `catalog.json` → `bikes`, same value/source format. Frame features that need code (flip chip, dropper, spring rule) stay in `data/BikeProfile.kt` with a code comment, linked via the bike's `profile`; README → "Woher die Zahlen kommen" stays the human-readable summary.
-- A maker's table that prints ranges (Öhlins) goes into `pressureRanges` as printed — a hint in the app, never averaged into a value.
+- A click total (`lscMax`, `hscMax`, `reboundMax`, `hsrMax`) the maker does not publish, or on which its documents disagree: `"value": null, "unpublished": true` plus a `note` why (owner decision 2026-12-27). The app then shows "not published or unclear" and stops only at closed. `null` without the flag means the adjuster does not exist.
+- One source entry may stand for several model years' manuals only if every used value is identical in each of them; list the other documents in `otherUrls`.
+- A maker's table that prints ranges (Öhlins, Fox 40) goes into `pressureRanges` as printed — a hint in the app, never averaged into a value.
 
 ## Model years
 

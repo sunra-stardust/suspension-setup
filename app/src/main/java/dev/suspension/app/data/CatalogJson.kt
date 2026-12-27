@@ -94,6 +94,24 @@ object CatalogJson {
         fun bool(name: String): Boolean = field(name).getBoolean("value")
         fun string(name: String): String = field(name).getString("value")
         fun intOrNull(name: String): Int? = field(name).let { if (it.isNull("value")) null else it.getInt("value") }
+
+        /**
+         * A click total. `"value": null` alone means "no such adjuster"; with `"unpublished": true`
+         * the adjuster exists and the maker names no (or contradicting) totals.
+         */
+        fun clicks(name: String, adjusterRequired: Boolean): Int? {
+            val o = field(name)
+            val unpublished = o.optBoolean("unpublished", false)
+            if (!o.isNull("value")) {
+                require(!unpublished) { "$id.$name: has a value and is marked unpublished" }
+                return o.getInt("value")
+            }
+            require(unpublished || !adjusterRequired) { "$id.$name: null needs \"unpublished\": true" }
+            return null
+        }
+
+        fun isUnpublished(name: String): Boolean = json.getJSONObject(name).optBoolean("unpublished", false)
+
         fun obj(name: String): JSONObject = field(name).getJSONObject("value")
 
         fun chartOrNull(name: String): WeightChart? {
@@ -103,25 +121,25 @@ object CatalogJson {
             return WeightChart((0 until values.length()).map { values.getDouble(it) })
         }
 
-        /** `[[lbs, lsr, lscFrom, lscTo, hscFrom, hscTo], …]` */
+        /** `[[lbs, lsr, lscFrom, lscTo, hscFrom, hscTo, hsr], …]`; hsr only for shocks with that adjuster. */
         fun springChartOrNull(name: String): SpringChart? {
             if (!json.has(name)) return null
             val rows = field(name).getJSONArray("value")
             return SpringChart((0 until rows.length()).map { i ->
                 val r = rows.getJSONArray(i).ints()
-                require(r.size == 6) { "$id.$name: row $i needs 6 numbers, has ${r.size}" }
-                SpringChartRow(lbs = r[0].toDouble(), lsr = r[1], lsc = r[2]..r[3], hsc = r[4]..r[5])
+                require(r.size == 6 || r.size == 7) { "$id.$name: row $i needs 6 or 7 numbers, has ${r.size}" }
+                SpringChartRow(lbs = r[0].toDouble(), lsr = r[1], lsc = r[2]..r[3], hsc = r[4]..r[5], hsr = r.getOrNull(6))
             })
         }
 
-        /** `[[kgFrom, kgTo, mainFrom, mainTo, rampUpFrom, rampUpTo], …]` */
+        /** `[[kgFrom, kgTo, mainFrom, mainTo, rampUpFrom, rampUpTo], …]`; forks with one air chamber leave out the last two. */
         fun pressureRangesOrNull(name: String): PressureRanges? {
             if (!json.has(name)) return null
             val rows = field(name).getJSONArray("value")
             return PressureRanges((0 until rows.length()).map { i ->
                 val r = rows.getJSONArray(i).ints()
-                require(r.size == 6) { "$id.$name: row $i needs 6 numbers, has ${r.size}" }
-                PressureRangeRow(kg = r[0]..r[1], mainPsi = r[2]..r[3], rampUpPsi = r[4]..r[5])
+                require(r.size == 6 || r.size == 4) { "$id.$name: row $i needs 4 or 6 numbers, has ${r.size}" }
+                PressureRangeRow(kg = r[0]..r[1], mainPsi = r[2]..r[3], rampUpPsi = if (r.size == 6) r[4]..r[5] else null)
             })
         }
 
@@ -142,11 +160,11 @@ object CatalogJson {
             id = e.id,
             displayName = e.name,
             travelMm = e.int("travelMm"),
-            lscMax = e.int("lscMax"),
-            hscMax = e.intOrNull("hscMax"),
+            lscMax = e.clicks("lscMax", adjusterRequired = true),
+            hscMax = e.clicks("hscMax", adjusterRequired = false),
             reboundMode = e.reboundMode(),
-            reboundMax = e.int("reboundMax"),
-            hsrMax = e.intOrNull("hsrMax"),
+            reboundMax = e.clicks("reboundMax", adjusterRequired = true),
+            hsrMax = e.clicks("hsrMax", adjusterRequired = false),
             pressureChart = pressureChart,
             maxPressurePsi = if (e.json.has("maxPressurePsi")) e.double("maxPressurePsi") else null,
             lsrChart = e.chartOrNull("lsrChart"),
@@ -157,6 +175,8 @@ object CatalogJson {
             lscStart = if (e.json.has("lscStart")) e.intOrNull("lscStart") else null,
             hscStart = if (e.json.has("hscStart")) e.intOrNull("hscStart") else null,
             pressureRanges = e.pressureRangesOrNull("pressureRanges"),
+            hscUnpublished = e.isUnpublished("hscMax"),
+            hsrUnpublished = e.isUnpublished("hsrMax"),
             modelYears = e.modelYears,
             provenance = e.provenance.toMap(),
         )
@@ -173,16 +193,18 @@ object CatalogJson {
             displayName = e.name,
             strokeMm = e.double("strokeMm"),
             eyeToEyeMm = e.int("eyeToEyeMm"),
-            lscMax = e.int("lscMax"),
-            hscMax = e.intOrNull("hscMax"),
+            lscMax = e.clicks("lscMax", adjusterRequired = true),
+            hscMax = e.clicks("hscMax", adjusterRequired = false),
             reboundMode = e.reboundMode(),
-            reboundMax = e.int("reboundMax"),
-            hsrMax = e.intOrNull("hsrMax"),
+            reboundMax = e.clicks("reboundMax", adjusterRequired = true),
+            hsrMax = e.clicks("hsrMax", adjusterRequired = false),
             hasClimbLever = e.bool("hasClimbLever"),
             preloadHintResId = if (preloadFox) R.string.hint_s_pre_fox else R.string.hint_s_pre_generic,
             preloadRangeResId = if (preloadFox) R.string.range_preload_fox else R.string.range_preload_generic,
             maker = e.maker,
             dampingChart = e.springChartOrNull("dampingChart"),
+            hscUnpublished = e.isUnpublished("hscMax"),
+            hsrUnpublished = e.isUnpublished("hsrMax"),
             modelYears = e.modelYears,
             provenance = e.provenance.toMap(),
         )

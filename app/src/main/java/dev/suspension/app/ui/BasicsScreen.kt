@@ -205,22 +205,25 @@ fun BasicsScreen(
                 val postLabel = stringResource(R.string.basics_ranges_post_label)
                 val postRange = bike.dropper?.let { stringResource(it.rangeResId) }
 
+                val unpublished = stringResource(R.string.basics_ranges_unpublished)
+                fun range(max: Int?) = max?.toString() ?: unpublished
+
                 val rows = buildList {
-                    add("$gabel $lsc" to fork.lscMax.toString())
-                    fork.hscMax?.let { add("$gabel $hsc" to it.toString()) }
+                    add("$gabel $lsc" to range(fork.lscMax))
+                    if (fork.hasHsc) add("$gabel $hsc" to range(fork.hscMax))
                     if (fork.reboundMode == ReboundMode.SPLIT) {
-                        add("$gabel $lsr" to fork.reboundMax.toString())
-                        fork.hsrMax?.let { add("$gabel $hsr" to it.toString()) }
+                        add("$gabel $lsr" to range(fork.reboundMax))
+                        if (fork.hasHsr) add("$gabel $hsr" to range(fork.hsrMax))
                     } else {
-                        add("$gabel $rebound" to fork.reboundMax.toString())
+                        add("$gabel $rebound" to range(fork.reboundMax))
                     }
-                    add("$daempfer $lsc" to shock.lscMax.toString())
-                    shock.hscMax?.let { add("$daempfer $hsc" to it.toString()) }
+                    add("$daempfer $lsc" to range(shock.lscMax))
+                    if (shock.hasHsc) add("$daempfer $hsc" to range(shock.hscMax))
                     if (shock.reboundMode == ReboundMode.SPLIT) {
-                        add("$daempfer $lsr" to shock.reboundMax.toString())
-                        shock.hsrMax?.let { add("$daempfer $hsr" to it.toString()) }
+                        add("$daempfer $lsr" to range(shock.reboundMax))
+                        if (shock.hasHsr) add("$daempfer $hsr" to range(shock.hsrMax))
                     } else {
-                        add("$daempfer $rebound" to shock.reboundMax.toString())
+                        add("$daempfer $rebound" to range(shock.reboundMax))
                     }
                     if (!air) add(preloadLabel to preloadRange)
                     postRange?.let { add(postLabel to it) }

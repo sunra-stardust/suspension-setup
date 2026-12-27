@@ -45,10 +45,10 @@ data class WeightChart(val values: List<Double>) {
 }
 
 /**
- * One row of a maker's table that prints pressure ranges for two air chambers (Öhlins). Shown as
+ * One row of a maker's table that prints pressure ranges (Öhlins: two air chambers, Fox 40: one). Shown as
  * printed and never averaged: a single number would be the app's invention.
  */
-data class PressureRangeRow(val kg: IntRange, val mainPsi: IntRange, val rampUpPsi: IntRange)
+data class PressureRangeRow(val kg: IntRange, val mainPsi: IntRange, val rampUpPsi: IntRange? = null)
 
 /** Rows from light to heavy. A weight on the border of two rows gets the heavier one. */
 data class PressureRanges(val rows: List<PressureRangeRow>) {
@@ -60,7 +60,7 @@ data class PressureRanges(val rows: List<PressureRangeRow>) {
  * One row of a coil shock's damping table: starting clicks from closed for a spring rate.
  * Fox prints compression as a range ("9-10").
  */
-data class SpringChartRow(val lbs: Double, val lsr: Int, val lsc: IntRange, val hsc: IntRange)
+data class SpringChartRow(val lbs: Double, val lsr: Int, val lsc: IntRange, val hsc: IntRange, val hsr: Int? = null)
 
 /** Manufacturer damping table by installed spring rate (Fox DHX2 2026: 200–725 lbs in 25 lbs rows). */
 data class SpringChart(val rows: List<SpringChartRow>) {

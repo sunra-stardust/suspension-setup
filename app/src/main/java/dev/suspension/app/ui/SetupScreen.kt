@@ -226,7 +226,12 @@ private const val MIN_FORK_PSI = 20.0
 private const val MAX_FORK_PSI = 300.0
 
 /** Upper limit for typed values of rows without one of their own: a typo guard, not a manufacturer limit. */
-private fun typedMax(row: RowSpec.Stepper): Double = row.max ?: if (row.unitResId == R.string.unit_bar) 10.0 else 1000.0
+private fun typedMax(row: RowSpec.Stepper): Double = row.max ?: when {
+    isDampingRow(row) -> 40.0
+    row.id == "f_psi" -> MAX_FORK_PSI
+    row.unitResId == R.string.unit_bar -> 10.0
+    else -> 1000.0
+}
 
 private enum class VorlageDialog { NONE, NEW, RENAME, DELETE }
 
@@ -410,7 +415,8 @@ private fun ParamRow(row: RowSpec, edit: Edit?, onEdit: (Edit?) -> Unit, compone
                     ComponentKind.SHOCK -> stringResource(R.string.prefix_daempfer)
                     null -> ""
                 }
-                val max = row.max ?: 0.0
+                // No published click total: only fully closed is a known stop.
+                val max = row.max ?: Double.MAX_VALUE
                 DampingRow(
                     stripe = stripeColor,
                     label = label,

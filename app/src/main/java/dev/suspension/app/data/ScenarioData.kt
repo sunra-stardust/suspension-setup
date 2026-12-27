@@ -128,23 +128,30 @@ private val SHOCK_HSC = ClickReference(listOf(5.0, 5.0, 4.0, 6.0, 5.0), 8)
 private val SHOCK_LSR = ClickReference(listOf(7.0, 7.0, 6.0, 8.0, 7.0), 16)
 private val SHOCK_HSR = ClickReference(listOf(4.0, 4.0, 3.0, 5.0, 4.0), 8)
 
-/** The owner's clicks, scaled to this model's range and shifted for the riding temperature. */
-private fun clicks(reference: ClickReference, newMax: Int, tempC: Int): List<Double> {
-    val shift = TemperatureModel.clickShift(tempC, reference.lowSpeedCompression, newMax.toDouble() / reference.refMax)
-    return reference.values.map { (remapClick(it, reference.refMax, newMax) + shift).coerceIn(0.0, newMax.toDouble()) }
+/** Upper end of an adjuster; without a published total only closed (0) is a known stop. */
+private fun upper(max: Int?): Double = max?.toDouble() ?: Double.MAX_VALUE
+
+/**
+ * The owner's clicks, scaled to this model's range and shifted for the riding temperature.
+ * Without a published range there is nothing to scale to: the clicks apply as they are.
+ */
+private fun clicks(reference: ClickReference, newMax: Int?, tempC: Int): List<Double> {
+    val range = newMax ?: reference.refMax
+    val shift = TemperatureModel.clickShift(tempC, reference.lowSpeedCompression, range.toDouble() / reference.refMax)
+    return reference.values.map { (remapClick(it, reference.refMax, range) + shift).coerceIn(0.0, upper(newMax)) }
 }
 
 /** Manufacturer rebound chart + the owner's per-scenario offsets, shifted for temperature. */
-private fun chartRebound(chartValue: Double, max: Int, refMax: Int, tempC: Int): List<Double> {
-    val shift = TemperatureModel.clickShift(tempC, lowSpeedCompression = false, rangeScale = max.toDouble() / refMax)
-    return REBOUND_DELTAS.map { (chartValue + it + shift).coerceIn(0.0, max.toDouble()) }
+private fun chartRebound(chartValue: Double, max: Int?, refMax: Int, tempC: Int): List<Double> {
+    val shift = TemperatureModel.clickShift(tempC, lowSpeedCompression = false, rangeScale = (max ?: refMax).toDouble() / refMax)
+    return REBOUND_DELTAS.map { (chartValue + it + shift).coerceIn(0.0, upper(max)) }
 }
 
-/** The owner's per-scenario offsets around a manufacturer figure for a shock circuit, shifted for temperature. */
-private fun chartClicks(chartValue: Int, reference: ClickReference, max: Int, tempC: Int): List<Double> {
-    val shift = TemperatureModel.clickShift(tempC, reference.lowSpeedCompression, max.toDouble() / reference.refMax)
+/** The owner's per-scenario offsets around a manufacturer figure for one circuit, shifted for temperature. */
+private fun chartClicks(chartValue: Int, reference: ClickReference, max: Int?, tempC: Int): List<Double> {
+    val shift = TemperatureModel.clickShift(tempC, reference.lowSpeedCompression, (max ?: reference.refMax).toDouble() / reference.refMax)
     val basis = reference.values[Scenario.BASIS.index]
-    return reference.values.map { (chartValue + (it - basis) + shift).coerceIn(0.0, max.toDouble()) }
+    return reference.values.map { (chartValue + (it - basis) + shift).coerceIn(0.0, upper(max)) }
 }
 
 private fun sagDefaults(fractions: List<Double>, travelMm: Double, step: Double): List<Double> =
@@ -219,15 +226,27 @@ object ScenarioData {
         }
         val range = fork.pressureRanges?.rowFor(weightKg)
         val psiHint = when {
-            range != null && (atBaseline || knownPsi == null) -> TextSpec.Format(
-                if (knownPsi == null) R.string.hint_f_psi_range_unknown else R.string.hint_f_psi_range,
-                listOf(source, range.kg.first, range.kg.last, range.mainPsi.first, range.mainPsi.last, range.rampUpPsi.first, range.rampUpPsi.last),
-            )
+            range != null && (atBaseline || knownPsi == null) -> {
+                val args = listOf(source, range.kg.first, range.kg.last, range.mainPsi.first, range.mainPsi.last)
+                if (range.rampUpPsi == null) {
+                    TextSpec.Format(if (knownPsi == null) R.string.hint_f_psi_one_range_unknown else R.string.hint_f_psi_one_range, args)
+                } else {
+                    TextSpec.Format(
+                        if (knownPsi == null) R.string.hint_f_psi_range_unknown else R.string.hint_f_psi_range,
+                        args + listOf(range.rampUpPsi.first, range.rampUpPsi.last),
+                    )
+                }
+            }
             knownPsi == null -> TextSpec.Res(R.string.hint_f_psi_unknown)
             fork.pressureChart != null && !covered && atBaseline ->
                 TextSpec.Format(R.string.hint_f_psi_uncovered, listOf(source, tableLow, tableHigh, basePsi.roundToInt()))
             fork.pressureChart != null && !covered ->
                 TextSpec.Format(R.string.hint_f_psi_uncovered_temp, listOf(source, tableLow, tableHigh, basePsi.roundToInt(), tempC))
+            // The maker's documents disagree on the limit: point to the fork itself, never print a number.
+            fork.pressureChart != null && maxPsi == null && atBaseline ->
+                TextSpec.Format(R.string.hint_f_psi_chart_no_max, listOf(source, kgLow, kgHigh, basePsi.roundToInt()))
+            fork.pressureChart != null && maxPsi == null ->
+                TextSpec.Format(R.string.hint_f_psi_chart_no_max_temp, listOf(source, kgLow, kgHigh, basePsi.roundToInt(), tempC))
             fork.pressureChart != null && atBaseline ->
                 TextSpec.Format(R.string.hint_f_psi_chart, listOf(source, kgLow, kgHigh, basePsi.roundToInt(), (maxPsi ?: 0.0).roundToInt()))
             fork.pressureChart != null ->
@@ -281,17 +300,20 @@ object ScenarioData {
             add(
                 RowSpec.Stepper(
                     id = "f_lsc", labelResId = R.string.label_lsc, unitResId = null,
-                    stripe = Stripe.COMP, step = 1.0, max = fork.lscMax.toDouble(),
-                    defaults = clicks(FORK_LSC, fork.lscMax, tempC), hint = TextSpec.Res(R.string.hint_f_lsc),
+                    stripe = Stripe.COMP, step = 1.0, max = fork.lscMax?.toDouble(),
+                    // The maker's own start is taken as printed, never scaled to the range.
+                    defaults = fork.lscStart?.let { chartClicks(it, FORK_LSC, fork.lscMax, tempC) } ?: clicks(FORK_LSC, fork.lscMax, tempC),
+                    hint = TextSpec.Res(R.string.hint_f_lsc),
                     referenceMaker = fork.chartSource.takeIf { fork.lscStart != null },
                 ),
             )
-            fork.hscMax?.let { hscMax ->
+            if (fork.hasHsc) {
                 add(
                     RowSpec.Stepper(
                         id = "f_hsc", labelResId = R.string.label_hsc, unitResId = null,
-                        stripe = Stripe.COMP, step = 1.0, max = hscMax.toDouble(),
-                        defaults = clicks(FORK_HSC, hscMax, tempC), hint = TextSpec.Res(R.string.hint_f_hsc),
+                        stripe = Stripe.COMP, step = 1.0, max = fork.hscMax?.toDouble(),
+                        defaults = fork.hscStart?.let { chartClicks(it, FORK_HSC, fork.hscMax, tempC) } ?: clicks(FORK_HSC, fork.hscMax, tempC),
+                        hint = TextSpec.Res(R.string.hint_f_hsc),
                         referenceMaker = fork.chartSource.takeIf { fork.hscStart != null },
                     ),
                 )
@@ -301,7 +323,7 @@ object ScenarioData {
                 add(
                     RowSpec.Stepper(
                         id = "f_lsr", labelResId = R.string.label_lsr, unitResId = null,
-                        stripe = Stripe.REB, step = 1.0, max = fork.reboundMax.toDouble(),
+                        stripe = Stripe.REB, step = 1.0, max = fork.reboundMax?.toDouble(),
                         defaults = if (lsrChart != null) {
                             chartRebound(lsrChart.values[chartRow], fork.reboundMax, FORK_LSR.refMax, tempC)
                         } else {
@@ -315,16 +337,16 @@ object ScenarioData {
                         referenceMaker = fork.chartSource.takeIf { lsrChart != null && reboundFromTable },
                     ),
                 )
-                fork.hsrMax?.let { hsrMax ->
+                if (fork.hasHsr) {
                     val hsrChart = fork.hsrChart
                     add(
                         RowSpec.Stepper(
                             id = "f_hsr", labelResId = R.string.label_hsr, unitResId = null,
-                            stripe = Stripe.REB, step = 1.0, max = hsrMax.toDouble(),
+                            stripe = Stripe.REB, step = 1.0, max = fork.hsrMax?.toDouble(),
                             defaults = if (hsrChart != null) {
-                                chartRebound(hsrChart.values[chartRow], hsrMax, FORK_HSR.refMax, tempC)
+                                chartRebound(hsrChart.values[chartRow], fork.hsrMax, FORK_HSR.refMax, tempC)
                             } else {
-                                clicks(FORK_HSR, hsrMax, tempC)
+                                clicks(FORK_HSR, fork.hsrMax, tempC)
                             },
                             hint = if (hsrChart != null) {
                                 reboundHint(hsrChart.values[chartRow], R.string.hint_f_hsr_chart, R.string.hint_f_hsr_chart_psi, R.string.hint_f_hsr)
@@ -339,7 +361,7 @@ object ScenarioData {
                 add(
                     RowSpec.Stepper(
                         id = "f_reb", labelResId = R.string.label_rebound, unitResId = null,
-                        stripe = Stripe.REB, step = 1.0, max = fork.reboundMax.toDouble(),
+                        stripe = Stripe.REB, step = 1.0, max = fork.reboundMax?.toDouble(),
                         defaults = clicks(FORK_LSR, fork.reboundMax, tempC), hint = TextSpec.Res(R.string.hint_f_reb_single),
                     ),
                 )
@@ -415,7 +437,7 @@ object ScenarioData {
             add(
                 RowSpec.Stepper(
                     id = "s_lsc", labelResId = R.string.label_lsc, unitResId = null,
-                    stripe = Stripe.COMP, step = 1.0, max = shock.lscMax.toDouble(),
+                    stripe = Stripe.COMP, step = 1.0, max = shock.lscMax?.toDouble(),
                     // Fox prints a range for compression; the start is its more open end.
                     defaults = damping?.let { chartClicks(it.lsc.last, SHOCK_LSC, shock.lscMax, tempC) }
                         ?: clicks(SHOCK_LSC, shock.lscMax, tempC),
@@ -425,13 +447,13 @@ object ScenarioData {
                     referenceMaker = dampingMaker,
                 ),
             )
-            shock.hscMax?.let { hscMax ->
+            if (shock.hasHsc) {
                 add(
                     RowSpec.Stepper(
                         id = "s_hsc", labelResId = R.string.label_hsc, unitResId = null,
-                        stripe = Stripe.COMP, step = 1.0, max = hscMax.toDouble(),
-                        defaults = damping?.let { chartClicks(it.hsc.last, SHOCK_HSC, hscMax, tempC) }
-                            ?: clicks(SHOCK_HSC, hscMax, tempC),
+                        stripe = Stripe.COMP, step = 1.0, max = shock.hscMax?.toDouble(),
+                        defaults = damping?.let { chartClicks(it.hsc.last, SHOCK_HSC, shock.hscMax, tempC) }
+                            ?: clicks(SHOCK_HSC, shock.hscMax, tempC),
                         hint = damping?.let { rangeHint(R.string.hint_s_hsc_chart, it, it.hsc) } ?: TextSpec.Res(R.string.hint_s_hsc),
                         referenceMaker = dampingMaker,
                     ),
@@ -441,27 +463,35 @@ object ScenarioData {
                 add(
                     RowSpec.Stepper(
                         id = "s_lsr", labelResId = R.string.label_lsr, unitResId = null,
-                        stripe = Stripe.REB, step = 1.0, max = shock.reboundMax.toDouble(),
+                        stripe = Stripe.REB, step = 1.0, max = shock.reboundMax?.toDouble(),
                         defaults = damping?.let { chartClicks(it.lsr, SHOCK_LSR, shock.reboundMax, tempC) }
                             ?: clicks(SHOCK_LSR, shock.reboundMax, tempC),
                         // With no HSR knob this one adjuster covers landings too.
                         hint = when {
-                            damping != null && shock.hsrMax == null -> TextSpec.Format(
+                            damping != null && !shock.hasHsr -> TextSpec.Format(
                                 R.string.hint_s_reb_single_chart,
                                 listOf(shock.maker.orEmpty(), damping.lbs.roundToInt(), damping.lsr),
                             )
-                            shock.hsrMax == null -> TextSpec.Res(R.string.hint_s_reb_single)
+                            !shock.hasHsr -> TextSpec.Res(R.string.hint_s_reb_single)
+                            damping != null -> TextSpec.Format(
+                                R.string.hint_s_lsr_chart,
+                                listOf(shock.maker.orEmpty(), damping.lbs.roundToInt(), damping.lsr),
+                            )
                             else -> TextSpec.Res(R.string.hint_s_lsr)
                         },
                         referenceMaker = dampingMaker,
                     ),
                 )
-                shock.hsrMax?.let { hsrMax ->
+                if (shock.hasHsr) {
                     add(
                         RowSpec.Stepper(
                             id = "s_hsr", labelResId = R.string.label_hsr, unitResId = null,
-                            stripe = Stripe.REB, step = 1.0, max = hsrMax.toDouble(),
-                            defaults = clicks(SHOCK_HSR, hsrMax, tempC), hint = TextSpec.Res(R.string.hint_s_hsr),
+                            stripe = Stripe.REB, step = 1.0, max = shock.hsrMax?.toDouble(),
+                            defaults = damping?.hsr?.let { chartClicks(it, SHOCK_HSR, shock.hsrMax, tempC) }
+                                ?: clicks(SHOCK_HSR, shock.hsrMax, tempC),
+                            hint = damping?.hsr?.let { TextSpec.Format(R.string.hint_s_hsr_chart, listOf(shock.maker.orEmpty(), damping.lbs.roundToInt(), it)) }
+                                ?: TextSpec.Res(R.string.hint_s_hsr),
+                            referenceMaker = dampingMaker.takeIf { damping?.hsr != null },
                         ),
                     )
                 }
@@ -469,7 +499,7 @@ object ScenarioData {
                 add(
                     RowSpec.Stepper(
                         id = "s_reb", labelResId = R.string.label_rebound, unitResId = null,
-                        stripe = Stripe.REB, step = 1.0, max = shock.reboundMax.toDouble(),
+                        stripe = Stripe.REB, step = 1.0, max = shock.reboundMax?.toDouble(),
                         defaults = clicks(SHOCK_LSR, shock.reboundMax, tempC), hint = TextSpec.Res(R.string.hint_s_reb_single),
                     ),
                 )

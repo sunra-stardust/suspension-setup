@@ -214,15 +214,31 @@ internal fun ApplyButton(label: String = stringResource(R.string.picker_custom_a
 private fun modelYearsText(years: List<Int>): String? =
     if (years.isEmpty()) null else pluralStringResource(R.plurals.picker_model_years, years.size, years.sorted().joinToString(", "))
 
+/** By name, then travel, newest model year first; many Fox forks differ only in those. */
+private val forksForPicker by lazy {
+    ComponentCatalog.forks.sortedWith(compareBy({ it.displayName }, { it.travelMm }, { -(it.modelYears.maxOrNull() ?: 0) }))
+}
+
+/** Explains the "?" of [clickSummary] once for the whole list. */
 @Composable
-private fun clickSummary(lscMax: Int, hscMax: Int?, reboundMode: ReboundMode, reboundMax: Int, hsrMax: Int?): String {
-    val hsc = hscMax?.toString() ?: stringResource(R.string.picker_none)
-    val rebound = if (reboundMode == ReboundMode.SPLIT && hsrMax != null) {
-        stringResource(R.string.picker_split_rebound, reboundMax, hsrMax)
+private fun UnpublishedNote() {
+    Text(
+        text = stringResource(R.string.picker_unpublished_note), style = AppTheme.type.rowHint, color = AppTheme.colors.dim,
+        modifier = Modifier.padding(bottom = 8.dp),
+    )
+}
+
+@Composable
+private fun clickSummary(lscMax: Int?, hscMax: Int?, hasHsc: Boolean, reboundMode: ReboundMode, reboundMax: Int?, hsrMax: Int?, hasHsr: Boolean): String {
+    val unpublished = stringResource(R.string.picker_unpublished)
+    val hsc = if (hasHsc) hscMax?.toString() ?: unpublished else stringResource(R.string.picker_none)
+    val reb = reboundMax?.toString() ?: unpublished
+    val rebound = if (reboundMode == ReboundMode.SPLIT && hasHsr) {
+        stringResource(R.string.picker_split_rebound, reb, hsrMax?.toString() ?: unpublished)
     } else {
-        reboundMax.toString()
+        reb
     }
-    return stringResource(R.string.picker_clicks_summary, lscMax, hsc, rebound)
+    return stringResource(R.string.picker_clicks_summary, lscMax?.toString() ?: unpublished, hsc, rebound)
 }
 
 @Composable
@@ -237,11 +253,12 @@ fun ForkPickerOverlay(
     val type = AppTheme.type
 
     PickerScaffold(title = stringResource(R.string.picker_title_fork), onDismiss = onDismiss) {
-        ByMakerList(ComponentCatalog.forks, maker = { it.chartSource }, name = { it.displayName }) { fork ->
+        UnpublishedNote()
+        ByMakerList(forksForPicker, maker = { it.chartSource }, name = { it.displayName }) { fork ->
             val details = buildList {
-                add(clickSummary(fork.lscMax, fork.hscMax, fork.reboundMode, fork.reboundMax, fork.hsrMax))
+                modelYearsText(fork.modelYears)?.let(::add) // first: entries may differ only in their years
+                add(clickSummary(fork.lscMax, fork.hscMax, fork.hasHsc, fork.reboundMode, fork.reboundMax, fork.hsrMax, fork.hasHsr))
                 if (fork.pressureChart != null) add(stringResource(R.string.picker_has_chart))
-                modelYearsText(fork.modelYears)?.let(::add)
             }
             CatalogRow(
                 name = "${fork.displayName} — ${stringResource(R.string.picker_travel, fork.travelMm)}",
@@ -258,11 +275,11 @@ fun ForkPickerOverlay(
 
             var name by rememberSaveable { mutableStateOf(initialCustomFork.displayName) }
             var travel by rememberSaveable { mutableStateOf(initialCustomFork.travelMm.toDouble()) }
-            var lscMax by rememberSaveable { mutableStateOf(initialCustomFork.lscMax.toDouble()) }
-            var hscAvailable by rememberSaveable { mutableStateOf(initialCustomFork.hscMax != null) }
+            var lscMax by rememberSaveable { mutableStateOf((initialCustomFork.lscMax ?: 16).toDouble()) }
+            var hscAvailable by rememberSaveable { mutableStateOf(initialCustomFork.hasHsc) }
             var hscMax by rememberSaveable { mutableStateOf((initialCustomFork.hscMax ?: 8).toDouble()) }
             var split by rememberSaveable { mutableStateOf(initialCustomFork.reboundMode == ReboundMode.SPLIT) }
-            var reboundMax by rememberSaveable { mutableStateOf(initialCustomFork.reboundMax.toDouble()) }
+            var reboundMax by rememberSaveable { mutableStateOf((initialCustomFork.reboundMax ?: 16).toDouble()) }
             var hsrMax by rememberSaveable { mutableStateOf((initialCustomFork.hsrMax ?: 8).toDouble()) }
             var psi by rememberSaveable { mutableStateOf(initialCustomFork.baselinePsi) }
             var askPsi by rememberSaveable { mutableStateOf(false) }
@@ -352,11 +369,12 @@ fun ShockPickerOverlay(
     val type = AppTheme.type
 
     PickerScaffold(title = stringResource(R.string.picker_title_shock), onDismiss = onDismiss) {
+        UnpublishedNote()
         ByMakerList(ComponentCatalog.shocks, maker = { it.maker }, name = { it.displayName }) { shock ->
             val details = buildList {
-                add(clickSummary(shock.lscMax, shock.hscMax, shock.reboundMode, shock.reboundMax, shock.hsrMax))
-                if (shock.hasClimbLever) add(stringResource(R.string.picker_has_lever))
                 modelYearsText(shock.modelYears)?.let(::add)
+                add(clickSummary(shock.lscMax, shock.hscMax, shock.hasHsc, shock.reboundMode, shock.reboundMax, shock.hsrMax, shock.hasHsr))
+                if (shock.hasClimbLever) add(stringResource(R.string.picker_has_lever))
             }
             CatalogRow(
                 name = "${shock.displayName} — ${stringResource(R.string.picker_stroke, shock.eyeToEyeMm, formatStepValue(shock.strokeMm, 0.5, currentLocale()))}",
@@ -373,11 +391,11 @@ fun ShockPickerOverlay(
             var name by rememberSaveable { mutableStateOf(initialCustomShock.displayName) }
             var stroke by rememberSaveable { mutableStateOf(initialCustomShock.strokeMm) }
             var eyeToEye by rememberSaveable { mutableStateOf(initialCustomShock.eyeToEyeMm.toDouble()) }
-            var lscMax by rememberSaveable { mutableStateOf(initialCustomShock.lscMax.toDouble()) }
-            var hscAvailable by rememberSaveable { mutableStateOf(initialCustomShock.hscMax != null) }
+            var lscMax by rememberSaveable { mutableStateOf((initialCustomShock.lscMax ?: 16).toDouble()) }
+            var hscAvailable by rememberSaveable { mutableStateOf(initialCustomShock.hasHsc) }
             var hscMax by rememberSaveable { mutableStateOf((initialCustomShock.hscMax ?: 8).toDouble()) }
             var split by rememberSaveable { mutableStateOf(initialCustomShock.reboundMode == ReboundMode.SPLIT) }
-            var reboundMax by rememberSaveable { mutableStateOf(initialCustomShock.reboundMax.toDouble()) }
+            var reboundMax by rememberSaveable { mutableStateOf((initialCustomShock.reboundMax ?: 16).toDouble()) }
             var hsrMax by rememberSaveable { mutableStateOf((initialCustomShock.hsrMax ?: 8).toDouble()) }
             var lever by rememberSaveable { mutableStateOf(initialCustomShock.hasClimbLever) }
             var rate by rememberSaveable { mutableStateOf(initialCustomShock.customSpringLbs ?: 500.0) }
