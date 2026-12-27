@@ -94,8 +94,18 @@
     <!-- Riding temperature ≠ 20 °C: %4$d = target at that temperature, %6$d = the temperature.
          The row value is the fill pressure at 20 °C that reaches the target when riding there. -->
     <string name="hint_f_psi_chart_temp">%1$s %2$d–%3$d kg: target %4$d psi at %6$d °C — fill at 20 °C · max %5$d</string>
-    <string name="hint_f_psi_decal">Take the starting pressure from the sticker on the lower leg</string>
+    <string name="hint_f_psi_decal">From the sticker on the lower leg, for your weight — read it again if your weight changes</string>
     <string name="hint_f_psi_decal_temp">Sticker pressure is the target at %1$d °C — fill at 20 °C</string>
+    <string name="hint_f_psi_unknown">No chart from the maker in the app — read the pressure for your weight off the sticker on the lower leg</string>
+    <string name="hint_f_psi_uncovered">%1$s\'s chart covers %2$d–%3$d kg · closest row: %4$d psi · set by sag</string>
+    <string name="hint_f_psi_uncovered_temp">%1$s\'s chart covers %2$d–%3$d kg · closest row: %4$d psi at %5$d °C — fill at 20 °C · set by sag</string>
+    <string name="psi_enter">Enter</string>
+    <string name="psi_change">Sticker pressure: %1$d psi — change</string>
+    <string name="psi_dialog_title">Pressure from the sticker</string>
+    <string name="psi_dialog_hint">For your weight. It becomes the starting value in every preset of this bike.</string>
+    <string name="value_range_hint">%1$s to %2$s</string>
+    <string name="value_enter">Enter a value: %1$s</string>
+    <string name="value_clicks_label">Clicks from fully closed</string>
     <!-- %2$s = target tire pressure, already formatted with the language's decimal separator. -->
     <string name="hint_t_temp">Target at %1$d °C: %2$s bar — fill at 20 °C</string>
     <string name="hint_t_r_temp">27.5\" has less volume · target at %1$d °C: %2$s bar — fill at 20 °C</string>
@@ -369,6 +379,9 @@
          Damping rows use dial vocabulary (closed/open), never +/− (Change 01). -->
     <string name="reference_maker">the %1$s recommendation</string>
     <string name="reference_start">the starting value</string>
+    <string name="reference_adjusted">the value for %1$d °C</string>
+    <string name="base_value_maker">%1$s: %2$s · for %3$d °C: %4$s</string>
+    <string name="base_value_start">Starting value: %1$s · for %2$d °C: %3$s</string>
     <plurals name="deviation_clicks_closer">
         <item quantity="one">%1$d click more closed than %2$s</item>
         <item quantity="other">%1$d clicks more closed than %2$s</item>

@@ -30,6 +30,8 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
 import dev.suspension.app.R
 import dev.suspension.app.care.EntryValidation
+import dev.suspension.app.ui.format.currentLocale
+import dev.suspension.app.ui.format.formatStepValue
 import dev.suspension.app.ui.theme.AppTheme
 
 /** Dialog frame in the app's own look (surface card, no Material chrome). */
@@ -130,6 +132,50 @@ fun NumberDialog(title: String, label: String, hint: String?, initial: String, o
         )
     }
 }
+
+/** Parses what a rider types into a number field; comma and point both work. */
+fun parseDecimal(text: String): Double? = text.trim().replace(',', '.').toDoubleOrNull()?.takeIf { it.isFinite() }
+
+/** Asks for one value between [min] and [max]; outside of it the confirm button stays disabled and the range is shown. */
+@Composable
+fun ValueDialog(
+    title: String,
+    label: String,
+    hint: String?,
+    initial: String,
+    min: Double,
+    max: Double,
+    step: Double,
+    onConfirm: (Double) -> Unit,
+    onDismiss: () -> Unit,
+) {
+    var text by rememberSaveable { mutableStateOf(initial) }
+    val value = parseDecimal(text)?.takeIf { it in min..max }
+    val locale = currentLocale()
+    AppDialog(onDismiss) {
+        Text(text = title, style = AppTheme.type.groupHeading, color = AppTheme.colors.ink)
+        if (hint != null) Text(text = hint, style = AppTheme.type.rowHint, color = AppTheme.colors.dim)
+        AppTextField(
+            value = text,
+            onValueChange = { text = it.take(MAX_NUMBER_LENGTH) },
+            label = label,
+            keyboardType = if (min < 0) KeyboardType.Text else KeyboardType.Decimal,
+        )
+        Text(
+            text = stringResource(R.string.value_range_hint, formatStepValue(min, step, locale), formatStepValue(max, step, locale)),
+            style = AppTheme.type.rowHint,
+            color = AppTheme.colors.dim,
+        )
+        DialogButtons(
+            confirmLabel = stringResource(R.string.action_save),
+            confirmEnabled = value != null,
+            onConfirm = { value?.let(onConfirm) },
+            onDismiss = onDismiss,
+        )
+    }
+}
+
+private const val MAX_NUMBER_LENGTH = 6
 
 /** Yes/no for destructive actions (delete). */
 @Composable

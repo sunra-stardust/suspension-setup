@@ -66,6 +66,12 @@ sealed class RowSpec {
         /** e.g. fork sag: value / travelMm — shown instead of the static hint. */
         val derivedPercentDivisor: Double? = null,
         override val referenceMaker: String? = null,
+        /** False = nobody knows a starting value (fork without a chart, sticker not read yet): show none, ask for it. */
+        val startKnown: Boolean = true,
+        /** Set when [start] was moved away from the figure at [REFERENCE_TEMP_C] to suit this riding temperature. */
+        val adjustedForC: Int? = null,
+        /** The figure before that adjustment; null when there was none or the hint already names it. */
+        val baseValue: Double? = null,
     ) : RowSpec() {
         /** Starting value in every Vorlage: the manufacturer's figure where one exists (Basis column). */
         val start: Double get() = defaults[Scenario.BASIS.index]
@@ -175,19 +181,48 @@ object ScenarioData {
         )
     }
 
-    fun buildForkGroup(fork: ForkModel, weightKg: Double, tempC: Int, edits: Map<String, Edit> = emptyMap()): Group {
+    /**
+     * Marks the rows whose start the riding temperature moved, by comparing with the same group at
+     * the baseline: a corrected figure is the app's, no longer the manufacturer's.
+     */
+    private fun markAdjusted(tempC: Int, build: (Int) -> Group): Group {
+        val group = build(tempC)
+        if (tempC == REFERENCE_TEMP_C) return group
+        val base = build(REFERENCE_TEMP_C).rows.associateBy { it.id }
+        return group.copy(rows = group.rows.map { row ->
+            val baseStart = (base[row.id] as? RowSpec.Stepper)?.start
+            if (row !is RowSpec.Stepper || !row.startKnown || baseStart == null || baseStart == row.start) row
+            // Pressure hints already spell out the target at riding temperature.
+            else row.copy(adjustedForC = tempC, baseValue = baseStart.takeIf { Deviation.isDamping(row) })
+        })
+    }
+
+    fun buildForkGroup(fork: ForkModel, weightKg: Double, tempC: Int, edits: Map<String, Edit> = emptyMap()): Group =
+        markAdjusted(tempC) { forkGroup(fork, weightKg, it, edits) }
+
+    private fun forkGroup(fork: ForkModel, weightKg: Double, tempC: Int, edits: Map<String, Edit>): Group {
         val bracket = WeightBrackets.indexFor(weightKg)
         val (kgLow, kgHigh) = WeightBrackets.kgRange(bracket)
         val source = fork.chartSource.orEmpty()
         val atBaseline = tempC == REFERENCE_TEMP_C
 
-        val basePsi = fork.pressureChart?.valueFor(weightKg) ?: fork.baselinePsi
+        // Beyond the printed table the closest row is a starting point, not the maker's figure for this rider.
+        val covered = WeightBrackets.isCovered(weightKg)
+        val (tableLow, tableHigh) = WeightBrackets.coveredKg
+        val knownPsi = fork.pressureChart?.valueFor(weightKg) ?: fork.baselinePsi
+        val basePsi = knownPsi ?: 0.0
         val maxPsi = fork.maxPressurePsi
         val psiDefaults = PSI_DELTAS.map { delta ->
+            if (knownPsi == null) return@map 0.0
             val fill = TemperatureModel.fillPressure(basePsi + delta, tempC, TemperatureModel.ATMOSPHERE_PSI)
             roundToStep(fill, 1.0).coerceIn(0.0, maxPsi ?: Double.MAX_VALUE)
         }
         val psiHint = when {
+            knownPsi == null -> TextSpec.Res(R.string.hint_f_psi_unknown)
+            fork.pressureChart != null && !covered && atBaseline ->
+                TextSpec.Format(R.string.hint_f_psi_uncovered, listOf(source, tableLow, tableHigh, basePsi.roundToInt()))
+            fork.pressureChart != null && !covered ->
+                TextSpec.Format(R.string.hint_f_psi_uncovered_temp, listOf(source, tableLow, tableHigh, basePsi.roundToInt(), tempC))
             fork.pressureChart != null && atBaseline ->
                 TextSpec.Format(R.string.hint_f_psi_chart, listOf(source, kgLow, kgHigh, basePsi.roundToInt(), (maxPsi ?: 0.0).roundToInt()))
             fork.pressureChart != null ->
@@ -205,16 +240,19 @@ object ScenarioData {
         val psiRow = RowSpec.Stepper(
             id = "f_psi", labelResId = R.string.label_f_psi, unitResId = R.string.unit_psi,
             stripe = Stripe.SPRING, step = 1.0, max = maxPsi, defaults = psiDefaults, hint = psiHint,
-            referenceMaker = fork.chartSource.takeIf { fork.pressureChart != null },
+            referenceMaker = fork.chartSource.takeIf { fork.pressureChart != null && covered },
+            startKnown = knownPsi != null,
         )
         // Fox: "Use your air pressure to find your rebound setting" — the rider's own pressure picks the row.
         val psiDelta = RowValues.stepper(psiRow, edits[psiRow.id]) - psiRow.start
         val ownPsi = (basePsi + psiDelta).takeIf { fork.pressureChart != null && psiDelta != 0.0 }
         val chartRow = ownPsi?.let { fork.pressureChart?.rowClosestTo(it) } ?: bracket
-        fun reboundHint(value: Double, byWeight: Int, byPressure: Int) = if (ownPsi != null) {
-            TextSpec.Format(byPressure, listOf(source, ownPsi.roundToInt(), value.roundToInt()))
-        } else {
-            TextSpec.Format(byWeight, listOf(source, kgLow, kgHigh, value.roundToInt()))
+        // The table's row comes from the rider's own pressure or, without one, from a covered weight.
+        val reboundFromTable = if (ownPsi != null) fork.pressureChart!!.values.let { ownPsi in it.min()..it.max() } else covered
+        fun reboundHint(value: Double, byWeight: Int, byPressure: Int, generic: Int) = when {
+            !reboundFromTable -> TextSpec.Res(generic)
+            ownPsi != null -> TextSpec.Format(byPressure, listOf(source, ownPsi.roundToInt(), value.roundToInt()))
+            else -> TextSpec.Format(byWeight, listOf(source, kgLow, kgHigh, value.roundToInt()))
         }
 
         val rows = buildList<RowSpec> {
@@ -265,11 +303,11 @@ object ScenarioData {
                             clicks(FORK_LSR, fork.reboundMax, tempC)
                         },
                         hint = if (lsrChart != null) {
-                            reboundHint(lsrChart.values[chartRow], R.string.hint_f_lsr_chart, R.string.hint_f_lsr_chart_psi)
+                            reboundHint(lsrChart.values[chartRow], R.string.hint_f_lsr_chart, R.string.hint_f_lsr_chart_psi, R.string.hint_f_lsr)
                         } else {
                             TextSpec.Res(R.string.hint_f_lsr)
                         },
-                        referenceMaker = fork.chartSource.takeIf { lsrChart != null },
+                        referenceMaker = fork.chartSource.takeIf { lsrChart != null && reboundFromTable },
                     ),
                 )
                 fork.hsrMax?.let { hsrMax ->
@@ -284,11 +322,11 @@ object ScenarioData {
                                 clicks(FORK_HSR, hsrMax, tempC)
                             },
                             hint = if (hsrChart != null) {
-                                reboundHint(hsrChart.values[chartRow], R.string.hint_f_hsr_chart, R.string.hint_f_hsr_chart_psi)
+                                reboundHint(hsrChart.values[chartRow], R.string.hint_f_hsr_chart, R.string.hint_f_hsr_chart_psi, R.string.hint_f_hsr)
                             } else {
                                 TextSpec.Res(R.string.hint_f_hsr)
                             },
-                            referenceMaker = fork.chartSource.takeIf { hsrChart != null },
+                            referenceMaker = fork.chartSource.takeIf { hsrChart != null && reboundFromTable },
                         ),
                     )
                 }
@@ -321,7 +359,9 @@ object ScenarioData {
         bike: BikeProfile,
         ebike: Boolean = Trait.EBIKE_BOSCH in bike.equipment || Trait.EBIKE in bike.equipment,
         edits: Map<String, Edit> = emptyMap(),
-    ): Group {
+    ): Group = markAdjusted(tempC) { shockGroup(shock, weightKg, it, bike, ebike, edits) }
+
+    private fun shockGroup(shock: ShockModel, weightKg: Double, tempC: Int, bike: BikeProfile, ebike: Boolean, edits: Map<String, Edit>): Group {
         val installedLbs = shock.customSpringLbs ?: bike.stockSpringLbs
         val recommendedLbs = bike.springRule?.recommendedLbs(weightKg)
         val rateHint = when {
@@ -338,11 +378,11 @@ object ScenarioData {
             referenceMaker = bike.makerName.takeIf { !shock.isCustom },
         )
         // A custom shock may be prefilled from a catalog one: its clicks aren't that model's.
-        val damping = shock.dampingChart?.takeIf { !shock.isCustom && !shock.isAir }
-            ?.rowFor(RowValues.stepper(rateRow, edits[rateRow.id]))
+        val fittedLbs = RowValues.stepper(rateRow, edits[rateRow.id])
+        val damping = shock.dampingChart?.takeIf { !shock.isCustom && !shock.isAir }?.rowFor(fittedLbs)
         fun rangeHint(id: Int, row: SpringChartRow, clicks: IntRange) =
             TextSpec.Format(id, listOf(shock.maker.orEmpty(), row.lbs.roundToInt(), clicks.first, clicks.last))
-        val dampingMaker = shock.maker.takeIf { damping != null }
+        val dampingMaker = shock.maker.takeIf { damping != null && shock.dampingChart?.covers(fittedLbs) == true }
 
         val rows = buildList<RowSpec> {
             if (shock.isAir) {
@@ -450,7 +490,9 @@ object ScenarioData {
         )
     }
 
-    fun buildTiresGroup(bike: BikeProfile, tempC: Int): Group {
+    fun buildTiresGroup(bike: BikeProfile, tempC: Int): Group = markAdjusted(tempC) { tiresGroup(bike, it) }
+
+    private fun tiresGroup(bike: BikeProfile, tempC: Int): Group {
         fun fill(targets: List<Double>) =
             targets.map { roundToStep(TemperatureModel.fillPressure(it, tempC, TemperatureModel.ATMOSPHERE_BAR), 0.05) }
 

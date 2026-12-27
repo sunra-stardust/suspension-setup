@@ -43,6 +43,8 @@ import dev.suspension.app.ui.format.formatStepValue
 import dev.suspension.app.ui.components.GroupCard
 import dev.suspension.app.ui.components.RowDivider
 import dev.suspension.app.ui.components.StepperRow
+import dev.suspension.app.ui.components.UnknownValueRow
+import dev.suspension.app.ui.components.ValueDialog
 import dev.suspension.app.ui.theme.AppTheme
 
 @Composable
@@ -263,6 +265,7 @@ fun ForkPickerOverlay(
             var reboundMax by rememberSaveable { mutableStateOf(initialCustomFork.reboundMax.toDouble()) }
             var hsrMax by rememberSaveable { mutableStateOf((initialCustomFork.hsrMax ?: 8).toDouble()) }
             var psi by rememberSaveable { mutableStateOf(initialCustomFork.baselinePsi) }
+            var askPsi by rememberSaveable { mutableStateOf(false) }
 
             GroupCard {
                 CustomTextField(
@@ -290,7 +293,27 @@ fun ForkPickerOverlay(
                     StepperRow(colors.reb, stringResource(R.string.picker_custom_hsr_max), null, null, hsrMax.toInt().toString(), { hsrMax = (hsrMax - 1).coerceAtLeast(1.0) }, { hsrMax = (hsrMax + 1).coerceAtMost(40.0) })
                 }
                 RowDivider()
-                StepperRow(colors.spring, stringResource(R.string.picker_custom_psi_baseline), stringResource(R.string.unit_psi), null, psi.toInt().toString(), { psi = (psi - 5).coerceAtLeast(20.0) }, { psi = (psi + 5).coerceAtMost(300.0) })
+                val current = psi
+                if (current == null) {
+                    UnknownValueRow(colors.spring, stringResource(R.string.picker_custom_psi_baseline), null, stringResource(R.string.psi_enter)) { askPsi = true }
+                } else {
+                    StepperRow(
+                        colors.spring, stringResource(R.string.picker_custom_psi_baseline), stringResource(R.string.unit_psi), null, current.toInt().toString(),
+                        { psi = (current - 1).coerceAtLeast(20.0) }, { psi = (current + 1).coerceAtMost(300.0) },
+                        onValueClick = { askPsi = true },
+                    )
+                }
+                if (askPsi) {
+                    ValueDialog(
+                        title = stringResource(R.string.picker_custom_psi_baseline),
+                        label = stringResource(R.string.unit_psi),
+                        hint = stringResource(R.string.psi_dialog_hint),
+                        initial = current?.toInt()?.toString().orEmpty(),
+                        min = 20.0, max = 300.0, step = 1.0,
+                        onConfirm = { psi = kotlin.math.round(it); askPsi = false },
+                        onDismiss = { askPsi = false },
+                    )
+                }
             }
 
             ApplyButton {

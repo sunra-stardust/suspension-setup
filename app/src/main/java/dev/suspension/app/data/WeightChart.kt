@@ -26,10 +26,10 @@ object WeightBrackets {
 
     fun kgRange(index: Int): Pair<Int, Int> = KG_RANGES[index]
 
-    fun isCovered(weightKg: Double): Boolean {
-        val lb = weightKg * LB_PER_KG
-        return lb >= START_LB && lb < START_LB + STEP_LB * COUNT
-    }
+    /** Whether the printed table has a row for this weight, by its kilogram labels (54–113 kg). */
+    fun isCovered(weightKg: Double): Boolean = weightKg >= KG_RANGES.first().first && weightKg <= KG_RANGES.last().second
+
+    val coveredKg: Pair<Int, Int> get() = KG_RANGES.first().first to KG_RANGES.last().second
 }
 
 /** One value per [WeightBrackets] row, e.g. air pressure or rebound clicks. */
@@ -58,4 +58,7 @@ data class SpringChart(val rows: List<SpringChartRow>) {
 
     /** Closest printed row; rates beyond the table clamp to its first/last row. */
     fun rowFor(lbs: Double): SpringChartRow = rows.minBy { abs(it.lbs - lbs) }
+
+    /** Whether the maker printed values for this rate; beyond it [rowFor] is only the closest guess. */
+    fun covers(lbs: Double): Boolean = lbs >= rows.first().lbs && lbs <= rows.last().lbs
 }

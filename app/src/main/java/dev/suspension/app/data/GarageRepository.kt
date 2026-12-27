@@ -99,7 +99,7 @@ class GarageRepository private constructor(context: Context) {
     fun setEdit(bikeId: String, vorlageId: String, rowId: String, edit: Edit?) =
         update { GarageDoc.setEdit(it, bikeId, vorlageId, rowId, edit) }
 
-    fun resetValues(bikeId: String) = update { GarageDoc.clearEdits(it, bikeId) }
+    fun setForkPsi(bikeId: String, psi: Double) = update { GarageDoc.setForkPsi(it, bikeId, psi) }
     fun selectFork(bikeId: String, forkId: String, custom: ForkModel? = null) = update { GarageDoc.selectFork(it, bikeId, forkId, custom) }
     fun selectShock(bikeId: String, shockId: String, custom: ShockModel? = null) = update { GarageDoc.selectShock(it, bikeId, shockId, custom) }
 

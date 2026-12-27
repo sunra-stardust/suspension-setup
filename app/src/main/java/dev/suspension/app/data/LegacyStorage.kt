@@ -64,7 +64,8 @@ object LegacyStorage {
             springLbs = null,
             edits = emptyMap(),
         )
-        val rows = rows(bike, profile, weight, temp)
+        // The old app showed its default pressure for forks without a chart; the edits stay relative to it.
+        val rows = rows(bike.copy(forkPsi = ForkPressure.former(bike)), profile, weight, temp)
         val edits = Scenario.ordered.associate { scenario ->
             scenario.tag to rows.mapNotNull { row ->
                 val stored = values[valueKey(row.id, scenario)]
@@ -174,9 +175,14 @@ object BikeParts {
         }
     }
 
-    /** A stored id that's no longer in the catalog (e.g. a removed model) falls back to the stock part. */
-    fun fork(bike: Bike, profile: BikeProfile): ForkModel =
-        if (bike.forkId == CUSTOM_ID) customFork(bike, profile) else ComponentCatalog.forkById(bike.forkId) ?: stockFork(profile)
+    /**
+     * A stored id that's no longer in the catalog (e.g. a removed model) falls back to the stock part.
+     * Forks without a chart carry the rider's sticker pressure ([ForkPressure]).
+     */
+    fun fork(bike: Bike, profile: BikeProfile): ForkModel {
+        val fork = if (bike.forkId == CUSTOM_ID) customFork(bike, profile) else ComponentCatalog.forkById(bike.forkId) ?: stockFork(profile)
+        return if (fork.pressureChart != null) fork else fork.copy(baselinePsi = ForkPressure.startingPsi(bike))
+    }
 
     fun shock(bike: Bike, profile: BikeProfile): ShockModel =
         if (bike.shockId == CUSTOM_ID) customShock(bike, profile) else ComponentCatalog.shockById(bike.shockId) ?: stockShock(profile)

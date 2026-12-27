@@ -1,5 +1,11 @@
 package dev.suspension.app
 
+import androidx.compose.ui.semantics.getOrNull
+import androidx.compose.ui.test.assertIsNotEnabled
+import androidx.compose.ui.test.performTouchInput
+import androidx.compose.ui.test.hasScrollToNodeAction
+import androidx.compose.ui.test.hasAnyDescendant
+import org.junit.Assert.assertTrue
 import android.content.Context
 import android.content.res.Configuration
 import androidx.compose.ui.test.assertIsDisplayed
@@ -204,6 +210,53 @@ class AppSmokeTest {
         kotlinx.coroutines.runBlocking { repo.awaitSaved() }
         compose.waitForIdle()
         compose.onAllNodesWithText(str(R.string.storage_save_failed)).assertCountEquals(0)
+    }
+
+    @Test
+    fun `a value can be typed after tapping the number`() {
+        val label = str(R.string.value_enter, str(R.string.label_rider_weight))
+        compose.onNode(hasClickLabel(label)).performClick()
+        compose.onNodeWithContentDescription(str(R.string.unit_kg)).performTextReplacement("900")
+        compose.onNodeWithText(str(R.string.action_save)).assertIsNotEnabled()
+        compose.onNodeWithContentDescription(str(R.string.unit_kg)).performTextReplacement("72")
+        compose.onNodeWithText(str(R.string.action_save)).performClick()
+        compose.waitForIdle()
+        assertEquals(72.0, GarageRepository.get(compose.activity).state.value.weightKg, 0.0)
+    }
+
+    @Test
+    fun `holding a button repeats, a tap is one step`() {
+        val repo = GarageRepository.get(compose.activity)
+        val plus = compose.onNodeWithContentDescription(str(R.string.stepper_increase, str(R.string.label_rider_weight)))
+        val start = repo.state.value.weightKg
+        plus.performClick()
+        assertEquals(start + 1, repo.state.value.weightKg, 0.0)
+        plus.performTouchInput { down(center) }
+        compose.mainClock.advanceTimeBy(1500)
+        plus.performTouchInput { up() }
+        compose.waitForIdle()
+        val held = repo.state.value.weightKg
+        assertTrue("held: $held", held >= start + 8)
+        plus.performClick()
+        assertEquals("letting go added nothing, the next tap counts again", held + 1, repo.state.value.weightKg, 0.0)
+    }
+
+    @Test
+    fun `a fork without a chart asks for the pressure on its sticker`() {
+        val repo = GarageRepository.get(compose.activity)
+        repo.selectFork(repo.state.value.selectedBike.id, "ohlins_rxf38_m3_170")
+        compose.waitForIdle()
+        compose.onNode(hasScrollToNodeAction() and hasAnyDescendant(hasText(str(R.string.group_conditions)))).performScrollToNode(hasText(str(R.string.psi_enter)))
+        compose.onNodeWithText(str(R.string.psi_enter)).performClick()
+        compose.onNodeWithContentDescription(str(R.string.unit_psi)).performTextReplacement("85")
+        compose.onNodeWithText(str(R.string.action_save)).performClick()
+        compose.waitForIdle()
+        assertEquals(85.0, repo.state.value.selectedBike.forkPsi!!, 0.0)
+        compose.onAllNodesWithText(str(R.string.psi_enter)).assertCountEquals(0)
+    }
+
+    private fun hasClickLabel(label: String) = androidx.compose.ui.test.SemanticsMatcher("click label '$label'") {
+        it.config.getOrNull(androidx.compose.ui.semantics.SemanticsActions.OnClick)?.label == label
     }
 
     @Test

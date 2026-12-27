@@ -65,8 +65,18 @@
 
     <string name="hint_f_psi_chart">%1$s-Tabelle %2$d–%3$d kg: %4$d psi · max. %5$d</string>
     <string name="hint_f_psi_chart_temp">%1$s %2$d–%3$d kg: Ziel %4$d psi bei %6$d °C — bei 20 °C füllen · max. %5$d</string>
-    <string name="hint_f_psi_decal">Startdruck vom Aufkleber am Casting übernehmen</string>
+    <string name="hint_f_psi_decal">Vom Aufkleber am Casting, für dein Gewicht – ändert es sich, neu ablesen</string>
     <string name="hint_f_psi_decal_temp">Aufkleber-Druck ist das Ziel bei %1$d °C — bei 20 °C füllen</string>
+    <string name="hint_f_psi_unknown">Keine Herstellertabelle in der App – Druck für dein Gewicht vom Aufkleber am Casting ablesen</string>
+    <string name="hint_f_psi_uncovered">%1$s-Tabelle gilt für %2$d–%3$d kg · nächste Zeile: %4$d psi · per Sag einstellen</string>
+    <string name="hint_f_psi_uncovered_temp">%1$s-Tabelle gilt für %2$d–%3$d kg · nächste Zeile: %4$d psi bei %5$d °C – bei 20 °C füllen · per Sag einstellen</string>
+    <string name="psi_enter">Eintragen</string>
+    <string name="psi_change">Aufkleber-Druck: %1$d psi – ändern</string>
+    <string name="psi_dialog_title">Druck vom Aufkleber</string>
+    <string name="psi_dialog_hint">Für dein Gewicht. Er gilt als Startwert in allen Vorlagen dieses Bikes.</string>
+    <string name="value_range_hint">%1$s bis %2$s</string>
+    <string name="value_enter">Wert eintragen: %1$s</string>
+    <string name="value_clicks_label">Klicks ab ganz zu</string>
     <string name="hint_t_temp">Ziel bei %1$d °C: %2$s bar — bei 20 °C füllen</string>
     <string name="hint_t_r_temp">27,5\" hat weniger Volumen · Ziel bei %1$d °C: %2$s bar — bei 20 °C füllen</string>
     <string name="hint_f_sp_known">Werk: %1$d · max. %2$d · mehr Spacer = mehr Durchschlagschutz</string>
@@ -310,6 +320,9 @@
 
     <string name="reference_maker">%1$s-Empfehlung</string>
     <string name="reference_start">Startwert</string>
+    <string name="reference_adjusted">Wert für %1$d °C</string>
+    <string name="base_value_maker">%1$s: %2$s · für %3$d °C: %4$s</string>
+    <string name="base_value_start">Startwert: %1$s · für %2$d °C: %3$s</string>
     <plurals name="deviation_clicks_closer">
         <item quantity="one">%1$d Klick weiter zu als %2$s</item>
         <item quantity="other">%1$d Klicks weiter zu als %2$s</item>

@@ -43,6 +43,7 @@ import dev.suspension.app.data.BikeParts
 import dev.suspension.app.data.BikeProfiles
 import dev.suspension.app.data.BikeTraits
 import dev.suspension.app.data.ComponentCatalog
+import dev.suspension.app.data.ForkPressure
 import dev.suspension.app.data.GarageRepository
 import dev.suspension.app.data.CUSTOM_ID
 import dev.suspension.app.data.LanguageStore
@@ -147,7 +148,10 @@ private fun AppRoot(updates: UpdateViewModel?, careRequest: Int, onLanguageChang
     val tab = AppTab.entries[selectedTab]
 
     // Custom models without a name get a localized default instead of a blank heading.
-    val customForkRaw = BikeParts.customFork(bike, profile)
+    // The form shows a pressure only when the rider has entered one.
+    val customForkRaw = BikeParts.customFork(bike, profile).let {
+        it.copy(baselinePsi = if (bike.forkId == CUSTOM_ID) ForkPressure.startingPsi(bike) else it.baselinePsi.takeUnless { _ -> it.needsCheck })
+    }
     val customShockRaw = BikeParts.customShock(bike, profile)
     val customForkName = stringResource(R.string.custom_fork_default_name)
     val customShockName = stringResource(R.string.custom_shock_default_name)
@@ -195,6 +199,8 @@ private fun AppRoot(updates: UpdateViewModel?, careRequest: Int, onLanguageChang
                         onVorlageSelected = { garageRepo.selectVorlage(it.id) },
                         edits = bike.editsFor(vorlage.id),
                         onEdit = { rowId, edit -> garageRepo.setEdit(bike.id, vorlage.id, rowId, edit) },
+                        forkPsiEntered = ForkPressure.legacyBaseline(bike) == null,
+                        onForkPsi = { garageRepo.setForkPsi(bike.id, it) },
                         listState = listState,
                         bike = profile,
                         fork = fork,

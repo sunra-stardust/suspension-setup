@@ -13,6 +13,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -93,7 +94,7 @@ fun ScenarioTabs(
                     .heightIn(min = 44.dp)
                     .clip(RoundedCornerShape(8.dp))
                     .background(if (isSelected) colors.ink else colors.hit)
-                    .clickable(onClickLabel = label) { onSelect(vorlage) }
+                    .selectable(selected = isSelected, role = Role.Tab, onClick = { onSelect(vorlage) })
                     .semantics { contentDescription = label }
                     .padding(horizontal = 14.dp, vertical = 8.dp),
             ) {
@@ -128,7 +129,8 @@ fun BottomNavBar(selected: AppTab, onSelect: (AppTab) -> Unit) {
     Row(
         modifier = Modifier
             .fillMaxWidth()
-            .background(colors.surface),
+            .background(colors.surface)
+            .selectableGroup(),
     ) {
         AppTab.entries.forEach { tab ->
             val isSelected = tab == selected
@@ -138,7 +140,7 @@ fun BottomNavBar(selected: AppTab, onSelect: (AppTab) -> Unit) {
                 modifier = Modifier
                     .weight(1f)
                     .height(56.dp)
-                    .clickable(onClickLabel = label) { onSelect(tab) }
+                    .selectable(selected = isSelected, role = Role.Tab, onClick = { onSelect(tab) })
                     .semantics { contentDescription = label },
             ) {
                 Text(

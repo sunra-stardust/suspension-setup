@@ -24,8 +24,11 @@ data class ForkModel(
     val hsrMax: Int?,
     /** Manufacturer air-pressure chart by rider weight; null = no verified chart (custom). */
     val pressureChart: WeightChart?,
-    /** Pressure used when there's no chart (custom models). */
-    val baselinePsi: Double = 100.0,
+    /**
+     * Without a chart: the pressure the rider read off the fork's own sticker. Null = not entered
+     * yet; the app then shows no pressure instead of guessing one.
+     */
+    val baselinePsi: Double? = null,
     val maxPressurePsi: Double?,
     /** Manufacturer rebound starting clicks by rider weight; null = no verified chart. */
     val lsrChart: WeightChart? = null,

@@ -93,6 +93,39 @@ private fun LabelAndHint(label: String, hint: String?, deviation: String? = null
     }
 }
 
+private fun Modifier.enterValueOnTap(onClick: (() -> Unit)?, label: String): Modifier =
+    if (onClick == null) this
+    else heightIn(min = MIN_TOUCH_TARGET_DP.dp).clip(RoundedCornerShape(8.dp)).clickable(onClickLabel = label, onClick = onClick)
+
+/** A row whose value nobody knows yet: a dash and the action to enter it. */
+@Composable
+fun UnknownValueRow(stripe: Color, label: String, hint: String?, actionLabel: String, onClick: () -> Unit) {
+    val colors = AppTheme.colors
+    val type = AppTheme.type
+    StripedRow(stripe) {
+        Box(
+            modifier = Modifier
+                .weight(1f)
+                .align(Alignment.CenterVertically)
+                .padding(horizontal = 12.dp, vertical = 10.dp),
+        ) { LabelAndHint(label, hint) }
+        Text(text = "—", style = type.valueNumeral, color = colors.ink, modifier = Modifier.align(Alignment.CenterVertically).padding(end = 12.dp))
+        Box(
+            contentAlignment = Alignment.Center,
+            modifier = Modifier
+                .align(Alignment.CenterVertically)
+                .padding(end = 12.dp)
+                .heightIn(min = MIN_TOUCH_TARGET_DP.dp)
+                .clip(RoundedCornerShape(8.dp))
+                .background(colors.hit)
+                .clickable(onClickLabel = "$label: $actionLabel", onClick = onClick)
+                .padding(horizontal = 12.dp),
+        ) {
+            Text(text = actionLabel, style = type.rowLabel, color = colors.ink)
+        }
+    }
+}
+
 @Composable
 fun StepperRow(
     stripe: Color,
@@ -103,9 +136,12 @@ fun StepperRow(
     onDecrement: () -> Unit,
     onIncrement: () -> Unit,
     deviation: String? = null,
+    /** Tapping the number opens the input dialog; null = the number isn't tappable. */
+    onValueClick: (() -> Unit)? = null,
 ) {
     val colors = AppTheme.colors
     val type = AppTheme.type
+    val enterLabel = stringResource(R.string.value_enter, label)
     StripedRow(stripe) {
         Box(
             modifier = Modifier
@@ -122,6 +158,7 @@ fun StepperRow(
                 horizontalAlignment = Alignment.CenterHorizontally,
                 modifier = Modifier
                     .widthIn(min = 56.dp)
+                    .enterValueOnTap(onValueClick, enterLabel)
                     .padding(horizontal = 4.dp)
                     .semantics { liveRegion = LiveRegionMode.Polite },
             ) {
@@ -154,6 +191,7 @@ fun DampingRow(
     onClockwise: () -> Unit,
     onCounterClockwise: () -> Unit,
     deviation: String? = null,
+    onValueClick: (() -> Unit)? = null,
 ) {
     val colors = AppTheme.colors
     val type = AppTheme.type
@@ -165,6 +203,7 @@ fun DampingRow(
     } else {
         stringResource(R.string.rotation_value_description_closed, a11yBase)
     }
+    val enterLabel = stringResource(R.string.value_enter, a11yBase)
     val limitReached = stringResource(R.string.rotation_limit_reached)
     val cwDescription = stringResource(R.string.rotation_cw_description, a11yBase, cwCaption)
     val ccwDescription = stringResource(R.string.rotation_ccw_description, a11yBase, ccwCaption)
@@ -183,6 +222,7 @@ fun DampingRow(
                 horizontalAlignment = Alignment.CenterHorizontally,
                 modifier = Modifier
                     .widthIn(min = 56.dp)
+                    .enterValueOnTap(onValueClick, enterLabel)
                     .padding(horizontal = 4.dp)
                     .semantics(mergeDescendants = true) {
                         liveRegion = LiveRegionMode.Polite
@@ -242,7 +282,7 @@ fun StepButton(
             .size(MIN_TOUCH_TARGET_DP.dp)
             .clip(RoundedCornerShape(8.dp))
             .background(colors.hit)
-            .clickable(onClickLabel = contentDescription, onClick = onClick)
+            .repeatingClickable(onClickLabel = contentDescription, onClick = onClick)
             .semantics { this.contentDescription = contentDescription },
     ) {
         Text(text = symbol, style = AppTheme.type.rowLabel, color = colors.ink)
