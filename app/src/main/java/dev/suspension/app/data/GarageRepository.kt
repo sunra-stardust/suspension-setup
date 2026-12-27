@@ -1,21 +1,11 @@
 package dev.suspension.app.data
 
 import android.content.Context
-import android.util.Log
-import kotlinx.coroutines.CoroutineScope
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.Job
-import kotlinx.coroutines.joinAll
-import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
-import kotlinx.coroutines.launch
 import kotlinx.coroutines.runBlocking
-import kotlinx.coroutines.sync.Mutex
-import kotlinx.coroutines.sync.withLock
 import org.json.JSONObject
-import java.io.File
 import java.util.UUID
 
 /** Rider weight including riding gear — Fox's charts assume "fully kitted" weight. */
@@ -28,53 +18,48 @@ const val MAX_WEIGHT_KG = 180.0
  * conditions, Vorlagen, bikes with their parts and relative edits.
  *
  * - **Load** is synchronous (a few KB) so the first frame already shows the rider's values.
- * - **First start after the update:** the pre-phase-3 DataStores are imported ([LegacyStorage.import]).
- * - **Every change** updates [state] at once; the file is written atomically in the background,
- *   then the first bike is mirrored into the old DataStores so a rolled-back release still
- *   shows the latest values.
- * - **Round trip:** if a rolled-back release changed the old storage (its fingerprint no longer
- *   matches the one recorded after our last mirror), those changes are imported again.
+ * - **Very first start:** the pre-phase-3 DataStores are imported once ([LegacyStorage.import]) and
+ *   never touched again (owner decision 2026-12-27; until then the first bike was mirrored into them,
+ *   and a kill between the two writes could overwrite good values on the next start).
+ * - **Every change** updates [state] at once; the file is written atomically in the background
+ *   ([JsonSaver]). Trouble with the file is reported through [problem].
  */
 class GarageRepository private constructor(context: Context) {
-    private val file = File(context.filesDir, FILE_NAME)
-    private val legacy = LegacyStores(context)
-    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
-    private val writeLock = Mutex()
-    private val pending = mutableListOf<Job>()
+    private val file = JsonFile(context.filesDir, FILE_NAME) { GarageJson.parse(it) }
 
     /** Source of truth: kept as JSON so fields a newer release wrote survive our saves. */
-    private var doc: JSONObject
+    private val doc: JSONObject
+    private val saver: JsonSaver
     private val _state: MutableStateFlow<Garage>
     val state: StateFlow<Garage> get() = _state.asStateFlow()
+    val problem: StateFlow<StorageProblem?> get() = saver.problem
 
     init {
-        doc = runBlocking { loadOrMigrate() }
+        val loaded = file.load()
+        val old = runBlocking { LegacyStores(context).read() }
+        doc = loaded.doc ?: GarageJson.newDocument(newId("b"), BikeProfiles.current).also { if (!old.isEmpty) importLegacy(it, old) }
+        saver = JsonSaver(file, loaded.problem) { synchronized(this) { doc.toString(2) } }
+        val recorded = recordLegacyFingerprint(old)
+        if (loaded.doc == null || loaded.problem != null || recorded) saver.changed()
         _state = MutableStateFlow(GarageJson.parse(doc))
     }
 
-    private suspend fun loadOrMigrate(): JSONObject {
-        val existing = readFile()
-        val old = legacy.read()
-        if (existing == null) {
-            val migrated = GarageJson.newDocument(newId("b"), BikeProfiles.current)
-            if (!old.isEmpty) importLegacy(migrated, old)
-            writeFile(migrated)
-            mirror(migrated)
-            return migrated
-        }
-        val recorded = existing.optJSONObject("legacy")?.optString("fingerprint")
-        if (!old.isEmpty && recorded != old.fingerprint) {
-            Log.i(TAG, "Old storage changed since the last mirror (rolled-back release?) — importing it again")
-            importLegacy(existing, old)
-            writeFile(existing)
-            mirror(existing)
-        }
-        return existing
+    /**
+     * Releases 0.6.x up to the end of the mirror import the old storage again when its fingerprint
+     * differs from the recorded one. Recording it keeps the garage safe if the app is rolled back
+     * to one of them. Returns whether the document changed.
+     */
+    private fun recordLegacyFingerprint(old: LegacyStores.Snapshot): Boolean {
+        if (old.isEmpty) return false
+        val legacyJson = doc.optJSONObject("legacy") ?: JSONObject().also { doc.put("legacy", it) }
+        if (legacyJson.optString("fingerprint") == old.fingerprint) return false
+        legacyJson.put("fingerprint", old.fingerprint)
+        return true
     }
 
-    /** Replaces the mirrored bike's parts and built-in Vorlage values with what the old storage holds. */
+    /** Fills the only bike of the new document [target] with what the old storage holds. */
     private fun importLegacy(target: JSONObject, old: LegacyStores.Snapshot) {
-        val bikeId = mirroredBikeId(target)
+        val bikeId = GarageJson.parse(target).bikes.first().id
         val profile = BikeParts.profile(GarageJson.parse(target).bikes.first { it.id == bikeId })
         val imported = LegacyStorage.import(old.settings, old.values, profile, bikeId)
         GarageDoc.setWeight(target, imported.weightKg)
@@ -97,78 +82,32 @@ class GarageRepository private constructor(context: Context) {
             change(doc)
             _state.value = GarageJson.parse(doc)
         }
-        val job = scope.launch { persist() }
-        synchronized(pending) {
-            pending.removeAll { it.isCompleted }
-            pending += job
+        saver.changed()
+    }
+
+    /** An independent copy of the whole document, unknown fields included (backup, ride log). */
+    fun copyOfDocument(): JSONObject = synchronized(this) { JSONObject(doc.toString()) }
+
+    /**
+     * Replaces the garage with [imported] (from a backup). What this device knows about its own old
+     * storage stays: it describes the device, not the garage.
+     */
+    fun replaceWith(imported: JSONObject) {
+        GarageJson.parse(imported) // must be readable before anything is touched
+        val copy = JSONObject(imported.toString())
+        update { target ->
+            val legacy = target.opt("legacy")
+            target.keys().asSequence().toList().forEach(target::remove)
+            copy.keys().forEach { target.put(it, copy.get(it)) }
+            target.remove("legacy")
+            legacy?.let { target.put("legacy", it) }
         }
     }
 
-    /** Suspends until every change made so far is on disk (and mirrored). */
-    suspend fun awaitSaved() {
-        synchronized(pending) { pending.toList() }.joinAll()
-    }
-
-    private suspend fun persist() = writeLock.withLock {
-        val snapshot = synchronized(this) { JSONObject(doc.toString()) }
-        try {
-            writeFile(snapshot)
-            mirror(snapshot)
-            // Fingerprint and mirrored bike id belong to the live document too.
-            synchronized(this) { doc.put("legacy", JSONObject(snapshot.getJSONObject("legacy").toString())) }
-            writeFile(snapshot)
-        } catch (e: Exception) {
-            Log.e(TAG, "Saving failed", e)
-        }
-    }
-
-    /** Writes the mirrored bike in the old format and records the old storage's fingerprint in [target]. */
-    private suspend fun mirror(target: JSONObject) {
-        val garage = GarageJson.parse(target)
-        val bike = garage.bikes.first { it.id == mirroredBikeId(target) }
-        val profile = BikeParts.profile(bike)
-        val written = legacy.write(
-            LegacyStorage.mirrorSettings(bike, garage.weightKg, garage.tempC, profile),
-            LegacyStorage.mirrorValues(bike, garage.weightKg, garage.tempC, profile),
-        )
-        recordFingerprint(target, written.fingerprint)
-    }
-
-    private fun recordFingerprint(target: JSONObject, fingerprint: String) {
-        val legacyJson = target.optJSONObject("legacy") ?: JSONObject().also { target.put("legacy", it) }
-        legacyJson.put("fingerprint", fingerprint)
-    }
-
-    /** The bike the old storage mirrors: the one migrated from it, or the first bike once that one is deleted. */
-    private fun mirroredBikeId(target: JSONObject): String {
-        val bikes = target.getJSONArray("bikes")
-        val ids = (0 until bikes.length()).map { bikes.getJSONObject(it).getString("id") }
-        val legacyJson = target.optJSONObject("legacy") ?: JSONObject().also { target.put("legacy", it) }
-        val recorded = legacyJson.optString("bikeId")
-        if (recorded in ids) return recorded
-        legacyJson.put("bikeId", ids.first())
-        return ids.first()
-    }
-
-    private fun readFile(): JSONObject? = try {
-        // Parsed once here so a structurally broken file is treated like an unreadable one, not a crash loop.
-        if (file.exists()) JSONObject(file.readText()).also { GarageJson.parse(it) } else null
-    } catch (e: Exception) {
-        // A damaged file must not lock the rider out; keep it for inspection and start from the old storage.
-        Log.e(TAG, "garage.json unreadable, keeping a copy and starting over", e)
-        file.copyTo(File(file.parentFile, "$FILE_NAME.broken-${System.currentTimeMillis()}"), overwrite = true)
-        null
-    }
-
-    /** Atomic: write a temp file, then rename over the old one. */
-    private fun writeFile(content: JSONObject) {
-        val tmp = File(file.parentFile, "$FILE_NAME.tmp")
-        tmp.writeText(content.toString(2))
-        if (!tmp.renameTo(file)) {
-            file.delete()
-            check(tmp.renameTo(file)) { "Could not replace $file" }
-        }
-    }
+    /** Suspends until every change made so far is on disk (or reported as not saved). */
+    suspend fun awaitSaved() = saver.awaitSaved()
+    fun retrySave() = saver.retry()
+    fun dismissProblem() = saver.dismissProblem()
 
     // --- Rider actions -------------------------------------------------------------------------
 
@@ -179,7 +118,7 @@ class GarageRepository private constructor(context: Context) {
     fun setEdit(bikeId: String, vorlageId: String, rowId: String, edit: Edit?) =
         update { GarageDoc.setEdit(it, bikeId, vorlageId, rowId, edit) }
 
-    fun resetValues(bikeId: String) = update { GarageDoc.clearEdits(it, bikeId) }
+    fun setForkPsi(bikeId: String, psi: Double) = update { GarageDoc.setForkPsi(it, bikeId, psi) }
     fun selectFork(bikeId: String, forkId: String, custom: ForkModel? = null) = update { GarageDoc.selectFork(it, bikeId, forkId, custom) }
     fun selectShock(bikeId: String, shockId: String, custom: ShockModel? = null) = update { GarageDoc.selectShock(it, bikeId, shockId, custom) }
 
@@ -202,7 +141,6 @@ class GarageRepository private constructor(context: Context) {
 
     companion object {
         const val FILE_NAME = "garage.json"
-        private const val TAG = "GarageRepository"
 
         @Volatile private var instance: GarageRepository? = null
         @Volatile private var owner: Context? = null

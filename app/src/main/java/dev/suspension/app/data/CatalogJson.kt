@@ -114,6 +114,17 @@ object CatalogJson {
             })
         }
 
+        /** `[[kgFrom, kgTo, mainFrom, mainTo, rampUpFrom, rampUpTo], …]` */
+        fun pressureRangesOrNull(name: String): PressureRanges? {
+            if (!json.has(name)) return null
+            val rows = field(name).getJSONArray("value")
+            return PressureRanges((0 until rows.length()).map { i ->
+                val r = rows.getJSONArray(i).ints()
+                require(r.size == 6) { "$id.$name: row $i needs 6 numbers, has ${r.size}" }
+                PressureRangeRow(kg = r[0]..r[1], mainPsi = r[2]..r[3], rampUpPsi = r[4]..r[5])
+            })
+        }
+
         fun reboundMode(): ReboundMode = when (val v = string("reboundMode")) {
             "split" -> ReboundMode.SPLIT
             "single" -> ReboundMode.SINGLE
@@ -145,6 +156,7 @@ object CatalogJson {
             chartSource = e.maker,
             lscStart = if (e.json.has("lscStart")) e.intOrNull("lscStart") else null,
             hscStart = if (e.json.has("hscStart")) e.intOrNull("hscStart") else null,
+            pressureRanges = e.pressureRangesOrNull("pressureRanges"),
             modelYears = e.modelYears,
             provenance = e.provenance.toMap(),
         )

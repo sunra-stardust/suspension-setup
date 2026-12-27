@@ -12,7 +12,8 @@ import kotlin.math.abs
 /** "2 Klicks weiter zu als Fox-Empfehlung", "+6 psi gegenüber Startwert", "Startwert: Offen". */
 @Composable
 fun Deviation.text(optionLabel: @Composable (String) -> String = { it }): String {
-    val reference = referenceMaker?.let { stringResource(R.string.reference_maker, it) } ?: stringResource(R.string.reference_start)
+    val reference = adjustedForC?.let { stringResource(R.string.reference_adjusted, it) }
+        ?: referenceMaker?.let { stringResource(R.string.reference_maker, it) } ?: stringResource(R.string.reference_start)
     return when (this) {
         is Deviation.Clicks -> pluralStringResource(
             if (closer) R.plurals.deviation_clicks_closer else R.plurals.deviation_clicks_opener,

@@ -27,6 +27,7 @@
     <string name="custom_shock_default_name">Eigener Dämpfer</string>
     <string name="prefix_gabel">Gabel</string>
     <string name="prefix_daempfer">Dämpfer</string>
+    <string name="prefix_tire">Reifen</string>
 
     <string name="label_f_psi">Luftdruck</string>
     <string name="label_f_sp">Volumenspacer</string>
@@ -65,8 +66,20 @@
 
     <string name="hint_f_psi_chart">%1$s-Tabelle %2$d–%3$d kg: %4$d psi · max. %5$d</string>
     <string name="hint_f_psi_chart_temp">%1$s %2$d–%3$d kg: Ziel %4$d psi bei %6$d °C — bei 20 °C füllen · max. %5$d</string>
-    <string name="hint_f_psi_decal">Startdruck vom Aufkleber am Casting übernehmen</string>
+    <string name="hint_f_psi_decal">Vom Aufkleber am Casting, für dein Gewicht – ändert es sich, neu ablesen</string>
     <string name="hint_f_psi_decal_temp">Aufkleber-Druck ist das Ziel bei %1$d °C — bei 20 °C füllen</string>
+    <string name="hint_f_psi_range_unknown">%1$s für %2$d–%3$d kg: Hauptkammer %4$d–%5$d psi, Ramp-up-Kammer %6$d–%7$d psi. Trag den Hauptkammer-Wert vom Aufkleber am Casting ein.</string>
+    <string name="hint_f_psi_range">%1$s für %2$d–%3$d kg: Hauptkammer %4$d–%5$d psi, Ramp-up-Kammer %6$d–%7$d psi. Dein Hauptkammer-Wert stammt vom Aufkleber.</string>
+    <string name="hint_f_psi_unknown">Keine Herstellertabelle in der App – Druck für dein Gewicht vom Aufkleber am Casting ablesen</string>
+    <string name="hint_f_psi_uncovered">%1$s-Tabelle gilt für %2$d–%3$d kg · nächste Zeile: %4$d psi · per Sag einstellen</string>
+    <string name="hint_f_psi_uncovered_temp">%1$s-Tabelle gilt für %2$d–%3$d kg · nächste Zeile: %4$d psi bei %5$d °C – bei 20 °C füllen · per Sag einstellen</string>
+    <string name="psi_enter">Eintragen</string>
+    <string name="psi_change">Aufkleber-Druck: %1$d psi – ändern</string>
+    <string name="psi_dialog_title">Druck vom Aufkleber</string>
+    <string name="psi_dialog_hint">Für dein Gewicht. Er gilt als Startwert in allen Vorlagen dieses Bikes.</string>
+    <string name="value_range_hint">%1$s bis %2$s</string>
+    <string name="value_enter">Wert eintragen: %1$s</string>
+    <string name="value_clicks_label">Klicks ab ganz zu</string>
     <string name="hint_t_temp">Ziel bei %1$d °C: %2$s bar — bei 20 °C füllen</string>
     <string name="hint_t_r_temp">27,5\" hat weniger Volumen · Ziel bei %1$d °C: %2$s bar — bei 20 °C füllen</string>
     <string name="hint_f_sp_known">Werk: %1$d · max. %2$d · mehr Spacer = mehr Durchschlagschutz</string>
@@ -100,7 +113,7 @@
 
     <string name="sag_percent_hint">%1$s %% Sag</string>
 
-    <string name="setup_footer_note">Wo eine Herstellertabelle existiert, kommen Luftdruck und Gabel-Zugstufe daraus — passend zu deinem Gewicht. Temperatur und Gewicht ändern nur Werte, die du nicht selbst verstellt hast: eigene Änderungen bleiben fest. Alle übrigen Klickwerte sind Startwerte; die Werksempfehlung für deine Einheit liefert der Hersteller (Fox: 4-stellige ID auf ridefox.com).</string>
+    <string name="setup_footer_note">Wo eine Herstellertabelle existiert, kommen Luftdruck und Gabel-Zugstufe daraus — passend zu deinem Gewicht. Eigene Änderungen gelten als Abstand zum Startwert: Verschieben Temperatur oder Gewicht den Startwert, wandert dein Wert mit. Alle übrigen Klickwerte sind Startwerte; die Werksempfehlung für deine Einheit liefert der Hersteller (Fox: 4-stellige ID auf ridefox.com).</string>
 
     <string name="diagnose_search_placeholder">Symptom suchen — z. B. nervös, taucht, springt</string>
 
@@ -174,11 +187,19 @@
 
     <string name="diag_symptom_18">Fahrwerk im Winter stumpf und träge</string>
     <string name="diag_action_18">LSC und HSC 1–2 Klicks aufdrehen</string>
-    <string name="diag_explanation_18">Kaltes Öl ist zäher und dämpft stärker.</string>
+    <string name="diag_explanation_18">Kaltes Öl ist zäher und dämpft stärker. Stell unter Setup die Temperatur ein, dann berücksichtigen es die Startwerte.</string>
 
     <string name="diag_symptom_19">Gabel steht im Winter tiefer</string>
     <string name="diag_action_19">Druck bei Fahrtemperatur neu einstellen</string>
     <string name="diag_explanation_19">Der Luftdruck folgt der absoluten Temperatur: bei ca. 110 psi kosten 20 → 0 °C rund 8 psi.</string>
+    <string name="diag_action_8_single">Dämpfer Zugstufe zudrehen</string>
+    <string name="diag_action_9_single">Zugstufe zudrehen</string>
+    <string name="diag_action_10_single">Zugstufe aufdrehen</string>
+    <string name="diag_action_18_lsc">LSC 1–2 Klicks aufdrehen</string>
+    <string name="diag_try">%1$s: du stehst bei %2$s, probiere %3$s</string>
+    <string name="diag_at_end">%1$s: schon am Ende des Bereichs (%2$s)</string>
+    <string name="diag_apply">%1$s einstellen</string>
+    <string name="diag_apply_note">Gilt für die Vorlage „%1$s“. Immer nur eins ändern, dann dieselbe Strecke nochmal fahren.</string>
 
     <string name="basics_app_title">App</string>
     <string name="app_version">Version %1$s</string>
@@ -199,8 +220,15 @@
     <string name="safe_mode_body">Wahrscheinlich ist das letzte Update fehlerhaft. Deine Einstellungen bleiben gespeichert. Mit dem neuesten Update ist der Fehler meist schon behoben.</string>
     <string name="safe_mode_store">Im Play Store öffnen</string>
     <string name="safe_mode_continue">Trotzdem starten</string>
+    <string name="storage_save_failed">Speichern fehlgeschlagen – ist der Speicher voll? Deine letzten Änderungen gehen beim Schließen der App verloren.</string>
+    <string name="storage_restored">Die gespeicherten Daten waren beschädigt. Geladen ist der Stand vom letzten App-Start, spätere Änderungen fehlen.</string>
+    <string name="storage_started_over">Die gespeicherten Daten waren beschädigt und nicht zu retten. Die App hat neu begonnen. Falls du eine Sicherungsdatei hast: unter Basics einspielen.</string>
+    <string name="storage_retry">Nochmal versuchen</string>
+    <string name="action_ok">OK</string>
 
     <string name="reset_button">Alle Werte auf Startwerte zurücksetzen</string>
+    <string name="reset_confirm">Alle Werte dieses Bikes in jeder Vorlage zurücksetzen? Basis bekommt die Startwerte, die anderen Vorlagen ihr Fahrprofil. Deine eigenen Änderungen gehen verloren.</string>
+    <string name="reset_confirm_action">Zurücksetzen</string>
     <string name="basics_persistence_note">Änderungen werden nur auf diesem Gerät gespeichert.</string>
 
     <string name="basics_language_title">Sprache</string>
@@ -238,7 +266,7 @@
     <string name="basics_targets_row_4_label">Dämpfer Klettern</string>
     <string name="basics_targets_row_5_label">Dämpfer Abfahrt</string>
     <string name="basics_targets_row_6_label">Feder zu weich ab</string>
-    <string name="basics_targets_footer">Fox empfiehlt 15–20 % Sag an der Gabel und rund 30 % am Coil-Dämpfer — die Gabel läuft bewusst mit weniger Sag. Das ist normal.</string>
+    <string name="basics_targets_footer" formatted="false">Fox empfiehlt 15–20 % Sag an der Gabel und rund 30 % am Coil-Dämpfer — die Gabel läuft bewusst mit weniger Sag. Das ist normal.</string>
 
     <string name="basics_temp_title">Temperatur</string>
     <string name="basics_temp_setup">In Setup stellst du die Fahrtemperatur ein (Basis 20 °C). Luftdruck und Reifen zeigen dann den Fülldruck bei 20 °C, mit dem du bei dieser Temperatur auf den Zielwert kommst — wer draußen pumpt, nimmt den Zielwert aus dem Hinweis. Die Klicks folgen dem Öl: kalt = weiter aufgedreht, warm = weiter zugedreht.</string>
@@ -298,11 +326,15 @@
     <string name="action_copy">Kopieren</string>
     <string name="action_delete">Löschen</string>
     <string name="action_save">Speichern</string>
+    <string name="action_undo">Rückgängig</string>
     <string name="action_cancel">Abbrechen</string>
     <string name="name_label">Name</string>
 
     <string name="reference_maker">%1$s-Empfehlung</string>
     <string name="reference_start">Startwert</string>
+    <string name="reference_adjusted">Wert für %1$d °C</string>
+    <string name="base_value_maker">%1$s: %2$s · für %3$d °C: %4$s</string>
+    <string name="base_value_start">Startwert: %1$s · für %2$d °C: %3$s</string>
     <plurals name="deviation_clicks_closer">
         <item quantity="one">%1$d Klick weiter zu als %2$s</item>
         <item quantity="other">%1$d Klicks weiter zu als %2$s</item>
@@ -691,7 +723,7 @@
     <string name="diag_explanation_11_generic">Stimmt der Sag, regelt die Progression der Luftfeder den Durchschlagschutz. Luftdruck nur so weit anheben, dass der Sag im Zielbereich bleibt.</string>
     <string name="diag_explanation_12_generic">Vorspannung ist nur zur Sag-Feinjustage da und ersetzt keine Federrate.</string>
     <string name="diag_explanation_13_generic">Lässt sich der Sag mit der Vorspannung nicht erreichen, braucht es eine andere Feder.</string>
-    <string name="setup_footer_note_generic">Wo eine Herstellertabelle existiert, kommen Luftdruck und Gabel-Zugstufe daraus — passend zu deinem Gewicht. Temperatur und Gewicht ändern nur Werte, die du nicht selbst verstellt hast: eigene Änderungen bleiben fest. Alle übrigen Klickwerte sind Startwerte; die Werksempfehlung für deine Einheit liefert der Hersteller.</string>
+    <string name="setup_footer_note_generic">Wo eine Herstellertabelle existiert, kommen Luftdruck und Gabel-Zugstufe daraus — passend zu deinem Gewicht. Eigene Änderungen gelten als Abstand zum Startwert: Verschieben Temperatur oder Gewicht den Startwert, wandert dein Wert mit. Alle übrigen Klickwerte sind Startwerte; die Werksempfehlung für deine Einheit liefert der Hersteller.</string>
     <string name="basics_targets_footer_generic">Die Gabel läuft bewusst mit weniger Sag als der Dämpfer. Das ist normal.</string>
 
     <!-- Air shocks (no spring rate, no preload) and e-bikes with a drive other than Bosch. %1$d = start pressure in psi, %2$d = riding temperature. -->
@@ -709,4 +741,46 @@
     <string name="diag_action_13_air">Mehr Luftdruck im Dämpfer</string>
     <string name="diag_explanation_13_air">Mehr Druck, weniger Sag. In 5-psi-Schritten, danach neu messen.</string>
 
+
+    <string name="log_title">Fahrtenbuch</string>
+    <string name="log_open">Fahrtenbuch öffnen</string>
+    <string name="log_intro">Jede Fahrt merkt sich das Setup, mit dem du gefahren bist. War eine Änderung falsch, holst du ein früheres zurück.</string>
+    <string name="log_add">Fahrt eintragen</string>
+    <string name="log_empty">Noch keine Fahrten.</string>
+    <string name="log_auto_show">Automatische Kopien zeigen (%1$d)</string>
+    <string name="log_auto_hide">Automatische Kopien ausblenden (%1$d)</string>
+    <string name="log_auto_reset">vor dem Zurücksetzen</string>
+    <string name="log_auto_part">vor dem Wechsel von Gabel oder Dämpfer</string>
+    <string name="log_auto_restored">vor dem Zurückholen</string>
+    <string name="log_conditions">%1$s · %2$d kg · %3$d °C</string>
+    <string name="log_value_changed">%1$s (jetzt %2$s)</string>
+    <string name="log_restore">Dieses Setup zurückholen</string>
+    <string name="log_restore_action">Zurückholen</string>
+    <string name="log_restore_confirm">Gabel, Dämpfer und die Werte aller Vorlagen gehen auf diesen Stand zurück. Gewicht und Temperatur bleiben wie jetzt. Der aktuelle Stand bleibt im Fahrtenbuch.</string>
+    <string name="log_restored_message">Früheres Setup zurückgeholt.</string>
+    <string name="log_edit">Fahrt bearbeiten</string>
+    <string name="log_form_hint">Die aktuellen Werte werden dazu gespeichert. Gefahrene Vorlage: %1$s.</string>
+    <string name="log_track">Wo bist du gefahren?</string>
+    <string name="log_track_hint">z. B. Hausrunde, nass</string>
+    <string name="log_rating">Wie hat sich das Fahrwerk angefühlt?</string>
+    <string name="log_rating_value">%1$d von 5 Sternen</string>
+    <string name="log_note">Notiz</string>
+    <string name="log_note_hint">z. B. vorne im Steilen weggetaucht</string>
+    <string name="part_changed_message">Anderes Teil, seine Werte beginnen neu.</string>
+    <string name="reset_message">Werte zurückgesetzt.</string>
+    <string name="backup_title">Sicherung</string>
+    <string name="backup_body">Speichert Bikes, Vorlagen, Fahrtenbuch und Pflege in einer Datei, zum Beispiel vor einem Handywechsel. Wohin, bestimmst du.</string>
+    <string name="backup_export">Sicherung speichern</string>
+    <string name="backup_import">Sicherung einspielen</string>
+    <string name="backup_import_action">Einspielen</string>
+    <string name="backup_exported">Sicherung gespeichert.</string>
+    <string name="backup_export_failed">Die Sicherung konnte nicht gespeichert werden. Versuch einen anderen Ort.</string>
+    <string name="backup_unreadable">Diese Datei ist keine Fahrwerk-Sicherung oder beschädigt. Es wurde nichts geändert.</string>
+    <string name="backup_too_new">Diese Sicherung stammt aus einer neueren App-Version. Aktualisiere zuerst die App. Es wurde nichts geändert.</string>
+    <string name="backup_imported">Sicherung eingespielt.</string>
+    <string name="backup_import_failed">Einspielen fehlgeschlagen: Der aktuelle Stand ließ sich vorher nicht aufheben. Ist der Speicher voll?</string>
+    <plurals name="backup_import_confirm">
+        <item quantity="one">Sicherung vom %1$s mit %2$d Bike einspielen? Sie ersetzt alles in der App. Direkt danach kannst du es rückgängig machen.</item>
+        <item quantity="other">Sicherung vom %1$s mit %2$d Bikes einspielen? Sie ersetzt alles in der App. Direkt danach kannst du es rückgängig machen.</item>
+    </plurals>
 </resources>

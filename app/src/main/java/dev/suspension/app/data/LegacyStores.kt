@@ -15,11 +15,11 @@ import kotlinx.coroutines.flow.catch
 import kotlinx.coroutines.flow.first
 import java.io.IOException
 
-// File names of the pre-phase-3 storage — never rename (rolled-back releases read them).
+// File names of the pre-phase-3 storage — never rename or delete.
 private val Context.legacySettingsStore: DataStore<Preferences> by preferencesDataStore(name = "app_settings")
 private val Context.legacyValuesStore: DataStore<Preferences> by preferencesDataStore(name = "scenario_values")
 
-/** Reads and mirrors the pre-phase-3 DataStores; the format logic is in [LegacyStorage]. */
+/** Reads the pre-phase-3 DataStores for the one-time import; the format logic is in [LegacyStorage]. */
 class LegacyStores(context: Context) {
     private val settings = context.applicationContext.legacySettingsStore
     private val values = context.applicationContext.legacyValuesStore
@@ -31,14 +31,13 @@ class LegacyStores(context: Context) {
 
     suspend fun read(): Snapshot = Snapshot(settings.snapshot(), values.snapshot())
 
-    /** Replaces the old values store with [valueMap] and updates the old settings; returns what's stored now. */
-    suspend fun write(settingsMap: Map<String, Any>, valueMap: Map<String, Any>): Snapshot {
+    /** Tests only: sets up what an old release left behind. The app never writes here. */
+    internal suspend fun writeForTest(settingsMap: Map<String, Any>, valueMap: Map<String, Any>) {
         settings.edit { prefs -> settingsMap.forEach { (k, v) -> prefs.putAny(k, v) } }
         values.edit { prefs ->
             prefs.clear()
             valueMap.forEach { (k, v) -> prefs.putAny(k, v) }
         }
-        return read()
     }
 
     /** Tests only: DataStore instances outlive Robolectric's per-test application. */

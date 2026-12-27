@@ -48,21 +48,34 @@ class UpdateViewModel(
     /** Quiet background check: only an available update becomes visible, errors stay silent. */
     fun autoCheck() {
         if (!UpdatePolicy.autoCheckEnabled) return
+        // An update found earlier stays on offer across restarts, until it is installed.
+        if (_state.value == UpdateState.Idle) storedUpdate()?.let { _state.value = UpdateState.Available(it) }
         if (!isAutoCheckDue(prefs.getLong(KEY_LAST_CHECK, 0L), clock())) return
         check(silent = true)
     }
+
+    private fun storedUpdate(): ReleaseManifest? =
+        prefs.getString(KEY_AVAILABLE, null)?.let(ReleaseManifests::parse)?.takeIf { isNewer(updater.installedVersionCode, it) }
 
     fun check(silent: Boolean = false) {
         if (_state.value is UpdateState.Checking || _state.value is UpdateState.Downloading) return
         if (!silent) _state.value = UpdateState.Checking
         viewModelScope.launch {
             val result = runCatching { updater.fetchLatest() }
-            prefs.edit().putLong(KEY_LAST_CHECK, clock()).apply()
             val manifest = result.getOrNull()
+            val newer = manifest != null && isNewer(updater.installedVersionCode, manifest)
+            // Only an answer counts as a check: an offline start must not block the next one for 12 h.
+            if (manifest != null) {
+                prefs.edit().putLong(KEY_LAST_CHECK, clock())
+                    .putString(KEY_AVAILABLE, if (newer) ReleaseManifests.toJson(manifest) else null)
+                    .apply()
+            }
+            // The rider may have started the download of a stored update meanwhile.
+            if (silent && _state.value !is UpdateState.Idle && _state.value !is UpdateState.Available) return@launch
             _state.value = when {
-                manifest != null && isNewer(updater.installedVersionCode, manifest) -> UpdateState.Available(manifest)
+                manifest != null && newer -> UpdateState.Available(manifest)
                 manifest != null -> if (silent) UpdateState.Idle else UpdateState.UpToDate
-                silent -> UpdateState.Idle
+                silent -> _state.value
                 else -> UpdateState.Failed(FailureReason.OFFLINE)
             }
         }
@@ -103,5 +116,6 @@ class UpdateViewModel(
 
     private companion object {
         const val KEY_LAST_CHECK = "last_check_ms"
+        const val KEY_AVAILABLE = "available_manifest"
     }
 }

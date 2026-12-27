@@ -6,11 +6,10 @@ import kotlin.math.abs
  * The pre-phase-3 storage (two DataStores): `app_settings` (weight, temperature, selected and
  * custom fork/shock) and `scenario_values` (absolute overrides, key `"<rowId>:<scenarioIndex>"`).
  *
- * - [import] turns it into the first bike of the garage. Every value the old app showed —
- *   including the former built-in scenario offsets — becomes a relative [Edit], so the rider sees
- *   exactly the same numbers after the update (owner decision 2026-09-30).
- * - [mirror] writes the garage's first bike back in the old format after every change, so a
- *   rolled-back release still shows the latest values (CLAUDE.md rule 3).
+ * [import] turns it into the first bike of the garage, once, on the first start after an update from
+ * such a release. Every value the old app showed — including the former built-in scenario offsets —
+ * becomes a relative [Edit], so the rider sees exactly the same numbers after the update (owner
+ * decision 2026-09-30). Nothing is written back.
  *
  * Pure functions over key → value maps; the DataStore plumbing lives in [LegacyStores].
  */
@@ -65,7 +64,8 @@ object LegacyStorage {
             springLbs = null,
             edits = emptyMap(),
         )
-        val rows = rows(bike, profile, weight, temp)
+        // The old app showed its default pressure for forks without a chart; the edits stay relative to it.
+        val rows = rows(bike.copy(forkPsi = ForkPressure.former(bike)), profile, weight, temp)
         val edits = Scenario.ordered.associate { scenario ->
             scenario.tag to rows.mapNotNull { row ->
                 val stored = values[valueKey(row.id, scenario)]
@@ -79,59 +79,7 @@ object LegacyStorage {
         return Imported(weight, temp, bike.copy(edits = edits))
     }
 
-    /** Old-format settings for [bike]: what the old app needs to show the same bike. */
-    fun mirrorSettings(bike: Bike, weightKg: Double, tempC: Int, profile: BikeProfile): Map<String, Any> = buildMap {
-        put(WEIGHT, weightKg)
-        put(TEMP, tempC)
-        // The old app only knows catalog ids and "custom"; anything else falls back to stock there anyway.
-        put(FORK_ID, bike.forkId)
-        put(SHOCK_ID, bike.shockId)
-        bike.customFork?.let { f ->
-            put(CUSTOM_FORK_NAME, f.displayName)
-            put(CUSTOM_FORK_TRAVEL, f.travelMm)
-            put(CUSTOM_FORK_LSC, f.lscMax)
-            put(CUSTOM_FORK_HSC, f.hscMax ?: -1)
-            put(CUSTOM_FORK_SPLIT, f.reboundMode == ReboundMode.SPLIT)
-            put(CUSTOM_FORK_REBOUND, f.reboundMax)
-            put(CUSTOM_FORK_HSR, f.hsrMax ?: -1)
-            put(CUSTOM_FORK_PSI, f.baselinePsi)
-        }
-        bike.customShock?.let { s ->
-            put(CUSTOM_SHOCK_NAME, s.displayName)
-            put(CUSTOM_SHOCK_STROKE, kotlin.math.round(s.strokeMm).toInt())
-            put(CUSTOM_SHOCK_E2E, s.eyeToEyeMm)
-            put(CUSTOM_SHOCK_LSC, s.lscMax)
-            put(CUSTOM_SHOCK_HSC, s.hscMax ?: -1)
-            put(CUSTOM_SHOCK_SPLIT, s.reboundMode == ReboundMode.SPLIT)
-            put(CUSTOM_SHOCK_REBOUND, s.reboundMax)
-            put(CUSTOM_SHOCK_HSR, s.hsrMax ?: -1)
-            put(CUSTOM_SHOCK_RATE, s.customSpringLbs ?: profile.stockSpringLbs)
-            put(CUSTOM_SHOCK_LEVER, s.hasClimbLever)
-        }
-    }
-
-    /**
-     * Old-format values for [bike]: the absolute value every row shows in each built-in Vorlage
-     * right now. Written for every row (not only edited ones) because the old app's defaults still
-     * carry the former scenario offsets.
-     */
-    fun mirrorValues(bike: Bike, weightKg: Double, tempC: Int, profile: BikeProfile): Map<String, Any> {
-        val rows = rows(bike, profile, weightKg, tempC)
-        return buildMap {
-            for (scenario in Scenario.ordered) {
-                val edits = bike.editsFor(scenario.tag)
-                for (row in rows) {
-                    val value: Any = when (row) {
-                        is RowSpec.Stepper -> RowValues.stepper(row, edits[row.id])
-                        is RowSpec.Toggle -> RowValues.toggle(row, edits[row.id])
-                    }
-                    put(valueKey(row.id, scenario), value)
-                }
-            }
-        }
-    }
-
-    /** Order-independent summary of the old storage, to notice changes made by a rolled-back release. */
+    /** Order-independent summary of the old storage, computed exactly like the mirroring releases did. */
     fun fingerprint(settings: Map<String, Any>, values: Map<String, Any>): String =
         (settings.entries.map { "s:${it.key}=${normalize(it.value)}" } + values.entries.map { "v:${it.key}=${normalize(it.value)}" })
             .sorted().joinToString("\n").hashCode().toUInt().toString(16)
@@ -227,9 +175,14 @@ object BikeParts {
         }
     }
 
-    /** A stored id that's no longer in the catalog (e.g. a removed model) falls back to the stock part. */
-    fun fork(bike: Bike, profile: BikeProfile): ForkModel =
-        if (bike.forkId == CUSTOM_ID) customFork(bike, profile) else ComponentCatalog.forkById(bike.forkId) ?: stockFork(profile)
+    /**
+     * A stored id that's no longer in the catalog (e.g. a removed model) falls back to the stock part.
+     * Forks without a chart carry the rider's sticker pressure ([ForkPressure]).
+     */
+    fun fork(bike: Bike, profile: BikeProfile): ForkModel {
+        val fork = if (bike.forkId == CUSTOM_ID) customFork(bike, profile) else ComponentCatalog.forkById(bike.forkId) ?: stockFork(profile)
+        return if (fork.pressureChart != null) fork else fork.copy(baselinePsi = ForkPressure.startingPsi(bike))
+    }
 
     fun shock(bike: Bike, profile: BikeProfile): ShockModel =
         if (bike.shockId == CUSTOM_ID) customShock(bike, profile) else ComponentCatalog.shockById(bike.shockId) ?: stockShock(profile)

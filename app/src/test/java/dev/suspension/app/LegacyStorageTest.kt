@@ -17,7 +17,7 @@ import org.junit.jupiter.api.Test
 /**
  * Phase 3.2 migration: the old storage (absolute values, scenario offsets baked into the
  * defaults) becomes the first bike with relative edits. The rider must see exactly the same
- * numbers after the update, and a rolled-back release must see the latest ones.
+ * numbers after the update.
  */
 class LegacyStorageTest {
 
@@ -106,29 +106,6 @@ class LegacyStorageTest {
         assertEquals(null, imported.bike.customFork!!.hscMax)
         assertEquals("fox_dhx2_coil", imported.bike.shockId)
         assertEquals(null, imported.bike.customShock, "never had a custom shock")
-    }
-
-    @Test
-    fun `mirror and re-import round-trip without changing a value`() {
-        val bike = LegacyStorage.import(ownerSettings, mapOf("s_lsc:0" to 3.0), profile, "b-1").bike
-            .let { it.copy(edits = it.edits + ("tour" to it.editsFor("tour") + ("t_f" to Edit.Delta(-0.1)))) }
-        val settings = LegacyStorage.mirrorSettings(bike, 98.0, 20, profile)
-        val values = LegacyStorage.mirrorValues(bike, 98.0, 20, profile)
-        val again = LegacyStorage.import(settings, values, profile, "b-1").bike
-        for (row in rows(bike, 98.0, 20)) {
-            for (scenario in Scenario.ordered) {
-                assertEquals(shown(bike, row, scenario), shown(again, row, scenario), "${row.id} ${scenario.tag}")
-            }
-        }
-    }
-
-    @Test
-    fun `mirror writes every row of every built-in scenario`() {
-        val bike = LegacyStorage.import(ownerSettings, emptyMap(), profile, "b-1").bike
-        val values = LegacyStorage.mirrorValues(bike, 98.0, 20, profile)
-        val rowCount = rows(bike, 98.0, 20).size
-        assertEquals(rowCount * Scenario.count, values.size)
-        assertEquals(122.0, values["f_psi:${Scenario.BIKEPARK.index}"])
     }
 
     @Test

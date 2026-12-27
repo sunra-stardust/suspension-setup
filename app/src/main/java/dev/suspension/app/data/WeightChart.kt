@@ -26,10 +26,10 @@ object WeightBrackets {
 
     fun kgRange(index: Int): Pair<Int, Int> = KG_RANGES[index]
 
-    fun isCovered(weightKg: Double): Boolean {
-        val lb = weightKg * LB_PER_KG
-        return lb >= START_LB && lb < START_LB + STEP_LB * COUNT
-    }
+    /** Whether the printed table has a row for this weight, by its kilogram labels (54–113 kg). */
+    fun isCovered(weightKg: Double): Boolean = weightKg >= KG_RANGES.first().first && weightKg <= KG_RANGES.last().second
+
+    val coveredKg: Pair<Int, Int> get() = KG_RANGES.first().first to KG_RANGES.last().second
 }
 
 /** One value per [WeightBrackets] row, e.g. air pressure or rebound clicks. */
@@ -42,6 +42,18 @@ data class WeightChart(val values: List<Double>) {
 
     /** Row whose value is closest to [value] — e.g. the pressure row matching what is in the fork. */
     fun rowClosestTo(value: Double): Int = values.indices.minBy { abs(values[it] - value) }
+}
+
+/**
+ * One row of a maker's table that prints pressure ranges for two air chambers (Öhlins). Shown as
+ * printed and never averaged: a single number would be the app's invention.
+ */
+data class PressureRangeRow(val kg: IntRange, val mainPsi: IntRange, val rampUpPsi: IntRange)
+
+/** Rows from light to heavy. A weight on the border of two rows gets the heavier one. */
+data class PressureRanges(val rows: List<PressureRangeRow>) {
+    /** Null = the maker prints nothing for this weight. */
+    fun rowFor(weightKg: Double): PressureRangeRow? = rows.lastOrNull { weightKg >= it.kg.first && weightKg <= it.kg.last }
 }
 
 /**
@@ -58,4 +70,7 @@ data class SpringChart(val rows: List<SpringChartRow>) {
 
     /** Closest printed row; rates beyond the table clamp to its first/last row. */
     fun rowFor(lbs: Double): SpringChartRow = rows.minBy { abs(it.lbs - lbs) }
+
+    /** Whether the maker printed values for this rate; beyond it [rowFor] is only the closest guess. */
+    fun covers(lbs: Double): Boolean = lbs >= rows.first().lbs && lbs <= rows.last().lbs
 }

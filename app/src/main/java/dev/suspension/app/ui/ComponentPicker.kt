@@ -1,5 +1,6 @@
 package dev.suspension.app.ui
 
+import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -18,7 +19,6 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -43,14 +43,19 @@ import dev.suspension.app.ui.format.formatStepValue
 import dev.suspension.app.ui.components.GroupCard
 import dev.suspension.app.ui.components.RowDivider
 import dev.suspension.app.ui.components.StepperRow
+import dev.suspension.app.ui.components.UnknownValueRow
+import dev.suspension.app.ui.components.ValueDialog
 import dev.suspension.app.ui.theme.AppTheme
 
 @Composable
 internal fun PickerScaffold(
     title: String,
     onDismiss: () -> Unit,
+    /** The system Back gesture; screens with steps go back one step instead of closing. */
+    onBack: () -> Unit = onDismiss,
     content: @Composable () -> Unit,
 ) {
+    BackHandler(onBack = onBack)
     val colors = AppTheme.colors
     val type = AppTheme.type
     Column(
@@ -251,15 +256,16 @@ fun ForkPickerOverlay(
             Text(text = stringResource(R.string.picker_custom_no_weight_scaling), style = type.rowHint, color = colors.dim)
             if (initialCustomFork.needsCheck) Text(text = stringResource(R.string.picker_custom_needs_check), style = type.rowHint, color = colors.ink)
 
-            var name by remember { mutableStateOf(initialCustomFork.displayName) }
-            var travel by remember { mutableStateOf(initialCustomFork.travelMm.toDouble()) }
-            var lscMax by remember { mutableStateOf(initialCustomFork.lscMax.toDouble()) }
-            var hscAvailable by remember { mutableStateOf(initialCustomFork.hscMax != null) }
-            var hscMax by remember { mutableStateOf((initialCustomFork.hscMax ?: 8).toDouble()) }
-            var split by remember { mutableStateOf(initialCustomFork.reboundMode == ReboundMode.SPLIT) }
-            var reboundMax by remember { mutableStateOf(initialCustomFork.reboundMax.toDouble()) }
-            var hsrMax by remember { mutableStateOf((initialCustomFork.hsrMax ?: 8).toDouble()) }
-            var psi by remember { mutableStateOf(initialCustomFork.baselinePsi) }
+            var name by rememberSaveable { mutableStateOf(initialCustomFork.displayName) }
+            var travel by rememberSaveable { mutableStateOf(initialCustomFork.travelMm.toDouble()) }
+            var lscMax by rememberSaveable { mutableStateOf(initialCustomFork.lscMax.toDouble()) }
+            var hscAvailable by rememberSaveable { mutableStateOf(initialCustomFork.hscMax != null) }
+            var hscMax by rememberSaveable { mutableStateOf((initialCustomFork.hscMax ?: 8).toDouble()) }
+            var split by rememberSaveable { mutableStateOf(initialCustomFork.reboundMode == ReboundMode.SPLIT) }
+            var reboundMax by rememberSaveable { mutableStateOf(initialCustomFork.reboundMax.toDouble()) }
+            var hsrMax by rememberSaveable { mutableStateOf((initialCustomFork.hsrMax ?: 8).toDouble()) }
+            var psi by rememberSaveable { mutableStateOf(initialCustomFork.baselinePsi) }
+            var askPsi by rememberSaveable { mutableStateOf(false) }
 
             GroupCard {
                 CustomTextField(
@@ -287,7 +293,27 @@ fun ForkPickerOverlay(
                     StepperRow(colors.reb, stringResource(R.string.picker_custom_hsr_max), null, null, hsrMax.toInt().toString(), { hsrMax = (hsrMax - 1).coerceAtLeast(1.0) }, { hsrMax = (hsrMax + 1).coerceAtMost(40.0) })
                 }
                 RowDivider()
-                StepperRow(colors.spring, stringResource(R.string.picker_custom_psi_baseline), stringResource(R.string.unit_psi), null, psi.toInt().toString(), { psi = (psi - 5).coerceAtLeast(20.0) }, { psi = (psi + 5).coerceAtMost(300.0) })
+                val current = psi
+                if (current == null) {
+                    UnknownValueRow(colors.spring, stringResource(R.string.picker_custom_psi_baseline), null, stringResource(R.string.psi_enter)) { askPsi = true }
+                } else {
+                    StepperRow(
+                        colors.spring, stringResource(R.string.picker_custom_psi_baseline), stringResource(R.string.unit_psi), null, current.toInt().toString(),
+                        { psi = (current - 1).coerceAtLeast(20.0) }, { psi = (current + 1).coerceAtMost(300.0) },
+                        onValueClick = { askPsi = true },
+                    )
+                }
+                if (askPsi) {
+                    ValueDialog(
+                        title = stringResource(R.string.picker_custom_psi_baseline),
+                        label = stringResource(R.string.unit_psi),
+                        hint = stringResource(R.string.psi_dialog_hint),
+                        initial = current?.toInt()?.toString().orEmpty(),
+                        min = 20.0, max = 300.0, step = 1.0,
+                        onConfirm = { psi = kotlin.math.round(it); askPsi = false },
+                        onDismiss = { askPsi = false },
+                    )
+                }
             }
 
             ApplyButton {
@@ -344,18 +370,18 @@ fun ShockPickerOverlay(
             Text(text = stringResource(R.string.picker_custom_title), style = type.groupHeading, color = colors.ink)
             if (initialCustomShock.needsCheck) Text(text = stringResource(R.string.picker_custom_needs_check), style = type.rowHint, color = colors.ink)
 
-            var name by remember { mutableStateOf(initialCustomShock.displayName) }
-            var stroke by remember { mutableStateOf(initialCustomShock.strokeMm) }
-            var eyeToEye by remember { mutableStateOf(initialCustomShock.eyeToEyeMm.toDouble()) }
-            var lscMax by remember { mutableStateOf(initialCustomShock.lscMax.toDouble()) }
-            var hscAvailable by remember { mutableStateOf(initialCustomShock.hscMax != null) }
-            var hscMax by remember { mutableStateOf((initialCustomShock.hscMax ?: 8).toDouble()) }
-            var split by remember { mutableStateOf(initialCustomShock.reboundMode == ReboundMode.SPLIT) }
-            var reboundMax by remember { mutableStateOf(initialCustomShock.reboundMax.toDouble()) }
-            var hsrMax by remember { mutableStateOf((initialCustomShock.hsrMax ?: 8).toDouble()) }
-            var lever by remember { mutableStateOf(initialCustomShock.hasClimbLever) }
-            var rate by remember { mutableStateOf(initialCustomShock.customSpringLbs ?: 500.0) }
-            var air by remember { mutableStateOf(initialCustomShock.isAir) }
+            var name by rememberSaveable { mutableStateOf(initialCustomShock.displayName) }
+            var stroke by rememberSaveable { mutableStateOf(initialCustomShock.strokeMm) }
+            var eyeToEye by rememberSaveable { mutableStateOf(initialCustomShock.eyeToEyeMm.toDouble()) }
+            var lscMax by rememberSaveable { mutableStateOf(initialCustomShock.lscMax.toDouble()) }
+            var hscAvailable by rememberSaveable { mutableStateOf(initialCustomShock.hscMax != null) }
+            var hscMax by rememberSaveable { mutableStateOf((initialCustomShock.hscMax ?: 8).toDouble()) }
+            var split by rememberSaveable { mutableStateOf(initialCustomShock.reboundMode == ReboundMode.SPLIT) }
+            var reboundMax by rememberSaveable { mutableStateOf(initialCustomShock.reboundMax.toDouble()) }
+            var hsrMax by rememberSaveable { mutableStateOf((initialCustomShock.hsrMax ?: 8).toDouble()) }
+            var lever by rememberSaveable { mutableStateOf(initialCustomShock.hasClimbLever) }
+            var rate by rememberSaveable { mutableStateOf(initialCustomShock.customSpringLbs ?: 500.0) }
+            var air by rememberSaveable { mutableStateOf(initialCustomShock.isAir) }
 
             GroupCard {
                 CustomTextField(

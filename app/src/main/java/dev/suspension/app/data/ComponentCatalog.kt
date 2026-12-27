@@ -24,8 +24,11 @@ data class ForkModel(
     val hsrMax: Int?,
     /** Manufacturer air-pressure chart by rider weight; null = no verified chart (custom). */
     val pressureChart: WeightChart?,
-    /** Pressure used when there's no chart (custom models). */
-    val baselinePsi: Double = 100.0,
+    /**
+     * Without a chart: the pressure the rider read off the fork's own sticker. Null = not entered
+     * yet; the app then shows no pressure instead of guessing one.
+     */
+    val baselinePsi: Double? = null,
     val maxPressurePsi: Double?,
     /** Manufacturer rebound starting clicks by rider weight; null = no verified chart. */
     val lsrChart: WeightChart? = null,
@@ -43,6 +46,8 @@ data class ForkModel(
     val provenance: Map<String, Provenance> = emptyMap(),
     /** Custom part prefilled from a catalog bike's stock part: the click ranges are placeholders the rider should check. */
     val needsCheck: Boolean = false,
+    /** Maker's table with ranges instead of values: a hint for the rider, never a preselected pressure. */
+    val pressureRanges: PressureRanges? = null,
 ) {
     val isCustom: Boolean get() = id == CUSTOM_ID
 }

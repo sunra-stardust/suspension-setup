@@ -24,6 +24,8 @@ object PresetDefaults {
         return rows.mapNotNull { row ->
             // With a pressure chart the rebound already follows the Vorlage's pressure; an offset would count twice.
             if (row.id in FORK_REBOUND && fork.pressureChart != null && fork.lsrChart != null) return@mapNotNull null
+            // No offset around a pressure nobody knows yet.
+            if (row is RowSpec.Stepper && !row.startKnown) return@mapNotNull null
             val edit = when (row) {
                 is RowSpec.Stepper -> RowValues.editFor(row, row.defaults[scenario.index])
                 is RowSpec.Toggle -> RowValues.editFor(row, row.defaults[scenario.index])

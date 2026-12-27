@@ -4,6 +4,8 @@ import dev.suspension.app.data.BikeProfiles
 import dev.suspension.app.data.CatalogJson
 import dev.suspension.app.data.ComponentCatalog
 import dev.suspension.app.data.ForkModel
+import dev.suspension.app.data.PressureRangeRow
+import dev.suspension.app.data.PressureRanges
 import dev.suspension.app.data.ReboundMode
 import dev.suspension.app.data.ShockModel
 import dev.suspension.app.data.SpringChart
@@ -42,16 +44,30 @@ class CatalogDataTest {
             maxPressurePsi = 120.0, lsrChart = gripX2Lsr, hsrChart = gripX2Hsr,
             spacersStock = 1, spacersMax = 6, chartSource = "Fox", lscStart = 10, hscStart = 5,
         ),
-        ohlinsRxf38("ohlins_rxf38_m2_170", "Öhlins RXF38 m.2 Air 170"),
-        ohlinsRxf38("ohlins_rxf38_m3_170", "Öhlins RXF38 m.3 Air 170"),
+    ) + listOf("m2" to "m.2", "m3" to "m.3").flatMap { (id, name) ->
+        listOf(160, 170, 180).map { ohlinsRxf38("ohlins_rxf38_${id}_$it", "Öhlins RXF38 $name Air $it", it) }
+    }
+
+    /** Owner's manuals m.2 and m.3, p. 9: rider weight, main chamber, ramp-up chamber. */
+    private val rxf38Ranges get() = PressureRanges(
+        listOf(
+            PressureRangeRow(50..60, 70..80, 160..170),
+            PressureRangeRow(60..70, 80..90, 170..180),
+            PressureRangeRow(70..80, 90..100, 180..190),
+            PressureRangeRow(80..90, 100..110, 190..200),
+            PressureRangeRow(90..100, 110..120, 200..210),
+            PressureRangeRow(100..110, 120..130, 210..220),
+            PressureRangeRow(110..120, 130..140, 220..230),
+        ),
     )
 
     /** Öhlins publishes click ranges but no max pressure and no chart in the app's weight rows. */
-    private fun ohlinsRxf38(id: String, name: String) = ForkModel(
-        id = id, displayName = name, travelMm = 170,
+    private fun ohlinsRxf38(id: String, name: String, travelMm: Int) = ForkModel(
+        id = id, displayName = name, travelMm = travelMm,
         lscMax = 16, hscMax = 3, reboundMode = ReboundMode.SINGLE, reboundMax = 16, hsrMax = null,
         pressureChart = null, maxPressurePsi = null, lsrChart = null, hsrChart = null,
         spacersStock = null, spacersMax = null, chartSource = "Öhlins", lscStart = null, hscStart = null,
+        pressureRanges = rxf38Ranges,
     )
 
     private fun shock(id: String, name: String, lsc: Int, hsc: Int?, mode: ReboundMode, reb: Int, hsr: Int?, lever: Boolean, fox: Boolean) =

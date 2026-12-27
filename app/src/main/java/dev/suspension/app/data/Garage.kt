@@ -38,6 +38,8 @@ data class Bike(
     val catalogBikeId: String? = null,
     /** Frame size the rider picked for [catalogBikeId]; null = not picked. */
     val size: String? = null,
+    /** Pressure the rider read off the fork's sticker (forks without a chart in the app); null = not entered. */
+    val forkPsi: Double? = null,
 ) {
     fun editsFor(vorlageId: String): Map<String, Edit> = edits[vorlageId].orEmpty()
 }
@@ -52,6 +54,30 @@ data class Garage(
 ) {
     val selectedBike: Bike get() = bikes.firstOrNull { it.id == selectedBikeId } ?: bikes.first()
     val selectedVorlage: Vorlage get() = vorlagen.firstOrNull { it.id == selectedVorlageId } ?: vorlagen.first()
+}
+
+const val FORK_PSI_ROW = "f_psi"
+
+/**
+ * The starting pressure of a fork the app has no chart for. Releases before 2026-12-27 showed 100 psi
+ * there, which nobody had verified; now it stays empty until the rider enters the sticker's figure.
+ */
+object ForkPressure {
+    private const val FORMER_DEFAULT_PSI = 100.0
+
+    /** What the rider's edits are relative to when they were made against that former default; else null. */
+    fun legacyBaseline(bike: Bike): Double? {
+        val noChart = bike.forkId == CUSTOM_ID || ComponentCatalog.forkById(bike.forkId)?.let { it.pressureChart == null } == true
+        if (bike.forkPsi != null || !noChart || bike.edits.values.none { FORK_PSI_ROW in it }) return null
+        return former(bike)
+    }
+
+    fun former(bike: Bike): Double =
+        bike.customFork?.baselinePsi?.takeIf { bike.forkId == CUSTOM_ID } ?: FORMER_DEFAULT_PSI
+
+    /** Null = unknown. A prefilled own fork ("needs check") only ever carried the former default. */
+    fun startingPsi(bike: Bike): Double? = bike.forkPsi ?: legacyBaseline(bike)
+        ?: bike.customFork?.takeIf { bike.forkId == CUSTOM_ID && !it.needsCheck }?.baselinePsi
 }
 
 /** Shown value of a row given the rider's edit — the one place relative edits are resolved. */
@@ -107,7 +133,7 @@ object GarageJson {
         )
     }
 
-    private fun parseBike(o: JSONObject): Bike {
+    internal fun parseBike(o: JSONObject): Bike {
         val values = o.optJSONObject("values") ?: JSONObject()
         val edits = values.keys().asSequence().associateWith { vorlageId ->
             val rows = values.getJSONObject(vorlageId)
@@ -133,6 +159,7 @@ object GarageJson {
             edits = edits,
             catalogBikeId = o.optStringOrNull("catalogBike"),
             size = o.optStringOrNull("size"),
+            forkPsi = if (o.isNull("forkPsi")) null else o.getDouble("forkPsi"),
         )
     }
 
@@ -144,7 +171,8 @@ object GarageJson {
         .put("reboundSplit", f.reboundMode == ReboundMode.SPLIT)
         .put("reboundMax", f.reboundMax)
         .put("hsrMax", f.hsrMax ?: JSONObject.NULL)
-        .put("baselinePsi", f.baselinePsi)
+        // Absent = unknown; older releases then show their own default.
+        .apply { f.baselinePsi?.let { put("baselinePsi", it) } }
         .apply { if (f.needsCheck) put("needsCheck", true) }
 
     private fun parseCustomFork(o: JSONObject) = ForkModel(
@@ -157,7 +185,7 @@ object GarageJson {
         reboundMax = o.getInt("reboundMax"),
         hsrMax = o.optIntOrNull("hsrMax"),
         pressureChart = null,
-        baselinePsi = o.optDouble("baselinePsi", 100.0),
+        baselinePsi = if (o.isNull("baselinePsi")) null else o.getDouble("baselinePsi"),
         maxPressurePsi = null,
         spacersStock = null,
         spacersMax = null,
@@ -248,6 +276,8 @@ object GarageDoc {
 
     fun setEdit(doc: JSONObject, bikeId: String, vorlageId: String, rowId: String, edit: Edit?) {
         val bike = bikeJson(doc, bikeId)
+        // Stepping back onto the old invented baseline must not make the pressure disappear.
+        if (rowId == FORK_PSI_ROW && edit == null) ForkPressure.legacyBaseline(GarageJson.parseBike(bike))?.let { bike.put("forkPsi", it) }
         val values = bike.optJSONObject("values") ?: JSONObject().also { bike.put("values", it) }
         val rows = values.optJSONObject(vorlageId) ?: JSONObject().also { values.put(vorlageId, it) }
         when (edit) {
@@ -256,6 +286,23 @@ object GarageDoc {
             is Edit.Choice -> rows.put(rowId, JSONObject().put("choice", edit.option))
         }
         if (rows.length() == 0) values.remove(vorlageId)
+    }
+
+    /**
+     * The pressure from the fork's sticker: the starting value in every Vorlage. Pressures the rider
+     * had set against the former invented baseline keep their numbers; from then on, edits follow it.
+     */
+    fun setForkPsi(doc: JSONObject, bikeId: String, psi: Double) {
+        val bike = bikeJson(doc, bikeId)
+        val legacy = ForkPressure.legacyBaseline(GarageJson.parseBike(bike))
+        bike.put("forkPsi", psi)
+        if (bike.getString("forkId") == CUSTOM_ID) bike.optJSONObject("customFork")?.put("baselinePsi", psi)
+        if (legacy == null) return
+        for ((vorlageId, rows) in GarageJson.parseBike(bike).edits) {
+            val old = rows[FORK_PSI_ROW] as? Edit.Delta ?: continue
+            val delta = old.delta + legacy - psi
+            setEdit(doc, bikeId, vorlageId, FORK_PSI_ROW, if (abs(delta) < 1e-9) null else Edit.Delta(delta))
+        }
     }
 
     /** Drops the bike's edits for rows starting with [prefix] (e.g. "f_" after a fork change) in every Vorlage. */
@@ -268,19 +315,49 @@ object GarageDoc {
         }
     }
 
+    /** Fits a fork. The fork's values are dropped only when it really is another one ([changesFork]). */
     fun selectFork(doc: JSONObject, bikeId: String, forkId: String, custom: ForkModel? = null) {
+        val otherPart = changesFork(doc, bikeId, forkId, custom)
         val bike = bikeJson(doc, bikeId)
+        if (!otherPart && custom?.baselinePsi != null) setForkPsi(doc, bikeId, custom.baselinePsi)
         bike.put("forkId", forkId)
         if (custom != null) bike.put("customFork", GarageJson.customForkJson(custom))
-        clearEdits(doc, bikeId, "f_")
+        if (otherPart) {
+            clearEdits(doc, bikeId, "f_")
+            bike.remove("forkPsi") // another fork, another sticker
+        }
     }
 
     fun selectShock(doc: JSONObject, bikeId: String, shockId: String, custom: ShockModel? = null) {
+        val otherPart = changesShock(doc, bikeId, shockId, custom)
         val bike = bikeJson(doc, bikeId)
         bike.put("shockId", shockId)
         if (custom != null) bike.put("customShock", GarageJson.customShockJson(custom))
-        clearEdits(doc, bikeId, "s_")
+        if (otherPart) clearEdits(doc, bikeId, "s_")
     }
+
+    /**
+     * Whether this choice puts another fork on the bike. Tapping the fitted fork again doesn't; the
+     * rider's own fork counts as the same one while its name or its adjusters stay (a rename or a
+     * corrected click range is still the same part).
+     */
+    fun changesFork(doc: JSONObject, bikeId: String, forkId: String, custom: ForkModel? = null): Boolean {
+        val bike = bikeJson(doc, bikeId)
+        if (bike.getString("forkId") != forkId) return true
+        val old = bike.optJSONObject("customFork") ?: return false
+        return custom != null && isOtherOwnPart(old, GarageJson.customForkJson(custom))
+    }
+
+    fun changesShock(doc: JSONObject, bikeId: String, shockId: String, custom: ShockModel? = null): Boolean {
+        val bike = bikeJson(doc, bikeId)
+        if (bike.getString("shockId") != shockId) return true
+        val old = bike.optJSONObject("customShock") ?: return false
+        return custom != null && isOtherOwnPart(old, GarageJson.customShockJson(custom))
+    }
+
+    private fun isOtherOwnPart(old: JSONObject, new: JSONObject): Boolean =
+        old.optString("name").trim() != new.optString("name").trim() &&
+            listOf("lscMax", "hscMax", "reboundSplit", "reboundMax", "hsrMax", "spring").any { old.opt(it)?.toString() != new.opt(it)?.toString() }
 
     // --- Bikes ---------------------------------------------------------------------------------
 
@@ -304,6 +381,7 @@ object GarageDoc {
             .put("shockId", template.shockId)
             .put("springLbs", templateSpringLbs)
             .put("values", JSONObject())
+        template.forkPsi?.let { bike.put("forkPsi", it) }
         template.customFork?.let { bike.put("customFork", GarageJson.customForkJson(it)) }
         template.customShock?.let { bike.put("customShock", GarageJson.customShockJson(it)) }
         bikes(doc).put(bike)

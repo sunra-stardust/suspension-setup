@@ -1,0 +1,75 @@
+package dev.suspension.app
+
+import dev.suspension.app.data.BikeProfiles
+import dev.suspension.app.data.BikeState
+import dev.suspension.app.data.CUSTOM_ID
+import dev.suspension.app.data.ComponentCatalog
+import dev.suspension.app.data.DiagnoseData
+import dev.suspension.app.data.Edit
+import dev.suspension.app.data.GarageDoc
+import dev.suspension.app.data.GarageJson
+import dev.suspension.app.data.ReboundMode
+import org.json.JSONObject
+import org.junit.jupiter.api.Assertions.assertEquals
+import org.junit.jupiter.api.Assertions.assertFalse
+import org.junit.jupiter.api.Assertions.assertNull
+import org.junit.jupiter.api.Assertions.assertTrue
+import org.junit.jupiter.api.Test
+
+/** Diagnose only advises what this bike can do, and names the value the rider is at. */
+class DiagnoseSuggestionTest {
+    private fun state(change: (JSONObject) -> Unit = {}) =
+        BikeState.of(GarageJson.parse(GarageJson.newDocument("b-1", BikeProfiles.levelRr).also(change)))
+
+    private fun entry(state: BikeState, symptom: Int) = DiagnoseData.forBike(state.traits, state.rows).firstOrNull { it.symptomResId == symptom }
+    private fun suggestions(state: BikeState, symptom: Int) = DiagnoseData.suggestions(entry(state, symptom)!!, state.groups, state.edits)
+
+    /** Fork and shock with one rebound dial and no high-speed compression. */
+    private fun simple() = state { doc ->
+        val fork = ComponentCatalog.forks.first()
+        GarageDoc.selectFork(doc, "b-1", CUSTOM_ID, fork.copy(id = CUSTOM_ID, displayName = "Fork", pressureChart = null, hscMax = null, reboundMode = ReboundMode.SINGLE, hsrMax = null))
+        val shock = ComponentCatalog.shocks.first()
+        GarageDoc.selectShock(doc, "b-1", CUSTOM_ID, shock.copy(id = CUSTOM_ID, displayName = "Shock", hscMax = null, reboundMode = ReboundMode.SINGLE, hsrMax = null))
+    }
+
+    @Test
+    fun `the suggestion starts from the rider's own value in the selected Vorlage`() {
+        val s = state { GarageDoc.setEdit(it, "b-1", "basis", "f_lsc", Edit.Delta(-3.0)) }
+        val lsc = suggestions(s, R.string.diag_symptom_1).single()
+        assertEquals("f_lsc", lsc.row.id)
+        assertEquals(lsc.row.start - 3, lsc.current)
+        assertEquals(lsc.current - 1, lsc.proposed, "clockwise: number goes down")
+    }
+
+    @Test
+    fun `at the end of the dial nothing is proposed`() {
+        val s = state { GarageDoc.setEdit(it, "b-1", "basis", "f_lsc", Edit.Delta(-40.0)) }
+        assertNull(suggestions(s, R.string.diag_symptom_1).single().proposed)
+    }
+
+    @Test
+    fun `tyre advice moves both tyres by 0,1 bar`() {
+        val tires = suggestions(state(), R.string.diag_symptom_16)
+        assertEquals(listOf("t_f", "t_r"), tires.map { it.row.id })
+        tires.forEach { assertEquals(it.current - 0.1, it.proposed!!, 1e-9) }
+    }
+
+    @Test
+    fun `advice about dials the bike lacks is left out or reworded`() {
+        val s = simple()
+        for (hsc in listOf(R.string.diag_symptom_4, R.string.diag_symptom_5, R.string.diag_symptom_6)) assertNull(entry(s, hsc))
+        assertEquals(R.string.diag_action_8_single, entry(s, R.string.diag_symptom_8)!!.actionResId)
+        assertEquals(listOf("s_reb"), suggestions(s, R.string.diag_symptom_8).map { it.row.id })
+        assertEquals(listOf("f_reb", "s_reb"), suggestions(s, R.string.diag_symptom_10).map { it.row.id })
+        assertEquals(R.string.diag_action_18_lsc, entry(s, R.string.diag_symptom_18)!!.actionResId)
+        assertEquals(R.string.diag_action_8, entry(state(), R.string.diag_symptom_8)!!.actionResId)
+    }
+
+    @Test
+    fun `every target is a row that exists on some bike`() {
+        val catalog = ComponentCatalog.shocks.flatMap { shock -> state { GarageDoc.selectShock(it, "b-1", shock.id) }.rows }
+        val known = (catalog + simple().rows).map { it.id }.toSet() + "s_psi"
+        for (entry in DiagnoseData.entries) assertTrue(known.containsAll(entry.targets), "${entry.targets}")
+        assertFalse(DiagnoseData.entries.all { it.targets.isEmpty() })
+    }
+}

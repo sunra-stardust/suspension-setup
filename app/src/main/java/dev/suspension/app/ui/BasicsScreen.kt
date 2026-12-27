@@ -19,6 +19,10 @@ import androidx.compose.foundation.lazy.LazyListState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -37,6 +41,7 @@ import dev.suspension.app.data.ReboundMode
 import dev.suspension.app.data.RotationDirection
 import dev.suspension.app.data.ShockModel
 import dev.suspension.app.data.roundToStep
+import dev.suspension.app.ui.components.ConfirmDialog
 import dev.suspension.app.ui.components.GroupCard
 import dev.suspension.app.ui.components.RotationIcon
 import dev.suspension.app.ui.components.RowDivider
@@ -68,11 +73,21 @@ fun BasicsScreen(
     language: AppLanguage,
     onLanguageChange: (AppLanguage) -> Unit,
     onReset: () -> Unit,
+    backup: @Composable () -> Unit,
 ) {
     val colors = AppTheme.colors
     val type = AppTheme.type
     // Air shocks have no spring rate and no preload: texts about them use the air wording.
     val air = traits.has(Trait.SHOCK_AIR)
+    var confirmReset by rememberSaveable { mutableStateOf(false) }
+    if (confirmReset) {
+        ConfirmDialog(
+            text = stringResource(R.string.reset_confirm),
+            confirmLabel = stringResource(R.string.reset_confirm_action),
+            onConfirm = { confirmReset = false; onReset() },
+            onDismiss = { confirmReset = false },
+        )
+    }
 
     LazyColumn(
         state = listState,
@@ -234,6 +249,9 @@ fun BasicsScreen(
             }
         }
         item {
+            BasicsCard(stringResource(R.string.backup_title)) { backup() }
+        }
+        item {
             BasicsCard(stringResource(R.string.basics_app_title)) {
                 AppUpdateSection(updates)
             }
@@ -245,8 +263,7 @@ fun BasicsScreen(
                     .fillMaxWidth()
                     .clip(RoundedCornerShape(10.dp))
                     .background(colors.hit)
-                    .clickable(onClickLabel = stringResource(R.string.reset_button), onClick = onReset)
-
+                    .clickable(onClickLabel = stringResource(R.string.reset_button), onClick = { confirmReset = true })
                     .padding(vertical = 14.dp),
             ) {
                 Text(text = stringResource(R.string.reset_button), style = type.rowLabel, color = colors.ink)

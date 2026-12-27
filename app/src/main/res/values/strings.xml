@@ -40,6 +40,7 @@
     <string name="custom_shock_default_name">Custom shock</string>
     <string name="prefix_gabel">Fork</string>
     <string name="prefix_daempfer">Shock</string>
+    <string name="prefix_tire">Tire</string>
 
     <string name="label_f_psi">Air pressure</string>
     <string name="label_f_sp">Volume spacers</string>
@@ -94,8 +95,20 @@
     <!-- Riding temperature ≠ 20 °C: %4$d = target at that temperature, %6$d = the temperature.
          The row value is the fill pressure at 20 °C that reaches the target when riding there. -->
     <string name="hint_f_psi_chart_temp">%1$s %2$d–%3$d kg: target %4$d psi at %6$d °C — fill at 20 °C · max %5$d</string>
-    <string name="hint_f_psi_decal">Take the starting pressure from the sticker on the lower leg</string>
+    <string name="hint_f_psi_decal">From the sticker on the lower leg, for your weight — read it again if your weight changes</string>
     <string name="hint_f_psi_decal_temp">Sticker pressure is the target at %1$d °C — fill at 20 °C</string>
+    <string name="hint_f_psi_range_unknown">%1$s for %2$d–%3$d kg: main chamber %4$d–%5$d psi, ramp-up chamber %6$d–%7$d psi. Enter the main chamber value from the sticker on the lower leg.</string>
+    <string name="hint_f_psi_range">%1$s for %2$d–%3$d kg: main chamber %4$d–%5$d psi, ramp-up chamber %6$d–%7$d psi. Your value for the main chamber is from the sticker.</string>
+    <string name="hint_f_psi_unknown">No chart from the maker in the app — read the pressure for your weight off the sticker on the lower leg</string>
+    <string name="hint_f_psi_uncovered">%1$s\'s chart covers %2$d–%3$d kg · closest row: %4$d psi · set by sag</string>
+    <string name="hint_f_psi_uncovered_temp">%1$s\'s chart covers %2$d–%3$d kg · closest row: %4$d psi at %5$d °C — fill at 20 °C · set by sag</string>
+    <string name="psi_enter">Enter</string>
+    <string name="psi_change">Sticker pressure: %1$d psi — change</string>
+    <string name="psi_dialog_title">Pressure from the sticker</string>
+    <string name="psi_dialog_hint">For your weight. It becomes the starting value in every preset of this bike.</string>
+    <string name="value_range_hint">%1$s to %2$s</string>
+    <string name="value_enter">Enter a value: %1$s</string>
+    <string name="value_clicks_label">Clicks from fully closed</string>
     <!-- %2$s = target tire pressure, already formatted with the language's decimal separator. -->
     <string name="hint_t_temp">Target at %1$d °C: %2$s bar — fill at 20 °C</string>
     <string name="hint_t_r_temp">27.5\" has less volume · target at %1$d °C: %2$s bar — fill at 20 °C</string>
@@ -134,7 +147,7 @@
     <!-- %% escapes the literal percent sign in a format string. -->
     <string name="sag_percent_hint">%1$s %% sag</string>
 
-    <string name="setup_footer_note">Where a manufacturer chart exists, air pressure and fork rebound come from it — matched to your weight. Temperature and weight only change values you haven\'t adjusted yourself: your own changes stay put. All other click values are starting points; the factory recommendation for your unit comes from the manufacturer (Fox: 4-digit ID on ridefox.com).</string>
+    <string name="setup_footer_note">Where a manufacturer chart exists, air pressure and fork rebound come from it — matched to your weight. Your own changes are kept as a difference to the starting value: when temperature or weight move the starting value, your value moves with it. All other click values are starting points; the factory recommendation for your unit comes from the manufacturer (Fox: 4-digit ID on ridefox.com).</string>
 
     <string name="diagnose_search_placeholder">Search symptom — e.g. nervous, dives, bucks</string>
 
@@ -210,11 +223,19 @@
 
     <string name="diag_symptom_18">Suspension dull and sluggish in winter</string>
     <string name="diag_action_18">Open LSC and HSC 1–2 clicks</string>
-    <string name="diag_explanation_18">Cold oil is thicker and damps more.</string>
+    <string name="diag_explanation_18">Cold oil is thicker and damps more. Set the temperature under Setup and the starting values allow for it.</string>
 
     <string name="diag_symptom_19">Fork sits lower in winter</string>
     <string name="diag_action_19">Set pressure again at riding temperature</string>
     <string name="diag_explanation_19">Air pressure follows absolute temperature: at about 110 psi, 20 → 0 °C costs roughly 8 psi.</string>
+    <string name="diag_action_8_single">Close shock rebound</string>
+    <string name="diag_action_9_single">Close rebound</string>
+    <string name="diag_action_10_single">Open rebound</string>
+    <string name="diag_action_18_lsc">Open LSC 1–2 clicks</string>
+    <string name="diag_try">%1$s: you are at %2$s, try %3$s</string>
+    <string name="diag_at_end">%1$s: already at the end of its range (%2$s)</string>
+    <string name="diag_apply">Set %1$s</string>
+    <string name="diag_apply_note">Applies to the preset “%1$s”. Change one thing, then ride the same section again.</string>
 
     <!-- App card on Basics + update banner (GitHub build). %1$s = version name. -->
     <string name="basics_app_title">App</string>
@@ -238,8 +259,15 @@
     <string name="safe_mode_body">The last update is probably faulty. Your settings are still saved. The newest update usually fixes it already.</string>
     <string name="safe_mode_store">Open in Play Store</string>
     <string name="safe_mode_continue">Start anyway</string>
+    <string name="storage_save_failed">Saving failed — is the phone\'s storage full? Your latest changes are gone when you close the app.</string>
+    <string name="storage_restored">The saved data was damaged. The state of the last app start is loaded; later changes are missing.</string>
+    <string name="storage_started_over">The saved data was damaged and could not be restored. The app started over. If you have a backup file, import it under Basics.</string>
+    <string name="storage_retry">Try again</string>
+    <string name="action_ok">OK</string>
 
     <string name="reset_button">Reset all values to starting values</string>
+    <string name="reset_confirm">Reset all values of this bike in every preset? Base goes back to the starting values, the other presets to their riding profile. Your own changes are lost.</string>
+    <string name="reset_confirm_action">Reset</string>
     <string name="basics_persistence_note">Changes are saved on this device only.</string>
 
     <!-- Language choice on Basics. Language names are written in their own language. -->
@@ -285,7 +313,7 @@
     <string name="basics_targets_row_5_label">Shock descending</string>
     <string name="basics_targets_row_6_label">Spring too soft from</string>
     <string name="basics_targets_value" translatable="false">%1$s mm · %2$d %%</string>
-    <string name="basics_targets_footer">Fox recommends 15–20 % sag on the fork and about 30 % on a coil shock — the fork deliberately runs less sag. That\'s normal.</string>
+    <string name="basics_targets_footer" formatted="false">Fox recommends 15–20 % sag on the fork and about 30 % on a coil shock — the fork deliberately runs less sag. That\'s normal.</string>
 
     <string name="basics_temp_title">Temperature</string>
     <string name="basics_temp_setup">In Setup you set the riding temperature (base 20 °C). Air pressure and tires then show the fill pressure at 20 °C that reaches the target at that temperature — if you pump up outside, take the target from the hint. Clicks follow the oil: cold = opened further, warm = closed further.</string>
@@ -355,6 +383,7 @@
     <string name="action_copy">Copy</string>
     <string name="action_delete">Delete</string>
     <string name="action_save">Save</string>
+    <string name="action_undo">Undo</string>
     <string name="action_cancel">Cancel</string>
     <string name="name_label">Name</string>
 
@@ -362,6 +391,9 @@
          Damping rows use dial vocabulary (closed/open), never +/− (Change 01). -->
     <string name="reference_maker">the %1$s recommendation</string>
     <string name="reference_start">the starting value</string>
+    <string name="reference_adjusted">the value for %1$d °C</string>
+    <string name="base_value_maker">%1$s: %2$s · for %3$d °C: %4$s</string>
+    <string name="base_value_start">Starting value: %1$s · for %2$d °C: %3$s</string>
     <plurals name="deviation_clicks_closer">
         <item quantity="one">%1$d click more closed than %2$s</item>
         <item quantity="other">%1$d clicks more closed than %2$s</item>
@@ -760,7 +792,7 @@
     <string name="diag_explanation_11_generic">Once sag is right, the air spring\'s progression sets bottom-out resistance. Only add air pressure as far as sag stays in the target range.</string>
     <string name="diag_explanation_12_generic">Preload is only for fine-tuning sag and doesn\'t replace spring rate.</string>
     <string name="diag_explanation_13_generic">If preload can\'t reach the sag, you need a different spring.</string>
-    <string name="setup_footer_note_generic">Where a manufacturer chart exists, air pressure and fork rebound come from it — matched to your weight. Temperature and weight only change values you haven\'t adjusted yourself: your own changes stay put. All other click values are starting points; the factory recommendation for your unit comes from the manufacturer.</string>
+    <string name="setup_footer_note_generic">Where a manufacturer chart exists, air pressure and fork rebound come from it — matched to your weight. Your own changes are kept as a difference to the starting value: when temperature or weight move the starting value, your value moves with it. All other click values are starting points; the factory recommendation for your unit comes from the manufacturer.</string>
     <string name="basics_targets_footer_generic">The fork deliberately runs less sag than the shock. That\'s normal.</string>
 
     <!-- Air shocks (no spring rate, no preload) and e-bikes with a drive other than Bosch. %1$d = start pressure in psi, %2$d = riding temperature. -->
@@ -778,4 +810,47 @@
     <string name="diag_action_13_air">More air pressure in the shock</string>
     <string name="diag_explanation_13_air">More pressure, less sag. Go in 5 psi steps and measure again.</string>
 
+
+    <!-- Ride log and backup. log_conditions: preset · weight · temperature. backup_import_confirm: date, number of bikes. -->
+    <string name="log_title">Ride log</string>
+    <string name="log_open">Open ride log</string>
+    <string name="log_intro">Every ride keeps the setup you rode it with. If a change was wrong, go back to an earlier one.</string>
+    <string name="log_add">Log a ride</string>
+    <string name="log_empty">No rides yet.</string>
+    <string name="log_auto_show">Show copies made by the app (%1$d)</string>
+    <string name="log_auto_hide">Hide copies made by the app (%1$d)</string>
+    <string name="log_auto_reset">before the reset</string>
+    <string name="log_auto_part">before the change of fork or shock</string>
+    <string name="log_auto_restored">before going back</string>
+    <string name="log_conditions">%1$s · %2$d kg · %3$d °C</string>
+    <string name="log_value_changed">%1$s (now %2$s)</string>
+    <string name="log_restore">Go back to this setup</string>
+    <string name="log_restore_action">Go back</string>
+    <string name="log_restore_confirm">Fork, shock and the values of all presets go back to this state. Weight and temperature stay as they are now. The current state is kept in the ride log.</string>
+    <string name="log_restored_message">Earlier setup restored.</string>
+    <string name="log_edit">Edit ride</string>
+    <string name="log_form_hint">The current values are kept with it. Preset ridden: %1$s.</string>
+    <string name="log_track">Where did you ride?</string>
+    <string name="log_track_hint">e.g. home trail, wet</string>
+    <string name="log_rating">How did the suspension feel?</string>
+    <string name="log_rating_value">%1$d of 5 stars</string>
+    <string name="log_note">Note</string>
+    <string name="log_note_hint">e.g. front dived in the steep section</string>
+    <string name="part_changed_message">Another part, so its values start fresh.</string>
+    <string name="reset_message">Values reset.</string>
+    <string name="backup_title">Backup</string>
+    <string name="backup_body">Saves bikes, presets, ride log and maintenance in one file, for example before you change phones. You choose where it goes.</string>
+    <string name="backup_export">Save backup</string>
+    <string name="backup_import">Import backup</string>
+    <string name="backup_import_action">Import</string>
+    <string name="backup_exported">Backup saved.</string>
+    <string name="backup_export_failed">The backup could not be saved. Try another place.</string>
+    <string name="backup_unreadable">This file is not a Fahrwerk backup, or it is damaged. Nothing was changed.</string>
+    <string name="backup_too_new">This backup comes from a newer version of the app. Update the app first. Nothing was changed.</string>
+    <string name="backup_imported">Backup imported.</string>
+    <string name="backup_import_failed">Import failed: the current state could not be kept first. Is the storage full?</string>
+    <plurals name="backup_import_confirm">
+        <item quantity="one">Import the backup from %1$s with %2$d bike? It replaces everything in the app. You can undo this right afterwards.</item>
+        <item quantity="other">Import the backup from %1$s with %2$d bikes? It replaces everything in the app. You can undo this right afterwards.</item>
+    </plurals>
 </resources>

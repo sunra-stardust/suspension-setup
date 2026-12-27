@@ -33,7 +33,8 @@ class DiagnoseDirectionConsistencyTest {
 
         for ((language, strings) in StringsXmlLoader.languages) {
             val languageVerbs = verbs.getValue(language)
-            for (entry in DiagnoseData.entries) {
+            // The wording for bikes without these dials must point the same way.
+            for (entry in DiagnoseData.entries.flatMap { e -> listOfNotNull(e, e.withoutRowsActionResId?.let { e.copy(actionResId = it) }) }) {
                 val resourceName = resourceNameFor(entry.actionResId)
                 val actionText = strings[resourceName] ?: error("No $language string for $resourceName")
 

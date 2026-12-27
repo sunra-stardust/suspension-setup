@@ -26,7 +26,7 @@ jobs:
     outputs:
       sha: ${{ steps.commit.outputs.sha }}
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
         with:
           ref: main
           fetch-depth: 0
@@ -46,6 +46,10 @@ jobs:
           # Releases before the OTA updater can't update themselves — going back to one would strand the phone.
           git cat-file -e "$tag:app/src/github/java/dev/suspension/app/update/GitHubUpdater.kt" 2>/dev/null \
             || { echo "::error::$tag predates the in-app updater; pick a newer version"; exit 1; }
+          # Releases before garage.json only know the old storage, which is no longer written:
+          # going back to one would show the rider's values from long ago.
+          git cat-file -e "$tag:app/src/main/java/dev/suspension/app/data/GarageRepository.kt" 2>/dev/null \
+            || { echo "::error::$tag predates the current data storage (garage.json); pick a newer version"; exit 1; }
           echo "tag=$tag" >> "$GITHUB_OUTPUT"
 
       - name: Commit the old app code on main

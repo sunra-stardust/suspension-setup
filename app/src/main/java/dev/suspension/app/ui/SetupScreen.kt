@@ -18,7 +18,6 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -26,24 +25,26 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import dev.suspension.app.R
-import dev.suspension.app.data.BikeTraits
-import dev.suspension.app.data.Trait
-import dev.suspension.app.data.BikeProfile
+import dev.suspension.app.data.BikeState
 import dev.suspension.app.data.ComponentKind
 import dev.suspension.app.data.Deviation
 import dev.suspension.app.data.Edit
-import dev.suspension.app.data.ForkModel
 import dev.suspension.app.data.Group
 import dev.suspension.app.data.RotationDirection
 import dev.suspension.app.data.RotationLogic
 import dev.suspension.app.data.RowSpec
 import dev.suspension.app.data.RowValues
-import dev.suspension.app.data.ScenarioData
-import dev.suspension.app.data.ShockModel
 import dev.suspension.app.data.Stripe
+import dev.suspension.app.data.MAX_TEMP_C
+import dev.suspension.app.data.MAX_WEIGHT_KG
+import dev.suspension.app.data.MIN_TEMP_C
+import dev.suspension.app.data.MIN_WEIGHT_KG
 import dev.suspension.app.data.TEMP_STEP_C
+import dev.suspension.app.data.roundToStep
 import dev.suspension.app.data.Vorlage
 import dev.suspension.app.ui.components.ConfirmDialog
+import dev.suspension.app.ui.components.UnknownValueRow
+import dev.suspension.app.ui.components.ValueDialog
 import dev.suspension.app.ui.components.DampingRow
 import dev.suspension.app.ui.components.GroupCard
 import dev.suspension.app.ui.components.NameDialog
@@ -59,43 +60,32 @@ import kotlin.math.roundToInt
 
 @Composable
 fun SetupScreen(
-    vorlagen: List<Vorlage>,
-    selectedVorlage: Vorlage,
-    onVorlageSelected: (Vorlage) -> Unit,
-    /** The rider's edits for this bike in [selectedVorlage], by row id. */
-    edits: Map<String, Edit>,
-    onEdit: (rowId: String, edit: Edit?) -> Unit,
+    state: BikeState,
     listState: LazyListState,
-    bike: BikeProfile,
-    fork: ForkModel,
-    shock: ShockModel,
-    weightKg: Double,
+    bikeName: String,
+    onVorlageSelected: (Vorlage) -> Unit,
+    onEdit: (rowId: String, edit: Edit?) -> Unit,
+    onForkPsi: (Double) -> Unit,
     onWeightChange: (Double) -> Unit,
-    tempC: Int,
     onTempChange: (Int) -> Unit,
     onOpenForkPicker: () -> Unit,
     onOpenShockPicker: () -> Unit,
-    bikeName: String,
-    /** What the app knows about this bike's parts (motor, Fox, air shock). */
-    traits: BikeTraits,
     onOpenBikes: () -> Unit,
+    onOpenRideLog: () -> Unit,
     onAddVorlage: (name: String) -> Unit,
     onRenameVorlage: (Vorlage, name: String) -> Unit,
     onDeleteVorlage: (Vorlage) -> Unit,
 ) {
     val colors = AppTheme.colors
     val type = AppTheme.type
+    val (weightKg, tempC, vorlagen) = state.garage
+    val selectedVorlage = state.vorlage
+    val edits = state.edits
+    val fork = state.fork
+    val shock = state.shock
+    var askForkPsi by rememberSaveable { mutableStateOf(false) }
     var vorlageDialog by rememberSaveable { mutableStateOf(VorlageDialog.NONE) }
     val switchBike = stringResource(R.string.bike_switch_hint)
-
-    val groups = remember(fork, shock, weightKg, tempC, bike, traits, edits["f_psi"], edits["s_rate"]) {
-        listOfNotNull(
-            ScenarioData.buildForkGroup(fork, weightKg, tempC, edits),
-            ScenarioData.buildShockGroup(shock, weightKg, tempC, bike, ebike = traits.has(Trait.EBIKE), edits = edits),
-            ScenarioData.buildTiresGroup(bike, tempC),
-            ScenarioData.buildFrameGroup(bike),
-        )
-    }
 
     Column(modifier = Modifier.fillMaxSize()) {
         // Sticky header — belongs to Setup only (spec §5).
@@ -153,9 +143,12 @@ fun SetupScreen(
             contentPadding = PaddingValues(vertical = 16.dp),
         ) {
             item {
-                ConditionsCard(weightKg, onWeightChange, tempC, onTempChange)
+                Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    ConditionsCard(weightKg, onWeightChange, tempC, onTempChange)
+                    ApplyButton(stringResource(R.string.log_open), onClick = onOpenRideLog)
+                }
             }
-            items(groups) { group ->
+            items(state.groups) { group ->
                 Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     val openPicker = when (group.component) {
                         ComponentKind.FORK -> onOpenForkPicker
@@ -179,8 +172,15 @@ fun SetupScreen(
                     GroupCard {
                         group.rows.forEachIndexed { index, row ->
                             if (index > 0) RowDivider()
-                            ParamRow(row, edits[row.id], { onEdit(row.id, it) }, group.component)
+                            ParamRow(row, edits[row.id], { onEdit(row.id, it) }, group.component, onEnterStart = { askForkPsi = true })
                         }
+                    }
+                    val stickerPsi = fork.baselinePsi
+                    if (group.component == ComponentKind.FORK && fork.pressureChart == null && stickerPsi != null) {
+                        TextAction(
+                            if (state.forkPsiEntered) stringResource(R.string.psi_change, stickerPsi.roundToInt())
+                            else stringResource(R.string.psi_dialog_title),
+                        ) { askForkPsi = true }
                     }
                 }
             }
@@ -188,7 +188,7 @@ fun SetupScreen(
                 Text(
                     text = stringResource(
                         // The ridefox.com tip only helps when there is a Fox part on the bike.
-                        if (traits.foxOnBike) R.string.setup_footer_note
+                        if (state.traits.foxOnBike) R.string.setup_footer_note
                         else R.string.setup_footer_note_generic,
                     ),
                     style = type.rowHint,
@@ -196,6 +196,20 @@ fun SetupScreen(
                 )
             }
         }
+    }
+
+    if (askForkPsi) {
+        ValueDialog(
+            title = stringResource(R.string.psi_dialog_title),
+            label = stringResource(R.string.unit_psi),
+            hint = stringResource(R.string.psi_dialog_hint),
+            initial = fork.baselinePsi?.takeIf { state.forkPsiEntered }?.roundToInt()?.toString().orEmpty(),
+            min = MIN_FORK_PSI,
+            max = fork.maxPressurePsi ?: MAX_FORK_PSI,
+            step = 1.0,
+            onConfirm = { onForkPsi(roundToStep(it, 1.0)); askForkPsi = false },
+            onDismiss = { askForkPsi = false },
+        )
     }
 
     VorlageDialogs(
@@ -207,6 +221,12 @@ fun SetupScreen(
         onClose = { vorlageDialog = VorlageDialog.NONE },
     )
 }
+
+private const val MIN_FORK_PSI = 20.0
+private const val MAX_FORK_PSI = 300.0
+
+/** Upper limit for typed values of rows without one of their own: a typo guard, not a manufacturer limit. */
+private fun typedMax(row: RowSpec.Stepper): Double = row.max ?: if (row.unitResId == R.string.unit_bar) 10.0 else 1000.0
 
 private enum class VorlageDialog { NONE, NEW, RENAME, DELETE }
 
@@ -271,6 +291,30 @@ private fun ConditionsCard(
 ) {
     val colors = AppTheme.colors
     val type = AppTheme.type
+    var enterWeight by rememberSaveable { mutableStateOf(false) }
+    var enterTemp by rememberSaveable { mutableStateOf(false) }
+    if (enterWeight) {
+        ValueDialog(
+            title = stringResource(R.string.label_rider_weight),
+            label = stringResource(R.string.unit_kg),
+            hint = stringResource(R.string.hint_rider_weight),
+            initial = weightKg.roundToInt().toString(),
+            min = MIN_WEIGHT_KG, max = MAX_WEIGHT_KG, step = 1.0,
+            onConfirm = { onWeightChange(it); enterWeight = false },
+            onDismiss = { enterWeight = false },
+        )
+    }
+    if (enterTemp) {
+        ValueDialog(
+            title = stringResource(R.string.label_temperature),
+            label = stringResource(R.string.unit_celsius),
+            hint = null,
+            initial = tempC.toString(),
+            min = MIN_TEMP_C.toDouble(), max = MAX_TEMP_C.toDouble(), step = 1.0,
+            onConfirm = { onTempChange(it.roundToInt()); enterTemp = false },
+            onDismiss = { enterTemp = false },
+        )
+    }
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
         Text(text = stringResource(R.string.group_conditions), style = type.groupHeading, color = colors.ink)
         GroupCard {
@@ -282,6 +326,7 @@ private fun ConditionsCard(
                 valueText = weightKg.roundToInt().toString(),
                 onDecrement = { onWeightChange(weightKg - 1) },
                 onIncrement = { onWeightChange(weightKg + 1) },
+                onValueClick = { enterWeight = true },
             )
             RowDivider()
             StepperRow(
@@ -292,6 +337,7 @@ private fun ConditionsCard(
                 valueText = tempC.toString(),
                 onDecrement = { onTempChange(tempC - TEMP_STEP_C) },
                 onIncrement = { onTempChange(tempC + TEMP_STEP_C) },
+                onValueClick = { enterTemp = true },
             )
         }
     }
@@ -312,11 +358,22 @@ private fun GroupHeadingText(group: Group, onClick: (() -> Unit)?) {
     }
 }
 
+/** "Fox: 10 · für 5 °C: 12": what the figure was before the riding temperature moved it. */
+@Composable
+private fun RowSpec.Stepper.baseText(): String? {
+    val temp = adjustedForC ?: return null
+    val base = baseValue ?: return null
+    val before = formatStepValue(base, step, currentLocale())
+    val now = formatStepValue(start, step, currentLocale())
+    return referenceMaker?.let { stringResource(R.string.base_value_maker, it, before, temp, now) }
+        ?: stringResource(R.string.base_value_start, before, temp, now)
+}
+
 /** Rotation control (Change 01): every damping circuit — LSC/HSC/LSR/HSR or a single rebound. */
 private fun isDampingRow(row: RowSpec): Boolean = row.stripe == Stripe.COMP || row.stripe == Stripe.REB
 
 @Composable
-private fun ParamRow(row: RowSpec, edit: Edit?, onEdit: (Edit?) -> Unit, component: ComponentKind?) {
+private fun ParamRow(row: RowSpec, edit: Edit?, onEdit: (Edit?) -> Unit, component: ComponentKind?, onEnterStart: () -> Unit) {
     val colors = AppTheme.colors
     val label = stringResource(row.labelResId)
     val hint = row.hint?.resolve()
@@ -325,9 +382,27 @@ private fun ParamRow(row: RowSpec, edit: Edit?, onEdit: (Edit?) -> Unit, compone
 
     when (row) {
         is RowSpec.Stepper -> {
+            if (!row.startKnown) {
+                UnknownValueRow(stripeColor, label, hint, stringResource(R.string.psi_enter), onEnterStart)
+                return
+            }
             val value = RowValues.stepper(row, edit)
             val setValue = { newValue: Double -> onEdit(RowValues.editFor(row, newValue)) }
             val deviation = Deviation.of(row, value)?.text()
+
+            var enterValue by rememberSaveable(row.id) { mutableStateOf(false) }
+            val unit = row.unitResId?.let { stringResource(it) }
+            if (enterValue) {
+                ValueDialog(
+                    title = label,
+                    label = unit ?: stringResource(R.string.value_clicks_label),
+                    hint = null,
+                    initial = formatStepValue(value, row.step, locale),
+                    min = 0.0, max = typedMax(row), step = row.step,
+                    onConfirm = { setValue(roundToStep(it, minOf(row.step, 1.0))); enterValue = false },
+                    onDismiss = { enterValue = false },
+                )
+            }
 
             if (isDampingRow(row)) {
                 val componentPrefix = when (component) {
@@ -339,7 +414,7 @@ private fun ParamRow(row: RowSpec, edit: Edit?, onEdit: (Edit?) -> Unit, compone
                 DampingRow(
                     stripe = stripeColor,
                     label = label,
-                    hint = hint,
+                    hint = listOfNotNull(hint, row.baseText()).joinToString("\n").ifEmpty { null },
                     valueText = formatStepValue(value, row.step, locale),
                     isOpen = value > 0.0,
                     isRebound = row.stripe == Stripe.REB,
@@ -349,11 +424,11 @@ private fun ParamRow(row: RowSpec, edit: Edit?, onEdit: (Edit?) -> Unit, compone
                     onClockwise = { setValue(RotationLogic.nextValue(RotationDirection.CLOCKWISE, value, max)) },
                     onCounterClockwise = { setValue(RotationLogic.nextValue(RotationDirection.COUNTER_CLOCKWISE, value, max)) },
                     deviation = deviation,
+                    onValueClick = { enterValue = true },
                 )
                 return
             }
 
-            val unit = row.unitResId?.let { stringResource(it) }
             val displayHint = if (row.derivedPercentDivisor != null) {
                 stringResource(R.string.sag_percent_hint, formatPercent(value, row.derivedPercentDivisor, locale))
             } else {
@@ -368,6 +443,7 @@ private fun ParamRow(row: RowSpec, edit: Edit?, onEdit: (Edit?) -> Unit, compone
                 onDecrement = { setValue(value - row.step) },
                 onIncrement = { setValue(value + row.step) },
                 deviation = deviation,
+                onValueClick = { enterValue = true },
             )
         }
         is RowSpec.Toggle -> {
