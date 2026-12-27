@@ -39,6 +39,8 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import java.io.ByteArrayOutputStream
+import java.io.InputStream
 import java.time.LocalDate
 
 /** A short notice at the bottom of the screen. [args] fill the text's placeholders. */
@@ -131,9 +133,22 @@ class RideLogViewModel(
 
     fun restore(entry: RideEntry) {
         val before = rides.remember(AutoReason.RESTORED)
-        garage.restore(entry)
-        garage.selectVorlage(entry.vorlageId.takeIf { id -> garage.state.value.vorlagen.any { it.id == id } } ?: garage.state.value.selectedVorlage.id)
+        garage.update { BikeSnapshot.restore(it, entry) }
         messages.show(AppMessage(R.string.log_restored_message) { garage.restore(before) })
+    }
+}
+
+/** Far above any real backup; keeps a video picked by mistake from filling the memory. */
+private const val MAX_BACKUP_BYTES = 20 * 1024 * 1024
+
+internal fun InputStream.readAtMost(limit: Int): ByteArray {
+    val out = ByteArrayOutputStream()
+    val buffer = ByteArray(64 * 1024)
+    while (true) {
+        val count = read(buffer)
+        if (count < 0) return out.toByteArray()
+        if (out.size() + count > limit) throw BackupException(BackupException.Reason.NOT_A_BACKUP)
+        out.write(buffer, 0, count)
     }
 }
 
@@ -168,7 +183,8 @@ class BasicsViewModel(
     fun read(resolver: ContentResolver, source: Uri) = viewModelScope.launch {
         try {
             _pendingImport.value = withContext(Dispatchers.IO) {
-                Backup.parse(checkNotNull(resolver.openInputStream(source)).use { it.readBytes().decodeToString() })
+                val content = checkNotNull(resolver.openInputStream(source)).use { it.readAtMost(MAX_BACKUP_BYTES) }
+                Backup.parse(content.decodeToString())
             }
         } catch (e: BackupException) {
             messages.show(AppMessage(if (e.reason == BackupException.Reason.FROM_NEWER_APP) R.string.backup_too_new else R.string.backup_unreadable))

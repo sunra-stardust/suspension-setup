@@ -743,7 +743,7 @@
 
 
     <string name="log_title">Fahrtenbuch</string>
-    <string name="log_open">Fahrtenbuch: Fahrt notieren, altes Setup zurückholen</string>
+    <string name="log_open">Fahrtenbuch öffnen</string>
     <string name="log_intro">Jede Fahrt merkt sich das Setup, mit dem du gefahren bist. War eine Änderung falsch, holst du ein früheres zurück.</string>
     <string name="log_add">Fahrt eintragen</string>
     <string name="log_empty">Noch keine Fahrten.</string>

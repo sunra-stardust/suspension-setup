@@ -52,6 +52,17 @@ object BikeSnapshot {
         return JSONObject(copy.toString()) // independent of the live document
     }
 
+    /**
+     * Goes back to [entry]. An own Vorlage it was ridden with comes back if it was deleted since —
+     * otherwise the values the rider asked for would be lost with it — and is selected.
+     */
+    fun restore(doc: JSONObject, entry: RideEntry) {
+        val exists = GarageJson.parse(doc).vorlagen.any { it.id == entry.vorlageId }
+        if (!exists) GarageDoc.addVorlage(doc, entry.vorlageId, entry.vorlageName.orEmpty(), Scenario.BASIS.tag)
+        restore(doc, entry.bikeId, entry.setup)
+        GarageDoc.selectVorlage(doc, entry.vorlageId)
+    }
+
     /** Vorlagen created since keep their values; values of Vorlagen deleted since don't come back. */
     fun restore(doc: JSONObject, bikeId: String, snapshot: JSONObject) {
         val bike = GarageDoc.bikeJson(doc, bikeId)

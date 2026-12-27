@@ -5,9 +5,10 @@ Aktuell konfiguriert für ein Mondraker **Level RR** (Fox 38 GRIP X2 · Fox DHX2
 aufgebaut so, dass weitere Bikes und Komponenten reine Datenpflege sind. Vision und Phasen:
 [`docs/ROADMAP.md`](docs/ROADMAP.md). Anweisungen für Coding-Agents: [`CLAUDE.md`](CLAUDE.md).
 
-Native Android-App: Kotlin + Jetpack Compose (Material 3), `DataStore<Preferences>` für lokale
-Persistenz. Keine Accounts, kein Tracking. Die GitHub-Variante nutzt Internet nur für die
-Update-Prüfung; die Play-Variante hat keine Berechtigungen.
+Native Android-App: Kotlin + Jetpack Compose (Material 3), JSON-Dateien auf dem Gerät als
+Speicher (siehe „Persistenz"). Keine Accounts, kein Tracking. Die GitHub-Variante nutzt Internet nur für die
+Update-Prüfung; Berechtigungen für beide Varianten: Mitteilungen und Start nach
+Neustart, nur für die Pflege-Erinnerungen.
 
 ## Screens
 

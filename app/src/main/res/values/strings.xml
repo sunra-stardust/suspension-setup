@@ -813,7 +813,7 @@
 
     <!-- Ride log and backup. log_conditions: preset · weight · temperature. backup_import_confirm: date, number of bikes. -->
     <string name="log_title">Ride log</string>
-    <string name="log_open">Ride log: note a ride, go back to a setup</string>
+    <string name="log_open">Open ride log</string>
     <string name="log_intro">Every ride keeps the setup you rode it with. If a change was wrong, go back to an earlier one.</string>
     <string name="log_add">Log a ride</string>
     <string name="log_empty">No rides yet.</string>

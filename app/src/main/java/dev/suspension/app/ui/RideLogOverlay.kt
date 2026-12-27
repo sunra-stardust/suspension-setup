@@ -163,7 +163,8 @@ private fun EntryCard(
 private fun Values(entry: RideEntry, now: BikeState) {
     val then = entry.state(now.garage, now.fork.displayName, now.shock.displayName)
     val current = rememberBikeState(now.garage, entry.vorlageId)
-    val today = current.rows.associateBy { it.id }
+    // The Vorlage may be deleted since: then there is nothing to compare with.
+    val today = if (current.vorlage.id == entry.vorlageId) current.rows.associateBy { it.id } else emptyMap()
     for (group in then.groups) {
         RowDivider()
         Text(

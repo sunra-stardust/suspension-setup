@@ -10,6 +10,7 @@ import dev.suspension.app.data.BackupStore
 import dev.suspension.app.data.Edit
 import dev.suspension.app.data.GarageRepository
 import dev.suspension.app.data.RideLogRepository
+import dev.suspension.app.ui.readAtMost
 import org.json.JSONObject
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertThrows
@@ -76,6 +77,12 @@ class BackupTest {
         BackupStore(context).import(Backup.parse(backup.toString()))
         assertEquals(false, care.state.value.remindersEnabled)
         assertEquals(null, garage.copyOfDocument().opt("legacy"))
+    }
+
+    @Test
+    fun `a huge file is refused instead of filling the memory`() {
+        assertEquals(5, ByteArray(5).inputStream().readAtMost(5).size)
+        assertThrows(BackupException::class.java) { ByteArray(6).inputStream().readAtMost(5) }
     }
 
     @Test

@@ -60,6 +60,19 @@ class RideLogTest {
     }
 
     @Test
+    fun `going back to a ride brings its deleted Vorlage back`() {
+        val doc = garageDoc()
+        GarageDoc.addVorlage(doc, "v-old", "Nasse Wurzeln", "basis")
+        GarageDoc.setEdit(doc, "b-1", "v-old", "f_lsc", Edit.Delta(-4.0))
+        val ridden = entry(doc).copy(vorlageId = "v-old", vorlageName = "Nasse Wurzeln")
+        GarageDoc.deleteVorlage(doc, "v-old")
+        BikeSnapshot.restore(doc, ridden)
+        val garage = GarageJson.parse(doc)
+        assertEquals("Nasse Wurzeln", garage.selectedVorlage.name)
+        assertEquals(Edit.Delta(-4.0), garage.selectedBike.editsFor("v-old")["f_lsc"])
+    }
+
+    @Test
     fun `a snapshot doesn't change with the garage`() {
         val doc = garageDoc()
         val before = BikeSnapshot.take(doc, "b-1")
