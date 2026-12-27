@@ -7,11 +7,13 @@ import dev.suspension.app.data.GarageRepository
 import dev.suspension.app.data.LegacyStorage
 import dev.suspension.app.data.LegacyStores
 import dev.suspension.app.data.Scenario
+import dev.suspension.app.data.StorageProblem
 import kotlinx.coroutines.runBlocking
 import org.json.JSONObject
 import org.junit.After
 import org.junit.Before
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -20,8 +22,8 @@ import org.robolectric.annotation.Config
 import java.io.File
 
 /**
- * Phase 3.2 on a (Robolectric) device: first start migrates the old DataStores, changes land
- * in garage.json and are mirrored back, and changes a rolled-back release made are picked up.
+ * Phase 3.2 on a (Robolectric) device: first start imports the old DataStores once; from then on
+ * garage.json is the only storage, and trouble with it is reported.
  */
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [35])
@@ -39,12 +41,12 @@ class GarageRepositoryTest {
 
     private fun restart(): GarageRepository {
         GarageRepository.forgetInstance()
-        return GarageRepository.get(context)
+        return GarageRepository.get(context).also { runBlocking { it.awaitSaved() } }
     }
 
     @Test
     fun `first start migrates the old storage`() = runBlocking {
-        legacy.write(
+        legacy.writeForTest(
             mapOf(LegacyStorage.WEIGHT to 91.0, LegacyStorage.TEMP to 10),
             mapOf("f_lsc:${Scenario.BASIS.index}" to 7.0),
         )
@@ -65,51 +67,49 @@ class GarageRepositoryTest {
     }
 
     @Test
-    fun `changes are saved to garage json and mirrored to the old storage`() = runBlocking {
+    fun `changes are saved to garage json and the old storage stays as it was`() = runBlocking {
+        legacy.writeForTest(mapOf(LegacyStorage.WEIGHT to 91.0), emptyMap())
+        val before = legacy.read()
         val repo = restart()
         val bikeId = repo.state.value.selectedBike.id
-        repo.setEdit(bikeId, "bikepark", "f_psi", Edit.Delta(12.0))
+        repo.setEdit(bikeId, "bikepark", "f_psi", Edit.Delta(20.0))
         repo.setWeight(84.0)
         repo.awaitSaved()
 
-        val saved = JSONObject(garageFile.readText())
-        assertEquals(84.0, saved.getJSONObject("rider").getDouble("weightKg"), 0.0)
-
-        val old = legacy.read()
-        assertEquals(84.0, old.settings[LegacyStorage.WEIGHT])
-        // Fox 38 chart row for 84 kg (82–86 kg) is 97 psi; Bikepark = +12.
-        assertEquals(109.0, old.values["f_psi:${Scenario.BIKEPARK.index}"])
-        assertEquals(97.0, old.values["f_psi:${Scenario.BASIS.index}"])
+        assertEquals(84.0, JSONObject(garageFile.readText()).getJSONObject("rider").getDouble("weightKg"), 0.0)
+        assertEquals("only ever read", before, legacy.read())
 
         val again = restart().state.value
-        assertEquals(Edit.Delta(12.0), again.selectedBike.editsFor("bikepark")["f_psi"])
+        assertEquals(Edit.Delta(20.0), again.selectedBike.editsFor("bikepark")["f_psi"])
         assertEquals(84.0, again.weightKg, 0.0)
     }
 
     @Test
-    fun `changes a rolled-back release made are imported on the next start`() = runBlocking {
+    fun `an old storage in any other state never overwrites the garage`() = runBlocking {
         val repo = restart()
-        repo.setEdit(repo.state.value.selectedBike.id, "tour", "t_f", Edit.Delta(-0.1))
+        val bikeId = repo.state.value.selectedBike.id
+        repo.setEdit(bikeId, "basis", "f_lsc", Edit.Delta(-2.0))
         repo.awaitSaved()
 
-        // The old release changes the Basis fork LSC to 6 and the weight to 80 kg.
-        val old = legacy.read()
-        legacy.write(
-            old.settings + mapOf<String, Any>(LegacyStorage.WEIGHT to 80.0),
-            old.values + mapOf<String, Any>("f_lsc:${Scenario.BASIS.index}" to 6.0),
-        )
-
+        // What a release that was killed between its two writes left behind.
+        legacy.writeForTest(mapOf(LegacyStorage.WEIGHT to 80.0, LegacyStorage.FORK_ID to "fox36_gripx2"), mapOf("f_lsc:0" to 18.0))
         val garage = restart().state.value
-        assertEquals(80.0, garage.weightKg, 0.0)
-        assertEquals("Fox start 10 → 6", Edit.Delta(-4.0), garage.selectedBike.editsFor("basis")["f_lsc"])
-        assertEquals("edit made in the new release is kept", Edit.Delta(-0.1), garage.selectedBike.editsFor("tour")["t_f"])
+        assertEquals(98.0, garage.weightKg, 0.0)
+        assertEquals(Edit.Delta(-2.0), garage.selectedBike.editsFor("basis")["f_lsc"])
     }
 
     @Test
-    fun `an unchanged old storage is not imported again`() = runBlocking {
+    fun `the old storage's fingerprint is recorded so a rolled-back release doesn't import it again`() = runBlocking {
+        legacy.writeForTest(mapOf(LegacyStorage.WEIGHT to 91.0), emptyMap())
+        restart()
+        fun recorded() = JSONObject(garageFile.readText()).getJSONObject("legacy").getString("fingerprint")
+        assertEquals(legacy.read().fingerprint, recorded())
+    }
+
+    @Test
+    fun `starting without changes leaves the file alone`() = runBlocking {
         val repo = restart()
-        val bikeId = repo.state.value.selectedBike.id
-        repo.setEdit(bikeId, "basis", "s_lsc", Edit.Delta(2.0))
+        repo.setEdit(repo.state.value.selectedBike.id, "basis", "s_lsc", Edit.Delta(2.0))
         repo.awaitSaved()
         val before = garageFile.readText()
         restart()
@@ -117,14 +117,42 @@ class GarageRepositoryTest {
     }
 
     @Test
-    fun `a damaged garage file falls back to the old storage and is kept for inspection`() = runBlocking {
+    fun `a damaged garage file falls back to the last start, says so and is kept for inspection`() = runBlocking {
         val repo = restart()
         repo.setEdit(repo.state.value.selectedBike.id, "bikepark", "f_psi", Edit.Delta(5.0))
         repo.awaitSaved()
+        assertNull(restart().problem.value)
         garageFile.writeText("""{ "schemaVersion": 1, "bikes": [] }""")
 
-        val garage = restart().state.value
-        assertEquals("recovered from the mirror", Edit.Delta(5.0), garage.selectedBike.editsFor("bikepark")["f_psi"])
+        val recovered = restart()
+        assertEquals(Edit.Delta(5.0), recovered.state.value.selectedBike.editsFor("bikepark")["f_psi"])
+        assertEquals(StorageProblem.RESTORED_LAST_START, recovered.problem.value)
         assertTrue(context.filesDir.listFiles()!!.any { it.name.startsWith("${GarageRepository.FILE_NAME}.broken-") })
+        assertNull("the recovered state is on disk again", restart().problem.value)
+    }
+
+    @Test
+    fun `a damaged file without an earlier copy starts over and says so`() = runBlocking {
+        garageFile.writeText("not json")
+        val repo = restart()
+        assertEquals(StorageProblem.STARTED_OVER, repo.problem.value)
+        assertEquals(1, repo.state.value.bikes.size)
+    }
+
+    @Test
+    fun `a failed save is reported and clears once saving works again`() = runBlocking {
+        val repo = restart()
+        val blocker = File(context.filesDir, "${GarageRepository.FILE_NAME}.tmp")
+        blocker.mkdirs()
+        repo.setWeight(80.0)
+        repo.awaitSaved()
+        assertEquals(StorageProblem.SAVE_FAILED, repo.problem.value)
+        assertEquals("the change still applies in the app", 80.0, repo.state.value.weightKg, 0.0)
+
+        blocker.delete()
+        repo.retrySave()
+        repo.awaitSaved()
+        assertNull(repo.problem.value)
+        assertEquals(80.0, restart().state.value.weightKg, 0.0)
     }
 }

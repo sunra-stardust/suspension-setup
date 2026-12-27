@@ -24,6 +24,7 @@ import androidx.compose.ui.test.performTextReplacement
 import androidx.test.core.app.ActivityScenario
 import androidx.test.core.app.ApplicationProvider
 import dev.suspension.app.data.AppLanguage
+import dev.suspension.app.data.GarageRepository
 import dev.suspension.app.data.LanguageStore
 import dev.suspension.app.safety.CrashGuard
 import dev.suspension.app.update.UpdatePolicy
@@ -186,6 +187,23 @@ class AppSmokeTest {
         compose.onNodeWithText(str(R.string.picker_title_fork)).assertExists()
         compose.onNodeWithContentDescription(name).performScrollTo()
         compose.onNodeWithText("Lyrik 2025").assertExists()
+    }
+
+    @Test
+    fun `a failed save is shown until it works`() {
+        val blocker = java.io.File(compose.activity.filesDir, "${GarageRepository.FILE_NAME}.tmp")
+        blocker.mkdirs()
+        val repo = GarageRepository.get(compose.activity)
+        repo.setWeight(80.0)
+        kotlinx.coroutines.runBlocking { repo.awaitSaved() }
+        compose.waitForIdle()
+        compose.onNodeWithText(str(R.string.storage_save_failed)).assertIsDisplayed()
+
+        blocker.delete()
+        compose.onNodeWithText(str(R.string.storage_retry)).performClick()
+        kotlinx.coroutines.runBlocking { repo.awaitSaved() }
+        compose.waitForIdle()
+        compose.onAllNodesWithText(str(R.string.storage_save_failed)).assertCountEquals(0)
     }
 
     @Test

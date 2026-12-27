@@ -63,6 +63,6 @@ The owner can do the same from the GitHub app: *Actions → Rollback → Run wor
 
 The workflow commits the old `app/`, `gradle/` and build files onto main (pipeline, `.claude/`, `version.properties` stay current) and runs the normal pipeline, including the emulator upgrade test from the broken release. Afterwards: find the bug, write a failing test, fix it on top of main — the rollback commit is part of history, never force-push it away.
 
-Limits: releases before the in-app updater (≤ v0.5.2) can't be targets. A rollback only works if the older code can read data written by the newer one — hence rule 3 in `CLAUDE.md` (additive data changes only).
+Limits: releases before the in-app updater (≤ v0.5.2) and before `garage.json` can't be targets (the workflow refuses them). A rollback only works if the older code can read data written by the newer one — hence rule 3 in `CLAUDE.md` (additive data changes only).
 
 If the app crashes twice within 10 minutes, it opens in **safe mode** (update check + "Trotzdem starten"), so a fixed or rolled-back release can always be installed from inside the app.

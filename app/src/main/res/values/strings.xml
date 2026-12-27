@@ -238,6 +238,11 @@
     <string name="safe_mode_body">The last update is probably faulty. Your settings are still saved. The newest update usually fixes it already.</string>
     <string name="safe_mode_store">Open in Play Store</string>
     <string name="safe_mode_continue">Start anyway</string>
+    <string name="storage_save_failed">Saving failed — is the phone\'s storage full? Your latest changes are gone when you close the app.</string>
+    <string name="storage_restored">The saved data was damaged. The state of the last app start is loaded; later changes are missing.</string>
+    <string name="storage_started_over">The saved data was damaged and could not be restored. The app started over. If you have a backup file, import it under Basics.</string>
+    <string name="storage_retry">Try again</string>
+    <string name="action_ok">OK</string>
 
     <string name="reset_button">Reset all values to starting values</string>
     <string name="reset_confirm">Reset all values of this bike in every preset? Base goes back to the starting values, the other presets to their riding profile. Your own changes are lost.</string>

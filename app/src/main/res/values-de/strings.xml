@@ -199,6 +199,11 @@
     <string name="safe_mode_body">Wahrscheinlich ist das letzte Update fehlerhaft. Deine Einstellungen bleiben gespeichert. Mit dem neuesten Update ist der Fehler meist schon behoben.</string>
     <string name="safe_mode_store">Im Play Store öffnen</string>
     <string name="safe_mode_continue">Trotzdem starten</string>
+    <string name="storage_save_failed">Speichern fehlgeschlagen – ist der Speicher voll? Deine letzten Änderungen gehen beim Schließen der App verloren.</string>
+    <string name="storage_restored">Die gespeicherten Daten waren beschädigt. Geladen ist der Stand vom letzten App-Start, spätere Änderungen fehlen.</string>
+    <string name="storage_started_over">Die gespeicherten Daten waren beschädigt und nicht zu retten. Die App hat neu begonnen. Falls du eine Sicherungsdatei hast: unter Basics einspielen.</string>
+    <string name="storage_retry">Nochmal versuchen</string>
+    <string name="action_ok">OK</string>
 
     <string name="reset_button">Alle Werte auf Startwerte zurücksetzen</string>
     <string name="reset_confirm">Alle Werte dieses Bikes in jeder Vorlage zurücksetzen? Basis bekommt die Startwerte, die anderen Vorlagen ihr Fahrprofil. Deine eigenen Änderungen gehen verloren.</string>

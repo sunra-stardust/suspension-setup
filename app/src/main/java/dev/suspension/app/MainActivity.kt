@@ -56,6 +56,7 @@ import dev.suspension.app.ui.SetupScreen
 import dev.suspension.app.safety.CrashGuard
 import dev.suspension.app.safety.CrashLoopPolicy
 import dev.suspension.app.ui.SafeModeScreen
+import dev.suspension.app.ui.StorageNotice
 import dev.suspension.app.ui.care.CareActions
 import dev.suspension.app.ui.care.CareScreen
 import dev.suspension.app.ui.care.ServiceEntryScreen
@@ -94,8 +95,6 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         val crashGuard = CrashGuard.from(this)
         if (savedInstanceState == null) handleCareIntent(intent)
-        // The daily check lives in WorkManager; re-register it in case the app was updated or data restored.
-        if (CareRepository.get(this).state.value.remindersEnabled) CareReminders.schedule(applicationContext)
         val updater = Distribution.updater(applicationContext)
         val storeUrl = Distribution.storeUrl(applicationContext)
         val updatePrefs = getSharedPreferences("updates", MODE_PRIVATE)
@@ -116,6 +115,11 @@ class MainActivity : ComponentActivity() {
                                 crashGuard.clear()
                             }
                             LaunchedEffect(updates) { updates?.autoCheck() }
+                            // The daily check lives in WorkManager; re-register it in case the app was updated or
+                            // data restored. Not before safe mode is ruled out: it reads the rider's files.
+                            LaunchedEffect(Unit) {
+                                if (CareRepository.get(this@MainActivity).state.value.remindersEnabled) CareReminders.schedule(applicationContext)
+                            }
                             AppRoot(updates, careRequest = careRequest.intValue, onLanguageChange = { language ->
                                 LanguageStore.set(this@MainActivity, language)
                                 recreate()
@@ -174,6 +178,13 @@ private fun AppRoot(updates: UpdateViewModel?, careRequest: Int, onLanguageChang
 
     Column(modifier = Modifier.fillMaxSize()) {
         if (updates != null) UpdateBanner(updates)
+        val garageProblem by garageRepo.problem.collectAsState()
+        val careProblem by careRepo.problem.collectAsState()
+        StorageNotice(
+            problem = garageProblem ?: careProblem,
+            onRetry = { garageRepo.retrySave(); careRepo.retrySave() },
+            onDismiss = { garageRepo.dismissProblem(); careRepo.dismissProblem() },
+        )
         Box(modifier = Modifier.weight(1f)) {
             when (tab) {
                 AppTab.SETUP -> {
