@@ -10,6 +10,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -39,12 +40,14 @@ import dev.suspension.app.data.RideEntry
 import dev.suspension.app.data.RowSpec
 import dev.suspension.app.data.RowValues
 import dev.suspension.app.data.Scenario
+import dev.suspension.app.data.Vorlage
 import dev.suspension.app.data.tag
 import dev.suspension.app.ui.care.showDatePicker
 import dev.suspension.app.ui.components.AppTextField
 import dev.suspension.app.ui.components.ConfirmDialog
 import dev.suspension.app.ui.components.GroupCard
 import dev.suspension.app.ui.components.RowDivider
+import dev.suspension.app.ui.components.SectionChips
 import dev.suspension.app.ui.components.TwoColumnRow
 import dev.suspension.app.ui.format.currentLocale
 import dev.suspension.app.ui.format.formatStepValue
@@ -69,9 +72,10 @@ fun RideLogOverlay(model: RideLogViewModel, state: BikeState, onDismiss: () -> U
     if (form == NEW || editing != null) {
         RideForm(
             initial = editing,
-            vorlage = state.vorlage.label(),
-            onSave = { date, track, rating, note ->
-                if (editing == null) model.add(date, track, rating, note)
+            vorlagen = state.garage.vorlagen,
+            opened = state.vorlage,
+            onSave = { date, track, rating, note, vorlageId ->
+                if (editing == null) model.add(date, track, rating, note, vorlageId)
                 else model.edit(editing.copy(date = date, track = track, rating = rating, note = note))
                 form = null
             },
@@ -81,7 +85,7 @@ fun RideLogOverlay(model: RideLogViewModel, state: BikeState, onDismiss: () -> U
     }
 
     val (rides, copies) = entries.partition { it.autoReason == null }
-    PickerScaffold(title = stringResource(R.string.log_title), onDismiss = onDismiss) {
+    PickerScaffold(title = stringResource(R.string.title_with_vorlage, stringResource(R.string.log_title), state.vorlage.label()), onDismiss = onDismiss) {
         Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
             Text(stringResource(R.string.log_intro), style = AppTheme.type.rowHint, color = AppTheme.colors.dim)
             ApplyButton(stringResource(R.string.log_add)) { form = NEW }
@@ -184,7 +188,7 @@ private fun Values(entry: RideEntry, now: BikeState) {
 
 /** Null = the app didn't know a value (no sticker pressure entered). */
 @Composable
-private fun RowSpec.valueText(state: BikeState): String? = when (this) {
+internal fun RowSpec.valueText(state: BikeState): String? = when (this) {
     is RowSpec.Stepper -> if (!startKnown) null else {
         val unit = unitResId?.let { " " + stringResource(it) }.orEmpty()
         formatStepValue(RowValues.stepper(this, state.edits[id]), step, currentLocale()) + unit
@@ -219,8 +223,10 @@ private fun Modifier.ratingDescription(rating: Int): Modifier {
 @Composable
 private fun RideForm(
     initial: RideEntry?,
-    vorlage: String,
-    onSave: (LocalDate, track: String, rating: Int?, note: String) -> Unit,
+    vorlagen: List<Vorlage>,
+    /** The Vorlage the log was opened from: preselected for a new ride. */
+    opened: Vorlage,
+    onSave: (LocalDate, track: String, rating: Int?, note: String, vorlageId: String) -> Unit,
     onClose: () -> Unit,
 ) {
     val colors = AppTheme.colors
@@ -231,12 +237,26 @@ private fun RideForm(
     var track by rememberSaveable { mutableStateOf(initial?.track.orEmpty()) }
     var rating by rememberSaveable { mutableIntStateOf(initial?.rating ?: 0) }
     var note by rememberSaveable { mutableStateOf(initial?.note.orEmpty()) }
+    var vorlageId by rememberSaveable { mutableStateOf(opened.id) }
     val date = LocalDate.ofEpochDay(day)
     val dateLabel = stringResource(R.string.care_field_date)
 
     PickerScaffold(title = stringResource(if (initial == null) R.string.log_add else R.string.log_edit), onDismiss = onClose) {
         Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-            if (initial == null) Text(stringResource(R.string.log_form_hint, vorlage), style = type.rowHint, color = colors.dim)
+            // A logged ride keeps its Vorlage: its values were remembered with it.
+            if (initial == null) {
+                Text(stringResource(R.string.log_form_hint), style = type.rowHint, color = colors.dim)
+                Column {
+                    Text(stringResource(R.string.log_vorlage), style = type.rowHint, color = colors.dim)
+                    SectionChips(
+                        sectionIds = vorlagen.map { it.id },
+                        selectedId = vorlageId,
+                        labelFor = { id -> vorlagen.first { it.id == id }.label() },
+                        onSelect = { vorlageId = it },
+                        listState = rememberLazyListState(vorlagen.indexOfFirst { it.id == opened.id }.coerceAtLeast(0)),
+                    )
+                }
+            }
             Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 Text(dateLabel, style = type.rowHint, color = colors.dim)
                 Box(
@@ -271,7 +291,7 @@ private fun RideForm(
                 }
             }
             AppTextField(note, { note = it.take(MAX_NOTE_LENGTH) }, stringResource(R.string.log_note), hint = stringResource(R.string.log_note_hint), singleLine = false, minLines = 3)
-            ApplyButton(stringResource(R.string.action_save)) { onSave(date, track.trim(), rating.takeIf { it > 0 }, note.trim()) }
+            ApplyButton(stringResource(R.string.action_save)) { onSave(date, track.trim(), rating.takeIf { it > 0 }, note.trim(), vorlageId) }
         }
     }
 }

@@ -9,7 +9,6 @@
     <string name="hint_temperature">Fahrtemperatur · Basis 20 °C · Druck, Reifen und Klicks rechnen mit</string>
 
     <string name="tab_setup">Setup</string>
-    <string name="tab_diagnose">Diagnose</string>
     <string name="tab_basics">Basics</string>
 
     <string name="scenario_basis">Basis</string>
@@ -121,6 +120,8 @@
 
     <string name="setup_footer_note">Wo eine Herstellertabelle existiert, kommen Luftdruck und Gabel-Zugstufe daraus — passend zu deinem Gewicht. Eigene Änderungen gelten als Abstand zum Startwert: Verschieben Temperatur oder Gewicht den Startwert, wandert dein Wert mit. Alle übrigen Klickwerte sind Startwerte; die Werksempfehlung für deine Einheit liefert der Hersteller (Fox: 4-stellige ID auf ridefox.com).</string>
 
+    <string name="diagnose_open">Diagnose öffnen</string>
+    <string name="diagnose_title">Diagnose</string>
     <string name="diagnose_search_placeholder">Symptom suchen — z. B. nervös, taucht, springt</string>
 
     <string name="diag_symptom_1">Taucht beim Bremsen stark ein</string>
@@ -203,6 +204,7 @@
     <string name="diag_action_10_single">Zugstufe aufdrehen</string>
     <string name="diag_action_18_lsc">LSC 1–2 Klicks aufdrehen</string>
     <string name="diag_try">%1$s: du stehst bei %2$s, probiere %3$s</string>
+    <string name="diag_profile_value">Startwert für %1$s: %2$s</string>
     <string name="diag_at_end">%1$s: schon am Ende des Bereichs (%2$s)</string>
     <string name="diag_apply">%1$s einstellen</string>
     <string name="diag_apply_note">Gilt für die Vorlage „%1$s“. Immer nur eins ändern, dann dieselbe Strecke nochmal fahren.</string>
@@ -776,7 +778,8 @@
     <string name="log_restore_confirm">Gabel, Dämpfer und die Werte aller Vorlagen gehen auf diesen Stand zurück. Gewicht und Temperatur bleiben wie jetzt. Der aktuelle Stand bleibt im Fahrtenbuch.</string>
     <string name="log_restored_message">Früheres Setup zurückgeholt.</string>
     <string name="log_edit">Fahrt bearbeiten</string>
-    <string name="log_form_hint">Die aktuellen Werte werden dazu gespeichert. Gefahrene Vorlage: %1$s.</string>
+    <string name="log_form_hint">Die aktuellen Werte werden dazu gespeichert.</string>
+    <string name="log_vorlage">Gefahrene Vorlage</string>
     <string name="log_track">Wo bist du gefahren?</string>
     <string name="log_track_hint">z. B. Hausrunde, nass</string>
     <string name="log_rating">Wie hat sich das Fahrwerk angefühlt?</string>

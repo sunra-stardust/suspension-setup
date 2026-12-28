@@ -17,10 +17,13 @@ Neustart, nur für die Pflege-Erinnerungen.
   Vorlagen. Gabel und Dämpfer über die Gruppenüberschrift wählbar. Dämpfungskreise nutzen
   ↺/↻-Drehrichtungs-Buttons, Mengenwerte `+`/`−` (siehe „Drehrichtung"); Halten zählt weiter, Tippen
   auf die Zahl öffnet die Eingabe. Kennt die App keinen Druck, bleibt das Feld leer statt geraten.
-- **Fahrtenbuch** (aus dem Setup) — Fahrt mit Strecke, Bewertung, Notiz und dem gefahrenen Setup;
+- **Fahrtenbuch** (aus dem Setup) — Fahrt mit Strecke, Bewertung, Notiz und dem gefahrenen Setup
+  (die Vorlage, aus der du es öffnest, ist vorgewählt);
   jedes frühere Setup lässt sich zurückholen. Vor Zurücksetzen, Teilewechsel und Zurückholen legt
   die App selbst eine Kopie an und bietet „Rückgängig".
-- **Diagnose** — Symptom-Suche mit Handlungsempfehlung, nur für Einsteller, die das Bike hat; ein
+- **Diagnose** (aus dem Setup, unter dem Fahrtenbuch) — Symptom-Suche mit Handlungsempfehlung, nur für
+  Einsteller, die das Bike hat. Zeigt deine Werte in der gewählten Vorlage, den nächsten Wert zum
+  Probieren und den Startwert des Fahrprofils (Downhill, Tour …); ein
   Vorschlag lässt sich direkt in die gewählte Vorlage übernehmen.
 - **Pflege** — Wartungskalender, km-Stand und Erinnerungen je Bike.
 - **Basics** — Referenzkarten, Sicherung (alles in eine Datei speichern / einspielen), App-Version,

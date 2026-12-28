@@ -72,6 +72,7 @@ fun SetupScreen(
     onOpenShockPicker: () -> Unit,
     onOpenBikes: () -> Unit,
     onOpenRideLog: () -> Unit,
+    onOpenDiagnose: () -> Unit,
     onAddVorlage: (name: String) -> Unit,
     onRenameVorlage: (Vorlage, name: String) -> Unit,
     onDeleteVorlage: (Vorlage) -> Unit,
@@ -146,6 +147,7 @@ fun SetupScreen(
                 Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     ConditionsCard(weightKg, onWeightChange, tempC, onTempChange)
                     ApplyButton(stringResource(R.string.log_open), onClick = onOpenRideLog)
+                    ApplyButton(stringResource(R.string.diagnose_open), onClick = onOpenDiagnose)
                 }
             }
             items(state.groups) { group ->

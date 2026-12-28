@@ -53,7 +53,7 @@ import dev.suspension.app.update.UpdateViewModel
 import kotlinx.coroutines.delay
 import java.time.LocalDate
 
-private enum class Overlay { NONE, FORK, SHOCK, BIKES, RIDE_LOG }
+private enum class Overlay { NONE, FORK, SHOCK, BIKES, RIDE_LOG, DIAGNOSE }
 
 /**
  * The app below the safe-mode decision: notices, the selected tab, its overlays, the bottom bar.
@@ -80,6 +80,9 @@ fun AppRoot(updates: UpdateViewModel?, careRequest: Int, onLanguageChange: (AppL
         }
     }
 
+    // Saved by an earlier release it can point past today's tabs.
+    val tab = AppTab.entries.getOrElse(selectedTab) { AppTab.SETUP }
+
     val garage by setup.state.collectAsState()
     val state = rememberBikeState(garage)
 
@@ -87,9 +90,8 @@ fun AppRoot(updates: UpdateViewModel?, careRequest: Int, onLanguageChange: (AppL
         if (updates != null) UpdateBanner(updates)
         StorageNotices()
         Box(modifier = Modifier.weight(1f)) {
-            when (AppTab.entries[selectedTab]) {
+            when (tab) {
                 AppTab.SETUP -> SetupTab(setup, state, onOpen = { overlay = it })
-                AppTab.DIAGNOSE -> DiagnoseScreen(rememberTabListState(), state, diagnose::apply)
                 AppTab.BASICS -> BasicsScreen(
                     listState = rememberTabListState(),
                     bike = state.profile,
@@ -107,9 +109,14 @@ fun AppRoot(updates: UpdateViewModel?, careRequest: Int, onLanguageChange: (AppL
             CareEntryOverlay(care, state.traits)
             SetupOverlay(overlay, setup, state, onClose = { overlay = Overlay.NONE })
             if (overlay == Overlay.RIDE_LOG) RideLogOverlay(rideLog, state, onDismiss = { overlay = Overlay.NONE })
+            if (overlay == Overlay.DIAGNOSE) DiagnoseOverlay(state, diagnose::apply, onDismiss = { overlay = Overlay.NONE })
             MessageLine(messages, modifier = Modifier.align(Alignment.BottomCenter))
         }
-        BottomNavBar(selected = AppTab.entries[selectedTab], onSelect = { selectedTab = it.ordinal })
+        BottomNavBar(selected = tab, onSelect = {
+            selectedTab = it.ordinal
+            // Nothing typed to lose here, and the tab would stay hidden behind it.
+            if (overlay == Overlay.DIAGNOSE) overlay = Overlay.NONE
+        })
     }
 }
 
@@ -155,6 +162,7 @@ private fun SetupTab(model: SetupViewModel, state: BikeState, onOpen: (Overlay) 
         onOpenShockPicker = { onOpen(Overlay.SHOCK) },
         onOpenBikes = { onOpen(Overlay.BIKES) },
         onOpenRideLog = { onOpen(Overlay.RIDE_LOG) },
+        onOpenDiagnose = { onOpen(Overlay.DIAGNOSE) },
         onAddVorlage = model::addVorlage,
         onRenameVorlage = model::renameVorlage,
         onDeleteVorlage = model::deleteVorlage,
@@ -188,7 +196,7 @@ private fun SetupOverlay(overlay: Overlay, model: SetupViewModel, state: BikeSta
             onDelete = model::deleteBike,
             onDismiss = onClose,
         )
-        Overlay.RIDE_LOG, Overlay.NONE -> Unit
+        Overlay.RIDE_LOG, Overlay.DIAGNOSE, Overlay.NONE -> Unit
     }
 }
 

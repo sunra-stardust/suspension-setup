@@ -10,8 +10,10 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.lazy.LazyListState
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -31,22 +33,23 @@ import dev.suspension.app.ui.theme.AppTheme
 
 enum class AppTab(val labelResId: Int) {
     SETUP(R.string.tab_setup),
-    DIAGNOSE(R.string.tab_diagnose),
     BASICS(R.string.tab_basics),
     CARE(R.string.tab_care),
 }
 
-/** Section chips of the Pflege tab: same look as the scenario chips; exactly one is selected. */
+/** Section chips of the Pflege tab, Vorlage choice of the ride log: same look as the scenario chips; exactly one is selected. */
 @Composable
 fun SectionChips(
     sectionIds: List<String>,
     selectedId: String,
     labelFor: @Composable (String) -> String,
     onSelect: (String) -> Unit,
+    listState: LazyListState = rememberLazyListState(),
 ) {
     val colors = AppTheme.colors
     val type = AppTheme.type
     LazyRow(
+        state = listState,
         horizontalArrangement = Arrangement.spacedBy(8.dp),
         contentPadding = PaddingValues(horizontal = 16.dp, vertical = 8.dp),
     ) {

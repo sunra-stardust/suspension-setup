@@ -37,7 +37,7 @@ class DampingStringLintTest {
     fun `diagnose list strings avoid quantity vocabulary`() {
         for ((language, strings) in StringsXmlLoader.languages) {
             val diagnoseEntries = strings.filterKeys {
-                it.startsWith("diag_symptom_") || it.startsWith("diag_action_") || it.startsWith("diag_explanation_")
+                it.startsWith("diag_")
             }
             assertTrue(diagnoseEntries.isNotEmpty(), "Expected to find diag_* string resources ($language)")
             checkNoBannedWords(language, diagnoseEntries)

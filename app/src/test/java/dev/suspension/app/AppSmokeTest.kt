@@ -9,6 +9,7 @@ import org.junit.Assert.assertTrue
 import android.content.Context
 import android.content.res.Configuration
 import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.assertIsSelected
 import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.test.SemanticsMatcher
 import androidx.compose.ui.test.hasContentDescription
@@ -295,15 +296,41 @@ class AppSmokeTest {
     }
 
     @Test
-    fun `Diagnose sets the suggested value in the selected preset`() {
+    fun `Diagnose opens from the selected preset and sets the suggested value in it`() {
         val repo = GarageRepository.get(compose.activity)
-        compose.onNodeWithText(str(R.string.tab_diagnose)).performClick()
-        compose.onNodeWithText(str(R.string.diag_symptom_1)).performClick()
+        compose.onNodeWithText(str(R.string.scenario_downhill)).performClick()
+        compose.onNodeWithText(str(R.string.diagnose_open)).performScrollTo().performClick()
+        compose.onNodeWithText(str(R.string.title_with_vorlage, str(R.string.diagnose_title), str(R.string.scenario_downhill))).assertIsDisplayed()
+        // The value and the next one to try stand on the closed card.
+        val forkLsc = str(R.string.prefix_gabel) + " " + str(R.string.label_lsc)
+        compose.onAllNodesWithText(str(R.string.diag_summary, forkLsc, "10", "9")).onFirst().assertExists()
+        compose.onNodeWithText(str(R.string.diag_symptom_1)).performScrollTo().performClick()
         compose.waitForIdle()
         val fork = str(R.string.prefix_gabel) + " " + str(R.string.label_lsc)
-        compose.onNodeWithText(str(R.string.diag_apply, "$fork 9")).performClick()
+        compose.onNodeWithText(str(R.string.diag_apply, "$fork 9")).performScrollTo().performClick()
         compose.waitForIdle()
-        assertEquals(dev.suspension.app.data.Edit.Delta(-1.0), repo.state.value.selectedBike.editsFor("basis")["f_lsc"])
+        assertEquals(dev.suspension.app.data.Edit.Delta(-1.0), repo.state.value.selectedBike.editsFor("downhill")["f_lsc"])
+    }
+
+    @Test
+    fun `the ride log starts with the preset it was opened from`() {
+        val rides = dev.suspension.app.data.RideLogRepository.get(compose.activity)
+        compose.onNodeWithText(str(R.string.scenario_downhill)).performClick()
+        compose.onNodeWithText(str(R.string.log_open)).performScrollTo().performClick()
+        compose.onNodeWithText(str(R.string.title_with_vorlage, str(R.string.log_title), str(R.string.scenario_downhill))).assertIsDisplayed()
+        compose.onNodeWithText(str(R.string.log_add)).performClick()
+        // The Setup tabs stay composed below the form; the form's own chips come last.
+        compose.onAllNodes(hasContentDescription(str(R.string.scenario_downhill))).onLast().assertIsSelected()
+        compose.onNodeWithText(str(R.string.action_save)).performScrollTo().performClick()
+        compose.waitForIdle()
+        assertEquals("downhill", rides.state.value.single().vorlageId)
+
+        // Another one can be chosen without leaving the log.
+        compose.onNodeWithText(str(R.string.log_add)).performClick()
+        compose.onAllNodes(hasContentDescription(str(R.string.scenario_bikepark))).onLast().performClick()
+        compose.onNodeWithText(str(R.string.action_save)).performScrollTo().performClick()
+        compose.waitForIdle()
+        assertEquals(setOf("downhill", "bikepark"), rides.state.value.map { it.vorlageId }.toSet())
     }
 
     @Test
@@ -354,8 +381,9 @@ class AppSmokeTest {
 
     @Test
     fun `every tab renders`() {
-        compose.onNodeWithText(str(R.string.tab_diagnose)).performClick()
-        compose.onAllNodesWithText(str(R.string.diag_symptom_1)).onFirst().assertIsDisplayed()
+        compose.onNodeWithText(str(R.string.diagnose_open)).performScrollTo().performClick()
+        compose.onNodeWithText(str(R.string.diag_symptom_1)).assertIsDisplayed()
+        // A tab leaves Diagnose instead of opening behind it.
 
         compose.onNodeWithText(str(R.string.tab_basics)).performClick()
         compose.onNode(hasScrollAction()).performScrollToNode(hasText(str(R.string.app_version, BuildConfig.VERSION_NAME)))

@@ -16,6 +16,8 @@ class BikeState private constructor(
 ) {
     /** The rider's edits in the selected Vorlage. */
     val edits: Map<String, Edit> get() = bike.editsFor(vorlage.id)
+    /** What the app's riding profile changes in the selected Vorlage; null for the rider's own Vorlagen. */
+    val profileEdits: Map<String, Edit>? by lazy { vorlage.builtIn?.let { PresetDefaults.editsFor(it, bike, garage.weightKg) } }
     val rows: List<RowSpec> get() = groups.flatMap { it.rows }
 
     /** False while a fork without a chart still runs on the former default instead of its sticker's pressure. */

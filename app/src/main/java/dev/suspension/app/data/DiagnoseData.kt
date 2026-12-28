@@ -18,15 +18,29 @@ data class DiagnoseEntry(
     val targets: List<String> = emptyList(),
     /** Change for quantity rows in [targets] (tyre bar, shock psi); null for damping rows. */
     val quantityStep: Double? = null,
-    /** False: [targets] only decide whether the bike has these adjusters, nothing is offered to apply. */
+    /** False: [targets] are shown with their values, but no change is offered (the app corrects them itself). */
     val applicable: Boolean = true,
+    /** Rows to look at first (sag, pressure, spring): shown with their value, nothing is offered to set. */
+    val shows: List<String> = emptyList(),
     /** Replaces [actionResId] on bikes that have none of these rows (one rebound dial instead of LSR/HSR …). */
     val withoutRows: Set<String> = emptySet(),
     val withoutRowsActionResId: Int? = null,
 )
 
-/** "Gabel LSC: du stehst bei 10, probiere 9" — [proposed] is null when the dial is already at its end. */
-data class DiagnoseSuggestion(val row: RowSpec.Stepper, val component: ComponentKind?, val current: Double, val proposed: Double?)
+/**
+ * "Gabel LSC: du stehst bei 10, probiere 9" — [proposed] is null when the dial is already at its end.
+ * [profileValue]: where the app's riding profile (Downhill, Tour …) puts this row; null for the rider's own Vorlagen.
+ */
+data class DiagnoseSuggestion(
+    val row: RowSpec.Stepper,
+    val component: ComponentKind?,
+    val current: Double,
+    val proposed: Double?,
+    val profileValue: Double? = null,
+)
+
+/** A value the advice asks to check, without a change to it. */
+data class DiagnoseReading(val row: RowSpec, val component: ComponentKind?)
 
 /**
  * Spec §9 table, in document order; `direction` per Change 01 §6. Entries that mention the motor,
@@ -55,21 +69,21 @@ object DiagnoseData {
         DiagnoseEntry(R.string.diag_symptom_8, R.string.diag_action_8, R.string.diag_explanation_8, Stripe.REB, RotationDirection.CLOCKWISE, targets = listOf("s_lsr"), withoutRows = setOf("s_lsr"), withoutRowsActionResId = R.string.diag_action_8_single),
         DiagnoseEntry(R.string.diag_symptom_9, R.string.diag_action_9, R.string.diag_explanation_9, Stripe.REB, RotationDirection.CLOCKWISE, targets = listOf("f_hsr", "s_hsr"), withoutRows = setOf("f_hsr", "s_hsr"), withoutRowsActionResId = R.string.diag_action_9_single),
         DiagnoseEntry(R.string.diag_symptom_10, R.string.diag_action_10, R.string.diag_explanation_10, Stripe.REB, RotationDirection.COUNTER_CLOCKWISE, targets = listOf("f_lsr", "f_hsr", "s_lsr", "s_hsr"), withoutRows = setOf("f_lsr", "s_lsr"), withoutRowsActionResId = R.string.diag_action_10_single),
-        DiagnoseEntry(R.string.diag_symptom_11, R.string.diag_action_11, R.string.diag_explanation_11, Stripe.SPRING, null, foxFork),
-        DiagnoseEntry(R.string.diag_symptom_11, R.string.diag_action_11, R.string.diag_explanation_11_generic, Stripe.SPRING, null, otherFork),
-        DiagnoseEntry(R.string.diag_symptom_12, R.string.diag_action_12, R.string.diag_explanation_12, Stripe.SPRING, null, foxShock),
-        DiagnoseEntry(R.string.diag_symptom_12, R.string.diag_action_12, R.string.diag_explanation_12_generic, Stripe.SPRING, null, otherShock),
-        DiagnoseEntry(R.string.diag_symptom_12, R.string.diag_action_11, R.string.diag_explanation_12_air, Stripe.SPRING, null, airShock),
-        DiagnoseEntry(R.string.diag_symptom_13, R.string.diag_action_13, R.string.diag_explanation_13, Stripe.SPRING, null, foxShock),
-        DiagnoseEntry(R.string.diag_symptom_13, R.string.diag_action_13, R.string.diag_explanation_13_generic, Stripe.SPRING, null, otherShock),
-        DiagnoseEntry(R.string.diag_symptom_13_air, R.string.diag_action_13_air, R.string.diag_explanation_13_air, Stripe.SPRING, null, airShock, targets = listOf("s_psi"), quantityStep = 5.0),
+        DiagnoseEntry(R.string.diag_symptom_11, R.string.diag_action_11, R.string.diag_explanation_11, Stripe.SPRING, null, foxFork, targets = listOf("f_sp"), quantityStep = 1.0, shows = listOf("f_sag", "f_psi")),
+        DiagnoseEntry(R.string.diag_symptom_11, R.string.diag_action_11, R.string.diag_explanation_11_generic, Stripe.SPRING, null, otherFork, targets = listOf("f_sp"), quantityStep = 1.0, shows = listOf("f_sag", "f_psi")),
+        DiagnoseEntry(R.string.diag_symptom_12, R.string.diag_action_12, R.string.diag_explanation_12, Stripe.SPRING, null, foxShock, shows = listOf("s_rate", "s_pre", "s_sag")),
+        DiagnoseEntry(R.string.diag_symptom_12, R.string.diag_action_12, R.string.diag_explanation_12_generic, Stripe.SPRING, null, otherShock, shows = listOf("s_rate", "s_pre", "s_sag")),
+        DiagnoseEntry(R.string.diag_symptom_12, R.string.diag_action_11, R.string.diag_explanation_12_air, Stripe.SPRING, null, airShock, shows = listOf("s_psi", "s_sag")),
+        DiagnoseEntry(R.string.diag_symptom_13, R.string.diag_action_13, R.string.diag_explanation_13, Stripe.SPRING, null, foxShock, shows = listOf("s_sag", "s_pre", "s_rate")),
+        DiagnoseEntry(R.string.diag_symptom_13, R.string.diag_action_13, R.string.diag_explanation_13_generic, Stripe.SPRING, null, otherShock, shows = listOf("s_sag", "s_pre", "s_rate")),
+        DiagnoseEntry(R.string.diag_symptom_13_air, R.string.diag_action_13_air, R.string.diag_explanation_13_air, Stripe.SPRING, null, airShock, targets = listOf("s_psi"), quantityStep = 5.0, shows = listOf("s_sag")),
         // Flip-chip advice and the 5 mm figure are the Level RR's geometry.
-        DiagnoseEntry(R.string.diag_symptom_14, R.string.diag_action_14, R.string.diag_explanation_14, Stripe.NEUTRAL, null, levelChip),
-        DiagnoseEntry(R.string.diag_symptom_15, R.string.diag_action_15, R.string.diag_explanation_15, Stripe.NEUTRAL, null, levelChip),
+        DiagnoseEntry(R.string.diag_symptom_14, R.string.diag_action_14, R.string.diag_explanation_14, Stripe.NEUTRAL, null, levelChip, shows = listOf("chip")),
+        DiagnoseEntry(R.string.diag_symptom_15, R.string.diag_action_15, R.string.diag_explanation_15, Stripe.NEUTRAL, null, levelChip, shows = listOf("chip")),
         DiagnoseEntry(R.string.diag_symptom_16, R.string.diag_action_16, R.string.diag_explanation_16, Stripe.NEUTRAL, null, targets = listOf("t_f", "t_r"), quantityStep = -0.1),
-        DiagnoseEntry(R.string.diag_symptom_17, R.string.diag_action_17, R.string.diag_explanation_17, Stripe.NEUTRAL, null),
+        DiagnoseEntry(R.string.diag_symptom_17, R.string.diag_action_17, R.string.diag_explanation_17, Stripe.NEUTRAL, null, shows = listOf("t_r")),
         DiagnoseEntry(R.string.diag_symptom_18, R.string.diag_action_18, R.string.diag_explanation_18, Stripe.COMP, RotationDirection.COUNTER_CLOCKWISE, targets = listOf("f_lsc", "f_hsc", "s_lsc", "s_hsc"), applicable = false, withoutRows = setOf("f_hsc", "s_hsc"), withoutRowsActionResId = R.string.diag_action_18_lsc),
-        DiagnoseEntry(R.string.diag_symptom_19, R.string.diag_action_19, R.string.diag_explanation_19, Stripe.SPRING, null),
+        DiagnoseEntry(R.string.diag_symptom_19, R.string.diag_action_19, R.string.diag_explanation_19, Stripe.SPRING, null, shows = listOf("f_psi")),
     )
 
     /** Forks and shocks with a single rebound dial have this row instead of LSR/HSR. */
@@ -92,8 +106,25 @@ object DiagnoseData {
     private fun presentTargets(entry: DiagnoseEntry, ids: Set<String>): List<String> =
         entry.targets.mapNotNull { id -> id.takeIf { it in ids } ?: singleRebound[id]?.takeIf { it in ids } }.distinct()
 
-    /** Where the rider stands on each adjuster [entry] is about, and the next value to try. */
-    fun suggestions(entry: DiagnoseEntry, groups: List<Group>, edits: Map<String, Edit>): List<DiagnoseSuggestion> {
+    /** Values of the selected Vorlage that belong to [entry] but aren't changed by it; unknown ones are left out. */
+    fun readings(entry: DiagnoseEntry, groups: List<Group>): List<DiagnoseReading> {
+        val rows = groups.flatMap { group -> group.rows.map { it to group.component } }
+        val ids = entry.shows + if (entry.applicable) emptyList() else presentTargets(entry, rows.map { it.first.id }.toSet())
+        return ids.mapNotNull { id -> rows.firstOrNull { it.first.id == id } }
+            .filter { (row, _) -> row !is RowSpec.Stepper || row.startKnown }
+            .map { (row, component) -> DiagnoseReading(row, component) }
+    }
+
+    /**
+     * Where the rider stands on each adjuster [entry] is about, and the next value to try.
+     * [profileEdits]: the riding profile of a built-in Vorlage ([PresetDefaults.editsFor]), null for own ones.
+     */
+    fun suggestions(
+        entry: DiagnoseEntry,
+        groups: List<Group>,
+        edits: Map<String, Edit>,
+        profileEdits: Map<String, Edit>? = null,
+    ): List<DiagnoseSuggestion> {
         if (!entry.applicable) return emptyList()
         val rows = groups.flatMap { group -> group.rows.filterIsInstance<RowSpec.Stepper>().map { it to group.component } }
         return presentTargets(entry, rows.map { it.first.id }.toSet()).mapNotNull { id ->
@@ -105,7 +136,11 @@ object DiagnoseData {
                 entry.direction != null -> RotationLogic.nextValue(entry.direction, current, row.max ?: Double.MAX_VALUE)
                 else -> return@mapNotNull null
             }
-            DiagnoseSuggestion(row, component, current, next.takeIf { it != current })
+            DiagnoseSuggestion(
+                row, component, current,
+                proposed = next.takeIf { it != current },
+                profileValue = profileEdits?.let { RowValues.stepper(row, it[id]) },
+            )
         }
     }
 }

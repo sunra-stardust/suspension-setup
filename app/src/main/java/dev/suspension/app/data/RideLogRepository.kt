@@ -33,21 +33,22 @@ class RideLogRepository private constructor(context: Context, private val garage
         saver.changed()
     }
 
-    /** Logs a ride with the selected bike's current setup. */
-    fun addRide(date: LocalDate, track: String, rating: Int?, note: String) {
-        val entry = current(date, null).copy(track = track.trim(), rating = rating, note = note.trim())
+    /** Logs a ride with the selected bike's current setup, ridden in [vorlageId] (default: the selected Vorlage). */
+    fun addRide(date: LocalDate, track: String, rating: Int?, note: String, vorlageId: String? = null) {
+        val entry = current(date, null, vorlageId).copy(track = track.trim(), rating = rating, note = note.trim())
         update { RideLogJson.add(it, entry) }
     }
 
     /** Remembers the selected bike's setup before a change that throws values away. */
     fun remember(reason: AutoReason): RideEntry = current(LocalDate.now(), reason).also { entry -> update { RideLogJson.add(it, entry) } }
 
-    private fun current(date: LocalDate, reason: AutoReason?): RideEntry {
+    private fun current(date: LocalDate, reason: AutoReason?, vorlageId: String? = null): RideEntry {
         val document = garage.copyOfDocument()
         val now = GarageJson.parse(document)
+        val vorlage = now.vorlagen.firstOrNull { it.id == vorlageId } ?: now.selectedVorlage
         return RideEntry(
             id = UUID.randomUUID().toString(), bikeId = now.selectedBike.id, createdAt = System.currentTimeMillis(), date = date,
-            vorlageId = now.selectedVorlage.id, vorlageName = now.selectedVorlage.name, weightKg = now.weightKg, tempC = now.tempC,
+            vorlageId = vorlage.id, vorlageName = vorlage.name, weightKg = now.weightKg, tempC = now.tempC,
             setup = BikeSnapshot.take(document, now.selectedBike.id), autoReason = reason,
         )
     }

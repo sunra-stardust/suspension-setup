@@ -6,22 +6,18 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.IntrinsicSize
-import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.LazyListState
-import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.listSaver
@@ -40,25 +36,34 @@ import dev.suspension.app.data.DiagnoseEntry
 import dev.suspension.app.data.DiagnoseSuggestion
 import dev.suspension.app.data.Edit
 import dev.suspension.app.data.RotationDirection
+import dev.suspension.app.data.RowSpec
 import dev.suspension.app.data.RowValues
 import dev.suspension.app.ui.components.RotationLabel
 import dev.suspension.app.ui.format.currentLocale
 import dev.suspension.app.ui.format.formatStepValue
 import dev.suspension.app.ui.theme.AppTheme
 
+/** Symptoms and what to change, opened from Setup: values and advice belong to the Vorlage selected there. */
 @Composable
-fun DiagnoseScreen(listState: LazyListState, state: BikeState, onEdit: (rowId: String, edit: Edit?) -> Unit) {
+fun DiagnoseOverlay(state: BikeState, onEdit: (rowId: String, edit: Edit?) -> Unit, onDismiss: () -> Unit) {
+    PickerScaffold(
+        title = stringResource(R.string.title_with_vorlage, stringResource(R.string.diagnose_title), state.vorlage.label()),
+        onDismiss = onDismiss,
+    ) { DiagnoseList(state, onEdit) }
+}
+
+@Composable
+private fun DiagnoseList(state: BikeState, onEdit: (rowId: String, edit: Edit?) -> Unit) {
     val colors = AppTheme.colors
     val type = AppTheme.type
     var query by rememberSaveable { mutableStateOf("") }
     // Keyed by symptom, so an open card stays open when the bike (and with it the wording) changes.
     var expandedIds by rememberSaveable(stateSaver = listSaver<Set<Int>, Int>(save = { it.toList() }, restore = { it.toSet() })) { mutableStateOf(emptySet()) }
 
-    Column(modifier = Modifier.fillMaxSize()) {
+    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
         Box(
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(horizontal = 16.dp, vertical = 12.dp)
                 .clip(RoundedCornerShape(10.dp))
                 .background(colors.hit)
                 .padding(horizontal = 14.dp, vertical = 12.dp),
@@ -92,22 +97,15 @@ fun DiagnoseScreen(listState: LazyListState, state: BikeState, onEdit: (rowId: S
             }
         }
 
-        LazyColumn(
-            state = listState,
-            modifier = Modifier.fillMaxSize().padding(horizontal = 16.dp),
-            verticalArrangement = Arrangement.spacedBy(8.dp),
-            contentPadding = PaddingValues(vertical = 16.dp),
-        ) {
-            items(filtered, key = { it.entry.symptomResId }) { resolvedEntry ->
+        filtered.forEach { resolvedEntry ->
+            val id = resolvedEntry.entry.symptomResId
+            key(id) {
                 DiagnoseCard(
                     resolved = resolvedEntry,
-                    expanded = resolvedEntry.entry.symptomResId in expandedIds,
-                    onToggle = {
-                        val id = resolvedEntry.entry.symptomResId
-                        expandedIds = if (id in expandedIds) expandedIds - id else expandedIds + id
-                    },
-                    suggestions = DiagnoseData.suggestions(resolvedEntry.entry, state.groups, state.edits),
-                    vorlageName = state.vorlage.label(),
+                    expanded = id in expandedIds,
+                    onToggle = { expandedIds = if (id in expandedIds) expandedIds - id else expandedIds + id },
+                    suggestions = DiagnoseData.suggestions(resolvedEntry.entry, state.groups, state.edits, state.profileEdits),
+                    state = state,
                     onEdit = onEdit,
                 )
             }
@@ -123,7 +121,7 @@ private fun DiagnoseCard(
     expanded: Boolean,
     onToggle: () -> Unit,
     suggestions: List<DiagnoseSuggestion>,
-    vorlageName: String,
+    state: BikeState,
     onEdit: (rowId: String, edit: Edit?) -> Unit,
 ) {
     val colors = AppTheme.colors
@@ -141,6 +139,18 @@ private fun DiagnoseCard(
         Box(Modifier.width(4.dp).fillMaxHeight().background(entry.stripe.color(colors)))
         Column(modifier = Modifier.weight(1f).padding(horizontal = 12.dp, vertical = 10.dp)) {
             Text(text = symptom, style = type.rowLabel, color = colors.ink)
+            // Closed, the card already says where the rider stands and what to try.
+            if (!expanded) {
+                suggestions.forEach { s ->
+                    val name = rowName(s.row, s.component)
+                    Text(
+                        text = if (s.proposed == null) stringResource(R.string.diag_at_end, name, s.row.format(s.current))
+                        else stringResource(R.string.diag_summary, name, s.row.format(s.current), s.row.format(s.proposed)),
+                        style = type.rowHint,
+                        color = colors.dim,
+                    )
+                }
+            }
             if (expanded) {
                 Text(text = action, style = type.rowLabel, color = colors.ink, modifier = Modifier.padding(top = 6.dp))
                 Text(text = explanation, style = type.body, color = colors.dim, modifier = Modifier.padding(top = 2.dp))
@@ -158,10 +168,20 @@ private fun DiagnoseCard(
                         textColor = colors.dim,
                     )
                 }
-                suggestions.forEach { Suggestion(it, onEdit) }
+                DiagnoseData.readings(entry, state.groups).forEach { (row, component) ->
+                    row.valueText(state)?.let { value ->
+                        Text(
+                            text = stringResource(R.string.diag_reading, rowName(row, component), value),
+                            style = type.body,
+                            color = colors.ink,
+                            modifier = Modifier.padding(top = 6.dp),
+                        )
+                    }
+                }
+                suggestions.forEach { Suggestion(it, state.vorlage.label(), onEdit) }
                 if (suggestions.any { it.proposed != null }) {
                     Text(
-                        text = stringResource(R.string.diag_apply_note, vorlageName),
+                        text = stringResource(R.string.diag_apply_note, state.vorlage.label()),
                         style = type.rowHint,
                         color = colors.dim,
                         modifier = Modifier.padding(top = 6.dp),
@@ -172,29 +192,44 @@ private fun DiagnoseCard(
     }
 }
 
-/** Where the dial stands in the selected Vorlage, the next value to try, and a button that sets it. */
+/** "Gabel LSC", "Reifen Hinten"; frame parts are named by their row alone. */
 @Composable
-private fun Suggestion(suggestion: DiagnoseSuggestion, onEdit: (rowId: String, edit: Edit?) -> Unit) {
-    val row = suggestion.row
-    val locale = currentLocale()
-    val unit = row.unitResId?.let { " " + stringResource(it) }.orEmpty()
-    fun text(value: Double) = formatStepValue(value, row.step, locale) + unit
-    val component = when (suggestion.component) {
-        ComponentKind.FORK -> stringResource(R.string.prefix_gabel)
-        ComponentKind.SHOCK -> stringResource(R.string.prefix_daempfer)
-        null -> stringResource(R.string.prefix_tire)
+private fun rowName(row: RowSpec, component: ComponentKind?): String {
+    val label = stringResource(row.labelResId)
+    val prefix = when {
+        component == ComponentKind.FORK -> R.string.prefix_gabel
+        component == ComponentKind.SHOCK -> R.string.prefix_daempfer
+        row.id == "t_f" || row.id == "t_r" -> R.string.prefix_tire
+        else -> return label
     }
-    val name = "$component ${stringResource(row.labelResId)}"
-    val proposed = suggestion.proposed
+    return "${stringResource(prefix)} $label"
+}
+
+@Composable
+private fun RowSpec.Stepper.format(value: Double): String =
+    formatStepValue(value, step, currentLocale()) + unitResId?.let { " " + stringResource(it) }.orEmpty()
+
+/** Where the dial stands in the selected Vorlage, its riding profile's value, the next value to try, and a button that sets it. */
+@Composable
+private fun Suggestion(suggestion: DiagnoseSuggestion, vorlageName: String, onEdit: (rowId: String, edit: Edit?) -> Unit) {
+    val (row, component, current, proposed, profileValue) = suggestion
+    val name = rowName(row, component)
     Column(verticalArrangement = Arrangement.spacedBy(6.dp), modifier = Modifier.padding(top = 10.dp)) {
         Text(
-            text = if (proposed == null) stringResource(R.string.diag_at_end, name, text(suggestion.current))
-            else stringResource(R.string.diag_try, name, text(suggestion.current), text(proposed)),
+            text = if (proposed == null) stringResource(R.string.diag_at_end, name, row.format(current))
+            else stringResource(R.string.diag_try, name, row.format(current), row.format(proposed)),
             style = AppTheme.type.body,
             color = AppTheme.colors.ink,
         )
+        if (profileValue != null && profileValue != current) {
+            Text(
+                text = stringResource(R.string.diag_profile_value, vorlageName, row.format(profileValue)),
+                style = AppTheme.type.rowHint,
+                color = AppTheme.colors.dim,
+            )
+        }
         if (proposed != null) {
-            ApplyButton(stringResource(R.string.diag_apply, "$name ${text(proposed)}")) { onEdit(row.id, RowValues.editFor(row, proposed)) }
+            ApplyButton(stringResource(R.string.diag_apply, "$name ${row.format(proposed)}")) { onEdit(row.id, RowValues.editFor(row, proposed)) }
         }
     }
 }

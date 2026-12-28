@@ -8,10 +8,12 @@ import dev.suspension.app.data.DiagnoseData
 import dev.suspension.app.data.Edit
 import dev.suspension.app.data.GarageDoc
 import dev.suspension.app.data.GarageJson
+import dev.suspension.app.data.PresetDefaults
 import dev.suspension.app.data.ReboundMode
 import org.json.JSONObject
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Assertions.assertFalse
+import org.junit.jupiter.api.Assertions.assertNotEquals
 import org.junit.jupiter.api.Assertions.assertNull
 import org.junit.jupiter.api.Assertions.assertTrue
 import org.junit.jupiter.api.Test
@@ -42,6 +44,46 @@ class DiagnoseSuggestionTest {
     }
 
     @Test
+    fun `values and advice follow the selected riding profile`() {
+        val s = state {
+            PresetDefaults.reset(it, "b-1")
+            GarageDoc.selectVorlage(it, "downhill")
+        }
+        val downhill = DiagnoseData.suggestions(entry(s, R.string.diag_symptom_1)!!, s.groups, s.edits, s.profileEdits).single()
+        val basis = suggestions(state(), R.string.diag_symptom_1).single()
+        assertNotEquals(basis.current, downhill.current)
+        assertEquals(downhill.current - 1, downhill.proposed)
+        assertEquals(downhill.current, downhill.profileValue)
+
+        // Untouched Vorlage: it still stands on the plain start, the profile's value is named next to it.
+        val untouched = state { GarageDoc.selectVorlage(it, "downhill") }
+        val lsc = DiagnoseData.suggestions(entry(untouched, R.string.diag_symptom_1)!!, untouched.groups, untouched.edits, untouched.profileEdits).single()
+        assertEquals(basis.current, lsc.current)
+        assertEquals(downhill.current, lsc.profileValue)
+    }
+
+    @Test
+    fun `own Vorlagen have no riding profile to compare with`() {
+        val s = state {
+            GarageDoc.addVorlage(it, "v-1", "Nasse Wurzeln", "basis")
+            GarageDoc.selectVorlage(it, "v-1")
+        }
+        assertNull(s.profileEdits)
+        assertNull(DiagnoseData.suggestions(entry(s, R.string.diag_symptom_1)!!, s.groups, s.edits, s.profileEdits).single().profileValue)
+    }
+
+    @Test
+    fun `advice without a dial shows the values to check`() {
+        val s = state()
+        fun shown(symptom: Int) = DiagnoseData.readings(entry(s, symptom)!!, s.groups).map { it.row.id }
+        assertEquals(listOf("f_sag", "f_psi"), shown(R.string.diag_symptom_11))
+        assertEquals(1.0, suggestions(s, R.string.diag_symptom_11).single().let { it.proposed!! - it.current })
+        assertEquals(listOf("s_rate", "s_pre", "s_sag"), shown(R.string.diag_symptom_12))
+        assertEquals(listOf("chip"), shown(R.string.diag_symptom_14))
+        assertTrue("f_lsc" in shown(R.string.diag_symptom_18))
+    }
+
+    @Test
     fun `at the end of the dial nothing is proposed`() {
         val s = state { GarageDoc.setEdit(it, "b-1", "basis", "f_lsc", Edit.Delta(-40.0)) }
         assertNull(suggestions(s, R.string.diag_symptom_1).single().proposed)
@@ -69,7 +111,7 @@ class DiagnoseSuggestionTest {
     fun `every target is a row that exists on some bike`() {
         val catalog = ComponentCatalog.shocks.flatMap { shock -> state { GarageDoc.selectShock(it, "b-1", shock.id) }.rows }
         val known = (catalog + simple().rows).map { it.id }.toSet() + "s_psi"
-        for (entry in DiagnoseData.entries) assertTrue(known.containsAll(entry.targets), "${entry.targets}")
+        for (entry in DiagnoseData.entries) assertTrue(known.containsAll(entry.targets + entry.shows), "${entry.targets + entry.shows}")
         assertFalse(DiagnoseData.entries.all { it.targets.isEmpty() })
     }
 }

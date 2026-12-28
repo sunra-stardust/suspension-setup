@@ -113,7 +113,7 @@ class SetupViewModel(
     }
 }
 
-/** Diagnose tab: reads the same garage and can set a suggested value in the selected Vorlage. */
+/** Diagnose, opened from Setup: reads the same garage and can set a suggested value in the selected Vorlage. */
 class DiagnoseViewModel(private val garage: GarageRepository) : ViewModel() {
     val state: StateFlow<Garage> get() = garage.state
     fun apply(rowId: String, edit: Edit?) = garage.state.value.let { garage.setEdit(it.selectedBike.id, it.selectedVorlage.id, rowId, edit) }
@@ -127,7 +127,7 @@ class RideLogViewModel(
 ) : ViewModel() {
     val entries: StateFlow<List<RideEntry>> get() = rides.state
 
-    fun add(date: LocalDate, track: String, rating: Int?, note: String) = rides.addRide(date, track, rating, note)
+    fun add(date: LocalDate, track: String, rating: Int?, note: String, vorlageId: String) = rides.addRide(date, track, rating, note, vorlageId)
     fun edit(entry: RideEntry) = rides.edit(entry)
     fun delete(entry: RideEntry) = rides.delete(entry.id)
 

@@ -21,7 +21,6 @@
     <string name="hint_temperature">Riding temperature · base 20 °C · pressure, tires and clicks follow it</string>
 
     <string name="tab_setup">Setup</string>
-    <string name="tab_diagnose">Diagnose</string>
     <string name="tab_basics">Basics</string>
 
     <string name="scenario_basis">Base</string>
@@ -155,6 +154,14 @@
 
     <string name="setup_footer_note">Where a manufacturer chart exists, air pressure and fork rebound come from it — matched to your weight. Your own changes are kept as a difference to the starting value: when temperature or weight move the starting value, your value moves with it. All other click values are starting points; the factory recommendation for your unit comes from the manufacturer (Fox: 4-digit ID on ridefox.com).</string>
 
+    <string name="diagnose_open">Open diagnosis</string>
+    <string name="diagnose_title">Diagnosis</string>
+    <!-- %1$s = screen title, %2$s = preset name -->
+    <string name="title_with_vorlage" translatable="false">%1$s · %2$s</string>
+    <!-- %1$s = adjuster, %2$s = current value, %3$s = value to try -->
+    <string name="diag_summary" translatable="false">%1$s: %2$s → %3$s</string>
+    <!-- %1$s = adjuster, %2$s = current value -->
+    <string name="diag_reading" translatable="false">%1$s: %2$s</string>
     <string name="diagnose_search_placeholder">Search symptom — e.g. nervous, dives, bucks</string>
 
     <!-- Diagnose actions: "Close …" = clockwise, "Open …" = counter-clockwise
@@ -239,6 +246,8 @@
     <string name="diag_action_10_single">Open rebound</string>
     <string name="diag_action_18_lsc">Open LSC 1–2 clicks</string>
     <string name="diag_try">%1$s: you are at %2$s, try %3$s</string>
+    <!-- %1$s = preset name, %2$s = value with unit -->
+    <string name="diag_profile_value">Starting value for %1$s: %2$s</string>
     <string name="diag_at_end">%1$s: already at the end of its range (%2$s)</string>
     <string name="diag_apply">Set %1$s</string>
     <string name="diag_apply_note">Applies to the preset “%1$s”. Change one thing, then ride the same section again.</string>
@@ -847,7 +856,8 @@
     <string name="log_restore_confirm">Fork, shock and the values of all presets go back to this state. Weight and temperature stay as they are now. The current state is kept in the ride log.</string>
     <string name="log_restored_message">Earlier setup restored.</string>
     <string name="log_edit">Edit ride</string>
-    <string name="log_form_hint">The current values are kept with it. Preset ridden: %1$s.</string>
+    <string name="log_form_hint">The current values are kept with it.</string>
+    <string name="log_vorlage">Preset ridden</string>
     <string name="log_track">Where did you ride?</string>
     <string name="log_track_hint">e.g. home trail, wet</string>
     <string name="log_rating">How did the suspension feel?</string>
