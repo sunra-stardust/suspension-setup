@@ -17,6 +17,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -109,7 +110,7 @@ fun AppRoot(updates: UpdateViewModel?, careRequest: Int, onLanguageChange: (AppL
             CareEntryOverlay(care, state.traits)
             SetupOverlay(overlay, setup, state, onClose = { overlay = Overlay.NONE })
             if (overlay == Overlay.RIDE_LOG) RideLogOverlay(rideLog, state, onDismiss = { overlay = Overlay.NONE })
-            if (overlay == Overlay.DIAGNOSE) DiagnoseOverlay(state, diagnose::apply, onDismiss = { overlay = Overlay.NONE })
+            if (overlay == Overlay.DIAGNOSE) DiagnoseOverlay(state, rememberOtherVorlagen(state), setup::selectVorlage, diagnose::apply, onDismiss = { overlay = Overlay.NONE })
             MessageLine(messages, modifier = Modifier.align(Alignment.BottomCenter))
         }
         BottomNavBar(selected = tab, onSelect = {
@@ -127,6 +128,11 @@ internal fun rememberBikeState(garage: Garage, vorlageId: String = garage.select
     val shockName = stringResource(R.string.custom_shock_default_name)
     return remember(garage, vorlageId, forkName, shockName) { BikeState.of(garage, forkName, shockName, vorlageId) }
 }
+
+/** The selected bike in every Vorlage but the selected one. */
+@Composable
+private fun rememberOtherVorlagen(state: BikeState): List<BikeState> =
+    state.garage.vorlagen.filter { it.id != state.vorlage.id }.map { key(it.id) { rememberBikeState(state.garage, it.id) } }
 
 @Composable
 private fun rememberTabListState(): LazyListState = rememberSaveable(saver = LazyListState.Saver) { LazyListState() }
@@ -151,6 +157,7 @@ private fun StorageNotices() {
 private fun SetupTab(model: SetupViewModel, state: BikeState, onOpen: (Overlay) -> Unit) {
     SetupScreen(
         state = state,
+        otherStates = rememberOtherVorlagen(state),
         listState = rememberTabListState(),
         bikeName = state.bike.displayName(),
         onVorlageSelected = model::selectVorlage,

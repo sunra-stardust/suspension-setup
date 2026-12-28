@@ -53,6 +53,8 @@ internal fun PickerScaffold(
     onDismiss: () -> Unit,
     /** The system Back gesture; screens with steps go back one step instead of closing. */
     onBack: () -> Unit = onDismiss,
+    /** Stays in place below the title while the content scrolls. */
+    header: @Composable () -> Unit = {},
     content: @Composable () -> Unit,
 ) {
     BackHandler(onBack = onBack)
@@ -79,6 +81,7 @@ internal fun PickerScaffold(
                 Text(text = stringResource(R.string.picker_close), style = type.rowLabel, color = colors.dim)
             }
         }
+        header()
         LazyColumn(
             modifier = Modifier.fillMaxSize().padding(horizontal = 16.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp),

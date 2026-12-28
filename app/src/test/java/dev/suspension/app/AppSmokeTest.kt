@@ -300,7 +300,8 @@ class AppSmokeTest {
         val repo = GarageRepository.get(compose.activity)
         compose.onNodeWithText(str(R.string.scenario_downhill)).performClick()
         compose.onNodeWithText(str(R.string.diagnose_open)).performScrollTo().performClick()
-        compose.onNodeWithText(str(R.string.title_with_vorlage, str(R.string.diagnose_title), str(R.string.scenario_downhill))).assertIsDisplayed()
+        compose.onNodeWithText(str(R.string.diagnose_title)).assertIsDisplayed()
+        compose.onAllNodes(hasContentDescription(str(R.string.scenario_downhill))).onLast().assertIsSelected()
         // The value and the next one to try stand on the closed card.
         val forkLsc = str(R.string.prefix_gabel) + " " + str(R.string.label_lsc)
         compose.onAllNodesWithText(str(R.string.diag_summary, forkLsc, "10", "9")).onFirst().assertExists()

@@ -49,6 +49,8 @@ import dev.suspension.app.ui.components.DampingRow
 import dev.suspension.app.ui.components.GroupCard
 import dev.suspension.app.ui.components.NameDialog
 import dev.suspension.app.ui.components.RowDivider
+import dev.suspension.app.ui.components.RowTexts
+import dev.suspension.app.ui.components.dampingUnit
 import dev.suspension.app.ui.components.ScenarioTabs
 import dev.suspension.app.ui.components.StepperRow
 import dev.suspension.app.ui.components.ToggleRow
@@ -61,6 +63,8 @@ import kotlin.math.roundToInt
 @Composable
 fun SetupScreen(
     state: BikeState,
+    /** The same bike in the other Vorlagen: rows keep the size the largest of them needs. */
+    otherStates: List<BikeState>,
     listState: LazyListState,
     bikeName: String,
     onVorlageSelected: (Vorlage) -> Unit,
@@ -125,13 +129,16 @@ fun SetupScreen(
                 onAdd = { vorlageDialog = VorlageDialog.NEW },
             )
             // Own Vorlagen can be renamed and deleted; built-ins only adapted through their values.
-            if (selectedVorlage.builtIn == null) {
+            // Once there is one, the line keeps its place for all Vorlagen, so switching never moves the list.
+            if (vorlagen.any { it.builtIn == null }) {
                 Row(
                     horizontalArrangement = Arrangement.spacedBy(16.dp),
-                    modifier = Modifier.padding(horizontal = 16.dp).padding(bottom = 4.dp),
+                    modifier = Modifier.padding(horizontal = 16.dp).padding(bottom = 4.dp).heightIn(min = 44.dp),
                 ) {
-                    TextAction(stringResource(R.string.action_rename)) { vorlageDialog = VorlageDialog.RENAME }
-                    TextAction(stringResource(R.string.action_delete)) { vorlageDialog = VorlageDialog.DELETE }
+                    if (selectedVorlage.builtIn == null) {
+                        TextAction(stringResource(R.string.action_rename)) { vorlageDialog = VorlageDialog.RENAME }
+                        TextAction(stringResource(R.string.action_delete)) { vorlageDialog = VorlageDialog.DELETE }
+                    }
                 }
             }
             RowDivider()
@@ -174,7 +181,8 @@ fun SetupScreen(
                     GroupCard {
                         group.rows.forEachIndexed { index, row ->
                             if (index > 0) RowDivider()
-                            ParamRow(row, edits[row.id], { onEdit(row.id, it) }, group.component, onEnterStart = { askForkPsi = true })
+                            val others = otherStates.mapNotNull { other -> other.rows.firstOrNull { it.id == row.id }?.texts(other.edits[row.id]) }
+                            ParamRow(row, edits[row.id], { onEdit(row.id, it) }, group.component, others, onEnterStart = { askForkPsi = true })
                         }
                     }
                     val stickerPsi = fork.baselinePsi
@@ -379,23 +387,55 @@ private fun RowSpec.Stepper.baseText(): String? {
 /** Rotation control (Change 01): every damping circuit — LSC/HSC/LSR/HSR or a single rebound. */
 private fun isDampingRow(row: RowSpec): Boolean = row.stripe == Stripe.COMP || row.stripe == Stripe.REB
 
+/** What the row shows for [edit]: hint, value, unit and the distance to the starting value. */
 @Composable
-private fun ParamRow(row: RowSpec, edit: Edit?, onEdit: (Edit?) -> Unit, component: ComponentKind?, onEnterStart: () -> Unit) {
+private fun RowSpec.texts(edit: Edit?): RowTexts {
+    val hint = hint?.resolve()
+    return when (this) {
+        is RowSpec.Stepper -> {
+            val value = RowValues.stepper(this, edit)
+            RowTexts(
+                hint = when {
+                    isDampingRow(this) -> listOfNotNull(hint, baseText()).joinToString("\n").ifEmpty { null }
+                    derivedPercentDivisor != null -> stringResource(R.string.sag_percent_hint, formatPercent(value, derivedPercentDivisor, currentLocale()))
+                    else -> hint
+                },
+                value = formatStepValue(value, step, currentLocale()),
+                deviation = Deviation.of(this, value)?.text(),
+                unit = if (isDampingRow(this)) dampingUnit(isOpen = value > 0.0) else unitResId?.let { stringResource(it) },
+            )
+        }
+        is RowSpec.Toggle -> {
+            val value = RowValues.toggle(this, edit)
+            val optionLabel: @Composable (String) -> String = { option -> optionLabels[option]?.let { stringResource(it) } ?: option }
+            RowTexts(hint, optionLabel(value), Deviation.of(this, value)?.text(optionLabel))
+        }
+    }
+}
+
+@Composable
+private fun ParamRow(
+    row: RowSpec,
+    edit: Edit?,
+    onEdit: (Edit?) -> Unit,
+    component: ComponentKind?,
+    others: List<RowTexts>,
+    onEnterStart: () -> Unit,
+) {
     val colors = AppTheme.colors
     val label = stringResource(row.labelResId)
-    val hint = row.hint?.resolve()
+    val texts = row.texts(edit)
     val stripeColor = row.stripe.color(colors)
     val locale = currentLocale()
 
     when (row) {
         is RowSpec.Stepper -> {
             if (!row.startKnown) {
-                UnknownValueRow(stripeColor, label, hint, stringResource(R.string.psi_enter), onEnterStart)
+                UnknownValueRow(stripeColor, label, texts.hint, stringResource(R.string.psi_enter), onEnterStart)
                 return
             }
             val value = RowValues.stepper(row, edit)
             val setValue = { newValue: Double -> onEdit(RowValues.editFor(row, newValue)) }
-            val deviation = Deviation.of(row, value)?.text()
 
             var enterValue by rememberSaveable(row.id) { mutableStateOf(false) }
             val unit = row.unitResId?.let { stringResource(it) }
@@ -422,8 +462,8 @@ private fun ParamRow(row: RowSpec, edit: Edit?, onEdit: (Edit?) -> Unit, compone
                 DampingRow(
                     stripe = stripeColor,
                     label = label,
-                    hint = listOfNotNull(hint, row.baseText()).joinToString("\n").ifEmpty { null },
-                    valueText = formatStepValue(value, row.step, locale),
+                    hint = texts.hint,
+                    valueText = texts.value,
                     isOpen = value > 0.0,
                     isRebound = row.stripe == Stripe.REB,
                     atZero = value <= 0.0,
@@ -431,42 +471,39 @@ private fun ParamRow(row: RowSpec, edit: Edit?, onEdit: (Edit?) -> Unit, compone
                     a11yBase = "$componentPrefix $label".trim(),
                     onClockwise = { setValue(RotationLogic.nextValue(RotationDirection.CLOCKWISE, value, max)) },
                     onCounterClockwise = { setValue(RotationLogic.nextValue(RotationDirection.COUNTER_CLOCKWISE, value, max)) },
-                    deviation = deviation,
+                    deviation = texts.deviation,
                     onValueClick = { enterValue = true },
+                    others = others,
                 )
                 return
             }
 
-            val displayHint = if (row.derivedPercentDivisor != null) {
-                stringResource(R.string.sag_percent_hint, formatPercent(value, row.derivedPercentDivisor, locale))
-            } else {
-                hint
-            }
             StepperRow(
                 stripe = stripeColor,
                 label = label,
                 unit = unit,
-                hint = displayHint,
-                valueText = formatStepValue(value, row.step, locale),
+                hint = texts.hint,
+                valueText = texts.value,
                 onDecrement = { setValue(value - row.step) },
                 onIncrement = { setValue(value + row.step) },
-                deviation = deviation,
+                deviation = texts.deviation,
                 onValueClick = { enterValue = true },
+                others = others,
             )
         }
         is RowSpec.Toggle -> {
             val value = RowValues.toggle(row, edit)
-            val deviation = Deviation.of(row, value)?.text { option -> row.optionLabels[option]?.let { stringResource(it) } ?: option }
             ToggleRow(
                 stripe = stripeColor,
                 label = label,
-                hint = hint,
-                valueText = row.optionLabels[value]?.let { stringResource(it) } ?: value,
+                hint = texts.hint,
+                valueText = texts.value,
                 onToggle = {
                     val currentIndex = row.options.indexOf(value).coerceAtLeast(0)
                     onEdit(RowValues.editFor(row, row.options[(currentIndex + 1) % row.options.size]))
                 },
-                deviation = deviation,
+                deviation = texts.deviation,
+                others = others,
             )
         }
     }

@@ -14,7 +14,7 @@ Neustart, nur für die Pflege-Erinnerungen.
 
 - **Setup** — Vorlagen (Basis, Downhill, Bikepark, Tour, Uphill und eigene) je Bike. Karte
   „Bedingungen": Fahrergewicht (mit Ausrüstung) und Fahrtemperatur (Basis 20 °C) gelten für alle
-  Vorlagen. Gabel und Dämpfer über die Gruppenüberschrift wählbar. Dämpfungskreise nutzen
+  Vorlagen. Beim Wechsel der Vorlage bleibt jede Zeile an ihrem Platz, damit man Werte vergleichen kann. Gabel und Dämpfer über die Gruppenüberschrift wählbar. Dämpfungskreise nutzen
   ↺/↻-Drehrichtungs-Buttons, Mengenwerte `+`/`−` (siehe „Drehrichtung"); Halten zählt weiter, Tippen
   auf die Zahl öffnet die Eingabe. Kennt die App keinen Druck, bleibt das Feld leer statt geraten.
 - **Fahrtenbuch** (aus dem Setup) — Fahrt mit Strecke, Bewertung, Notiz und dem gefahrenen Setup
@@ -22,7 +22,8 @@ Neustart, nur für die Pflege-Erinnerungen.
   jedes frühere Setup lässt sich zurückholen. Vor Zurücksetzen, Teilewechsel und Zurückholen legt
   die App selbst eine Kopie an und bietet „Rückgängig".
 - **Diagnose** (aus dem Setup, unter dem Fahrtenbuch) — Symptom-Suche mit Handlungsempfehlung, nur für
-  Einsteller, die das Bike hat. Zeigt deine Werte in der gewählten Vorlage, den nächsten Wert zum
+  Einsteller, die das Bike hat. Zeigt deine Werte in der gewählten Vorlage (hier
+  umschaltbar, ohne dass Karten springen), den nächsten Wert zum
   Probieren und den Startwert des Fahrprofils (Downhill, Tour …); ein
   Vorschlag lässt sich direkt in die gewählte Vorlage übernehmen.
 - **Pflege** — Wartungskalender, km-Stand und Erinnerungen je Bike.

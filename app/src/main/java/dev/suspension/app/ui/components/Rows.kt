@@ -74,21 +74,41 @@ private fun StripedRow(stripe: Color, content: @Composable RowScope.() -> Unit) 
     }
 }
 
+/** The parts of a row that differ between Vorlagen; rows get those of the other Vorlagen to keep their size ([SameSpace]). */
+data class RowTexts(val hint: String?, val value: String, val deviation: String? = null, val unit: String? = null)
+
 /**
  * Label, hint, and — when the rider moved off the starting value — the deviation line
  * ("2 Klicks weiter zu als Fox-Empfehlung"), in ink so it stands out from the grey hint.
  */
 @Composable
-private fun LabelAndHint(label: String, hint: String?, deviation: String? = null) {
+private fun LabelAndHint(label: String, hint: String?, deviation: String? = null, others: List<RowTexts> = emptyList()) {
     val colors = AppTheme.colors
     val type = AppTheme.type
     Column {
         Text(text = label, style = type.rowLabel, color = colors.ink)
-        if (hint != null) {
-            Text(text = hint, style = type.rowHint, color = colors.dim)
+        SameSpace(hint to deviation, others.map { it.hint to it.deviation }) { (hint, deviation) ->
+            Column {
+                if (hint != null) {
+                    Text(text = hint, style = type.rowHint, color = colors.dim)
+                }
+                if (deviation != null) {
+                    Text(text = "≠ $deviation", style = type.rowHint, color = colors.ink)
+                }
+            }
         }
-        if (deviation != null) {
-            Text(text = "≠ $deviation", style = type.rowHint, color = colors.ink)
+    }
+}
+
+/** The number and its unit, as wide as the widest of the other Vorlagen, so the buttons stay in place. */
+@Composable
+private fun ValueAndUnit(value: String, unit: String?, others: List<RowTexts>) {
+    val colors = AppTheme.colors
+    val type = AppTheme.type
+    SameSpace(value to unit, others.map { it.value to it.unit }, contentAlignment = Alignment.TopCenter) { (value, unit) ->
+        Column(horizontalAlignment = Alignment.CenterHorizontally) {
+            Text(text = value, style = type.valueNumeral, color = colors.ink)
+            if (unit != null) Text(text = unit, style = type.valueUnit, color = colors.dim)
         }
     }
 }
@@ -138,9 +158,9 @@ fun StepperRow(
     deviation: String? = null,
     /** Tapping the number opens the input dialog; null = the number isn't tappable. */
     onValueClick: (() -> Unit)? = null,
+    others: List<RowTexts> = emptyList(),
 ) {
     val colors = AppTheme.colors
-    val type = AppTheme.type
     val enterLabel = stringResource(R.string.value_enter, label)
     StripedRow(stripe) {
         Box(
@@ -148,7 +168,7 @@ fun StepperRow(
                 .weight(1f)
                 .align(Alignment.CenterVertically)
                 .padding(horizontal = 12.dp, vertical = 10.dp),
-        ) { LabelAndHint(label, hint, deviation) }
+        ) { LabelAndHint(label, hint, deviation, others) }
         Row(
             verticalAlignment = Alignment.CenterVertically,
             modifier = Modifier.padding(end = 12.dp).align(Alignment.CenterVertically),
@@ -162,15 +182,15 @@ fun StepperRow(
                     .padding(horizontal = 4.dp)
                     .semantics { liveRegion = LiveRegionMode.Polite },
             ) {
-                Text(text = valueText, style = type.valueNumeral, color = colors.ink)
-                if (unit != null) {
-                    Text(text = unit, style = type.valueUnit, color = colors.dim)
-                }
+                ValueAndUnit(valueText, unit, others)
             }
             StepButton(symbol = "+", contentDescription = stringResource(R.string.stepper_increase, label), onClick = onIncrement, colors = colors)
         }
     }
 }
+
+@Composable
+fun dampingUnit(isOpen: Boolean): String = stringResource(if (isOpen) R.string.damping_state_offen else R.string.damping_state_zu)
 
 /**
  * Rotation-control row for the damping circuits (LSC/HSC/LSR/HSR or single rebound —
@@ -192,12 +212,11 @@ fun DampingRow(
     onCounterClockwise: () -> Unit,
     deviation: String? = null,
     onValueClick: (() -> Unit)? = null,
+    others: List<RowTexts> = emptyList(),
 ) {
-    val colors = AppTheme.colors
-    val type = AppTheme.type
     val ccwCaption = stringResource(if (isRebound) R.string.rotation_caption_faster else R.string.rotation_caption_softer)
     val cwCaption = stringResource(if (isRebound) R.string.rotation_caption_slower else R.string.rotation_caption_firmer)
-    val unitText = stringResource(if (isOpen) R.string.damping_state_offen else R.string.damping_state_zu)
+    val unitText = dampingUnit(isOpen)
     val valueDescription = if (isOpen) {
         stringResource(R.string.rotation_value_description_open, a11yBase, valueText)
     } else {
@@ -229,8 +248,7 @@ fun DampingRow(
                         contentDescription = valueDescription
                     },
             ) {
-                Text(text = valueText, style = type.valueNumeral, color = colors.ink)
-                Text(text = unitText, style = type.valueUnit, color = colors.dim)
+                ValueAndUnit(valueText, unitText, others)
             }
             RotationButton(
                 direction = RotationDirection.CLOCKWISE,
@@ -251,7 +269,7 @@ fun DampingRow(
         if (maxWidth / fontScale < STACK_BELOW_WIDTH) {
             StripedRow(stripe) {
                 Column(modifier = Modifier.weight(1f).padding(horizontal = 12.dp, vertical = 10.dp)) {
-                    LabelAndHint(label, hint, deviation)
+                    LabelAndHint(label, hint, deviation, others)
                     Box(modifier = Modifier.padding(top = 8.dp)) { controlsRow() }
                 }
             }
@@ -262,7 +280,7 @@ fun DampingRow(
                         .weight(1f)
                         .align(Alignment.CenterVertically)
                         .padding(horizontal = 12.dp, vertical = 10.dp),
-                ) { LabelAndHint(label, hint, deviation) }
+                ) { LabelAndHint(label, hint, deviation, others) }
                 Box(modifier = Modifier.padding(end = 12.dp).align(Alignment.CenterVertically)) { controlsRow() }
             }
         }
@@ -313,6 +331,7 @@ fun ToggleRow(
     valueText: String,
     onToggle: () -> Unit,
     deviation: String? = null,
+    others: List<RowTexts> = emptyList(),
 ) {
     val colors = AppTheme.colors
     val type = AppTheme.type
@@ -323,7 +342,7 @@ fun ToggleRow(
                 .weight(1f)
                 .align(Alignment.CenterVertically)
                 .padding(horizontal = 12.dp, vertical = 10.dp),
-        ) { LabelAndHint(label, hint, deviation) }
+        ) { LabelAndHint(label, hint, deviation, others) }
         Box(
             contentAlignment = Alignment.Center,
             modifier = Modifier
@@ -337,7 +356,9 @@ fun ToggleRow(
                 .semantics { contentDescription = "$label: $valueText" }
                 .padding(horizontal = 12.dp),
         ) {
-            Text(text = valueText, style = type.rowLabel, color = colors.ink)
+            SameSpace(valueText, others.map { it.value }, contentAlignment = Alignment.Center) {
+                Text(text = it, style = type.rowLabel, color = colors.ink)
+            }
         }
     }
 }
