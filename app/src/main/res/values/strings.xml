@@ -243,7 +243,11 @@
     <string name="diag_explanation_19">Air pressure follows absolute temperature: at about 110 psi, 20 → 0 °C costs roughly 8 psi.</string>
     <string name="diag_action_8_single">Close shock rebound</string>
     <string name="diag_action_9_single">Close rebound</string>
+    <string name="diag_action_9_shock_single">Close fork HSR and shock rebound</string>
+    <string name="diag_action_9_fork_single">Close fork rebound and shock HSR</string>
     <string name="diag_action_10_single">Open rebound</string>
+    <string name="diag_action_10_shock_single">Open fork LSR and HSR, open shock rebound</string>
+    <string name="diag_action_10_fork_single">Open fork rebound, open shock LSR and HSR</string>
     <string name="diag_action_18_lsc">Open LSC 1–2 clicks</string>
     <string name="diag_try">%1$s: you are at %2$s, try %3$s</string>
     <!-- %1$s = preset name, %2$s = value with unit -->

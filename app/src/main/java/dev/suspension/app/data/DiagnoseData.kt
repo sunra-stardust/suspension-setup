@@ -22,10 +22,12 @@ data class DiagnoseEntry(
     val applicable: Boolean = true,
     /** Rows to look at first (sag, pressure, spring): shown with their value, nothing is offered to set. */
     val shows: List<String> = emptyList(),
-    /** Replaces [actionResId] on bikes that have none of these rows (one rebound dial instead of LSR/HSR …). */
-    val withoutRows: Set<String> = emptySet(),
-    val withoutRowsActionResId: Int? = null,
+    /** Replaces [actionResId] on bikes that lack dials it names; the first match counts. */
+    val wordings: List<DiagnoseWording> = emptyList(),
 )
+
+/** [actionResId] for bikes that have none of the rows [without]. */
+data class DiagnoseWording(val without: Set<String>, val actionResId: Int)
 
 /**
  * "Gabel LSC: du stehst bei 10, probiere 9" — [proposed] is null when the dial is already at its end.
@@ -57,6 +59,13 @@ object DiagnoseData {
     private val airShock = listOf(has(Trait.SHOCK_AIR))
     private val levelChip = listOf(has(Trait.FLIP_CHIP), has(Trait.FRAME_MONDRAKER_LEVEL))
 
+    /** No HSR means one rebound dial for everything: fork and shock can differ in that. */
+    private fun reboundWordings(bothSingle: Int, shockSingle: Int, forkSingle: Int) = listOf(
+        DiagnoseWording(setOf("f_hsr", "s_hsr"), bothSingle),
+        DiagnoseWording(setOf("s_hsr"), shockSingle),
+        DiagnoseWording(setOf("f_hsr"), forkSingle),
+    )
+
     val entries: List<DiagnoseEntry> = listOf(
         DiagnoseEntry(R.string.diag_symptom_1, R.string.diag_action_1, R.string.diag_explanation_1, Stripe.COMP, RotationDirection.CLOCKWISE, targets = listOf("f_lsc")),
         DiagnoseEntry(R.string.diag_symptom_2, R.string.diag_action_2, R.string.diag_explanation_2, Stripe.COMP, RotationDirection.CLOCKWISE, targets = listOf("f_lsc", "s_lsc")),
@@ -66,9 +75,9 @@ object DiagnoseData {
         DiagnoseEntry(R.string.diag_symptom_6, R.string.diag_action_6, R.string.diag_explanation_6, Stripe.COMP, RotationDirection.COUNTER_CLOCKWISE, targets = listOf("s_hsc")),
         DiagnoseEntry(R.string.diag_symptom_7, R.string.diag_action_7, R.string.diag_explanation_7, Stripe.COMP, RotationDirection.CLOCKWISE, ebike, targets = listOf("s_lsc")),
         DiagnoseEntry(R.string.diag_symptom_7_generic, R.string.diag_action_7, R.string.diag_explanation_7_generic, Stripe.COMP, RotationDirection.CLOCKWISE, noEbike, targets = listOf("s_lsc")),
-        DiagnoseEntry(R.string.diag_symptom_8, R.string.diag_action_8, R.string.diag_explanation_8, Stripe.REB, RotationDirection.CLOCKWISE, targets = listOf("s_lsr"), withoutRows = setOf("s_lsr"), withoutRowsActionResId = R.string.diag_action_8_single),
-        DiagnoseEntry(R.string.diag_symptom_9, R.string.diag_action_9, R.string.diag_explanation_9, Stripe.REB, RotationDirection.CLOCKWISE, targets = listOf("f_hsr", "s_hsr"), withoutRows = setOf("f_hsr", "s_hsr"), withoutRowsActionResId = R.string.diag_action_9_single),
-        DiagnoseEntry(R.string.diag_symptom_10, R.string.diag_action_10, R.string.diag_explanation_10, Stripe.REB, RotationDirection.COUNTER_CLOCKWISE, targets = listOf("f_lsr", "f_hsr", "s_lsr", "s_hsr"), withoutRows = setOf("f_lsr", "s_lsr"), withoutRowsActionResId = R.string.diag_action_10_single),
+        DiagnoseEntry(R.string.diag_symptom_8, R.string.diag_action_8, R.string.diag_explanation_8, Stripe.REB, RotationDirection.CLOCKWISE, targets = listOf("s_lsr"), wordings = listOf(DiagnoseWording(setOf("s_hsr"), R.string.diag_action_8_single))),
+        DiagnoseEntry(R.string.diag_symptom_9, R.string.diag_action_9, R.string.diag_explanation_9, Stripe.REB, RotationDirection.CLOCKWISE, targets = listOf("f_hsr", "s_hsr"), wordings = reboundWordings(R.string.diag_action_9_single, R.string.diag_action_9_shock_single, R.string.diag_action_9_fork_single)),
+        DiagnoseEntry(R.string.diag_symptom_10, R.string.diag_action_10, R.string.diag_explanation_10, Stripe.REB, RotationDirection.COUNTER_CLOCKWISE, targets = listOf("f_lsr", "f_hsr", "s_lsr", "s_hsr"), wordings = reboundWordings(R.string.diag_action_10_single, R.string.diag_action_10_shock_single, R.string.diag_action_10_fork_single)),
         DiagnoseEntry(R.string.diag_symptom_11, R.string.diag_action_11, R.string.diag_explanation_11, Stripe.SPRING, null, foxFork, targets = listOf("f_sp"), quantityStep = 1.0, shows = listOf("f_sag", "f_psi")),
         DiagnoseEntry(R.string.diag_symptom_11, R.string.diag_action_11, R.string.diag_explanation_11_generic, Stripe.SPRING, null, otherFork, targets = listOf("f_sp"), quantityStep = 1.0, shows = listOf("f_sag", "f_psi")),
         DiagnoseEntry(R.string.diag_symptom_12, R.string.diag_action_12, R.string.diag_explanation_12, Stripe.SPRING, null, foxShock, shows = listOf("s_rate", "s_pre", "s_sag")),
@@ -82,12 +91,18 @@ object DiagnoseData {
         DiagnoseEntry(R.string.diag_symptom_15, R.string.diag_action_15, R.string.diag_explanation_15, Stripe.NEUTRAL, null, levelChip, shows = listOf("chip")),
         DiagnoseEntry(R.string.diag_symptom_16, R.string.diag_action_16, R.string.diag_explanation_16, Stripe.NEUTRAL, null, targets = listOf("t_f", "t_r"), quantityStep = -0.1),
         DiagnoseEntry(R.string.diag_symptom_17, R.string.diag_action_17, R.string.diag_explanation_17, Stripe.NEUTRAL, null, shows = listOf("t_r")),
-        DiagnoseEntry(R.string.diag_symptom_18, R.string.diag_action_18, R.string.diag_explanation_18, Stripe.COMP, RotationDirection.COUNTER_CLOCKWISE, targets = listOf("f_lsc", "f_hsc", "s_lsc", "s_hsc"), applicable = false, withoutRows = setOf("f_hsc", "s_hsc"), withoutRowsActionResId = R.string.diag_action_18_lsc),
+        DiagnoseEntry(R.string.diag_symptom_18, R.string.diag_action_18, R.string.diag_explanation_18, Stripe.COMP, RotationDirection.COUNTER_CLOCKWISE, targets = listOf("f_lsc", "f_hsc", "s_lsc", "s_hsc"), applicable = false, wordings = listOf(DiagnoseWording(setOf("f_hsc", "s_hsc"), R.string.diag_action_18_lsc))),
         DiagnoseEntry(R.string.diag_symptom_19, R.string.diag_action_19, R.string.diag_explanation_19, Stripe.SPRING, null, shows = listOf("f_psi")),
     )
 
-    /** Forks and shocks with a single rebound dial have this row instead of LSR/HSR. */
-    private val singleRebound = mapOf("f_lsr" to "f_reb", "f_hsr" to "f_reb", "s_lsr" to "s_reb", "s_hsr" to "s_reb")
+    /**
+     * Forks and shocks with a single rebound dial have one of these rows instead of LSR/HSR. Some keep it under
+     * the LSR id, because the rider's values are stored with it.
+     */
+    private val singleRebound = mapOf(
+        "f_lsr" to listOf("f_reb"), "f_hsr" to listOf("f_reb", "f_lsr"),
+        "s_lsr" to listOf("s_reb"), "s_hsr" to listOf("s_reb", "s_lsr"),
+    )
 
     fun forBike(bike: BikeTraits): List<DiagnoseEntry> = entries.filter { bike.allows(it.cond) }
 
@@ -95,16 +110,14 @@ object DiagnoseData {
     fun forBike(bike: BikeTraits, rows: List<RowSpec>): List<DiagnoseEntry> {
         val ids = rows.map { it.id }.toSet()
         return forBike(bike).mapNotNull { entry ->
-            when {
-                entry.targets.isNotEmpty() && presentTargets(entry, ids).isEmpty() -> null
-                entry.withoutRowsActionResId != null && entry.withoutRows.none { it in ids } -> entry.copy(actionResId = entry.withoutRowsActionResId)
-                else -> entry
-            }
+            if (entry.targets.isNotEmpty() && presentTargets(entry, ids).isEmpty()) return@mapNotNull null
+            val wording = entry.wordings.firstOrNull { w -> w.without.none { it in ids } }
+            if (wording == null) entry else entry.copy(actionResId = wording.actionResId)
         }
     }
 
     private fun presentTargets(entry: DiagnoseEntry, ids: Set<String>): List<String> =
-        entry.targets.mapNotNull { id -> id.takeIf { it in ids } ?: singleRebound[id]?.takeIf { it in ids } }.distinct()
+        entry.targets.mapNotNull { id -> id.takeIf { it in ids } ?: singleRebound[id]?.firstOrNull { it in ids } }.distinct()
 
     /** Values of the selected Vorlage that belong to [entry] but aren't changed by it; unknown ones are left out. */
     fun readings(entry: DiagnoseEntry, groups: List<Group>): List<DiagnoseReading> {

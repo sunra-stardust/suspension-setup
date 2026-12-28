@@ -367,7 +367,8 @@ object ScenarioData {
                 val lsrChart = fork.lsrChart
                 add(
                     RowSpec.Stepper(
-                        id = "f_lsr", labelResId = R.string.label_lsr, unitResId = null,
+                        // Without HSR it is the only rebound dial; the id stays, the rider's values are stored under it.
+                        id = "f_lsr", labelResId = if (fork.hasHsr) R.string.label_lsr else R.string.label_rebound, unitResId = null,
                         stripe = Stripe.REB, step = 1.0, max = fork.reboundMax?.toDouble(),
                         defaults = if (lsrChart != null) {
                             chartRebound(lsrChart.values[chartRow], fork.reboundMax, FORK_LSR.refMax, tempC)
@@ -509,7 +510,8 @@ object ScenarioData {
             if (shock.reboundMode == ReboundMode.SPLIT) {
                 add(
                     RowSpec.Stepper(
-                        id = "s_lsr", labelResId = R.string.label_lsr, unitResId = null,
+                        // Without HSR it is the only rebound dial; the id stays, the rider's values are stored under it.
+                        id = "s_lsr", labelResId = if (shock.hasHsr) R.string.label_lsr else R.string.label_rebound, unitResId = null,
                         stripe = Stripe.REB, step = 1.0, max = shock.reboundMax?.toDouble(),
                         defaults = damping?.let { chartClicks(it.lsr.last, SHOCK_LSR, shock.reboundMax, tempC) }
                             ?: clicks(SHOCK_LSR, shock.reboundMax, tempC),

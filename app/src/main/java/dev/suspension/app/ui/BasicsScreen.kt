@@ -211,17 +211,17 @@ fun BasicsScreen(
                 val rows = buildList {
                     add("$gabel $lsc" to range(fork.lscMax))
                     if (fork.hasHsc) add("$gabel $hsc" to range(fork.hscMax))
-                    if (fork.reboundMode == ReboundMode.SPLIT) {
+                    if (fork.reboundMode == ReboundMode.SPLIT && fork.hasHsr) {
                         add("$gabel $lsr" to range(fork.reboundMax))
-                        if (fork.hasHsr) add("$gabel $hsr" to range(fork.hsrMax))
+                        add("$gabel $hsr" to range(fork.hsrMax))
                     } else {
                         add("$gabel $rebound" to range(fork.reboundMax))
                     }
                     add("$daempfer $lsc" to range(shock.lscMax))
                     if (shock.hasHsc) add("$daempfer $hsc" to range(shock.hscMax))
-                    if (shock.reboundMode == ReboundMode.SPLIT) {
+                    if (shock.reboundMode == ReboundMode.SPLIT && shock.hasHsr) {
                         add("$daempfer $lsr" to range(shock.reboundMax))
-                        if (shock.hasHsr) add("$daempfer $hsr" to range(shock.hsrMax))
+                        add("$daempfer $hsr" to range(shock.hsrMax))
                     } else {
                         add("$daempfer $rebound" to range(shock.reboundMax))
                     }

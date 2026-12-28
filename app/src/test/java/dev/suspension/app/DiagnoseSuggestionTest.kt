@@ -104,7 +104,33 @@ class DiagnoseSuggestionTest {
         assertEquals(listOf("s_reb"), suggestions(s, R.string.diag_symptom_8).map { it.row.id })
         assertEquals(listOf("f_reb", "s_reb"), suggestions(s, R.string.diag_symptom_10).map { it.row.id })
         assertEquals(R.string.diag_action_18_lsc, entry(s, R.string.diag_symptom_18)!!.actionResId)
-        assertEquals(R.string.diag_action_8, entry(state(), R.string.diag_symptom_8)!!.actionResId)
+    }
+
+    /** The owner's DHX2: one rebound knob next to a fork with LSR and HSR. */
+    @Test
+    fun `a shock with one rebound dial is never told about LSR or HSR`() {
+        val s = state()
+        val rebound = s.rows.first { it.id == "s_lsr" }
+        assertEquals(R.string.label_rebound, rebound.labelResId)
+        assertEquals(R.string.diag_action_8_single, entry(s, R.string.diag_symptom_8)!!.actionResId)
+        assertEquals(R.string.diag_action_9_shock_single, entry(s, R.string.diag_symptom_9)!!.actionResId)
+        assertEquals(R.string.diag_action_10_shock_single, entry(s, R.string.diag_symptom_10)!!.actionResId)
+        assertEquals(listOf("f_hsr", "s_lsr"), suggestions(s, R.string.diag_symptom_9).map { it.row.id }, "its only dial covers landings too")
+        assertEquals(listOf("f_lsr", "f_hsr", "s_lsr"), suggestions(s, R.string.diag_symptom_10).map { it.row.id })
+    }
+
+    @Test
+    fun `LSR and HSR are named only where both exist`() {
+        val factory = state { GarageDoc.selectShock(it, "b-1", "fox_dhx2_coil") }
+        assertEquals(R.string.label_lsr, factory.rows.first { it.id == "s_lsr" }.labelResId)
+        assertEquals(R.string.diag_action_8, entry(factory, R.string.diag_symptom_8)!!.actionResId)
+        assertEquals(R.string.diag_action_9, entry(factory, R.string.diag_symptom_9)!!.actionResId)
+        val singleFork = state { doc ->
+            GarageDoc.selectShock(doc, "b-1", "fox_dhx2_coil")
+            GarageDoc.selectFork(doc, "b-1", CUSTOM_ID, ComponentCatalog.forks.first().copy(id = CUSTOM_ID, displayName = "Fork", pressureChart = null, reboundMode = ReboundMode.SINGLE, hsrMax = null))
+        }
+        assertEquals(R.string.diag_action_9_fork_single, entry(singleFork, R.string.diag_symptom_9)!!.actionResId)
+        assertEquals(R.string.diag_action_10_fork_single, entry(singleFork, R.string.diag_symptom_10)!!.actionResId)
     }
 
     @Test

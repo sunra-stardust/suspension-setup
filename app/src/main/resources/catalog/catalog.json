@@ -1052,7 +1052,7 @@
   "shocks": [
     {
       "id": "fox_dhx2_hsc_lsr",
-      "name": "Fox DHX2 (HSC · LSC · LSR)",
+      "name": "Fox DHX2 (HSC · LSC · Rebound)",
       "maker": "Fox",
       "modelYears": [],
       "about": "The owner's unit: HSC + LSC and one rebound adjuster, no HSR. Deliberately without a series name: Fox documents HSC as Factory-only, Mondraker lists a Performance Elite (LSC/LSR only).",
@@ -1060,7 +1060,7 @@
       "eyeToEyeMm": { "value": 205, "source": "mondraker-level-rr" },
       "lscMax": { "value": 16, "source": "owner", "note": "Fox publishes no total click counts" },
       "hscMax": { "value": 8, "source": "owner" },
-      "reboundMode": { "value": "split", "source": "owner", "note": "one rebound knob, shown as LSR" },
+      "reboundMode": { "value": "split", "source": "owner", "note": "one rebound knob, shown as Rebound; its value is stored under the LSR row" },
       "reboundMax": { "value": 16, "source": "owner" },
       "hsrMax": { "value": null, "source": "owner", "note": "no HSR knob on the owner's shock" },
       "hasClimbLever": { "value": true, "source": "owner" },

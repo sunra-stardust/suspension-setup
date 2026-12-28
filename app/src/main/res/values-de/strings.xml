@@ -201,7 +201,11 @@
     <string name="diag_explanation_19">Der Luftdruck folgt der absoluten Temperatur: bei ca. 110 psi kosten 20 → 0 °C rund 8 psi.</string>
     <string name="diag_action_8_single">Dämpfer Zugstufe zudrehen</string>
     <string name="diag_action_9_single">Zugstufe zudrehen</string>
+    <string name="diag_action_9_shock_single">Gabel HSR und Dämpfer Zugstufe zudrehen</string>
+    <string name="diag_action_9_fork_single">Gabel Zugstufe und Dämpfer HSR zudrehen</string>
     <string name="diag_action_10_single">Zugstufe aufdrehen</string>
+    <string name="diag_action_10_shock_single">Gabel LSR und HSR sowie Dämpfer Zugstufe aufdrehen</string>
+    <string name="diag_action_10_fork_single">Gabel Zugstufe sowie Dämpfer LSR und HSR aufdrehen</string>
     <string name="diag_action_18_lsc">LSC 1–2 Klicks aufdrehen</string>
     <string name="diag_try">%1$s: du stehst bei %2$s, probiere %3$s</string>
     <string name="diag_profile_value">Startwert für %1$s: %2$s</string>

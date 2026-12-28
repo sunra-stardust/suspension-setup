@@ -217,7 +217,7 @@ class CatalogDataTest {
     )
 
     private val expectedShocks = listOf(
-        shock("fox_dhx2_hsc_lsr", "Fox DHX2 (HSC · LSC · LSR)", 16, 8, ReboundMode.SPLIT, 16, null, lever = true, fox = true)
+        shock("fox_dhx2_hsc_lsr", "Fox DHX2 (HSC · LSC · Rebound)", 16, 8, ReboundMode.SPLIT, 16, null, lever = true, fox = true)
             .copy(dampingChart = dhx2Chart2026),
         shock("fox_dhx2_coil", "Fox DHX2 Factory", 16, 8, ReboundMode.SPLIT, 16, 8, lever = true, fox = true),
         shock("fox_dhx2_factory_2026", "Fox DHX2 Factory", null, null, ReboundMode.SPLIT, null, null, lever = true, fox = true)
