@@ -1,0 +1,892 @@
+{
+  "maker": "propain",
+  "models": [
+    {
+      "id": "propain-tyee-6-1-cf-enduro",
+      "name": "Propain Tyee 6.1 CF Enduro",
+      "modelYears": [
+        2026
+      ],
+      "fields": {
+        "modelYear": {
+          "value": 2026,
+          "status": "single",
+          "url": "https://service.propain-bikes.com/en_EN/tyee-cf-enduro/fur-welches-modelljahr-ist-der-tyee-61-cf-enduro-verfugbar",
+          "retrieved": "2027-01-01",
+          "quote": "The Propain Tyee 6.1 CF Enduro is part of the Propain portfolio 2026 (Launch May 2025).",
+          "where": "FAQ article \"for which model year\""
+        },
+        "rearTravelMm": {
+          "value": 160,
+          "status": "verified",
+          "url": "https://service.propain-bikes.com/en_EN/tyee-cf-enduro/welche-technischen-rahmenspezifikationen-hat-der-tyee-61-cf-enduro",
+          "retrieved": "2027-01-01",
+          "quote": "Rear Travel: 160 mm (PRO10 System)",
+          "where": "Frame specifications",
+          "verifiedBy": {
+            "url": "https://service.propain-bikes.com/de_DE/tyee-cf-enduro/welche-federwegs-werte-hat-der-tyee-61-cf-enduro",
+            "retrieved": "2027-01-01",
+            "quote": "Das Tyee 6.1 CF Enduro hat 170 mm Federweg vorne und 160 mm Federweg hinten.",
+            "where": "article body"
+          }
+        },
+        "forkTravelMm": {
+          "value": 170,
+          "status": "verified",
+          "url": "https://service.propain-bikes.com/en_EN/tyee-cf-enduro/welche-technischen-rahmenspezifikationen-hat-der-tyee-61-cf-enduro",
+          "retrieved": "2027-01-01",
+          "quote": "Front Travel: 170 mm",
+          "where": "Frame specifications",
+          "verifiedBy": {
+            "url": "https://service.propain-bikes.com/de_DE/tyee-cf-enduro/welche-federwegs-werte-hat-der-tyee-61-cf-enduro",
+            "retrieved": "2027-01-01",
+            "quote": "Das Tyee 6.1 CF Enduro hat 170 mm Federweg vorne und 160 mm Federweg hinten.",
+            "where": "article body"
+          }
+        },
+        "wheelSize": {
+          "value": "29 / MX (29\" front, 27.5\" rear) / 27.5",
+          "status": "verified",
+          "url": "https://service.propain-bikes.com/en_EN/tyee-cf-enduro/welche-laufradgrossen-sind-verfugbar",
+          "retrieved": "2027-01-01",
+          "quote": "Full 29\" – maximum rolling resistance, ideal for fast, technical terrain Mix (29\" front / 27.5\" rear) – a combination of stability at the front and agility at the rear Full 27.5\"",
+          "where": "Wheel setups FAQ",
+          "note": "Not split per frame size on this page.",
+          "verifiedBy": {
+            "url": "https://service.propain-bikes.com/de_DE/tyee-cf-enduro/welche-technischen-rahmenspezifikationen-hat-der-tyee-61-cf-enduro",
+            "retrieved": "2027-01-01",
+            "quote": "Laufradgrößen: Full 29\" / Mix 29\"/27,5\" / Full 27,5\"",
+            "where": "frame spec list; no mapping of wheel size to frame size is printed"
+          }
+        },
+        "sizes": {
+          "value": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "status": "verified",
+          "url": "https://service.propain-bikes.com/en_EN/tyee-cf-enduro/welche-rahmengrossen-gibt-es-beim-tyee-61-cf-enduro",
+          "retrieved": "2027-01-01",
+          "quote": "is available in sizes S, M, L, and XL",
+          "where": "Frame sizes FAQ",
+          "verifiedBy": {
+            "url": "https://service.propain-bikes.com/de_DE/tyee-cf-enduro/welche-rahmengrossen-gibt-es-beim-tyee-61-cf-enduro",
+            "retrieved": "2027-01-01",
+            "quote": "Der Tyee 6.1 CF Enduro ist in den Größen S, M, L und XL erhältlich.",
+            "where": "article body"
+          }
+        },
+        "shockEyeToEyeMm": {
+          "value": null,
+          "status": "missing",
+          "note": "Not in the Tyee 6.1 CF Enduro FAQ (EN and DE frame specifications checked). The model's manual and exploded view (linked from https://service.propain-bikes.com/tech-archiv/tech-archiv) were not opened: robots.txt of docs.propain-bikes.com and media-eu.propain-bikes.com disallows Claude agents. www.propain-bikes.com answers with a bot check."
+        },
+        "shockStrokeMm": {
+          "value": null,
+          "status": "missing",
+          "note": "Not in the Tyee 6.1 CF Enduro FAQ (EN and DE frame specifications checked). The model's manual and exploded view (linked from https://service.propain-bikes.com/tech-archiv/tech-archiv) were not opened: robots.txt of docs.propain-bikes.com and media-eu.propain-bikes.com disallows Claude agents. www.propain-bikes.com answers with a bot check."
+        },
+        "stockForkBySpec": {
+          "value": {
+            "Base": "RS Domain Gold RC 170 mm",
+            "Bomber": "Marzocchi Bomber Z",
+            "Swedish Gold": "Öhlins RXF 38 170 mm",
+            "Ultimate": "RockShox ZEB Ultimate 170 mm Electric Red",
+            "Factory": "Fox 38 Factory Grip X2"
+          },
+          "status": "verified",
+          "url": "https://service.propain-bikes.com/en_EN/tyee-cf-enduro/welche-ausstattungsvarianten-gibt-es-beim-tyee-61-cf-enduro",
+          "retrieved": "2027-01-01",
+          "quote": "Base: RS Domain Gold RC 170 mm fork, RS SDLX Base XL shock … Bomber: Marzocchi Bomber Z fork, Marzocchi Bomber Coil shock … Swedish Gold: Öhlins RXF 38 170 mm fork, Öhlins TTX22 Coil shock … Ultimate: RockShox ZEB Ultimate 170 mm Electric Red fork, RockShox Vivid Ultimate shock … Factory: Fox 38 Factory Grip X2 fork, Fox DHX2 Factory shock",
+          "where": "Build kits FAQ",
+          "verifiedBy": {
+            "url": "https://service.propain-bikes.com/de_DE/tyee-cf-enduro/welche-ausstattungsvarianten-gibt-es-beim-tyee-61-cf-enduro",
+            "retrieved": "2027-01-01",
+            "quote": "Base: RS Domain Gold RC 170 mm Gabel, RS SDLX Base XL Dämpfer, SRAM Eagle 70 T-Type Antrieb, SRAM DB8 Bremsen, Sixpack Rigid Alu Dropper, NEWMEN Performance 30 Base Laufräder, Continental Kryptotal FR & RE Reifen\nBomber: Marzocchi Bomber Z Gabel, Marzocchi Bomber Coil Dämpfer, SRAM Eagle 70 T-Type, Magura MT5 Bremsen, OneUP V3 Dropper, NEWMEN Performance 30 Base Laufräder\nSwedish Gold: Öhlins RXF 38 170 mm Gabel, Öhlins TTX22 Coil Dämpfer, SRAM Eagle 70 T-Type, SRAM Maven Silver Bremsen, OneUP V3 Dropper, NEWMEN Beskar Base Laufräder\nUltimate: RockShox ZEB Ultimate 170 mm Electric Red Gabel, RockShox Vivid Ultimate Dämpfer, SRAM XO Eagle T-Type, SRAM Maven Silver Bremsen, RockShox Reverb AXS Dropper, DT Swiss EX 1700 Laufräder\nFactory: Fox 38 Factory Grip X2 Gabel, Fox DHX2 Factory Dämpfer, SRAM XX Eagle T-Type, Trickstuff Diretissima Bremsen, Fox Transfer Dropper, CB Synthesis Enduro 11 I9 Laufräder",
+            "where": "build kit list (trailing word 'Gabel' dropped); 'Marzocchi Bomber Z' is printed without a number"
+          }
+        },
+        "stockShockBySpec": {
+          "value": {
+            "Base": "RS SDLX Base XL",
+            "Bomber": "Marzocchi Bomber Coil",
+            "Swedish Gold": "Öhlins TTX22 Coil",
+            "Ultimate": "RockShox Vivid Ultimate",
+            "Factory": "Fox DHX2 Factory"
+          },
+          "status": "verified",
+          "url": "https://service.propain-bikes.com/en_EN/tyee-cf-enduro/welche-ausstattungsvarianten-gibt-es-beim-tyee-61-cf-enduro",
+          "retrieved": "2027-01-01",
+          "quote": "Base: RS Domain Gold RC 170 mm fork, RS SDLX Base XL shock … Bomber: Marzocchi Bomber Z fork, Marzocchi Bomber Coil shock … Swedish Gold: Öhlins RXF 38 170 mm fork, Öhlins TTX22 Coil shock … Ultimate: RockShox ZEB Ultimate 170 mm Electric Red fork, RockShox Vivid Ultimate shock … Factory: Fox 38 Factory Grip X2 fork, Fox DHX2 Factory shock",
+          "where": "Build kits FAQ",
+          "verifiedBy": {
+            "url": "https://service.propain-bikes.com/de_DE/tyee-cf-enduro/welche-ausstattungsvarianten-gibt-es-beim-tyee-61-cf-enduro",
+            "retrieved": "2027-01-01",
+            "quote": "Base: RS Domain Gold RC 170 mm Gabel, RS SDLX Base XL Dämpfer, SRAM Eagle 70 T-Type Antrieb, SRAM DB8 Bremsen, Sixpack Rigid Alu Dropper, NEWMEN Performance 30 Base Laufräder, Continental Kryptotal FR & RE Reifen\nBomber: Marzocchi Bomber Z Gabel, Marzocchi Bomber Coil Dämpfer, SRAM Eagle 70 T-Type, Magura MT5 Bremsen, OneUP V3 Dropper, NEWMEN Performance 30 Base Laufräder\nSwedish Gold: Öhlins RXF 38 170 mm Gabel, Öhlins TTX22 Coil Dämpfer, SRAM Eagle 70 T-Type, SRAM Maven Silver Bremsen, OneUP V3 Dropper, NEWMEN Beskar Base Laufräder\nUltimate: RockShox ZEB Ultimate 170 mm Electric Red Gabel, RockShox Vivid Ultimate Dämpfer, SRAM XO Eagle T-Type, SRAM Maven Silver Bremsen, RockShox Reverb AXS Dropper, DT Swiss EX 1700 Laufräder\nFactory: Fox 38 Factory Grip X2 Gabel, Fox DHX2 Factory Dämpfer, SRAM XX Eagle T-Type, Trickstuff Diretissima Bremsen, Fox Transfer Dropper, CB Synthesis Enduro 11 I9 Laufräder",
+            "where": "build kit list (trailing word 'Dämpfer' dropped)"
+          }
+        },
+        "springRateBySize": {
+          "value": null,
+          "status": "missing",
+          "note": "Coil shocks in three build kits, but no spring table in the service FAQ. The model's manual and exploded view (linked from https://service.propain-bikes.com/tech-archiv/tech-archiv) were not opened: robots.txt of docs.propain-bikes.com and media-eu.propain-bikes.com disallows Claude agents. www.propain-bikes.com answers with a bot check."
+        },
+        "flipChip": {
+          "value": true,
+          "status": "verified",
+          "url": "https://service.propain-bikes.com/en_EN/tyee-cf-enduro/was-ist-der-flip-chip-beim-tyee-61-cf-enduro",
+          "retrieved": "2027-01-01",
+          "quote": "The flip chip allows you to adjust the geometry of the bike in two positions.",
+          "where": "Flip chip FAQ",
+          "verifiedBy": {
+            "url": "https://service.propain-bikes.com/de_DE/tyee-cf-enduro/was-ist-der-flip-chip-beim-tyee-61-cf-enduro",
+            "retrieved": "2027-01-01",
+            "quote": "Der Flip-Chip ermöglicht es, die Geometrie des Bikes in zwei Positionen anzupassen.",
+            "where": "article body"
+          }
+        },
+        "sagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "No model-specific sag in the service FAQ. Propain's general guide (https://service.propain-bikes.com/en_EN/tutorials/-wie-stelle-ich-das-fahrwerk-meines-propain-richtig-ein-sag-zugstufe-druckstufe) gives only orientation values: 'Fork: approx. 15–20 % Sag Shock (Trail/Enduro): approx. 25–30 % Sag The model-specific recommendation for your bike can be found in the manual of your model in the Tech Archive .' The model's manual and exploded view (linked from https://service.propain-bikes.com/tech-archiv/tech-archiv) were not opened: robots.txt of docs.propain-bikes.com and media-eu.propain-bikes.com disallows Claude agents. www.propain-bikes.com answers with a bot check."
+        },
+        "forkSagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "No model-specific sag in the service FAQ. Propain's general guide (https://service.propain-bikes.com/en_EN/tutorials/-wie-stelle-ich-das-fahrwerk-meines-propain-richtig-ein-sag-zugstufe-druckstufe) gives only orientation values: 'Fork: approx. 15–20 % Sag Shock (Trail/Enduro): approx. 25–30 % Sag The model-specific recommendation for your bike can be found in the manual of your model in the Tech Archive .' The model's manual and exploded view (linked from https://service.propain-bikes.com/tech-archiv/tech-archiv) were not opened: robots.txt of docs.propain-bikes.com and media-eu.propain-bikes.com disallows Claude agents. www.propain-bikes.com answers with a bot check."
+        },
+        "shockMount": {
+          "value": null,
+          "status": "missing",
+          "note": "Mount type not named in the service FAQ. The model's manual and exploded view (linked from https://service.propain-bikes.com/tech-archiv/tech-archiv) were not opened: robots.txt of docs.propain-bikes.com and media-eu.propain-bikes.com disallows Claude agents. www.propain-bikes.com answers with a bot check."
+        },
+        "setupGuideUrl": {
+          "value": null,
+          "status": "missing",
+          "note": "Propain refers to the model's manual; not opened. The model's manual and exploded view (linked from https://service.propain-bikes.com/tech-archiv/tech-archiv) were not opened: robots.txt of docs.propain-bikes.com and media-eu.propain-bikes.com disallows Claude agents. www.propain-bikes.com answers with a bot check."
+        }
+      }
+    },
+    {
+      "id": "propain-tyee-6-1-cf-trail",
+      "name": "Propain Tyee 6.1 CF Trail",
+      "modelYears": [
+        2026
+      ],
+      "fields": {
+        "modelYear": {
+          "value": 2026,
+          "status": "single",
+          "url": "https://service.propain-bikes.com/de_DE/tyee-cf-trail/fur-welches-modelljahr-ist-das-tyee-61-cf-trail-verfugbar",
+          "retrieved": "2027-01-01",
+          "quote": "Das Tyee 6.1 CF Trail ist Teil des Propain Portfolios 2026",
+          "where": "FAQ article on the model year"
+        },
+        "rearTravelMm": {
+          "value": 145,
+          "status": "verified",
+          "url": "https://service.propain-bikes.com/de_DE/tyee-cf-trail/welche-federwegs-werte-hat-das-tyee-61-cf-trail",
+          "retrieved": "2027-01-01",
+          "quote": "Das Tyee 6.1 CF Trail hat 160 mm Federweg vorne und 145 mm hinten",
+          "where": "Travel FAQ",
+          "verifiedBy": {
+            "url": "https://service.propain-bikes.com/de_DE/tyee-cf-trail/welche-federwegs-werte-hat-das-tyee-61-cf-trail",
+            "retrieved": "2027-01-01",
+            "quote": "Das Tyee 6.1 CF Trail hat 160 mm Federweg vorne und 145 mm hinten.",
+            "where": "article body"
+          }
+        },
+        "forkTravelMm": {
+          "value": 160,
+          "status": "verified",
+          "url": "https://service.propain-bikes.com/de_DE/tyee-cf-trail/welche-federwegs-werte-hat-das-tyee-61-cf-trail",
+          "retrieved": "2027-01-01",
+          "quote": "Das Tyee 6.1 CF Trail hat 160 mm Federweg vorne und 145 mm hinten",
+          "where": "Travel FAQ",
+          "verifiedBy": {
+            "url": "https://service.propain-bikes.com/de_DE/tyee-cf-trail/welche-federwegs-werte-hat-das-tyee-61-cf-trail",
+            "retrieved": "2027-01-01",
+            "quote": "Das Tyee 6.1 CF Trail hat 160 mm Federweg vorne und 145 mm hinten.",
+            "where": "article body"
+          }
+        },
+        "wheelSize": {
+          "value": {
+            "S": "27.5",
+            "M": "29 / MX",
+            "L": "29 / MX",
+            "XL": "29 / MX"
+          },
+          "status": "verified",
+          "url": "https://service.propain-bikes.com/de_DE/tyee-cf-trail/welche-laufradgrossen-sind-beim-tyee-61-cf-trail-verfugbar",
+          "retrieved": "2027-01-01",
+          "quote": "Größen M, L und XL sind in 29\" oder als Mixed-Setup (29\" vorne / 27,5\" hinten) erhältlich. Größe S ist ausschließlich mit 27,5\"-Laufrädern verfügbar.",
+          "where": "Wheel size FAQ",
+          "verifiedBy": {
+            "url": "https://service.propain-bikes.com/de_DE/tyee-cf-trail/welche-laufradgrossen-sind-beim-tyee-61-cf-trail-verfugbar",
+            "retrieved": "2027-01-01",
+            "quote": "Größen M, L und XL sind in 29\" oder als Mixed-Setup (29\" vorne / 27,5\" hinten) erhältlich. Größe S ist ausschließlich mit 27,5\"-Laufrädern verfügbar.",
+            "where": "article body"
+          }
+        },
+        "sizes": {
+          "value": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "status": "verified",
+          "url": "https://service.propain-bikes.com/de_DE/tyee-cf-trail/welche-rahmengrossen-gibt-es-beim-tyee-61-cf-trail",
+          "retrieved": "2027-01-01",
+          "quote": "in den Größen S, M, L und XL erhältlich",
+          "where": "Frame sizes FAQ",
+          "verifiedBy": {
+            "url": "https://service.propain-bikes.com/de_DE/tyee-cf-trail/welche-rahmengrossen-gibt-es-beim-tyee-61-cf-trail",
+            "retrieved": "2027-01-01",
+            "quote": "Das Tyee 6.1 CF Trail ist in den Größen S, M, L und XL erhältlich.",
+            "where": "article body"
+          }
+        },
+        "shockEyeToEyeMm": {
+          "value": 210,
+          "status": "verified",
+          "url": "https://service.propain-bikes.com/de_DE/tyee-cf-trail/welche-technischen-rahmenspezifikationen-hat-das-tyee-61-cf-trail",
+          "retrieved": "2027-01-01",
+          "quote": "Dämpferlänge: 210 mm / Hub: 50 mm",
+          "where": "Frame specifications",
+          "verifiedBy": {
+            "url": "https://service.propain-bikes.com/de_DE/tyee-cf-trail/welche-technischen-rahmenspezifikationen-hat-das-tyee-61-cf-trail",
+            "retrieved": "2027-01-01",
+            "quote": "Dämpferlänge: 210 mm / Hub: 50 mm",
+            "where": "frame spec list"
+          }
+        },
+        "shockStrokeMm": {
+          "value": 50,
+          "status": "verified",
+          "url": "https://service.propain-bikes.com/de_DE/tyee-cf-trail/welche-technischen-rahmenspezifikationen-hat-das-tyee-61-cf-trail",
+          "retrieved": "2027-01-01",
+          "quote": "Dämpferlänge: 210 mm / Hub: 50 mm",
+          "where": "Frame specifications",
+          "verifiedBy": {
+            "url": "https://service.propain-bikes.com/de_DE/tyee-cf-trail/welche-technischen-rahmenspezifikationen-hat-das-tyee-61-cf-trail",
+            "retrieved": "2027-01-01",
+            "quote": "Dämpferlänge: 210 mm / Hub: 50 mm",
+            "where": "frame spec list"
+          }
+        },
+        "shockHardware": {
+          "value": "top 8x30, bottom 8x30",
+          "status": "single",
+          "url": "https://service.propain-bikes.com/de_DE/tyee-cf-trail/welche-technischen-rahmenspezifikationen-hat-das-tyee-61-cf-trail",
+          "retrieved": "2027-01-01",
+          "quote": "Dämpferbuchsen: oben 8×30 / unten 8×30",
+          "where": "Frame specifications"
+        },
+        "stockForkBySpec": {
+          "value": null,
+          "status": "missing",
+          "note": "No build kit list in the Tyee 6.1 CF Trail FAQ (EN articles return 404, DE articles checked). The model's manual and exploded view (linked from https://service.propain-bikes.com/tech-archiv/tech-archiv) were not opened: robots.txt of docs.propain-bikes.com and media-eu.propain-bikes.com disallows Claude agents. www.propain-bikes.com answers with a bot check."
+        },
+        "stockShockBySpec": {
+          "value": null,
+          "status": "missing",
+          "note": "No build kit list in the Tyee 6.1 CF Trail FAQ (EN articles return 404, DE articles checked). The model's manual and exploded view (linked from https://service.propain-bikes.com/tech-archiv/tech-archiv) were not opened: robots.txt of docs.propain-bikes.com and media-eu.propain-bikes.com disallows Claude agents. www.propain-bikes.com answers with a bot check."
+        },
+        "flipChip": {
+          "value": true,
+          "status": "verified",
+          "url": "https://service.propain-bikes.com/de_DE/tyee-cf-trail/was-ist-der-flip-chip-am-tyee-61-cf-trail",
+          "retrieved": "2027-01-01",
+          "quote": "Der Flip-Chip ermöglicht es dir, die Geometrie des Bikes in zwei Positionen anzupassen",
+          "where": "Flip chip FAQ",
+          "verifiedBy": {
+            "url": "https://service.propain-bikes.com/de_DE/tyee-cf-trail/was-ist-der-flip-chip-am-tyee-61-cf-trail",
+            "retrieved": "2027-01-01",
+            "quote": "Der Flip-Chip ermöglicht es dir, die Geometrie des Bikes in zwei Positionen anzupassen",
+            "where": "article body"
+          }
+        },
+        "sagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "No model-specific sag in the service FAQ. Propain's general guide (https://service.propain-bikes.com/en_EN/tutorials/-wie-stelle-ich-das-fahrwerk-meines-propain-richtig-ein-sag-zugstufe-druckstufe) gives only orientation values: 'Fork: approx. 15–20 % Sag Shock (Trail/Enduro): approx. 25–30 % Sag The model-specific recommendation for your bike can be found in the manual of your model in the Tech Archive .' The model's manual and exploded view (linked from https://service.propain-bikes.com/tech-archiv/tech-archiv) were not opened: robots.txt of docs.propain-bikes.com and media-eu.propain-bikes.com disallows Claude agents. www.propain-bikes.com answers with a bot check."
+        },
+        "forkSagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "No model-specific sag in the service FAQ. Propain's general guide (https://service.propain-bikes.com/en_EN/tutorials/-wie-stelle-ich-das-fahrwerk-meines-propain-richtig-ein-sag-zugstufe-druckstufe) gives only orientation values: 'Fork: approx. 15–20 % Sag Shock (Trail/Enduro): approx. 25–30 % Sag The model-specific recommendation for your bike can be found in the manual of your model in the Tech Archive .' The model's manual and exploded view (linked from https://service.propain-bikes.com/tech-archiv/tech-archiv) were not opened: robots.txt of docs.propain-bikes.com and media-eu.propain-bikes.com disallows Claude agents. www.propain-bikes.com answers with a bot check."
+        },
+        "shockMount": {
+          "value": null,
+          "status": "missing",
+          "note": "Mount type not named in the service FAQ. The model's manual and exploded view (linked from https://service.propain-bikes.com/tech-archiv/tech-archiv) were not opened: robots.txt of docs.propain-bikes.com and media-eu.propain-bikes.com disallows Claude agents. www.propain-bikes.com answers with a bot check."
+        },
+        "setupGuideUrl": {
+          "value": null,
+          "status": "missing",
+          "note": "Propain refers to the model's manual; not opened. The model's manual and exploded view (linked from https://service.propain-bikes.com/tech-archiv/tech-archiv) were not opened: robots.txt of docs.propain-bikes.com and media-eu.propain-bikes.com disallows Claude agents. www.propain-bikes.com answers with a bot check."
+        }
+      }
+    },
+    {
+      "id": "propain-spindrift-5-cf",
+      "name": "Propain Spindrift 5 CF",
+      "modelYears": [],
+      "fields": {
+        "modelYear": {
+          "value": null,
+          "status": "missing",
+          "note": "No model year printed in the FAQ; the tech archive says only '5 (seit 2024)' (a start year, not a model year)."
+        },
+        "rearTravelMm": {
+          "value": 180,
+          "status": "verified",
+          "url": "https://service.propain-bikes.com/en_EN/spindrift-5-cf/rahmen-gro%C3%9Fen",
+          "retrieved": "2027-01-01",
+          "quote": "As standard, the bike features 180 mm of suspension travel front and rear.",
+          "where": "Frames & Sizes FAQ",
+          "verifiedBy": {
+            "url": "https://service.propain-bikes.com/de_DE/spindrift-5-cf/rahmen-gro%C3%9Fen",
+            "retrieved": "2027-01-01",
+            "quote": "Serienmäßig verfügt das Bike über 180 mm Federweg vorne und hinten.",
+            "where": "Rahmen & Größen"
+          }
+        },
+        "forkTravelMm": {
+          "value": 180,
+          "status": "verified",
+          "url": "https://service.propain-bikes.com/en_EN/spindrift-5-cf/rahmen-gro%C3%9Fen",
+          "retrieved": "2027-01-01",
+          "quote": "As standard, the bike features 180 mm of suspension travel front and rear.",
+          "where": "Frames & Sizes FAQ",
+          "verifiedBy": {
+            "url": "https://service.propain-bikes.com/de_DE/spindrift-5-cf/rahmen-gro%C3%9Fen",
+            "retrieved": "2027-01-01",
+            "quote": "Serienmäßig verfügt das Bike über 180 mm Federweg vorne und hinten.",
+            "where": "Rahmen & Größen; 190 mm is only the approved maximum"
+          }
+        },
+        "maxForkTravelMm": {
+          "value": 190,
+          "status": "single",
+          "url": "https://service.propain-bikes.com/en_EN/spindrift-5-cf/federung-gabel-dampfer",
+          "retrieved": "2027-01-01",
+          "quote": "A maximum fork travel of 190 mm is permitted.",
+          "where": "Suspension FAQ"
+        },
+        "wheelSize": {
+          "value": "29 / MX (29\" front, 27.5\" rear) / 27.5",
+          "status": "verified",
+          "url": "https://service.propain-bikes.com/en_EN/spindrift-5-cf/rahmen-gro%C3%9Fen",
+          "retrieved": "2027-01-01",
+          "quote": "can be set up with 29 inches, in a mixed setup (MX, 29\" front / 27.5\" rear), or completely with 27.5 inches",
+          "where": "Frames & Sizes FAQ",
+          "verifiedBy": {
+            "url": "https://service.propain-bikes.com/de_DE/spindrift-5-cf/rahmen-gro%C3%9Fen",
+            "retrieved": "2027-01-01",
+            "quote": "Das Spindrift 5 CF lässt sich wahlweise mit 29 Zoll, im Mixed-Setup (MX, 29\" vorne / 27,5\" hinten) oder komplett mit 27,5 Zoll fahren. Umgestellt wird über den sogenannten Flip-Chip am Hinterbau",
+            "where": "Rahmen & Größen"
+          }
+        },
+        "sizes": {
+          "value": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "status": "verified",
+          "url": "https://service.propain-bikes.com/en_EN/spindrift-5-cf/rahmen-gro%C3%9Fen",
+          "retrieved": "2027-01-01",
+          "quote": "S 158–172 cm playful M 168–182 cm balanced L 175–192 cm balanced XL 188–202 cm stable",
+          "where": "Frames & Sizes table",
+          "note": "The page says 'four frame sizes', but also gives a system weight for 'frame size XS'.",
+          "verifiedBy": {
+            "url": "https://service.propain-bikes.com/de_DE/spindrift-5-cf/rahmen-gro%C3%9Fen",
+            "retrieved": "2027-01-01",
+            "quote": "S |\n158–172 cm |\nverspielt |\nM |\n168–182 cm |\nausgewogen |\nL |\n175–192 cm |\nausgewogen |\nXL |\n188–202 cm |",
+            "where": "size table ('in vier Rahmengrößen erhältlich'); the same article mentions a size XS only in the weight-limit answer"
+          }
+        },
+        "shockEyeToEyeMm": {
+          "value": 230,
+          "status": "verified",
+          "url": "https://service.propain-bikes.com/en_EN/spindrift-5-cf/federung-gabel-dampfer",
+          "retrieved": "2027-01-01",
+          "quote": "The shock requires an installation measurement of 230 x 65 mm.",
+          "where": "Suspension FAQ",
+          "verifiedBy": {
+            "url": "https://service.propain-bikes.com/de_DE/spindrift-5-cf/federung-gabel-dampfer",
+            "retrieved": "2027-01-01",
+            "quote": "Der Dämpfer des Spindrift 5 Cf benötigt ein Einbaumaß von 230 x 65 mm.",
+            "where": "Federung"
+          }
+        },
+        "shockStrokeMm": {
+          "value": 65,
+          "status": "verified",
+          "url": "https://service.propain-bikes.com/en_EN/spindrift-5-cf/federung-gabel-dampfer",
+          "retrieved": "2027-01-01",
+          "quote": "The shock requires an installation measurement of 230 x 65 mm.",
+          "where": "Suspension FAQ",
+          "verifiedBy": {
+            "url": "https://service.propain-bikes.com/de_DE/spindrift-5-cf/federung-gabel-dampfer",
+            "retrieved": "2027-01-01",
+            "quote": "Der Dämpfer des Spindrift 5 Cf benötigt ein Einbaumaß von 230 x 65 mm.",
+            "where": "Federung"
+          }
+        },
+        "stockForkBySpec": {
+          "value": null,
+          "status": "missing",
+          "note": "The FAQ has no list by build kit. The model's manual and exploded view (linked from https://service.propain-bikes.com/tech-archiv/tech-archiv) were not opened: robots.txt of docs.propain-bikes.com and media-eu.propain-bikes.com disallows Claude agents. www.propain-bikes.com answers with a bot check."
+        },
+        "stockShockBySpec": {
+          "value": null,
+          "status": "missing",
+          "note": "The FAQ has no list by build kit. The model's manual and exploded view (linked from https://service.propain-bikes.com/tech-archiv/tech-archiv) were not opened: robots.txt of docs.propain-bikes.com and media-eu.propain-bikes.com disallows Claude agents. www.propain-bikes.com answers with a bot check. It names approved shocks only: 'Approved options include RockShox Vivid Ultimate, Fox X2 Factory, and Vivid Coil Select R.'"
+        },
+        "springRateBySize": {
+          "value": null,
+          "status": "missing",
+          "note": "Propain gives spring rates by system weight, not by size: see springRateBySystemWeight."
+        },
+        "springRateBySystemWeight": {
+          "value": {
+            "64–75 kg": 350,
+            "74–85 kg": 400,
+            "84–94 kg": 450,
+            "93–103 kg": 500,
+            "102–112 kg": 550,
+            "111–120 kg": 600
+          },
+          "status": "single",
+          "url": "https://service.propain-bikes.com/en_EN/spindrift-5-cf/federung-gabel-dampfer",
+          "retrieved": "2027-01-01",
+          "quote": "System Weight Spring Rate 64–75 kg 350 lb 74–85 kg 400 lb 84–94 kg 450 lb 93–103 kg 500 lb 102–112 kg 550 lb 111–120 kg 600 lb",
+          "where": "Suspension FAQ, spring table",
+          "note": "Overlapping ranges as printed; system weight, not rider weight."
+        },
+        "flipChip": {
+          "value": true,
+          "status": "verified",
+          "url": "https://service.propain-bikes.com/en_EN/spindrift-5-cf/rahmen-gro%C3%9Fen",
+          "retrieved": "2027-01-01",
+          "quote": "The adjustment is made via the so-called flip chip on the rear, which adapts the geometry and bottom bracket height to the respective setup.",
+          "where": "Frames & Sizes FAQ",
+          "verifiedBy": {
+            "url": "https://service.propain-bikes.com/de_DE/spindrift-5-cf/rahmen-gro%C3%9Fen",
+            "retrieved": "2027-01-01",
+            "quote": "Das Spindrift 5 CF lässt sich wahlweise mit 29 Zoll, im Mixed-Setup (MX, 29\" vorne / 27,5\" hinten) oder komplett mit 27,5 Zoll fahren. Umgestellt wird über den sogenannten Flip-Chip am Hinterbau",
+            "where": "Rahmen & Größen"
+          }
+        },
+        "sagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "No model-specific sag in the service FAQ. Propain's general guide (https://service.propain-bikes.com/en_EN/tutorials/-wie-stelle-ich-das-fahrwerk-meines-propain-richtig-ein-sag-zugstufe-druckstufe) gives only orientation values: 'Fork: approx. 15–20 % Sag Shock (Trail/Enduro): approx. 25–30 % Sag The model-specific recommendation for your bike can be found in the manual of your model in the Tech Archive .' The model's manual and exploded view (linked from https://service.propain-bikes.com/tech-archiv/tech-archiv) were not opened: robots.txt of docs.propain-bikes.com and media-eu.propain-bikes.com disallows Claude agents. www.propain-bikes.com answers with a bot check."
+        },
+        "forkSagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "No model-specific sag in the service FAQ. Propain's general guide (https://service.propain-bikes.com/en_EN/tutorials/-wie-stelle-ich-das-fahrwerk-meines-propain-richtig-ein-sag-zugstufe-druckstufe) gives only orientation values: 'Fork: approx. 15–20 % Sag Shock (Trail/Enduro): approx. 25–30 % Sag The model-specific recommendation for your bike can be found in the manual of your model in the Tech Archive .' The model's manual and exploded view (linked from https://service.propain-bikes.com/tech-archiv/tech-archiv) were not opened: robots.txt of docs.propain-bikes.com and media-eu.propain-bikes.com disallows Claude agents. www.propain-bikes.com answers with a bot check."
+        },
+        "shockMount": {
+          "value": null,
+          "status": "missing",
+          "note": "Mount type not named in the service FAQ. The model's manual and exploded view (linked from https://service.propain-bikes.com/tech-archiv/tech-archiv) were not opened: robots.txt of docs.propain-bikes.com and media-eu.propain-bikes.com disallows Claude agents. www.propain-bikes.com answers with a bot check."
+        },
+        "setupGuideUrl": {
+          "value": null,
+          "status": "missing",
+          "note": "Propain refers to the model's manual; not opened. The model's manual and exploded view (linked from https://service.propain-bikes.com/tech-archiv/tech-archiv) were not opened: robots.txt of docs.propain-bikes.com and media-eu.propain-bikes.com disallows Claude agents. www.propain-bikes.com answers with a bot check."
+        }
+      }
+    },
+    {
+      "id": "propain-rage-3-r-cf",
+      "name": "Propain Rage 3 R CF",
+      "modelYears": [],
+      "fields": {
+        "modelYear": {
+          "value": null,
+          "status": "missing",
+          "note": "No model year printed in the FAQ; the tech archive says only '3R (seit 2024)' (a start year, not a model year)."
+        },
+        "rearTravelMm": {
+          "value": 215,
+          "status": "verified",
+          "url": "https://service.propain-bikes.com/en_EN/rage-3-r-cf/federung-gabel-dampfer-326",
+          "retrieved": "2027-01-01",
+          "quote": "The Rage 3 R CF has 200 mm of travel at the front and 215 mm at the rear.",
+          "where": "Suspension FAQ",
+          "verifiedBy": {
+            "url": "https://service.propain-bikes.com/de_DE/rage-3-r-cf/federung-gabel-dampfer",
+            "retrieved": "2027-01-01",
+            "quote": "Das Rage 3 R CF hat 200 mm Federweg vorne und 215 mm Federweg hinten.",
+            "where": "Federung"
+          }
+        },
+        "forkTravelMm": {
+          "value": 200,
+          "status": "verified",
+          "url": "https://service.propain-bikes.com/en_EN/rage-3-r-cf/federung-gabel-dampfer-326",
+          "retrieved": "2027-01-01",
+          "quote": "The Rage 3 R CF has 200 mm of travel at the front and 215 mm at the rear.",
+          "where": "Suspension FAQ",
+          "verifiedBy": {
+            "url": "https://service.propain-bikes.com/de_DE/rage-3-r-cf/federung-gabel-dampfer",
+            "retrieved": "2027-01-01",
+            "quote": "Das Rage 3 R CF hat 200 mm Federweg vorne und 215 mm Federweg hinten.",
+            "where": "Federung"
+          }
+        },
+        "wheelSize": {
+          "value": {
+            "M": "29 / MX",
+            "L": "29 / MX",
+            "XL": "29 / MX"
+          },
+          "status": "verified",
+          "url": "https://service.propain-bikes.com/en_EN/rage-3-r-cf/rahmen-gro%C3%9Fen-360",
+          "retrieved": "2027-01-01",
+          "quote": "Wheel Size Frame Sizes 29 inches M, L, XL MIX M, L, XL",
+          "where": "Frames & Sizes table",
+          "verifiedBy": {
+            "url": "https://service.propain-bikes.com/de_DE/rage-3-r-cf/rahmen-gro%C3%9Fen",
+            "retrieved": "2027-01-01",
+            "quote": "Das Rage 3 R CF ist in den Größen M, L und XL erhältlich – sowohl mit 29 Zoll Laufrädern als auch in der MIX-Variante (29 Zoll vorne, 27,5 Zoll hinten).",
+            "where": "Rahmen & Größen"
+          }
+        },
+        "sizes": {
+          "value": [
+            "M",
+            "L",
+            "XL"
+          ],
+          "status": "verified",
+          "url": "https://service.propain-bikes.com/en_EN/rage-3-r-cf/rahmen-gro%C3%9Fen-360",
+          "retrieved": "2027-01-01",
+          "quote": "The Rage 3 R CF is available in sizes M, L, and XL",
+          "where": "Frames & Sizes FAQ",
+          "verifiedBy": {
+            "url": "https://service.propain-bikes.com/de_DE/rage-3-r-cf/rahmen-gro%C3%9Fen",
+            "retrieved": "2027-01-01",
+            "quote": "Das Rage 3 R CF ist in den Größen M, L und XL erhältlich – sowohl mit 29 Zoll Laufrädern als auch in der MIX-Variante (29 Zoll vorne, 27,5 Zoll hinten).",
+            "where": "Rahmen & Größen"
+          }
+        },
+        "shockEyeToEyeMm": {
+          "value": 225,
+          "status": "verified",
+          "url": "https://service.propain-bikes.com/en_EN/rage-3-r-cf/federung-gabel-dampfer-326",
+          "retrieved": "2027-01-01",
+          "quote": "The installed shock has dimensions of 225 x 75 mm.",
+          "where": "Suspension FAQ",
+          "verifiedBy": {
+            "url": "https://service.propain-bikes.com/de_DE/rage-3-r-cf/federung-gabel-dampfer",
+            "retrieved": "2027-01-01",
+            "quote": "Der verbaute Dämpfer hat die Einbaumaße 225 x 75 mm.",
+            "where": "Federung"
+          }
+        },
+        "shockStrokeMm": {
+          "value": 75,
+          "status": "verified",
+          "url": "https://service.propain-bikes.com/en_EN/rage-3-r-cf/federung-gabel-dampfer-326",
+          "retrieved": "2027-01-01",
+          "quote": "The installed shock has dimensions of 225 x 75 mm.",
+          "where": "Suspension FAQ",
+          "verifiedBy": {
+            "url": "https://service.propain-bikes.com/de_DE/rage-3-r-cf/federung-gabel-dampfer",
+            "retrieved": "2027-01-01",
+            "quote": "Der verbaute Dämpfer hat die Einbaumaße 225 x 75 mm.",
+            "where": "Federung"
+          }
+        },
+        "stockForkBySpec": {
+          "value": null,
+          "status": "missing",
+          "note": "The FAQ lists installed parts without assigning them to build kits: see stockForkOptions. The model's manual and exploded view (linked from https://service.propain-bikes.com/tech-archiv/tech-archiv) were not opened: robots.txt of docs.propain-bikes.com and media-eu.propain-bikes.com disallows Claude agents. www.propain-bikes.com answers with a bot check."
+        },
+        "stockShockBySpec": {
+          "value": null,
+          "status": "missing",
+          "note": "The FAQ lists installed parts without assigning them to build kits: see stockShockOptions. The model's manual and exploded view (linked from https://service.propain-bikes.com/tech-archiv/tech-archiv) were not opened: robots.txt of docs.propain-bikes.com and media-eu.propain-bikes.com disallows Claude agents. www.propain-bikes.com answers with a bot check."
+        },
+        "stockForkOptions": {
+          "value": [
+            "RockShox Boxxer",
+            "RockShox Boxxer Ultimate",
+            "RockShox Boxxer Ultimate Electric Red",
+            "Öhlins RXF DH 38",
+            "Fox 40 Factory Kashima"
+          ],
+          "status": "single",
+          "url": "https://service.propain-bikes.com/en_EN/rage-3-r-cf/federung-gabel-dampfer-326",
+          "retrieved": "2027-01-01",
+          "quote": "the following forks are used (as of 11.07.2025, may vary by model year): RockShox Boxxer RockShox Boxxer Ultimate RockShox Boxxer Ultimate Electric Red Öhlins RXF DH 38 Fox 40 Factory Kashima",
+          "where": "Suspension FAQ"
+        },
+        "stockShockOptions": {
+          "value": [
+            "RockShox Super Deluxe Coil Select R",
+            "RockShox Vivid Coil Ultimate DH",
+            "Fox Float X2 Factory",
+            "Öhlins TTX 22 Coil",
+            "Fox DHX2 Factory"
+          ],
+          "status": "single",
+          "url": "https://service.propain-bikes.com/en_EN/rage-3-r-cf/federung-gabel-dampfer-326",
+          "retrieved": "2027-01-01",
+          "quote": "We offer the following shocks (as of 11.07.2025): RockShox Super Deluxe Coil Select R RockShox Vivid Coil Ultimate DH Fox Float X2 Factory Öhlins TTX 22 Coil Fox DHX2 Factory",
+          "where": "Suspension FAQ"
+        },
+        "springRateBySize": {
+          "value": null,
+          "status": "missing",
+          "note": "Propain gives spring rates by rider weight, not by size: see springRateByRiderWeight."
+        },
+        "springRateByRiderWeight": {
+          "value": {
+            "under 60 kg": 350,
+            "60–67 kg": 400,
+            "67–75 kg": 450,
+            "75–83 kg": 500,
+            "83–90 kg": 550,
+            "90–98 kg": 600
+          },
+          "status": "single",
+          "url": "https://service.propain-bikes.com/en_EN/rage-3-r-cf/federung-gabel-dampfer-326",
+          "retrieved": "2027-01-01",
+          "quote": "Rider Weight Spring Rate under 60 kg 350 lb 60–67 kg 400 lb 67–75 kg 450 lb 75–83 kg 500 lb 83–90 kg 550 lb 90–98 kg 600 lb",
+          "where": "Suspension FAQ, spring table",
+          "note": "Propain: guideline for a 'balanced' riding style."
+        },
+        "flipChip": {
+          "value": true,
+          "status": "verified",
+          "url": "https://service.propain-bikes.com/en_EN/rage-3-r-cf/rahmen-gro%C3%9Fen-360",
+          "retrieved": "2027-01-01",
+          "quote": "With the flip chip on the dropouts, you can choose between 29-inch and MIX wheel configurations",
+          "where": "Frames & Sizes FAQ",
+          "verifiedBy": {
+            "url": "https://service.propain-bikes.com/de_DE/rage-3-r-cf/rahmen-gro%C3%9Fen",
+            "retrieved": "2027-01-01",
+            "quote": "Durch den Flip Chip an den Ausfallenden kannst du zwischen 29 Zoll und MIX-Laufradkonfiguration wählen",
+            "where": "Rahmen & Größen"
+          }
+        },
+        "sagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "No model-specific sag in the service FAQ. Propain's general guide (https://service.propain-bikes.com/en_EN/tutorials/-wie-stelle-ich-das-fahrwerk-meines-propain-richtig-ein-sag-zugstufe-druckstufe) gives only orientation values: 'Fork: approx. 15–20 % Sag Shock (Trail/Enduro): approx. 25–30 % Sag The model-specific recommendation for your bike can be found in the manual of your model in the Tech Archive .' The model's manual and exploded view (linked from https://service.propain-bikes.com/tech-archiv/tech-archiv) were not opened: robots.txt of docs.propain-bikes.com and media-eu.propain-bikes.com disallows Claude agents. www.propain-bikes.com answers with a bot check."
+        },
+        "forkSagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "No model-specific sag in the service FAQ. Propain's general guide (https://service.propain-bikes.com/en_EN/tutorials/-wie-stelle-ich-das-fahrwerk-meines-propain-richtig-ein-sag-zugstufe-druckstufe) gives only orientation values: 'Fork: approx. 15–20 % Sag Shock (Trail/Enduro): approx. 25–30 % Sag The model-specific recommendation for your bike can be found in the manual of your model in the Tech Archive .' The model's manual and exploded view (linked from https://service.propain-bikes.com/tech-archiv/tech-archiv) were not opened: robots.txt of docs.propain-bikes.com and media-eu.propain-bikes.com disallows Claude agents. www.propain-bikes.com answers with a bot check."
+        },
+        "shockMount": {
+          "value": null,
+          "status": "missing",
+          "note": "Mount type not named in the service FAQ. The model's manual and exploded view (linked from https://service.propain-bikes.com/tech-archiv/tech-archiv) were not opened: robots.txt of docs.propain-bikes.com and media-eu.propain-bikes.com disallows Claude agents. www.propain-bikes.com answers with a bot check."
+        },
+        "setupGuideUrl": {
+          "value": null,
+          "status": "missing",
+          "note": "Propain refers to the model's manual; not opened. The model's manual and exploded view (linked from https://service.propain-bikes.com/tech-archiv/tech-archiv) were not opened: robots.txt of docs.propain-bikes.com and media-eu.propain-bikes.com disallows Claude agents. www.propain-bikes.com answers with a bot check."
+        }
+      }
+    },
+    {
+      "id": "propain-sresh-sl",
+      "name": "Propain Sresh SL",
+      "modelYears": [
+        2026
+      ],
+      "fields": {
+        "modelYear": {
+          "value": 2026,
+          "status": "single",
+          "url": "https://service.propain-bikes.com/en_EN/sresh-sl/fur-welches-modelljahr-ist-der-sresh-sl-verfugbar",
+          "retrieved": "2027-01-01",
+          "quote": "The Propain Sresh SL is part of the Propain portfolio 2026 and was officially launched on June 26, 2025.",
+          "where": "FAQ article on the model year"
+        },
+        "rearTravelMm": {
+          "value": 150,
+          "status": "verified",
+          "url": "https://service.propain-bikes.com/en_EN/sresh-sl/welche-federwegs-werte-hat-der-sresh-sl",
+          "retrieved": "2027-01-01",
+          "quote": "160 mm of front travel and 150 mm of rear travel",
+          "where": "Travel FAQ",
+          "verifiedBy": {
+            "url": "https://service.propain-bikes.com/de_DE/sresh-sl/welche-federwegs-werte-hat-der-sresh-sl",
+            "retrieved": "2027-01-01",
+            "quote": "Das Sresh SL hat 160 mm Federweg vorne und 150 mm Federweg hinten.",
+            "where": "article body"
+          }
+        },
+        "forkTravelMm": {
+          "value": 160,
+          "status": "verified",
+          "url": "https://service.propain-bikes.com/en_EN/sresh-sl/welche-federwegs-werte-hat-der-sresh-sl",
+          "retrieved": "2027-01-01",
+          "quote": "160 mm of front travel and 150 mm of rear travel",
+          "where": "Travel FAQ",
+          "verifiedBy": {
+            "url": "https://service.propain-bikes.com/de_DE/sresh-sl/welche-federwegs-werte-hat-der-sresh-sl",
+            "retrieved": "2027-01-01",
+            "quote": "Das Sresh SL hat 160 mm Federweg vorne und 150 mm Federweg hinten.",
+            "where": "article body"
+          }
+        },
+        "wheelSize": {
+          "value": "29 / MX (29\" front, 27.5\" rear)",
+          "status": "verified",
+          "url": "https://service.propain-bikes.com/en_EN/sresh-sl/welche-laufradgrossen-sind-verbaut",
+          "retrieved": "2027-01-01",
+          "quote": "Full 29\" – for maximum rolling resistance and smoothness on technical terrain MIX (29\" front / 27.5\" rear)",
+          "where": "Wheel setups FAQ",
+          "verifiedBy": {
+            "url": "https://service.propain-bikes.com/de_DE/sresh-sl/welche-technischen-rahmenspezifikationen-hat-der-sresh-sl",
+            "retrieved": "2027-01-01",
+            "quote": "Laufradgröße: 29\" (Full) oder 29\"/27,5\" (MIX via Flip-Chip)",
+            "where": "frame spec list"
+          }
+        },
+        "sizes": {
+          "value": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "status": "verified",
+          "url": "https://service.propain-bikes.com/en_EN/sresh-sl/welche-rahmengrossen-gibt-es-beim-sresh-sl",
+          "retrieved": "2027-01-01",
+          "quote": "The Sresh SL is available in four sizes: S, M, L, and XL",
+          "where": "Frame sizes FAQ",
+          "verifiedBy": {
+            "url": "https://service.propain-bikes.com/de_DE/sresh-sl/welche-rahmengrossen-gibt-es-beim-sresh-sl",
+            "retrieved": "2027-01-01",
+            "quote": "Der Sresh SL ist in vier Größen erhältlich: S, M, L und XL.",
+            "where": "article body"
+          }
+        },
+        "shockEyeToEyeMm": {
+          "value": null,
+          "status": "conflict",
+          "candidates": [
+            {
+              "value": 230,
+              "url": "https://service.propain-bikes.com/en_EN/sresh-sl/welche-technischen-rahmenspezifikationen-hat-der-sresh-sl",
+              "quote": "Shock Length: 230 mm"
+            },
+            {
+              "value": 210,
+              "url": "https://service.propain-bikes.com/de_DE/sresh-sl/welche-technischen-rahmenspezifikationen-hat-der-sresh-sl",
+              "quote": "Dämpferlänge: 210x55 mm"
+            }
+          ],
+          "issue": "https://github.com/sunra-stardust/suspension-setup/issues/29"
+        },
+        "shockStrokeMm": {
+          "value": 55,
+          "status": "verified",
+          "url": "https://service.propain-bikes.com/en_EN/sresh-sl/welche-technischen-rahmenspezifikationen-hat-der-sresh-sl",
+          "retrieved": "2027-01-01",
+          "quote": "Rear Travel: 150 mm (Shock Stroke: 55 mm)",
+          "where": "Frame specifications",
+          "note": "The German page gives the same stroke.",
+          "verifiedBy": {
+            "url": "https://service.propain-bikes.com/de_DE/sresh-sl/welche-technischen-rahmenspezifikationen-hat-der-sresh-sl",
+            "retrieved": "2027-01-01",
+            "quote": "Dämpferlänge: 210x55 mm",
+            "where": "frame spec list"
+          }
+        },
+        "stockForkBySpec": {
+          "value": {
+            "Base": "Fox 36 Rhythm",
+            "Bomber": "Marzocchi Bomber Z1",
+            "Swedish Gold": "Fox 36 Factory",
+            "Ultimate": "Fox 36 Factory"
+          },
+          "status": "verified",
+          "url": "https://service.propain-bikes.com/en_EN/sresh-sl/welche-ausstattungsvarianten-und-preise-gibt-es",
+          "retrieved": "2027-01-01",
+          "quote": "Base – from €5,994 : Fox 36 Rhythm, Fox Float DPS … Bomber – from €6,629 : Marzocchi Bomber Z1, Marzocchi Bomber Air … Swedish Gold – from €7,939 : Fox 36 Factory, Fox Float X Factory … Ultimate – from €8,239 : Fox 36 Factory, Fox Float X2 Factory",
+          "where": "Build kits and prices FAQ",
+          "note": "Factory kit left out: the page says only 'Highest quality equipment with Fox Factory components'. It lists Fox parts for 'Swedish Gold', as printed.",
+          "verifiedBy": {
+            "url": "https://service.propain-bikes.com/de_DE/sresh-sl/welche-ausstattungsvarianten-und-preise-gibt-es",
+            "retrieved": "2027-01-01",
+            "quote": "Base – ab 5.994 €: Fox 36 Rhythm, Fox Float DPS, SRAM Eagle 70 Transmission, SRAM DB8 Bremsen, Sixpack Alu-Dropper, Crankbrothers E-Bike Alloy Laufräder\nBomber – ab 6.629 €: Marzocchi Bomber Z1, Marzocchi Bomber Air, SRAM Eagle 70 Transmission, Magura MT5 Bremsen\nSwedish Gold – ab 7.939 €: Fox 36 Factory, Fox Float X Factory, SRAM GX Eagle Transmission, SRAM Maven Silver Bremsen, DT Swiss EX 1700\nUltimate – ab 8.239 €: Fox 36 Factory, Fox Float X2 Factory, SRAM XX Eagle AXS, SRAM Maven Ultimate\nFactory – ab 10.499 €: Hochwertigste Ausstattung mit Fox Factory-Komponenten, SRAM XX Eagle AXS und DT Swiss EX 1501",
+            "where": "build kit list"
+          }
+        },
+        "stockShockBySpec": {
+          "value": {
+            "Base": "Fox Float DPS",
+            "Bomber": "Marzocchi Bomber Air",
+            "Swedish Gold": "Fox Float X Factory",
+            "Ultimate": "Fox Float X2 Factory"
+          },
+          "status": "verified",
+          "url": "https://service.propain-bikes.com/en_EN/sresh-sl/welche-ausstattungsvarianten-und-preise-gibt-es",
+          "retrieved": "2027-01-01",
+          "quote": "Base – from €5,994 : Fox 36 Rhythm, Fox Float DPS … Bomber – from €6,629 : Marzocchi Bomber Z1, Marzocchi Bomber Air … Swedish Gold – from €7,939 : Fox 36 Factory, Fox Float X Factory … Ultimate – from €8,239 : Fox 36 Factory, Fox Float X2 Factory",
+          "where": "Build kits and prices FAQ",
+          "note": "Factory kit left out: the page says only 'Highest quality equipment with Fox Factory components'. It lists Fox parts for 'Swedish Gold', as printed.",
+          "verifiedBy": {
+            "url": "https://service.propain-bikes.com/de_DE/sresh-sl/welche-ausstattungsvarianten-und-preise-gibt-es",
+            "retrieved": "2027-01-01",
+            "quote": "Base – ab 5.994 €: Fox 36 Rhythm, Fox Float DPS, SRAM Eagle 70 Transmission, SRAM DB8 Bremsen, Sixpack Alu-Dropper, Crankbrothers E-Bike Alloy Laufräder\nBomber – ab 6.629 €: Marzocchi Bomber Z1, Marzocchi Bomber Air, SRAM Eagle 70 Transmission, Magura MT5 Bremsen\nSwedish Gold – ab 7.939 €: Fox 36 Factory, Fox Float X Factory, SRAM GX Eagle Transmission, SRAM Maven Silver Bremsen, DT Swiss EX 1700\nUltimate – ab 8.239 €: Fox 36 Factory, Fox Float X2 Factory, SRAM XX Eagle AXS, SRAM Maven Ultimate\nFactory – ab 10.499 €: Hochwertigste Ausstattung mit Fox Factory-Komponenten, SRAM XX Eagle AXS und DT Swiss EX 1501",
+            "where": "build kit list"
+          }
+        },
+        "flipChip": {
+          "value": true,
+          "status": "verified",
+          "url": "https://service.propain-bikes.com/en_EN/sresh-sl/welche-laufradgrossen-sind-verbaut",
+          "retrieved": "2027-01-01",
+          "quote": "The switch between the two setups is done via the flip chip on the rear triangle.",
+          "where": "Wheel setups FAQ",
+          "verifiedBy": {
+            "url": "https://service.propain-bikes.com/de_DE/sresh-sl/welche-laufradgrossen-sind-verbaut",
+            "retrieved": "2027-01-01",
+            "quote": "Die Umstellung zwischen den beiden Setups erfolgt über den Flip-Chip am Hinterbau.",
+            "where": "article body"
+          }
+        },
+        "sagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "No model-specific sag in the service FAQ. Propain's general guide (https://service.propain-bikes.com/en_EN/tutorials/-wie-stelle-ich-das-fahrwerk-meines-propain-richtig-ein-sag-zugstufe-druckstufe) gives only orientation values: 'Fork: approx. 15–20 % Sag Shock (Trail/Enduro): approx. 25–30 % Sag The model-specific recommendation for your bike can be found in the manual of your model in the Tech Archive .' The model's manual and exploded view (linked from https://service.propain-bikes.com/tech-archiv/tech-archiv) were not opened: robots.txt of docs.propain-bikes.com and media-eu.propain-bikes.com disallows Claude agents. www.propain-bikes.com answers with a bot check."
+        },
+        "forkSagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "No model-specific sag in the service FAQ. Propain's general guide (https://service.propain-bikes.com/en_EN/tutorials/-wie-stelle-ich-das-fahrwerk-meines-propain-richtig-ein-sag-zugstufe-druckstufe) gives only orientation values: 'Fork: approx. 15–20 % Sag Shock (Trail/Enduro): approx. 25–30 % Sag The model-specific recommendation for your bike can be found in the manual of your model in the Tech Archive .' The model's manual and exploded view (linked from https://service.propain-bikes.com/tech-archiv/tech-archiv) were not opened: robots.txt of docs.propain-bikes.com and media-eu.propain-bikes.com disallows Claude agents. www.propain-bikes.com answers with a bot check."
+        },
+        "shockMount": {
+          "value": null,
+          "status": "missing",
+          "note": "Mount type not named in the service FAQ. The model's manual and exploded view (linked from https://service.propain-bikes.com/tech-archiv/tech-archiv) were not opened: robots.txt of docs.propain-bikes.com and media-eu.propain-bikes.com disallows Claude agents. www.propain-bikes.com answers with a bot check."
+        },
+        "setupGuideUrl": {
+          "value": null,
+          "status": "missing",
+          "note": "Propain refers to the model's manual; not opened. The model's manual and exploded view (linked from https://service.propain-bikes.com/tech-archiv/tech-archiv) were not opened: robots.txt of docs.propain-bikes.com and media-eu.propain-bikes.com disallows Claude agents. www.propain-bikes.com answers with a bot check."
+        }
+      }
+    }
+  ]
+}

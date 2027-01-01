@@ -1,0 +1,1211 @@
+{
+  "maker": "rose",
+  "models": [
+    {
+      "id": "rose-scrub-dc",
+      "name": "Rose Scrub DC",
+      "modelYears": [],
+      "fields": {
+        "modelYear": {
+          "value": null,
+          "status": "missing",
+          "note": "No model year printed on the product pages; frame details PDF only carries a document version (V2026.04; owner's manual marked 2023-12)."
+        },
+        "rearTravelMm": {
+          "value": 200,
+          "status": "verified",
+          "url": "https://www.rosebikes.com/en/p/rose-scrub-dc-1-162511",
+          "retrieved": "2027-01-01",
+          "quote": "With its RockShox BoXXer dual-crown fork, 200 mm of front and rear travel and mullet wheel setup",
+          "where": "Scrub DC 1 page, FAQ \"Who is the Scrub DC 1 the right choice for?\"",
+          "note": "DC 2 and DC 3 pages also state 200 mm front and rear.",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/en/p/rose-scrub-dc-3-162513",
+            "retrieved": "2027-01-01",
+            "quote": "200 mm of front and rear travel",
+            "where": "DC 3 product page, FAQ"
+          }
+        },
+        "forkTravelMm": {
+          "value": 200,
+          "status": "verified",
+          "url": "https://www.rosebikes.com/en/p/rose-scrub-dc-1-162511",
+          "retrieved": "2027-01-01",
+          "quote": "With its RockShox BoXXer dual-crown fork, 200 mm of front and rear travel and mullet wheel setup",
+          "where": "Scrub DC 1 page, FAQ",
+          "note": "DC 2 and DC 3 pages also state 200 mm front and rear. Frame Details PDF gives the frame range \"TRAVEL FRONT 180 mm - 200 mm\".",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/en/p/rose-scrub-dc-3-162513",
+            "retrieved": "2027-01-01",
+            "quote": "RockShox Boxxer Ultimate, 200mm, red 29\" Boost, 200mm, 52mm Offset",
+            "where": "DC 3 product page, Fork"
+          }
+        },
+        "wheelSize": {
+          "value": "MX",
+          "status": "verified",
+          "url": "https://www.rosebikes.com/document/ROSE_SCRUB_Frame_Details_V202604.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "WHEEL SIZE 29 front, 27.5“ rear",
+          "where": "Frame Details PDF, \"Frame Interfaces\"",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/document/ROSE_SCRUB_Frame_Details_V202604.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "WHEEL SIZE 29 front, 27.5“ rear",
+            "where": "Frame Details PDF V2026.04, p. 6, Frame interfaces"
+          }
+        },
+        "sizes": {
+          "value": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "status": "verified",
+          "url": "https://www.rosebikes.com/document/ROSE_SCRUB_Frame_Details_V202604.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "SIZE S SIZE M SIZE L SIZE XL",
+          "where": "Frame Details PDF, geometry table",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/en/p/rose-scrub-dc-3-162513",
+            "retrieved": "2027-01-01",
+            "quote": "S\nBody height: 160 - 172 cm | M\nBody height: 170 - 182 cm | L\nBody height: 180 - 192 cm | XL\nBody height: 190 - 202 cm",
+            "where": "product page, size selector"
+          }
+        },
+        "shockEyeToEyeMm": {
+          "value": 225,
+          "status": "verified",
+          "url": "https://www.rosebikes.com/document/ROSE_SCRUB_Frame_Details_V202604.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "SHOCK LENGTH X STROKE 225 x 70/75 mm",
+          "where": "Frame Details PDF, \"Frame Interfaces\"",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/document/ROSE_SCRUB_Frame_Details_V202604.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "SHOCK LENGTH X STROKE 225 x 70/75 mm",
+            "where": "Frame Details PDF V2026.04, p. 6 (one Scrub frame document for all kits)"
+          }
+        },
+        "shockStrokeMm": {
+          "value": null,
+          "status": "missing",
+          "note": "Frame Details PDF prints two strokes without saying which build has which: \"SHOCK LENGTH X STROKE 225 x 70/75 mm\" (https://www.rosebikes.com/document/ROSE_SCRUB_Frame_Details_V202604.pdf). Product pages give no stroke."
+        },
+        "shockMount": {
+          "value": "trunnion",
+          "status": "verified",
+          "url": "https://www.rosebikes.com/document/ROSE_SCRUB_Bedienungsanleitung_DE-EN-NL-FR-IT_web.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "Shock mount Trunnion Mount",
+          "where": "Scrub owner's manual (2023-12), EN p. 36, torque table position D; Frame Details PDF also lists \"trunnion screw\"",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/document/ROSE_SCRUB_Bedienungsanleitung_DE-EN-NL-FR-IT_web.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "Shock mount Trunnion Mount 15 Nm",
+            "where": "Scrub manual, torque table, English section, p. 37"
+          }
+        },
+        "shockHardware": {
+          "value": "30x8 mm",
+          "status": "single",
+          "url": "https://www.rosebikes.com/document/ROSE_SCRUB_Frame_Details_V202604.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "SHOCK HARDWARE 30x8 mm",
+          "where": "Frame Details PDF, \"Frame Interfaces\""
+        },
+        "stockForkBySpec": {
+          "value": {
+            "DC 1": "RockShox Boxxer Rush RC, 200mm, schwarz matt 29\" Boost, 200mm, 52mm Offset",
+            "DC 2": "RockShox Boxxer Rush RC, 200mm, schwarz matt 29\" Boost, 200mm, 52mm Offset",
+            "DC 3": "RockShox Boxxer Ultimate, 200mm, red 29\" Boost, 200mm, 52mm Offset"
+          },
+          "status": "verified",
+          "url": "https://www.rosebikes.de/de/p/rose-scrub-dc-1-162511",
+          "retrieved": "2027-01-01",
+          "quote": "RockShox Boxxer Rush RC, 200mm, schwarz matt 29\" Boost, 200mm, 52mm Offset",
+          "where": "Product page, Features > Gabel / Fork",
+          "specQuotes": [
+            {
+              "spec": "DC 1",
+              "url": "https://www.rosebikes.de/de/p/rose-scrub-dc-1-162511",
+              "quote": "RockShox Boxxer Rush RC, 200mm, schwarz matt 29\" Boost, 200mm, 52mm Offset"
+            },
+            {
+              "spec": "DC 2",
+              "url": "https://www.rosebikes.de/de/p/rose-scrub-dc-2-162512",
+              "quote": "RockShox Boxxer Rush RC, 200mm, schwarz matt 29\" Boost, 200mm, 52mm Offset"
+            },
+            {
+              "spec": "DC 3",
+              "url": "https://www.rosebikes.com/en/p/rose-scrub-dc-3-162513",
+              "quote": "RockShox Boxxer Ultimate, 200mm, red 29\" Boost, 200mm, 52mm Offset"
+            }
+          ],
+          "note": "English DC 1 and DC 2 pages shorten this to \"RockShox Boxxer, 200mm, black matt\"; the German pages name the Rush RC. The English page prints only 'RockShox Boxxer' for DC 1 and DC 2; second pass confirmed 'Rush RC' for DC 1 on the German page.",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.de/de/p/rose-scrub-dc-1-162511",
+            "retrieved": "2027-01-01",
+            "quote": "RockShox Boxxer Rush RC, 200mm, schwarz matt 29\" Boost, 200mm, 52mm Offset"
+          }
+        },
+        "stockShockBySpec": {
+          "value": {
+            "DC 3": "Rock Shox Vivid Air Ultimate DH Shaft 30x8"
+          },
+          "status": "verified",
+          "url": "https://www.rosebikes.com/en/p/rose-scrub-dc-3-162513",
+          "retrieved": "2027-01-01",
+          "quote": "Rock Shox Vivid Air Ultimate DH Shaft 30x8",
+          "where": "Product page, Features > Rear Shock",
+          "specQuotes": [
+            {
+              "spec": "DC 3",
+              "url": "https://www.rosebikes.com/en/p/rose-scrub-dc-3-162513",
+              "quote": "Rock Shox Vivid Air Ultimate DH Shaft 30x8"
+            }
+          ],
+          "note": "DC 1 and DC 2 left out: no \"Rear Shock\" line under Features (EN and DE) and the texts disagree. DC 1 (https://www.rosebikes.com/en/p/rose-scrub-dc-1-162511): \"double bridge and coil shock\" and \"RockShox Super Deluxe Coil Select\" vs. \"the Vivid Select air shock and 200 mm of front and rear travel\" on the same page. DC 2: \"The new Vivid Select combines\" (https://www.rosebikes.com/en/p/rose-scrub-dc-2-162512) vs. \"dem RockShox Vivid Select+ Dämpfer\" (https://www.rosebikes.de/de/p/rose-scrub-dc-2-162512).",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/en/p/rose-scrub-dc-3-162513",
+            "retrieved": "2027-01-01",
+            "quote": "Rear Shock Rock Shox Vivid Air Ultimate DH Shaft 30x8",
+            "where": "product page, Features, Rear Shock"
+          }
+        },
+        "sagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "Two Rose documents disagree. 20-30: \"We recommend a SAG* of 15% - 20% on the suspension fork and 20% - 30% on the rear shock.\" (Scrub owner's manual, EN section 3.6, https://www.rosebikes.com/document/ROSE_SCRUB_Bedienungsanleitung_DE-EN-NL-FR-IT_web.pdf). 25-30: \"Damping: approx. 25–30% of the total travel\" (general MTB suspension guide linked from the Scrub support page, https://www.rosebikes.com/en/support/adjust-suspension)."
+        },
+        "forkSagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "Two Rose documents disagree. 15-20: \"We recommend a SAG* of 15% - 20% on the suspension fork and 20% - 30% on the rear shock.\" (Scrub owner's manual, EN section 3.6, https://www.rosebikes.com/document/ROSE_SCRUB_Bedienungsanleitung_DE-EN-NL-FR-IT_web.pdf). 20-25: \"Fork: approx. 20–25% of the total travel\" (general MTB suspension guide linked from the Scrub support page, https://www.rosebikes.com/en/support/adjust-suspension)."
+        },
+        "flipChip": {
+          "value": null,
+          "status": "missing",
+          "note": "No flip chip mentioned on the product pages or in the Frame Details PDF; no explicit statement that there is none. Head angle is adjusted by 1° with an angle headset."
+        },
+        "setupGuideUrl": {
+          "value": "https://www.rosebikes.com/document/ROSE_SCRUB_Bedienungsanleitung_DE-EN-NL-FR-IT_web.pdf",
+          "status": "single",
+          "url": "https://www.rosebikes.com/document/ROSE_SCRUB_Bedienungsanleitung_DE-EN-NL-FR-IT_web.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "3.6 Adjusting the suspension elements",
+          "where": "Owner's manual DE/EN/NL/FR/IT, EN section 3.6"
+        }
+      }
+    },
+    {
+      "id": "rose-scrub-sc",
+      "name": "Rose Scrub SC",
+      "modelYears": [],
+      "fields": {
+        "modelYear": {
+          "value": null,
+          "status": "missing",
+          "note": "No model year printed on the product pages; frame details PDF only carries a document version (V2026.04; owner's manual marked 2023-12)."
+        },
+        "rearTravelMm": {
+          "value": 190,
+          "status": "verified",
+          "url": "https://www.rosebikes.com/en/p/rose-scrub-sc-162514",
+          "retrieved": "2027-01-01",
+          "quote": "190 mm of front and rear travel, and mullet wheel setup",
+          "where": "Scrub SC page, FAQ",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/en/p/rose-scrub-sc-162514",
+            "retrieved": "2027-01-01",
+            "quote": "190 mm of front and rear travel",
+            "where": "product page, FAQ"
+          }
+        },
+        "forkTravelMm": {
+          "value": 190,
+          "status": "verified",
+          "url": "https://www.rosebikes.com/en/p/rose-scrub-sc-162514",
+          "retrieved": "2027-01-01",
+          "quote": "190 mm of front and rear travel, and mullet wheel setup",
+          "where": "Scrub SC page, FAQ; also Features > Fork",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/en/p/rose-scrub-sc-162514",
+            "retrieved": "2027-01-01",
+            "quote": "Rock Shox ZEB SELECT CHARGER RC 190mm, black matt 29\" Boost, 190mm, 51mm Offset",
+            "where": "product page, Fork"
+          }
+        },
+        "wheelSize": {
+          "value": "MX",
+          "status": "verified",
+          "url": "https://www.rosebikes.com/document/ROSE_SCRUB_Frame_Details_V202604.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "WHEEL SIZE 29 front, 27.5“ rear",
+          "where": "Frame Details PDF, \"Frame Interfaces\"",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/document/ROSE_SCRUB_Frame_Details_V202604.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "WHEEL SIZE 29 front, 27.5“ rear",
+            "where": "Frame Details PDF V2026.04, p. 6, Frame interfaces"
+          }
+        },
+        "sizes": {
+          "value": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "status": "verified",
+          "url": "https://www.rosebikes.com/document/ROSE_SCRUB_Frame_Details_V202604.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "SIZE S SIZE M SIZE L SIZE XL",
+          "where": "Frame Details PDF, geometry table",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/en/p/rose-scrub-sc-162514",
+            "retrieved": "2027-01-01",
+            "quote": "S\nBody height: 160 - 172 cm | M\nBody height: 170 - 182 cm | L\nBody height: 180 - 192 cm | XL\nBody height: 190 - 202 cm",
+            "where": "product page, size selector"
+          }
+        },
+        "shockEyeToEyeMm": {
+          "value": 225,
+          "status": "verified",
+          "url": "https://www.rosebikes.com/document/ROSE_SCRUB_Frame_Details_V202604.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "SHOCK LENGTH X STROKE 225 x 70/75 mm",
+          "where": "Frame Details PDF, \"Frame Interfaces\"",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/document/ROSE_SCRUB_Frame_Details_V202604.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "SHOCK LENGTH X STROKE 225 x 70/75 mm",
+            "where": "Frame Details PDF V2026.04, p. 6 (one Scrub frame document for all kits)"
+          }
+        },
+        "shockStrokeMm": {
+          "value": null,
+          "status": "missing",
+          "note": "Frame Details PDF prints two strokes without saying which build has which: \"SHOCK LENGTH X STROKE 225 x 70/75 mm\" (https://www.rosebikes.com/document/ROSE_SCRUB_Frame_Details_V202604.pdf). Product pages give no stroke."
+        },
+        "shockMount": {
+          "value": "trunnion",
+          "status": "verified",
+          "url": "https://www.rosebikes.com/document/ROSE_SCRUB_Bedienungsanleitung_DE-EN-NL-FR-IT_web.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "Shock mount Trunnion Mount",
+          "where": "Scrub owner's manual (2023-12), EN p. 36, torque table position D; Frame Details PDF also lists \"trunnion screw\"",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/document/ROSE_SCRUB_Bedienungsanleitung_DE-EN-NL-FR-IT_web.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "Shock mount Trunnion Mount 15 Nm",
+            "where": "Scrub manual, torque table, English section, p. 37"
+          }
+        },
+        "shockHardware": {
+          "value": "30x8 mm",
+          "status": "single",
+          "url": "https://www.rosebikes.com/document/ROSE_SCRUB_Frame_Details_V202604.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "SHOCK HARDWARE 30x8 mm",
+          "where": "Frame Details PDF, \"Frame Interfaces\""
+        },
+        "stockForkBySpec": {
+          "value": {
+            "SC": "Rock Shox ZEB SELECT CHARGER RC 190mm, black matt 29\" Boost, 190mm, 51mm Offset"
+          },
+          "status": "verified",
+          "url": "https://www.rosebikes.com/en/p/rose-scrub-sc-162514",
+          "retrieved": "2027-01-01",
+          "quote": "Rock Shox ZEB SELECT CHARGER RC 190mm, black matt 29\" Boost, 190mm, 51mm Offset",
+          "where": "Product page, Features > Fork",
+          "specQuotes": [
+            {
+              "spec": "SC",
+              "url": "https://www.rosebikes.com/en/p/rose-scrub-sc-162514",
+              "quote": "Rock Shox ZEB SELECT CHARGER RC 190mm, black matt 29\" Boost, 190mm, 51mm Offset"
+            }
+          ],
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/en/p/rose-scrub-sc-162514",
+            "retrieved": "2027-01-01",
+            "quote": "Fork Rock Shox ZEB SELECT CHARGER RC 190mm, black matt 29\" Boost, 190mm, 51mm Offset",
+            "where": "product page, Features, Fork"
+          }
+        },
+        "stockShockBySpec": {
+          "value": {
+            "SC": "Rock Shox Vivid Select"
+          },
+          "status": "verified",
+          "url": "https://www.rosebikes.com/en/p/rose-scrub-sc-162514",
+          "retrieved": "2027-01-01",
+          "quote": "Rock Shox Vivid Select",
+          "where": "Product page, Features > Rear Shock",
+          "specQuotes": [
+            {
+              "spec": "SC",
+              "url": "https://www.rosebikes.com/en/p/rose-scrub-sc-162514",
+              "quote": "Rock Shox Vivid Select"
+            }
+          ],
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/en/p/rose-scrub-sc-162514",
+            "retrieved": "2027-01-01",
+            "quote": "Rear Shock Rock Shox Vivid Select",
+            "where": "product page, Features, Rear Shock"
+          }
+        },
+        "sagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "Two Rose documents disagree. 20-30: \"We recommend a SAG* of 15% - 20% on the suspension fork and 20% - 30% on the rear shock.\" (Scrub owner's manual, EN section 3.6, https://www.rosebikes.com/document/ROSE_SCRUB_Bedienungsanleitung_DE-EN-NL-FR-IT_web.pdf). 25-30: \"Damping: approx. 25–30% of the total travel\" (general MTB suspension guide linked from the Scrub support page, https://www.rosebikes.com/en/support/adjust-suspension)."
+        },
+        "forkSagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "Two Rose documents disagree. 15-20: \"We recommend a SAG* of 15% - 20% on the suspension fork and 20% - 30% on the rear shock.\" (Scrub owner's manual, EN section 3.6, https://www.rosebikes.com/document/ROSE_SCRUB_Bedienungsanleitung_DE-EN-NL-FR-IT_web.pdf). 20-25: \"Fork: approx. 20–25% of the total travel\" (general MTB suspension guide linked from the Scrub support page, https://www.rosebikes.com/en/support/adjust-suspension)."
+        },
+        "flipChip": {
+          "value": null,
+          "status": "missing",
+          "note": "No flip chip mentioned on the product pages or in the Frame Details PDF; no explicit statement that there is none. Head angle is adjusted by 1° with an angle headset."
+        },
+        "setupGuideUrl": {
+          "value": "https://www.rosebikes.com/document/ROSE_SCRUB_Bedienungsanleitung_DE-EN-NL-FR-IT_web.pdf",
+          "status": "single",
+          "url": "https://www.rosebikes.com/document/ROSE_SCRUB_Bedienungsanleitung_DE-EN-NL-FR-IT_web.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "3.6 Adjusting the suspension elements",
+          "where": "Owner's manual DE/EN/NL/FR/IT, EN section 3.6"
+        }
+      }
+    },
+    {
+      "id": "rose-file-plus",
+      "name": "Rose File Plus (70, XT, X0)",
+      "modelYears": [],
+      "fields": {
+        "modelYear": {
+          "value": null,
+          "status": "missing",
+          "note": "No model year printed on the product pages; frame details PDF only carries a document version (V2026.04; owner's manual marked 2025-07)."
+        },
+        "rearTravelMm": {
+          "value": 140,
+          "status": "verified",
+          "url": "https://www.rosebikes.com/en/p/rose-file-plus-70-2725992",
+          "retrieved": "2027-01-01",
+          "quote": "150/140 mm suspension travel - optimum balance for climbing efficiency and trail performance",
+          "where": "File Plus 70 page, Details; 70, XT and X0 also print 140mm in the Rear Shock line",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.de/de/p/rose-file-plus-70-2725992",
+            "retrieved": "2027-01-01",
+            "quote": "mit 150 mm Federweg vorne und 140 mm hinten",
+            "where": "File Plus 70 product page (rosebikes.de), FAQ"
+          }
+        },
+        "forkTravelMm": {
+          "value": 150,
+          "status": "verified",
+          "url": "https://www.rosebikes.com/en/p/rose-file-plus-70-2725992",
+          "retrieved": "2027-01-01",
+          "quote": "150/140 mm suspension travel - optimum balance for climbing efficiency and trail performance",
+          "where": "File Plus 70 page, Details; 70, XT and X0 also print 150mm in the Fork line",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/en/p/rose-file-plus-x0-2725995",
+            "retrieved": "2027-01-01",
+            "quote": "Rock Shox Lyrik Ultimate C3.1 RC2 15x110 MxlSte DA+ 1.8, shiny black 29\" Boost, 150mm, 44mm Offset",
+            "where": "X0 product page, Fork"
+          }
+        },
+        "wheelSize": {
+          "value": "29",
+          "status": "verified",
+          "url": "https://www.rosebikes.com/document/ROSE_File_Plus_Frame_Details_V202604.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "WHEEL SIZE 29 front and rear",
+          "where": "Frame Details PDF, \"Frame Interfaces\"",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/document/ROSE_File_Plus_Frame_Details_V202604.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "WHEEL SIZE 29 front and rear",
+            "where": "Frame Details PDF, p. 7, Frame interfaces"
+          }
+        },
+        "sizes": {
+          "value": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "status": "verified",
+          "url": "https://www.rosebikes.com/document/ROSE_File_Plus_Frame_Details_V202604.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "SIZE S SIZE M SIZE L SIZE XL",
+          "where": "Frame Details PDF, geometry table",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/en/p/rose-file-plus-x0-2725995",
+            "retrieved": "2027-01-01",
+            "quote": "S\nBody height: 160 - 172 cm | M\nBody height: 170 - 182 cm | L\nBody height: 180 - 192 cm | XL\nBody height: 190 - 202 cm",
+            "where": "product page, size selector"
+          }
+        },
+        "shockEyeToEyeMm": {
+          "value": 210,
+          "status": "verified",
+          "url": "https://www.rosebikes.com/document/ROSE_File_Plus_Frame_Details_V202604.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "SHOCK LENGTH X STROKE 210 x 55mm",
+          "where": "Frame Details PDF, \"Frame Interfaces\"",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/document/ROSE_File_Plus_Frame_Details_V202604.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "SHOCK LENGTH X STROKE 210 x 55mm",
+            "where": "Frame Details PDF V2026.04, p. 7"
+          }
+        },
+        "shockStrokeMm": {
+          "value": 55,
+          "status": "verified",
+          "url": "https://www.rosebikes.com/document/ROSE_File_Plus_Frame_Details_V202604.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "SHOCK LENGTH X STROKE 210 x 55mm",
+          "where": "Frame Details PDF, \"Frame Interfaces\"",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/document/ROSE_File_Plus_Frame_Details_V202604.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "SHOCK LENGTH X STROKE 210 x 55mm",
+            "where": "Frame Details PDF V2026.04, p. 7"
+          }
+        },
+        "shockMount": {
+          "value": null,
+          "status": "missing",
+          "note": "Mount type not named; Frame Details PDF only gives \"SHOCK HARDWARE 8 x 25 mm front, 8 x 15 mm rear\"."
+        },
+        "shockHardware": {
+          "value": "8 x 25 mm front, 8 x 15 mm rear",
+          "status": "single",
+          "url": "https://www.rosebikes.com/document/ROSE_File_Plus_Frame_Details_V202604.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "SHOCK HARDWARE 8 x 25 mm front, 8 x 15 mm rear",
+          "where": "Frame Details PDF, \"Frame Interfaces\""
+        },
+        "stockForkBySpec": {
+          "value": {
+            "70": "Rock Shox Lyrik Select Char RC 15x110 MxlSte DA+ 1.8Tap black matt 29\" Boost, 150mm, 44mm Offset",
+            "XT": "Rock Shox Lyrik Select+ C3.1 RC2, black matt 29\" Boost, 150mm, 44mm Offset",
+            "X0": "Rock Shox Lyrik Ultimate C3.1 RC2 15x110 MxlSte DA+ 1.8, shiny black 29\" Boost, 150mm, 44mm Offset"
+          },
+          "status": "verified",
+          "url": "https://www.rosebikes.com/en/p/rose-file-plus-70-2725992",
+          "retrieved": "2027-01-01",
+          "quote": "Rock Shox Lyrik Select Char RC 15x110 MxlSte DA+ 1.8Tap black matt 29\" Boost, 150mm, 44mm Offset",
+          "where": "Product page, Features > Fork",
+          "specQuotes": [
+            {
+              "spec": "70",
+              "url": "https://www.rosebikes.com/en/p/rose-file-plus-70-2725992",
+              "quote": "Rock Shox Lyrik Select Char RC 15x110 MxlSte DA+ 1.8Tap black matt 29\" Boost, 150mm, 44mm Offset"
+            },
+            {
+              "spec": "XT",
+              "url": "https://www.rosebikes.com/en/p/rose-file-plus-xt-2725993",
+              "quote": "Rock Shox Lyrik Select+ C3.1 RC2, black matt 29\" Boost, 150mm, 44mm Offset"
+            },
+            {
+              "spec": "X0",
+              "url": "https://www.rosebikes.com/en/p/rose-file-plus-x0-2725995",
+              "quote": "Rock Shox Lyrik Ultimate C3.1 RC2 15x110 MxlSte DA+ 1.8, shiny black 29\" Boost, 150mm, 44mm Offset"
+            }
+          ],
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/en/p/rose-file-plus-70-2725992",
+            "retrieved": "2027-01-01",
+            "quote": "Fork Rock Shox Lyrik Select Char RC 15x110 MxlSte DA+ 1.8Tap black matt 29\" Boost, 150mm, 44mm Offset | Fork Rock Shox Lyrik Select+ C3.1 RC2, black matt 29\" Boost, 150mm, 44mm Offset | Fork Rock Shox Lyrik Ultimate C3.1 RC2 15x110 MxlSte DA+ 1.8, shiny black 29\" Boost, 150mm, 44mm Offset",
+            "where": "product page, Features, Fork"
+          }
+        },
+        "stockShockBySpec": {
+          "value": {
+            "70": "Rock Shox Deluxe Select RC2T, 140mm, 210x55",
+            "X0": "Rock Shox Super Deluxe Ultimate RC2T, 140mm, 210x55"
+          },
+          "status": "verified",
+          "url": "https://www.rosebikes.com/en/p/rose-file-plus-70-2725992",
+          "retrieved": "2027-01-01",
+          "quote": "Rock Shox Deluxe Select RC2T, 140mm, 210x55,",
+          "where": "Product page, Features > Rear Shock",
+          "specQuotes": [
+            {
+              "spec": "70",
+              "url": "https://www.rosebikes.com/en/p/rose-file-plus-70-2725992",
+              "quote": "Rock Shox Deluxe Select RC2T, 140mm, 210x55,"
+            },
+            {
+              "spec": "X0",
+              "url": "https://www.rosebikes.com/en/p/rose-file-plus-x0-2725995",
+              "quote": "Rock Shox Super Deluxe Ultimate RC2T, 140mm, 210x55,"
+            }
+          ],
+          "note": "XT left out, Rose disagrees with itself: Features \"Rock Shox Deluxe Select+ RC2T, 140mm, 210x55,\" (https://www.rosebikes.com/en/p/rose-file-plus-xt-2725993) vs. text \"RockShox Super Deluxe Select+ mit 140 mm Federweg\" (https://www.rosebikes.de/de/p/rose-file-plus-xt-2725993).",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/en/p/rose-file-plus-70-2725992",
+            "retrieved": "2027-01-01",
+            "quote": "Rear Shock Rock Shox Deluxe Select RC2T, 140mm, 210x55, | Rear Shock Rock Shox Super Deluxe Ultimate RC2T, 140mm, 210x55,",
+            "where": "product page, Features, Rear Shock"
+          }
+        },
+        "sagPercent": {
+          "value": [
+            25,
+            30
+          ],
+          "status": "single",
+          "url": "https://www.rosebikes.com/en/support/adjust-suspension",
+          "retrieved": "2027-01-01",
+          "quote": "Damping: approx. 25–30% of the total travel",
+          "where": "\"1. Basic setup: Tyre Pressure / SAG\"",
+          "note": "Rose's general MTB suspension guide, not model-specific; 'Damping' stands for the rear shock. The File Plus owner's manual (2025-07) gives no sag."
+        },
+        "forkSagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "No model-specific value. Two general Rose guides differ: 'Fork: approx. 20–25% of the total travel' (https://www.rosebikes.com/en/support/adjust-suspension) vs. 'The distance between the seal and the rubber ring tells you your sag, which should be 20-30% of your overall travel.' (https://www.rosebikes.com/en/magazine/tutorials/setting-up-the-fork-and-shock)."
+        },
+        "flipChip": {
+          "value": null,
+          "status": "missing",
+          "note": "No flip chip mentioned on the product pages or in the Frame Details PDF; no explicit statement that there is none. Head angle 64° / 65° is adjusted with an angle headset."
+        },
+        "setupGuideUrl": {
+          "value": "https://www.rosebikes.com/en/support/adjust-suspension",
+          "status": "single",
+          "url": "https://www.rosebikes.com/en/support/adjust-suspension",
+          "retrieved": "2027-01-01",
+          "quote": "How to Adjust Your MTB Suspension: A Step by Step Guide",
+          "where": "Support page title",
+          "note": "General MTB guide; the owner's manual https://www.rosebikes.de/document/ROSE_File_Plus_Betriebsanleitung_DE-EN-NL-FR_web.pdf has no suspension setup values."
+        }
+      }
+    },
+    {
+      "id": "rose-file-plus-xtr-sl",
+      "name": "Rose File Plus XTR SL",
+      "modelYears": [],
+      "fields": {
+        "modelYear": {
+          "value": null,
+          "status": "missing",
+          "note": "No model year printed on the product pages; frame details PDF only carries a document version (V2026.04; owner's manual marked 2025-07)."
+        },
+        "rearTravelMm": {
+          "value": 130,
+          "status": "verified",
+          "url": "https://www.rosebikes.com/en/p/rose-file-plus-xtr-sl-2725996",
+          "retrieved": "2027-01-01",
+          "quote": "Fox Float Factory, 2pos Evol LV, 130mm, 210x50, black 210x50",
+          "where": "Product page, Features > Rear Shock; German page text: \"140/130 mm Federweg\"",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.de/de/p/rose-file-plus-xtr-2725996",
+            "retrieved": "2027-01-01",
+            "quote": "- 140/130 mm Federweg für ein sportliches, direktes Fahrgefühl",
+            "where": "product page (rosebikes.de; same product 2725996, named \"File Plus XTR\" there)"
+          }
+        },
+        "forkTravelMm": {
+          "value": 140,
+          "status": "verified",
+          "url": "https://www.rosebikes.com/en/p/rose-file-plus-xtr-sl-2725996",
+          "retrieved": "2027-01-01",
+          "quote": "Fox Float SL F-S Grip X HSC 1.5 black 29\", 140mm travel",
+          "where": "Product page, Features > Fork",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/en/p/rose-file-plus-xtr-sl-2725996",
+            "retrieved": "2027-01-01",
+            "quote": "Fox Float SL F-S Grip X HSC 1.5 black 29\", 140mm travel",
+            "where": "product page, Fork"
+          }
+        },
+        "wheelSize": {
+          "value": "29",
+          "status": "verified",
+          "url": "https://www.rosebikes.com/document/ROSE_File_Plus_Frame_Details_V202604.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "WHEEL SIZE 29 front and rear",
+          "where": "Frame Details PDF, \"Frame Interfaces\"",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/document/ROSE_File_Plus_Frame_Details_V202604.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "WHEEL SIZE 29 front and rear",
+            "where": "Frame Details PDF, p. 7, Frame interfaces"
+          }
+        },
+        "sizes": {
+          "value": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "status": "verified",
+          "url": "https://www.rosebikes.com/document/ROSE_File_Plus_Frame_Details_V202604.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "SIZE S SIZE M SIZE L SIZE XL",
+          "where": "Frame Details PDF, geometry table",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/en/p/rose-file-plus-xtr-sl-2725996",
+            "retrieved": "2027-01-01",
+            "quote": "S\nBody height: 160 - 172 cm | M\nBody height: 170 - 182 cm | L\nBody height: 180 - 192 cm | XL\nBody height: 190 - 202 cm",
+            "where": "product page, size selector"
+          }
+        },
+        "shockEyeToEyeMm": {
+          "value": 210,
+          "status": "verified",
+          "url": "https://www.rosebikes.com/en/p/rose-file-plus-xtr-sl-2725996",
+          "retrieved": "2027-01-01",
+          "quote": "Fox Float Factory, 2pos Evol LV, 130mm, 210x50, black 210x50",
+          "where": "Product page, Features > Rear Shock",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/en/p/rose-file-plus-xtr-sl-2725996",
+            "retrieved": "2027-01-01",
+            "quote": "Fox Float Factory, 2pos Evol LV, 130mm, 210x50, black 210x50",
+            "where": "product page, Rear Shock"
+          }
+        },
+        "shockStrokeMm": {
+          "value": null,
+          "status": "conflict",
+          "candidates": [
+            {
+              "value": 50,
+              "url": "https://www.rosebikes.com/en/p/rose-file-plus-xtr-sl-2725996",
+              "quote": "Fox Float Factory, 2pos Evol LV, 130mm, 210x50, black 210x50"
+            },
+            {
+              "value": 55,
+              "url": "https://www.rosebikes.com/document/ROSE_File_Plus_Frame_Details_V202604.pdf",
+              "quote": "SHOCK LENGTH X STROKE 210 x 55mm"
+            }
+          ],
+          "issue": "https://github.com/sunra-stardust/suspension-setup/issues/31"
+        },
+        "shockMount": {
+          "value": null,
+          "status": "missing",
+          "note": "Mount type not named; Frame Details PDF only gives \"SHOCK HARDWARE 8 x 25 mm front, 8 x 15 mm rear\"."
+        },
+        "shockHardware": {
+          "value": "8 x 25 mm front, 8 x 15 mm rear",
+          "status": "single",
+          "url": "https://www.rosebikes.com/document/ROSE_File_Plus_Frame_Details_V202604.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "SHOCK HARDWARE 8 x 25 mm front, 8 x 15 mm rear",
+          "where": "Frame Details PDF, \"Frame Interfaces\""
+        },
+        "stockForkBySpec": {
+          "value": {
+            "XTR SL": "Fox Float SL F-S Grip X HSC 1.5 black 29\", 140mm travel"
+          },
+          "status": "verified",
+          "url": "https://www.rosebikes.com/en/p/rose-file-plus-xtr-sl-2725996",
+          "retrieved": "2027-01-01",
+          "quote": "Fox Float SL F-S Grip X HSC 1.5 black 29\", 140mm travel",
+          "where": "Product page, Features > Fork",
+          "specQuotes": [
+            {
+              "spec": "XTR SL",
+              "url": "https://www.rosebikes.com/en/p/rose-file-plus-xtr-sl-2725996",
+              "quote": "Fox Float SL F-S Grip X HSC 1.5 black 29\", 140mm travel"
+            }
+          ],
+          "note": "German page text calls it \"FOX 36 SL Factory\".",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/en/p/rose-file-plus-xtr-sl-2725996",
+            "retrieved": "2027-01-01",
+            "quote": "Fork Fox Float SL F-S Grip X HSC 1.5 black 29\", 140mm travel",
+            "where": "product page, Features, Fork"
+          }
+        },
+        "stockShockBySpec": {
+          "value": {
+            "XTR SL": "Fox Float Factory, 2pos Evol LV, 130mm, 210x50, black 210x50"
+          },
+          "status": "verified",
+          "url": "https://www.rosebikes.com/en/p/rose-file-plus-xtr-sl-2725996",
+          "retrieved": "2027-01-01",
+          "quote": "Fox Float Factory, 2pos Evol LV, 130mm, 210x50, black 210x50",
+          "where": "Product page, Features > Rear Shock",
+          "specQuotes": [
+            {
+              "spec": "XTR SL",
+              "url": "https://www.rosebikes.com/en/p/rose-file-plus-xtr-sl-2725996",
+              "quote": "Fox Float Factory, 2pos Evol LV, 130mm, 210x50, black 210x50"
+            }
+          ],
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/en/p/rose-file-plus-xtr-sl-2725996",
+            "retrieved": "2027-01-01",
+            "quote": "Rear Shock Fox Float Factory, 2pos Evol LV, 130mm, 210x50, black 210x50",
+            "where": "product page, Features, Rear Shock"
+          }
+        },
+        "sagPercent": {
+          "value": [
+            25,
+            30
+          ],
+          "status": "single",
+          "url": "https://www.rosebikes.com/en/support/adjust-suspension",
+          "retrieved": "2027-01-01",
+          "quote": "Damping: approx. 25–30% of the total travel",
+          "where": "\"1. Basic setup: Tyre Pressure / SAG\"",
+          "note": "Rose's general MTB suspension guide, not model-specific; 'Damping' stands for the rear shock. The File Plus owner's manual (2025-07) gives no sag."
+        },
+        "forkSagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "No model-specific value. Two general Rose guides differ: 'Fork: approx. 20–25% of the total travel' (https://www.rosebikes.com/en/support/adjust-suspension) vs. 'The distance between the seal and the rubber ring tells you your sag, which should be 20-30% of your overall travel.' (https://www.rosebikes.com/en/magazine/tutorials/setting-up-the-fork-and-shock)."
+        },
+        "flipChip": {
+          "value": null,
+          "status": "missing",
+          "note": "No flip chip mentioned on the product pages or in the Frame Details PDF; no explicit statement that there is none. Head angle 64° / 65° is adjusted with an angle headset."
+        },
+        "setupGuideUrl": {
+          "value": "https://www.rosebikes.com/en/support/adjust-suspension",
+          "status": "single",
+          "url": "https://www.rosebikes.com/en/support/adjust-suspension",
+          "retrieved": "2027-01-01",
+          "quote": "How to Adjust Your MTB Suspension: A Step by Step Guide",
+          "where": "Support page title",
+          "note": "General MTB guide; the owner's manual https://www.rosebikes.de/document/ROSE_File_Plus_Betriebsanleitung_DE-EN-NL-FR_web.pdf has no suspension setup values."
+        }
+      }
+    },
+    {
+      "id": "rose-slab-plus",
+      "name": "Rose Slab Plus",
+      "modelYears": [],
+      "fields": {
+        "modelYear": {
+          "value": null,
+          "status": "missing",
+          "note": "No model year printed on the product pages; frame details PDF only carries a document version (V2026.06; owner's manual marked 2025-09)."
+        },
+        "rearTravelMm": {
+          "value": 160,
+          "status": "verified",
+          "url": "https://www.rosebikes.de/de/p/rose-slab-plus-70-2726026",
+          "retrieved": "2027-01-01",
+          "quote": "Der RockShox Super Deluxe Select RT ermöglicht 160 mm Federweg am Heck",
+          "where": "German Slab Plus 70 page, highlights; the XT and X0 pages state the same 160 mm",
+          "note": "English product pages and Frame Details PDF print no rear travel.",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.de/de/p/rose-slab-plus-70-2726026",
+            "retrieved": "2027-01-01",
+            "quote": "Der RockShox Super Deluxe Select RT ermöglicht 160 mm Federweg am Heck",
+            "where": "Slab Plus 70 product page (rosebikes.de)"
+          }
+        },
+        "forkTravelMm": {
+          "value": 170,
+          "status": "verified",
+          "url": "https://www.rosebikes.com/en/p/rose-slab-plus-70-2726026",
+          "retrieved": "2027-01-01",
+          "quote": "Rock Shox Domain Gold R 15x110 MxlSte DA 1.8T black matt 29\" Boost, 170mm, 44mm Offset",
+          "where": "Product page, Features > Fork; X0 page also 170mm; German XT page text \"FOX 38 Performance mit 170 mm Federweg\"",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/en/p/rose-slab-plus-x0-2726028",
+            "retrieved": "2027-01-01",
+            "quote": "Rock Shox Zeb Ulimate Char.3.1 shiny black 29\" Boost, 170mm, 44mm Offset",
+            "where": "X0 product page, Fork"
+          }
+        },
+        "wheelSize": {
+          "value": "29",
+          "status": "verified",
+          "url": "https://www.rosebikes.com/document/Rose_Slab_Plus_Frame_Details_V202606_1.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "WHEEL SIZE 29 front and rear",
+          "where": "Frame Details PDF, \"Frame Interfaces\"",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/document/Rose_Slab_Plus_Frame_Details_V202606_1.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "WHEEL SIZE 29 front and rear",
+            "where": "Frame Details PDF, p. 7, Frame interfaces"
+          }
+        },
+        "sizes": {
+          "value": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "status": "verified",
+          "url": "https://www.rosebikes.com/document/Rose_Slab_Plus_Frame_Details_V202606_1.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "SIZE S SIZE M SIZE L SIZE XL",
+          "where": "Frame Details PDF, geometry table",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/en/p/rose-slab-plus-x0-2726028",
+            "retrieved": "2027-01-01",
+            "quote": "S\nBody height: 160 - 175 cm | M\nBody height: 170 - 185 cm | L\nBody height: 180 - 195 cm | XL\nBody height: 190 - 205 cm",
+            "where": "product page, size selector"
+          }
+        },
+        "shockEyeToEyeMm": {
+          "value": 205,
+          "status": "verified",
+          "url": "https://www.rosebikes.com/document/Rose_Slab_Plus_Frame_Details_V202606_1.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "SHOCK LENGTH X STROKE 205 x 65 mm",
+          "where": "Frame Details PDF, \"Frame Interfaces\"",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/document/Rose_Slab_Plus_Frame_Details_V202606_1.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "SHOCK LENGTH X STROKE 205 x 65 mm",
+            "where": "Frame Details PDF V2026.06, p. 7"
+          }
+        },
+        "shockStrokeMm": {
+          "value": 65,
+          "status": "verified",
+          "url": "https://www.rosebikes.com/document/Rose_Slab_Plus_Frame_Details_V202606_1.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "SHOCK LENGTH X STROKE 205 x 65 mm",
+          "where": "Frame Details PDF, \"Frame Interfaces\"",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/document/Rose_Slab_Plus_Frame_Details_V202606_1.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "SHOCK LENGTH X STROKE 205 x 65 mm",
+            "where": "Frame Details PDF V2026.06, p. 7"
+          }
+        },
+        "shockMount": {
+          "value": "trunnion",
+          "status": "verified",
+          "url": "https://www.rosebikes.com/document/Rose_Slab_Plus_Frame_Details_V202606_1.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "SHOCK HARDWARE Trunnion Mount / Ø8 x 30 mm",
+          "where": "Frame Details PDF, \"Frame Interfaces\"",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/document/Rose_Slab_Plus_Frame_Details_V202606_1.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "SHOCK HARDWARE Trunnion Mount / Ø8 x 30 mm",
+            "where": "Frame Details PDF V2026.06, p. 7"
+          }
+        },
+        "shockHardware": {
+          "value": "Trunnion Mount / Ø8 x 30 mm",
+          "status": "single",
+          "url": "https://www.rosebikes.com/document/Rose_Slab_Plus_Frame_Details_V202606_1.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "SHOCK HARDWARE Trunnion Mount / Ø8 x 30 mm",
+          "where": "Frame Details PDF, \"Frame Interfaces\""
+        },
+        "stockForkBySpec": {
+          "value": {
+            "70": "Rock Shox Domain Gold R 15x110 MxlSte DA 1.8T black matt 29\" Boost, 170mm, 44mm Offset",
+            "XT": "Fox Float 38 Performance Grip 3 Pos.",
+            "X0": "Rock Shox Zeb Ulimate Char.3.1 shiny black 29\" Boost, 170mm, 44mm Offset"
+          },
+          "status": "verified",
+          "url": "https://www.rosebikes.com/en/p/rose-slab-plus-70-2726026",
+          "retrieved": "2027-01-01",
+          "quote": "Rock Shox Domain Gold R 15x110 MxlSte DA 1.8T black matt 29\" Boost, 170mm, 44mm Offset",
+          "where": "Product page, Features > Fork",
+          "specQuotes": [
+            {
+              "spec": "70",
+              "url": "https://www.rosebikes.com/en/p/rose-slab-plus-70-2726026",
+              "quote": "Rock Shox Domain Gold R 15x110 MxlSte DA 1.8T black matt 29\" Boost, 170mm, 44mm Offset"
+            },
+            {
+              "spec": "XT",
+              "url": "https://www.rosebikes.com/en/p/rose-slab-plus-xt-2726027",
+              "quote": "Fox Float 38 Performance Grip 3 Pos."
+            },
+            {
+              "spec": "X0",
+              "url": "https://www.rosebikes.com/en/p/rose-slab-plus-x0-2726028",
+              "quote": "Rock Shox Zeb Ulimate Char.3.1 shiny black 29\" Boost, 170mm, 44mm Offset"
+            }
+          ],
+          "note": "\"Ulimate\" is Rose's typo.",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/en/p/rose-slab-plus-70-2726026",
+            "retrieved": "2027-01-01",
+            "quote": "Fork Rock Shox Domain Gold R 15x110 MxlSte DA 1.8T black matt 29\" Boost, 170mm, 44mm Offset | Fork Fox Float 38 Performance Grip 3 Pos. | Fork Rock Shox Zeb Ulimate Char.3.1 shiny black 29\" Boost, 170mm, 44mm Offset",
+            "where": "product page, Features, Fork"
+          }
+        },
+        "stockShockBySpec": {
+          "value": {
+            "70": "Rock Shox Superdeluxe Select RT",
+            "XT": "Fox Float X2",
+            "X0": "Rock Shox Vivid Ultimate RT 205x65"
+          },
+          "status": "verified",
+          "url": "https://www.rosebikes.com/en/p/rose-slab-plus-70-2726026",
+          "retrieved": "2027-01-01",
+          "quote": "Rock Shox Superdeluxe Select RT",
+          "where": "Product page, Features > Rear Shock",
+          "specQuotes": [
+            {
+              "spec": "70",
+              "url": "https://www.rosebikes.com/en/p/rose-slab-plus-70-2726026",
+              "quote": "Rock Shox Superdeluxe Select RT"
+            },
+            {
+              "spec": "XT",
+              "url": "https://www.rosebikes.com/en/p/rose-slab-plus-xt-2726027",
+              "quote": "Fox Float X2"
+            },
+            {
+              "spec": "X0",
+              "url": "https://www.rosebikes.com/en/p/rose-slab-plus-x0-2726028",
+              "quote": "Rock Shox Vivid Ultimate RT 205x65"
+            }
+          ],
+          "note": "German XT page text: \"FOX Float X2 Performance\".",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/en/p/rose-slab-plus-70-2726026",
+            "retrieved": "2027-01-01",
+            "quote": "Rear Shock Rock Shox Superdeluxe Select RT | Rear Shock Fox Float X2 | Rear Shock Rock Shox Vivid Ultimate RT 205x65",
+            "where": "product page, Features, Rear Shock"
+          }
+        },
+        "sagPercent": {
+          "value": [
+            25,
+            30
+          ],
+          "status": "single",
+          "url": "https://www.rosebikes.com/en/support/adjust-suspension",
+          "retrieved": "2027-01-01",
+          "quote": "Damping: approx. 25–30% of the total travel",
+          "where": "\"1. Basic setup: Tyre Pressure / SAG\"",
+          "note": "Rose's general MTB suspension guide, not model-specific; 'Damping' stands for the rear shock. The Slab Plus owner's manual (2025-09) gives no sag."
+        },
+        "forkSagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "No model-specific value. Two general Rose guides differ: 'Fork: approx. 20–25% of the total travel' (https://www.rosebikes.com/en/support/adjust-suspension) vs. 'The distance between the seal and the rubber ring tells you your sag, which should be 20-30% of your overall travel.' (https://www.rosebikes.com/en/magazine/tutorials/setting-up-the-fork-and-shock)."
+        },
+        "flipChip": {
+          "value": null,
+          "status": "missing",
+          "note": "No flip chip mentioned on the product pages or in the Frame Details PDF; no explicit statement that there is none. "
+        },
+        "setupGuideUrl": {
+          "value": "https://www.rosebikes.com/en/support/adjust-suspension",
+          "status": "single",
+          "url": "https://www.rosebikes.com/en/support/adjust-suspension",
+          "retrieved": "2027-01-01",
+          "quote": "How to Adjust Your MTB Suspension: A Step by Step Guide",
+          "where": "Support page title",
+          "note": "General MTB guide; the owner's manual https://www.rosebikes.de/document/ROSE_Slab_Plus_Betriebsanleitung_DE-EN-NL-FR_web.pdf has no suspension setup values."
+        }
+      }
+    },
+    {
+      "id": "rose-thrill-hill",
+      "name": "Rose Thrill Hill",
+      "modelYears": [],
+      "fields": {
+        "modelYear": {
+          "value": null,
+          "status": "missing",
+          "note": "Product page prints no model year. The Frame Details PDF says \"MODELYEAR 2019\" for the frame, not for the bike on sale now."
+        },
+        "rearTravelMm": {
+          "value": 100,
+          "status": "verified",
+          "url": "https://www.rosebikes.com/document/Thrill_Hill_Frame_Details_V202604.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "TRAVEL REAR 100 mm",
+          "where": "Frame Details PDF (MODELYEAR 2019), geometry table",
+          "note": "Product page prints no rear travel; the shock size 190x40 is the same in both.",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/document/Thrill_Hill_Frame_Details_V202604.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "TRAVEL REAR 100 mm 100 mm",
+            "where": "Frame Details PDF V2026.04, p. 4"
+          }
+        },
+        "forkTravelMm": {
+          "value": 110,
+          "status": "verified",
+          "url": "https://www.rosebikes.com/en/p/rose-thrill-hill-167247",
+          "retrieved": "2027-01-01",
+          "quote": "Rock Shox Reba RL, Crown Adjust, 110mm, 44mm Offset, Boost, 29\"",
+          "where": "Product page, Features > Fork",
+          "note": "Frame Details PDF lists geometry for 100 mm and 120 mm forks only.",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/en/p/rose-thrill-hill-167247",
+            "retrieved": "2027-01-01",
+            "quote": "Rock Shox Reba RL, Crown Adjust, 110mm, 44mm Offset, Boost, 29\"",
+            "where": "product page, Fork"
+          }
+        },
+        "wheelSize": {
+          "value": "29",
+          "status": "verified",
+          "url": "https://www.rosebikes.com/document/Thrill_Hill_Frame_Details_V202604.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "WHEEL SIZE 29“",
+          "where": "Frame Details PDF, \"Frame Interfaces\"",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/document/Thrill_Hill_Frame_Details_V202604.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "WHEEL SIZE 29“",
+            "where": "Frame Details PDF V2026.04, p. 4"
+          }
+        },
+        "sizes": {
+          "value": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "status": "verified",
+          "url": "https://www.rosebikes.com/document/Thrill_Hill_Frame_Details_V202604.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "SIZE S SIZE M SIZE L SIZE XL",
+          "where": "Frame Details PDF, geometry table",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/en/p/rose-thrill-hill-167247",
+            "retrieved": "2027-01-01",
+            "quote": "S\nBody height: 160 - 172 cm | M\nBody height: 170 - 182 cm | L\nBody height: 180 - 192 cm | XL\nBody height: 190 - 205 cm",
+            "where": "product page, size selector"
+          }
+        },
+        "shockEyeToEyeMm": {
+          "value": 190,
+          "status": "verified",
+          "url": "https://www.rosebikes.com/en/p/rose-thrill-hill-167247",
+          "retrieved": "2027-01-01",
+          "quote": "Rock Shox Deluxe Select+, 190x40, Rebound, Offen/Lock",
+          "where": "Product page, Features > Rear Shock; Frame Details PDF \"190 x 40 mm\"",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/document/Thrill_Hill_Frame_Details_V202604.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "SHOCK LENGTH X STROKE 190 x 40 mm",
+            "where": "Frame Details PDF V2026.04, p. 4"
+          }
+        },
+        "shockStrokeMm": {
+          "value": 40,
+          "status": "verified",
+          "url": "https://www.rosebikes.com/en/p/rose-thrill-hill-167247",
+          "retrieved": "2027-01-01",
+          "quote": "Rock Shox Deluxe Select+, 190x40, Rebound, Offen/Lock",
+          "where": "Product page, Features > Rear Shock; Frame Details PDF \"190 x 40 mm\"",
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/document/Thrill_Hill_Frame_Details_V202604.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "SHOCK LENGTH X STROKE 190 x 40 mm",
+            "where": "Frame Details PDF V2026.04, p. 4"
+          }
+        },
+        "shockMount": {
+          "value": null,
+          "status": "missing",
+          "note": "Mount type not named; Frame Details PDF only gives \"SHOCK HARDWARE Ø8 x 25 mm / Ø8 x 15 mm\"."
+        },
+        "shockHardware": {
+          "value": "Ø8 x 25 mm / Ø8 x 15 mm",
+          "status": "single",
+          "url": "https://www.rosebikes.com/document/Thrill_Hill_Frame_Details_V202604.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "SHOCK HARDWARE Ø8 x 25 mm / Ø8 x 15 mm",
+          "where": "Frame Details PDF, \"Frame Interfaces\""
+        },
+        "stockForkBySpec": {
+          "value": {
+            "Thrill Hill": "Rock Shox Reba RL, Crown Adjust, 110mm, 44mm Offset, Boost, 29\""
+          },
+          "status": "verified",
+          "url": "https://www.rosebikes.com/en/p/rose-thrill-hill-167247",
+          "retrieved": "2027-01-01",
+          "quote": "Rock Shox Reba RL, Crown Adjust, 110mm, 44mm Offset, Boost, 29\"",
+          "where": "Product page, Features > Fork",
+          "specQuotes": [
+            {
+              "spec": "Thrill Hill",
+              "url": "https://www.rosebikes.com/en/p/rose-thrill-hill-167247",
+              "quote": "Rock Shox Reba RL, Crown Adjust, 110mm, 44mm Offset, Boost, 29\""
+            }
+          ],
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/en/p/rose-thrill-hill-167247",
+            "retrieved": "2027-01-01",
+            "quote": "Fork Rock Shox Reba RL, Crown Adjust, 110mm, 44mm Offset, Boost, 29\"",
+            "where": "product page, Features, Fork"
+          }
+        },
+        "stockShockBySpec": {
+          "value": {
+            "Thrill Hill": "Rock Shox Deluxe Select+, 190x40, Rebound, Offen/Lock"
+          },
+          "status": "verified",
+          "url": "https://www.rosebikes.com/en/p/rose-thrill-hill-167247",
+          "retrieved": "2027-01-01",
+          "quote": "Rock Shox Deluxe Select+, 190x40, Rebound, Offen/Lock",
+          "where": "Product page, Features > Rear Shock",
+          "specQuotes": [
+            {
+              "spec": "Thrill Hill",
+              "url": "https://www.rosebikes.com/en/p/rose-thrill-hill-167247",
+              "quote": "Rock Shox Deluxe Select+, 190x40, Rebound, Offen/Lock"
+            }
+          ],
+          "verifiedBy": {
+            "url": "https://www.rosebikes.com/en/p/rose-thrill-hill-167247",
+            "retrieved": "2027-01-01",
+            "quote": "Rear Shock Rock Shox Deluxe Select+, 190x40, Rebound, Offen/Lock",
+            "where": "product page, Features, Rear Shock"
+          }
+        },
+        "sagPercent": {
+          "value": [
+            25,
+            30
+          ],
+          "status": "single",
+          "url": "https://www.rosebikes.com/en/support/adjust-suspension",
+          "retrieved": "2027-01-01",
+          "quote": "Damping: approx. 25–30% of the total travel",
+          "where": "\"1. Basic setup: Tyre Pressure / SAG\"",
+          "note": "Rose's general MTB suspension guide, not model-specific; 'Damping' stands for the rear shock. "
+        },
+        "forkSagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "No model-specific value. Two general Rose guides differ: 'Fork: approx. 20–25% of the total travel' (https://www.rosebikes.com/en/support/adjust-suspension) vs. 'The distance between the seal and the rubber ring tells you your sag, which should be 20-30% of your overall travel.' (https://www.rosebikes.com/en/magazine/tutorials/setting-up-the-fork-and-shock)."
+        },
+        "flipChip": {
+          "value": null,
+          "status": "missing",
+          "note": "No flip chip mentioned on the product pages or in the Frame Details PDF; no explicit statement that there is none. "
+        },
+        "setupGuideUrl": {
+          "value": "https://www.rosebikes.com/en/support/adjust-suspension",
+          "status": "single",
+          "url": "https://www.rosebikes.com/en/support/adjust-suspension",
+          "retrieved": "2027-01-01",
+          "quote": "How to Adjust Your MTB Suspension: A Step by Step Guide",
+          "where": "Support page title",
+          "note": "General MTB guide"
+        }
+      }
+    }
+  ]
+}

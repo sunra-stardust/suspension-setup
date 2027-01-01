@@ -1,0 +1,1426 @@
+{
+  "maker": "yeti",
+  "models": [
+    {
+      "id": "yeti-lt-2027",
+      "name": "Yeti LT",
+      "modelYears": [
+        2027
+      ],
+      "fields": {
+        "modelYear": {
+          "value": 2027,
+          "status": "single",
+          "url": "https://yeticycles.com/en-us/manuals",
+          "retrieved": "2027-01-01",
+          "quote": "2027 OWNER'S MANUALS … LT OWNER'S MANUAL",
+          "where": "Manuals page: model listed under the heading \"2027 OWNER'S MANUALS\"",
+          "note": "The build kit page itself prints no model year."
+        },
+        "rearTravelMm": {
+          "value": 160,
+          "status": "verified",
+          "url": "https://yeticycles-prod.zaneray.com/cms/media/WmuOBio1d0pwRmmk_MY27_OwnersManual_LT_09.03.26.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "T R AV E L 160MM",
+          "where": "Owner's manual, \"Frame Standards\" table, row Travel (letter-spaced in the PDF text layer)",
+          "verifiedBy": {
+            "url": "https://yeticycles.com/en-us/bikes/lt/kits",
+            "retrieved": "2027-01-01",
+            "quote": "Travel\n160MM\n160MM\n160MM\n160MM\n160MM",
+            "where": "Kit spec table, Travel row (rear; fork listed separately)"
+          }
+        },
+        "forkTravelMm": {
+          "value": 170,
+          "status": "verified",
+          "url": "https://yeticycles.com/en-us/bikes/lt/support",
+          "retrieved": "2027-01-01",
+          "quote": "The LT is designed to run a 170mm travel fork.",
+          "where": "Support > FAQ \"What travel fork is the LT designed to use?\" (in page data; accordion)",
+          "verifiedBy": {
+            "url": "https://yeticycles.com/en-us/bikes/lt/support",
+            "retrieved": "2027-01-01",
+            "quote": "The LT is designed to run a 170mm travel fork.",
+            "where": "FAQ: What travel fork is the LT designed to use? (Geometry page also prints a different metric, \"Vertical Fork Travel\")"
+          }
+        },
+        "wheelSize": {
+          "value": "29 or MX",
+          "status": "verified",
+          "url": "https://yeticycles-prod.zaneray.com/cms/media/WmuOBio1d0pwRmmk_MY27_OwnersManual_LT_09.03.26.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "WHEEL SIZE 29” OR MX",
+          "where": "Owner's manual, \"Frame Standards\" table; flip chip for the rear wheel size",
+          "note": "The All Bikes page (https://yeticycles.com/en-us/bikes) prints \"MX / 29”\" in its menu but only \"29”\" on the model card.",
+          "verifiedBy": {
+            "url": "https://yeticycles-prod.zaneray.com/cms/media/WmuOBio1d0pwRmmk_MY27_OwnersManual_LT_09.03.26.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "WHEEL SIZE 29” OR MX",
+            "where": "Owner's manual PDF linked under '2027 OWNER'S MANUALS', build specification table"
+          }
+        },
+        "sizes": {
+          "value": [
+            "SM",
+            "MD",
+            "LG",
+            "XL"
+          ],
+          "status": "verified",
+          "url": "https://yeticycles-prod.zaneray.com/cms/media/WmuOBio1d0pwRmmk_MY27_OwnersManual_LT_09.03.26.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "FRAME SIZE SM, MD, LG, XL",
+          "where": "Owner's manual, \"Frame Standards\" table",
+          "verifiedBy": {
+            "url": "https://yeticycles.com/en-us/bikes/lt/geometry",
+            "retrieved": "2027-01-01",
+            "quote": "SM MD LG XL A REACH",
+            "where": "Geometry table header"
+          }
+        },
+        "shockEyeToEyeMm": {
+          "value": 205,
+          "status": "verified",
+          "url": "https://yeticycles-prod.zaneray.com/cms/media/WmuOBio1d0pwRmmk_MY27_OwnersManual_LT_09.03.26.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "REAR SHOCK 205MM X 65MM TRUNNION MOUNT",
+          "where": "Owner's manual, \"Frame Standards\" table, row Rear shock",
+          "verifiedBy": {
+            "url": "https://yeticycles-prod.zaneray.com/cms/media/WmuOBio1d0pwRmmk_MY27_OwnersManual_LT_09.03.26.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "REAR SHOCK 205MM X 65MM TRUNNION MOUNT",
+            "where": "Owner's manual PDF linked under '2027 OWNER'S MANUALS', build specification table"
+          }
+        },
+        "shockStrokeMm": {
+          "value": 65,
+          "status": "verified",
+          "url": "https://yeticycles-prod.zaneray.com/cms/media/WmuOBio1d0pwRmmk_MY27_OwnersManual_LT_09.03.26.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "REAR SHOCK 205MM X 65MM TRUNNION MOUNT",
+          "where": "Owner's manual, \"Frame Standards\" table, row Rear shock",
+          "verifiedBy": {
+            "url": "https://yeticycles-prod.zaneray.com/cms/media/WmuOBio1d0pwRmmk_MY27_OwnersManual_LT_09.03.26.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "REAR SHOCK 205MM X 65MM TRUNNION MOUNT",
+            "where": "Owner's manual PDF linked under '2027 OWNER'S MANUALS', build specification table"
+          }
+        },
+        "shockMount": {
+          "value": "trunnion",
+          "status": "verified",
+          "url": "https://yeticycles-prod.zaneray.com/cms/media/WmuOBio1d0pwRmmk_MY27_OwnersManual_LT_09.03.26.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "SHOCK HARDWARE TOP: TRUNNION MOUNT, BOTTOM: M8X40MM",
+          "where": "Owner's manual, \"Frame Standards\" table, row Shock hardware",
+          "verifiedBy": {
+            "url": "https://yeticycles.com/en-us/bikes/lt/support",
+            "retrieved": "2027-01-01",
+            "quote": "The LT uses a 205 x 65mm Trunnion shock.",
+            "where": "FAQ: What type of shock does the LT use?; manual also: SHOCK HARDWARE TOP: TRUNNION MOUNT"
+          }
+        },
+        "shockHardware": {
+          "value": "TOP: TRUNNION MOUNT, BOTTOM: M8X40MM",
+          "status": "single",
+          "url": "https://yeticycles-prod.zaneray.com/cms/media/WmuOBio1d0pwRmmk_MY27_OwnersManual_LT_09.03.26.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "SHOCK HARDWARE TOP: TRUNNION MOUNT, BOTTOM: M8X40MM",
+          "where": "Owner's manual, \"Frame Standards\" table"
+        },
+        "stockForkBySpec": {
+          "value": {
+            "X0 AXS MX": "FOX FACTORY 38 GRIP X2/170MM",
+            "X0 AXS": "FOX FACTORY 38 GRIP X2/170MM",
+            "XT Di2": "FOX FACTORY 38 GRIP X2/170MM",
+            "X0/90": "FOX FACTORY 38 GRIP X2/170MM"
+          },
+          "status": "verified",
+          "url": "https://yeticycles.com/en-us/bikes/lt/kits",
+          "retrieved": "2027-01-01",
+          "quote": "Fork FOX FACTORY 38 GRIP X2/170MM FOX FACTORY 38 GRIP X2/170MM FOX FACTORY 38 GRIP X2/170MM FOX FACTORY 38 GRIP X2/170MM Rear Shock",
+          "where": "Build kits table, row Fork (columns in kit order as in the page header)",
+          "verifiedBy": {
+            "url": "https://yeticycles.com/en-us/bikes/lt/kits",
+            "retrieved": "2027-01-01",
+            "quote": "Fork\nFOX FACTORY 38 GRIP X2/170MM\nFOX FACTORY 38 GRIP X2/170MM\nFOX FACTORY 38 GRIP X2/170MM\nFOX FACTORY 38 GRIP X2/170MM",
+            "where": "Kit spec table, columns in order X0 AXS MX, X0 AXS, XT Di2, X0/90, FRAME ONLY"
+          }
+        },
+        "stockShockBySpec": {
+          "value": {
+            "X0 AXS MX": "FOX FACTORY FLOAT X2",
+            "X0 AXS": "FOX FACTORY FLOAT X2",
+            "XT Di2": "FOX FACTORY FLOAT X2",
+            "X0/90": "FOX FACTORY FLOAT X2",
+            "FRAME ONLY": "FOX FACTORY FLOAT X2"
+          },
+          "status": "verified",
+          "url": "https://yeticycles.com/en-us/bikes/lt/kits",
+          "retrieved": "2027-01-01",
+          "quote": "Rear Shock FOX FACTORY FLOAT X2 FOX FACTORY FLOAT X2 FOX FACTORY FLOAT X2 FOX FACTORY FLOAT X2 FOX FACTORY FLOAT X2 Wheelset",
+          "where": "Build kits table, row Rear Shock",
+          "verifiedBy": {
+            "url": "https://yeticycles.com/en-us/bikes/lt/kits",
+            "retrieved": "2027-01-01",
+            "quote": "Rear Shock\nFOX FACTORY FLOAT X2\nFOX FACTORY FLOAT X2\nFOX FACTORY FLOAT X2\nFOX FACTORY FLOAT X2\nFOX FACTORY FLOAT X2",
+            "where": "Kit spec table, columns in order X0 AXS MX, X0 AXS, XT Di2, X0/90, FRAME ONLY"
+          }
+        },
+        "springRateBySize": {
+          "value": null,
+          "status": "missing",
+          "note": "Stock shocks of the listed kits are air (Float family); Yeti prints no coil spring rates per size."
+        },
+        "sagPercent": {
+          "value": 30,
+          "status": "verified",
+          "url": "https://yeticycles.com/en-us/bikes/lt/support",
+          "retrieved": "2027-01-01",
+          "quote": "We would advise starting with 30% sag, or 19.5mm of shock stroke",
+          "where": "Support > FAQ \"What percentage sag do you recommend for the LT?\" (in page data; accordion)",
+          "verifiedBy": {
+            "url": "https://yeticycles.com/en-us/bikes/lt/support",
+            "retrieved": "2027-01-01",
+            "quote": "We would advise starting with 30% sag, or 19.5mm of shock stroke",
+            "where": "FAQ: What percentage sag do you recommend for the LT?"
+          }
+        },
+        "sagMm": {
+          "value": 19.5,
+          "status": "single",
+          "url": "https://yeticycles.com/en-us/bikes/lt/support",
+          "retrieved": "2027-01-01",
+          "quote": "We would advise starting with 30% sag, or 19.5mm of shock stroke",
+          "where": "as sagPercent"
+        },
+        "forkSagPercent": {
+          "value": [
+            15,
+            20
+          ],
+          "status": "verified",
+          "url": "https://shocksetup.yeticycles.com/api/bikes",
+          "retrieved": "2027-01-01",
+          "quote": "\"year\":27,\"model\":\"LT\" … We recommend 19.5mm or 30% as a starting point for your shock and 15-20% for your fork.",
+          "where": "Shock setup calculator (https://shocksetup.yeticycles.com/calculator), data for 2027 LT, note shown with the result",
+          "note": "Data file the public calculator loads; select model year, model and kit in the calculator to see it.",
+          "verifiedBy": {
+            "url": "https://shocksetup.yeticycles.com/api/bikes",
+            "retrieved": "2027-01-01",
+            "quote": "We recommend 19.5mm or 30% as a starting point for your shock and 15-20% for your fork.",
+            "where": "Yeti shock setup calculator data, model LT, year 27, kit note (X0 AXS TURQ)"
+          }
+        },
+        "flipChip": {
+          "value": true,
+          "status": "verified",
+          "url": "https://yeticycles-prod.zaneray.com/cms/media/WmuOBio1d0pwRmmk_MY27_OwnersManual_LT_09.03.26.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "LEVERAGE RATE FLIP CHIP",
+          "where": "Owner's manual, Frame features no. 4; no. 6 is a second chip for 29/mullet rear wheel",
+          "verifiedBy": {
+            "url": "https://yeticycles-prod.zaneray.com/cms/media/WmuOBio1d0pwRmmk_MY27_OwnersManual_LT_09.03.26.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "REAR WHEEL FLIP CHIP FOR FULL 29” OR MULLET",
+            "where": "Features page; additionally a LEVERAGE RATE FLIP CHIP"
+          }
+        },
+        "leverageRateChips": {
+          "value": [
+            "20% Rate",
+            "15% Rate",
+            "25% Rate"
+          ],
+          "status": "single",
+          "url": "https://shocksetup.yeticycles.com/api/bikes",
+          "retrieved": "2027-01-01",
+          "quote": "\"year\":27,\"model\":\"LT\" … \"name\":\"20% Rate\" … \"name\":\"15% Rate\" … \"name\":\"25% Rate\"",
+          "where": "Shock setup calculator data for 2027 LT, kit \"X0 AXS TURQ\", flip_chips (leverage-rate/progression settings)"
+        },
+        "leverageRateChipDefaultBySpec": {
+          "value": {
+            "X0 AXS TURQ": "20% Rate",
+            "XT Di2 TURQ": "20% Rate",
+            "X0/90 TURQ": "20% Rate"
+          },
+          "status": "single",
+          "url": "https://shocksetup.yeticycles.com/api/bikes",
+          "retrieved": "2027-01-01",
+          "quote": "\"year\":27,\"model\":\"LT\" … \"name\":\"20% Rate\" … \"name\":\"15% Rate\" … \"name\":\"25% Rate\"",
+          "where": "same data, flip_chips entry with \"default\":true per kit"
+        },
+        "forkPressureFormulaPsiBySpec": {
+          "value": {
+            "X0 AXS TURQ": "Math.floor(0.3984 * bw + 5.8833)",
+            "XT Di2 TURQ": "Math.floor(0.3984 * bw + 5.8833)",
+            "X0/90 TURQ": "Math.floor(0.3984 * bw + 5.8833)"
+          },
+          "status": "single",
+          "url": "https://shocksetup.yeticycles.com/api/bikes",
+          "retrieved": "2027-01-01",
+          "quote": "\"year\":27,\"model\":\"LT\" … \"equation\":\"Math.floor(0.3984 * bw + 5.8833)\" … \"equation\":\"Math.floor(0.3984 * bw + 5.8833)\" … \"equation\":\"Math.floor(0.3984 * bw + 5.8833)\"",
+          "where": "Shock setup calculator data for 2027 LT, fork.equation per kit",
+          "note": "Copied verbatim, not evaluated. bw = rider weight in lbs; the calculator shows a range of +/-3 psi around the result, plus the leverage-chip modifier for the shock. Kit names are the calculator's."
+        },
+        "shockPressureFormulaPsiBySpec": {
+          "value": {
+            "X0 AXS TURQ": "Math.floor(1.0268 * bw -1.0552)",
+            "XT Di2 TURQ": "Math.floor(1.0268 * bw -1.0552)",
+            "X0/90 TURQ": "Math.floor(1.0268 * bw -1.0552)"
+          },
+          "status": "single",
+          "url": "https://shocksetup.yeticycles.com/api/bikes",
+          "retrieved": "2027-01-01",
+          "quote": "\"year\":27,\"model\":\"LT\" … \"equation\":\"Math.floor(1.0268 * bw -1.0552)\" … \"equation\":\"Math.floor(1.0268 * bw -1.0552)\" … \"equation\":\"Math.floor(1.0268 * bw -1.0552)\"",
+          "where": "Shock setup calculator data for 2027 LT, shock.equation per kit",
+          "note": "Copied verbatim, not evaluated. bw = rider weight in lbs; the calculator shows a range of +/-5 psi around the result, plus the leverage-chip modifier for the shock. Kit names are the calculator's."
+        },
+        "setupGuideUrl": {
+          "value": "https://shocksetup.yeticycles.com/calculator",
+          "status": "single",
+          "url": "https://yeticycles.com/en-us/bikes/lt/support",
+          "retrieved": "2027-01-01",
+          "quote": "https://shocksetup.yeticycles.com/calculator",
+          "where": "Support > FAQ (sag)"
+        },
+        "manualUrl": {
+          "value": "https://yeticycles-prod.zaneray.com/cms/media/WmuOBio1d0pwRmmk_MY27_OwnersManual_LT_09.03.26.pdf",
+          "status": "single",
+          "url": "https://yeticycles.com/en-us/manuals",
+          "retrieved": "2027-01-01",
+          "quote": "LT OWNER'S MANUAL",
+          "where": "Manuals page link"
+        }
+      }
+    },
+    {
+      "id": "yeti-mt-2027",
+      "name": "Yeti MT",
+      "modelYears": [
+        2027
+      ],
+      "fields": {
+        "modelYear": {
+          "value": 2027,
+          "status": "single",
+          "url": "https://yeticycles.com/en-us/manuals",
+          "retrieved": "2027-01-01",
+          "quote": "2027 OWNER'S MANUALS … MT OWNER'S MANUAL",
+          "where": "Manuals page: model listed under the heading \"2027 OWNER'S MANUALS\"",
+          "note": "The build kit page itself prints no model year."
+        },
+        "rearTravelMm": {
+          "value": 140,
+          "status": "verified",
+          "url": "https://yeticycles-prod.zaneray.com/cms/media/1nwU3-RSw_c_DxY7_MY27_OwnersManual_MT_08.24.26.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "T R AV E L 140MM",
+          "where": "Owner's manual, \"Frame Standards\" table, row Travel (letter-spaced in the PDF text layer)",
+          "verifiedBy": {
+            "url": "https://yeticycles.com/en-us/bikes/mt/kits",
+            "retrieved": "2027-01-01",
+            "quote": "Travel\n140MM\n140MM\n140MM\n140MM\n140MM",
+            "where": "Kit spec table, Travel row (rear; fork listed separately)"
+          }
+        },
+        "forkTravelMm": {
+          "value": 160,
+          "status": "verified",
+          "url": "https://yeticycles.com/en-us/bikes/mt/support",
+          "retrieved": "2027-01-01",
+          "quote": "The MT is designed to run a 160mm travel fork.",
+          "where": "Support > FAQ \"What travel fork is the MT designed to use?\" (in page data; accordion)",
+          "verifiedBy": {
+            "url": "https://yeticycles.com/en-us/bikes/mt/support",
+            "retrieved": "2027-01-01",
+            "quote": "The MT is designed to run a 160mm travel fork.",
+            "where": "FAQ: What travel fork is the MT designed to use? (Geometry page also prints a different metric, \"Vertical Fork Travel\")"
+          }
+        },
+        "wheelSize": {
+          "value": "29",
+          "status": "verified",
+          "url": "https://yeticycles-prod.zaneray.com/cms/media/1nwU3-RSw_c_DxY7_MY27_OwnersManual_MT_08.24.26.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "WHEEL SIZE 29”",
+          "where": "Owner's manual, \"Frame Standards\" table",
+          "verifiedBy": {
+            "url": "https://yeticycles-prod.zaneray.com/cms/media/1nwU3-RSw_c_DxY7_MY27_OwnersManual_MT_08.24.26.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "WHEEL SIZE 29”",
+            "where": "Owner's manual PDF linked under '2027 OWNER'S MANUALS', build specification table"
+          }
+        },
+        "sizes": {
+          "value": [
+            "SM",
+            "MD",
+            "LG",
+            "XL"
+          ],
+          "status": "verified",
+          "url": "https://yeticycles-prod.zaneray.com/cms/media/1nwU3-RSw_c_DxY7_MY27_OwnersManual_MT_08.24.26.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "FRAME SIZE SM, MD, LG, XL",
+          "where": "Owner's manual, \"Frame Standards\" table",
+          "verifiedBy": {
+            "url": "https://yeticycles.com/en-us/bikes/mt/geometry",
+            "retrieved": "2027-01-01",
+            "quote": "SM MD LG XL A REACH",
+            "where": "Geometry table header"
+          }
+        },
+        "shockEyeToEyeMm": {
+          "value": 185,
+          "status": "verified",
+          "url": "https://yeticycles-prod.zaneray.com/cms/media/1nwU3-RSw_c_DxY7_MY27_OwnersManual_MT_08.24.26.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "REAR SHOCK 185MM X 55MM TRUNNION MOUNT",
+          "where": "Owner's manual, \"Frame Standards\" table, row Rear shock",
+          "verifiedBy": {
+            "url": "https://yeticycles-prod.zaneray.com/cms/media/1nwU3-RSw_c_DxY7_MY27_OwnersManual_MT_08.24.26.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "REAR SHOCK 185MM X 55MM TRUNNION MOUNT",
+            "where": "Owner's manual PDF linked under '2027 OWNER'S MANUALS', build specification table"
+          }
+        },
+        "shockStrokeMm": {
+          "value": 55,
+          "status": "verified",
+          "url": "https://yeticycles-prod.zaneray.com/cms/media/1nwU3-RSw_c_DxY7_MY27_OwnersManual_MT_08.24.26.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "REAR SHOCK 185MM X 55MM TRUNNION MOUNT",
+          "where": "Owner's manual, \"Frame Standards\" table, row Rear shock",
+          "verifiedBy": {
+            "url": "https://yeticycles-prod.zaneray.com/cms/media/1nwU3-RSw_c_DxY7_MY27_OwnersManual_MT_08.24.26.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "REAR SHOCK 185MM X 55MM TRUNNION MOUNT",
+            "where": "Owner's manual PDF linked under '2027 OWNER'S MANUALS', build specification table"
+          }
+        },
+        "shockMount": {
+          "value": "trunnion",
+          "status": "verified",
+          "url": "https://yeticycles-prod.zaneray.com/cms/media/1nwU3-RSw_c_DxY7_MY27_OwnersManual_MT_08.24.26.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "SHOCK HARDWARE TOP: TRUNNION MOUNT, BOTTOM: M8X40MM",
+          "where": "Owner's manual, \"Frame Standards\" table, row Shock hardware",
+          "verifiedBy": {
+            "url": "https://yeticycles.com/en-us/bikes/mt/support",
+            "retrieved": "2027-01-01",
+            "quote": "The MT uses a 185 x 55mm Trunnion shock.",
+            "where": "FAQ: What type of shock does the MT use?; manual also: SHOCK HARDWARE TOP: TRUNNION MOUNT"
+          }
+        },
+        "shockHardware": {
+          "value": "TOP: TRUNNION MOUNT, BOTTOM: M8X40MM",
+          "status": "single",
+          "url": "https://yeticycles-prod.zaneray.com/cms/media/1nwU3-RSw_c_DxY7_MY27_OwnersManual_MT_08.24.26.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "SHOCK HARDWARE TOP: TRUNNION MOUNT, BOTTOM: M8X40MM",
+          "where": "Owner's manual, \"Frame Standards\" table"
+        },
+        "stockForkBySpec": {
+          "value": {
+            "XX AXS": "FOX FACTORY 36 GRIP X2/160MM",
+            "X0 AXS": "FOX FACTORY 36 GRIP X2/160MM",
+            "XT Di2": "FOX FACTORY 36 GRIP X2/160MM",
+            "X0/90": "FOX FACTORY 36 GRIP X2/160MM"
+          },
+          "status": "verified",
+          "url": "https://yeticycles.com/en-us/bikes/mt/kits",
+          "retrieved": "2027-01-01",
+          "quote": "Fork FOX FACTORY 36 GRIP X2/160MM FOX FACTORY 36 GRIP X2/160MM FOX FACTORY 36 GRIP X2/160MM FOX FACTORY 36 GRIP X2/160MM Rear Shock",
+          "where": "Build kits table, row Fork (columns in kit order as in the page header)",
+          "verifiedBy": {
+            "url": "https://yeticycles.com/en-us/bikes/mt/kits",
+            "retrieved": "2027-01-01",
+            "quote": "Fork\nFOX FACTORY 36 GRIP X2/160MM\nFOX FACTORY 36 GRIP X2/160MM\nFOX FACTORY 36 GRIP X2/160MM\nFOX FACTORY 36 GRIP X2/160MM",
+            "where": "Kit spec table, columns in order XX AXS, X0 AXS, XT Di2, X0/90, FRAME ONLY"
+          }
+        },
+        "stockShockBySpec": {
+          "value": {
+            "XX AXS": "FOX FACTORY FLOAT X",
+            "X0 AXS": "FOX FACTORY FLOAT X",
+            "XT Di2": "FOX FACTORY FLOAT X",
+            "X0/90": "FOX FACTORY FLOAT X",
+            "FRAME ONLY": "FOX FACTORY FLOAT X"
+          },
+          "status": "verified",
+          "url": "https://yeticycles.com/en-us/bikes/mt/kits",
+          "retrieved": "2027-01-01",
+          "quote": "Rear Shock FOX FACTORY FLOAT X FOX FACTORY FLOAT X FOX FACTORY FLOAT X FOX FACTORY FLOAT X FOX FACTORY FLOAT X Wheelset",
+          "where": "Build kits table, row Rear Shock",
+          "verifiedBy": {
+            "url": "https://yeticycles.com/en-us/bikes/mt/kits",
+            "retrieved": "2027-01-01",
+            "quote": "Rear Shock\nFOX FACTORY FLOAT X\nFOX FACTORY FLOAT X\nFOX FACTORY FLOAT X\nFOX FACTORY FLOAT X\nFOX FACTORY FLOAT X",
+            "where": "Kit spec table, columns in order XX AXS, X0 AXS, XT Di2, X0/90, FRAME ONLY"
+          }
+        },
+        "springRateBySize": {
+          "value": null,
+          "status": "missing",
+          "note": "Stock shocks of the listed kits are air (Float family); Yeti prints no coil spring rates per size."
+        },
+        "sagPercent": {
+          "value": 30,
+          "status": "verified",
+          "url": "https://yeticycles.com/en-us/bikes/mt/support",
+          "retrieved": "2027-01-01",
+          "quote": "We would advise starting with 30% sag, or 16.5mm of shock stroke",
+          "where": "Support > FAQ \"What percentage sag do you recommend for the MT?\" (in page data; accordion)",
+          "verifiedBy": {
+            "url": "https://yeticycles.com/en-us/bikes/mt/support",
+            "retrieved": "2027-01-01",
+            "quote": "We would advise starting with 30% sag, or 16.5mm of shock stroke",
+            "where": "FAQ: What percentage sag do you recommend for the MT?"
+          }
+        },
+        "sagMm": {
+          "value": 16.5,
+          "status": "single",
+          "url": "https://yeticycles.com/en-us/bikes/mt/support",
+          "retrieved": "2027-01-01",
+          "quote": "We would advise starting with 30% sag, or 16.5mm of shock stroke",
+          "where": "as sagPercent"
+        },
+        "forkSagPercent": {
+          "value": [
+            15,
+            20
+          ],
+          "status": "verified",
+          "url": "https://shocksetup.yeticycles.com/api/bikes",
+          "retrieved": "2027-01-01",
+          "quote": "\"year\":27,\"model\":\"MT\" … We recommend 16.5mm or 30% as a starting point for your shock and 15-20% for your fork.",
+          "where": "Shock setup calculator (https://shocksetup.yeticycles.com/calculator), data for 2027 MT, note shown with the result",
+          "note": "Data file the public calculator loads; select model year, model and kit in the calculator to see it.",
+          "verifiedBy": {
+            "url": "https://shocksetup.yeticycles.com/api/bikes",
+            "retrieved": "2027-01-01",
+            "quote": "We recommend 16.5mm or 30% as a starting point for your shock and 15-20% for your fork.",
+            "where": "Yeti shock setup calculator data, model MT, year 27, kit note (X0 TURQ)"
+          }
+        },
+        "flipChip": {
+          "value": true,
+          "status": "verified",
+          "url": "https://yeticycles-prod.zaneray.com/cms/media/1nwU3-RSw_c_DxY7_MY27_OwnersManual_MT_08.24.26.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "LEVERAGE RATE FLIP CHIP",
+          "where": "Owner's manual, Frame features no. 4",
+          "verifiedBy": {
+            "url": "https://yeticycles-prod.zaneray.com/cms/media/1nwU3-RSw_c_DxY7_MY27_OwnersManual_MT_08.24.26.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "LEVERAGE RATE FLIP CHIP",
+            "where": "Feature 4: changes leverage rate only, geometry unchanged; no wheel-size chip on MT"
+          }
+        },
+        "leverageRateChips": {
+          "value": [
+            "15%",
+            "10%",
+            "20%"
+          ],
+          "status": "single",
+          "url": "https://shocksetup.yeticycles.com/api/bikes",
+          "retrieved": "2027-01-01",
+          "quote": "\"year\":27,\"model\":\"MT\" … \"name\":\"15%\" … \"name\":\"10%\" … \"name\":\"20%\"",
+          "where": "Shock setup calculator data for 2027 MT, kit \"X0 TURQ\", flip_chips (leverage-rate/progression settings)"
+        },
+        "leverageRateChipDefaultBySpec": {
+          "value": {
+            "X0 TURQ": "15%",
+            "XT Di2 TURQ": "15%",
+            "XX TURQ": "15%",
+            "X0/90 TURQ": "15%"
+          },
+          "status": "single",
+          "url": "https://shocksetup.yeticycles.com/api/bikes",
+          "retrieved": "2027-01-01",
+          "quote": "\"year\":27,\"model\":\"MT\" … \"name\":\"15%\" … \"name\":\"10%\" … \"name\":\"20%\"",
+          "where": "same data, flip_chips entry with \"default\":true per kit"
+        },
+        "forkPressureFormulaPsiBySpec": {
+          "value": {
+            "X0 TURQ": "Math.ceil(0.4029*bw+16.469)",
+            "XT Di2 TURQ": "Math.ceil(0.4029*bw+16.469)",
+            "XX TURQ": "Math.ceil(0.4029*bw+16.469)",
+            "X0/90 TURQ": "Math.ceil(0.4029*bw+16.469)"
+          },
+          "status": "single",
+          "url": "https://shocksetup.yeticycles.com/api/bikes",
+          "retrieved": "2027-01-01",
+          "quote": "\"year\":27,\"model\":\"MT\" … \"equation\":\"Math.ceil(0.4029*bw+16.469)\" … \"equation\":\"Math.ceil(0.4029*bw+16.469)\" … \"equation\":\"Math.ceil(0.4029*bw+16.469)\" … \"equation\":\"Math.ceil(0.4029*bw+16.469)\"",
+          "where": "Shock setup calculator data for 2027 MT, fork.equation per kit",
+          "note": "Copied verbatim, not evaluated. bw = rider weight in lbs; the calculator shows a range of +/-3 psi around the result, plus the leverage-chip modifier for the shock. Kit names are the calculator's."
+        },
+        "shockPressureFormulaPsiBySpec": {
+          "value": {
+            "X0 TURQ": "Math.floor(bw * 1.0268 - 1.7137)",
+            "XT Di2 TURQ": "Math.floor(bw * 1.0268 - 1.7137)",
+            "XX TURQ": "Math.floor(bw * 1.0268 - 1.7137)",
+            "X0/90 TURQ": "Math.floor(bw * 1.0268 - 1.7137)"
+          },
+          "status": "single",
+          "url": "https://shocksetup.yeticycles.com/api/bikes",
+          "retrieved": "2027-01-01",
+          "quote": "\"year\":27,\"model\":\"MT\" … \"equation\":\"Math.floor(bw * 1.0268 - 1.7137)\" … \"equation\":\"Math.floor(bw * 1.0268 - 1.7137)\" … \"equation\":\"Math.floor(bw * 1.0268 - 1.7137)\" … \"equation\":\"Math.floor(bw * 1.0268 - 1.7137)\"",
+          "where": "Shock setup calculator data for 2027 MT, shock.equation per kit",
+          "note": "Copied verbatim, not evaluated. bw = rider weight in lbs; the calculator shows a range of +/-5 psi around the result, plus the leverage-chip modifier for the shock. Kit names are the calculator's."
+        },
+        "setupGuideUrl": {
+          "value": "https://shocksetup.yeticycles.com/calculator",
+          "status": "single",
+          "url": "https://yeticycles.com/en-us/bikes/mt/support",
+          "retrieved": "2027-01-01",
+          "quote": "https://shocksetup.yeticycles.com/calculator",
+          "where": "Support > FAQ (sag)"
+        },
+        "manualUrl": {
+          "value": "https://yeticycles-prod.zaneray.com/cms/media/1nwU3-RSw_c_DxY7_MY27_OwnersManual_MT_08.24.26.pdf",
+          "status": "single",
+          "url": "https://yeticycles.com/en-us/manuals",
+          "retrieved": "2027-01-01",
+          "quote": "MT OWNER'S MANUAL",
+          "where": "Manuals page link"
+        }
+      }
+    },
+    {
+      "id": "yeti-lte-2027",
+      "name": "Yeti LTe",
+      "modelYears": [
+        2027
+      ],
+      "fields": {
+        "modelYear": {
+          "value": 2027,
+          "status": "single",
+          "url": "https://yeticycles.com/en-us/manuals",
+          "retrieved": "2027-01-01",
+          "quote": "2027 OWNER'S MANUALS … LTe OWNER'S MANUAL",
+          "where": "Manuals page: model listed under the heading \"2027 OWNER'S MANUALS\"",
+          "note": "The build kit page itself prints no model year."
+        },
+        "rearTravelMm": {
+          "value": 160,
+          "status": "verified",
+          "url": "https://yeticycles-prod.zaneray.com/cms/media/Nmzb2Zg0DQsH5cF3_MY27_OwnersManual_LTe_09.03.26.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "T R AV E L 160MM",
+          "where": "Owner's manual, \"Frame Standards\" table, row Travel (letter-spaced in the PDF text layer)",
+          "verifiedBy": {
+            "url": "https://yeticycles.com/en-us/bikes/lte/kits",
+            "retrieved": "2027-01-01",
+            "quote": "Travel\n160MM\n160MM\n160MM",
+            "where": "Kit spec table, Travel row (rear; fork listed separately)"
+          }
+        },
+        "forkTravelMm": {
+          "value": 170,
+          "status": "verified",
+          "url": "https://yeticycles.com/en-us/bikes/lte/support",
+          "retrieved": "2027-01-01",
+          "quote": "The LTe is designed to run a 170mm travel fork.",
+          "where": "Support > FAQ \"What travel fork is the LTe designed to use?\" (in page data; accordion)",
+          "verifiedBy": {
+            "url": "https://yeticycles.com/en-us/bikes/lte/support",
+            "retrieved": "2027-01-01",
+            "quote": "The LTe is designed to run a 170mm travel fork.",
+            "where": "FAQ: What travel fork is the LTe designed to use? (Geometry page also prints a different metric, \"Vertical Fork Travel\")"
+          }
+        },
+        "wheelSize": {
+          "value": "29 or MX",
+          "status": "verified",
+          "url": "https://yeticycles-prod.zaneray.com/cms/media/Nmzb2Zg0DQsH5cF3_MY27_OwnersManual_LTe_09.03.26.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "WHEEL SIZE 29” OR MX",
+          "where": "Owner's manual, \"Frame Standards\" table; flip chip for the rear wheel size",
+          "note": "The All Bikes page (https://yeticycles.com/en-us/bikes) prints \"MX / 29”\" in its menu but only \"29”\" on the model card.",
+          "verifiedBy": {
+            "url": "https://yeticycles-prod.zaneray.com/cms/media/Nmzb2Zg0DQsH5cF3_MY27_OwnersManual_LTe_09.03.26.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "WHEEL SIZE 29” OR MX",
+            "where": "Owner's manual PDF linked under '2027 OWNER'S MANUALS', build specification table"
+          }
+        },
+        "sizes": {
+          "value": [
+            "SM",
+            "MD",
+            "LG",
+            "XL"
+          ],
+          "status": "verified",
+          "url": "https://yeticycles-prod.zaneray.com/cms/media/Nmzb2Zg0DQsH5cF3_MY27_OwnersManual_LTe_09.03.26.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "FRAME SIZE SM, MD, LG, XL",
+          "where": "Owner's manual, \"Frame Standards\" table",
+          "verifiedBy": {
+            "url": "https://yeticycles.com/en-us/bikes/lte/geometry",
+            "retrieved": "2027-01-01",
+            "quote": "SM MD LG XL A REACH",
+            "where": "Geometry table header"
+          }
+        },
+        "shockEyeToEyeMm": {
+          "value": 205,
+          "status": "verified",
+          "url": "https://yeticycles-prod.zaneray.com/cms/media/Nmzb2Zg0DQsH5cF3_MY27_OwnersManual_LTe_09.03.26.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "REAR SHOCK 205MM X 65MM TRUNNION MOUNT",
+          "where": "Owner's manual, \"Frame Standards\" table, row Rear shock",
+          "verifiedBy": {
+            "url": "https://yeticycles-prod.zaneray.com/cms/media/Nmzb2Zg0DQsH5cF3_MY27_OwnersManual_LTe_09.03.26.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "REAR SHOCK 205MM X 65MM TRUNNION MOUNT",
+            "where": "Owner's manual PDF linked under '2027 OWNER'S MANUALS', build specification table"
+          }
+        },
+        "shockStrokeMm": {
+          "value": 65,
+          "status": "verified",
+          "url": "https://yeticycles-prod.zaneray.com/cms/media/Nmzb2Zg0DQsH5cF3_MY27_OwnersManual_LTe_09.03.26.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "REAR SHOCK 205MM X 65MM TRUNNION MOUNT",
+          "where": "Owner's manual, \"Frame Standards\" table, row Rear shock",
+          "verifiedBy": {
+            "url": "https://yeticycles-prod.zaneray.com/cms/media/Nmzb2Zg0DQsH5cF3_MY27_OwnersManual_LTe_09.03.26.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "REAR SHOCK 205MM X 65MM TRUNNION MOUNT",
+            "where": "Owner's manual PDF linked under '2027 OWNER'S MANUALS', build specification table"
+          }
+        },
+        "shockMount": {
+          "value": "trunnion",
+          "status": "verified",
+          "url": "https://yeticycles-prod.zaneray.com/cms/media/Nmzb2Zg0DQsH5cF3_MY27_OwnersManual_LTe_09.03.26.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "SHOCK HARDWARE TOP: TRUNNION MOUNT, BOTTOM: M8X40MM",
+          "where": "Owner's manual, \"Frame Standards\" table, row Shock hardware",
+          "verifiedBy": {
+            "url": "https://yeticycles.com/en-us/bikes/lte/support",
+            "retrieved": "2027-01-01",
+            "quote": "The LTe uses a 205 x 65mm Trunnion shock.",
+            "where": "FAQ: What type of shock does the LTe use?; manual also: SHOCK HARDWARE TOP: TRUNNION MOUNT"
+          }
+        },
+        "shockHardware": {
+          "value": "TOP: TRUNNION MOUNT, BOTTOM: M8X40MM",
+          "status": "single",
+          "url": "https://yeticycles-prod.zaneray.com/cms/media/Nmzb2Zg0DQsH5cF3_MY27_OwnersManual_LTe_09.03.26.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "SHOCK HARDWARE TOP: TRUNNION MOUNT, BOTTOM: M8X40MM",
+          "where": "Owner's manual, \"Frame Standards\" table"
+        },
+        "stockForkBySpec": {
+          "value": {
+            "XX AXS": "FOX PODIUM FACTORY",
+            "X0 AXS": "FOX FACTORY 38 GRIP X2/170MM",
+            "90": "FOX FACTORY 38 GRIP X2/170MM"
+          },
+          "status": "verified",
+          "url": "https://yeticycles.com/en-us/bikes/lte/kits",
+          "retrieved": "2027-01-01",
+          "quote": "Fork FOX PODIUM FACTORY FOX FACTORY 38 GRIP X2/170MM FOX FACTORY 38 GRIP X2/170MM Rear Shock",
+          "where": "Build kits table, row Fork (columns in kit order as in the page header); kit text: \"170mm Fox Factory Podium and Float X2\"",
+          "verifiedBy": {
+            "url": "https://yeticycles.com/en-us/bikes/lte/kits",
+            "retrieved": "2027-01-01",
+            "quote": "Fork\nFOX PODIUM FACTORY\nFOX FACTORY 38 GRIP X2/170MM\nFOX FACTORY 38 GRIP X2/170MM",
+            "where": "Kit spec table, columns in order XX AXS, X0 AXS, 90. Table prints no travel for XX AXS; kit description on same page: \"170mm Fox Factory Podium and Float X2\""
+          }
+        },
+        "stockShockBySpec": {
+          "value": {
+            "XX AXS": "FOX FACTORY FLOAT X2",
+            "X0 AXS": "FOX FACTORY FLOAT X2",
+            "90": "FOX FACTORY FLOAT X2"
+          },
+          "status": "verified",
+          "url": "https://yeticycles.com/en-us/bikes/lte/kits",
+          "retrieved": "2027-01-01",
+          "quote": "Rear Shock FOX FACTORY FLOAT X2 FOX FACTORY FLOAT X2 FOX FACTORY FLOAT X2 Wheelset",
+          "where": "Build kits table, row Rear Shock",
+          "verifiedBy": {
+            "url": "https://yeticycles.com/en-us/bikes/lte/kits",
+            "retrieved": "2027-01-01",
+            "quote": "Rear Shock\nFOX FACTORY FLOAT X2\nFOX FACTORY FLOAT X2\nFOX FACTORY FLOAT X2",
+            "where": "Kit spec table, columns in order XX AXS, X0 AXS, 90"
+          }
+        },
+        "springRateBySize": {
+          "value": null,
+          "status": "missing",
+          "note": "Stock shocks of the listed kits are air (Float family); Yeti prints no coil spring rates per size."
+        },
+        "sagPercent": {
+          "value": 30,
+          "status": "verified",
+          "url": "https://yeticycles.com/en-us/bikes/lte/support",
+          "retrieved": "2027-01-01",
+          "quote": "We would advise starting with 30% sag, or 19.5mm of shock stroke",
+          "where": "Support > FAQ \"What percentage sag do you recommend for the LTe?\" (in page data; accordion)",
+          "verifiedBy": {
+            "url": "https://yeticycles.com/en-us/bikes/lte/support",
+            "retrieved": "2027-01-01",
+            "quote": "We would advise starting with 30% sag, or 19.5mm of shock stroke",
+            "where": "FAQ: What percentage sag do you recommend for the LTe?"
+          }
+        },
+        "sagMm": {
+          "value": 19.5,
+          "status": "single",
+          "url": "https://yeticycles.com/en-us/bikes/lte/support",
+          "retrieved": "2027-01-01",
+          "quote": "We would advise starting with 30% sag, or 19.5mm of shock stroke",
+          "where": "as sagPercent"
+        },
+        "forkSagPercent": {
+          "value": [
+            15,
+            20
+          ],
+          "status": "verified",
+          "url": "https://shocksetup.yeticycles.com/api/bikes",
+          "retrieved": "2027-01-01",
+          "quote": "\"year\":27,\"model\":\"LTe\" … We recommend 19.5mm or 30% as a starting point for your shock and 15-20% for your fork.",
+          "where": "Shock setup calculator (https://shocksetup.yeticycles.com/calculator), data for 2027 LTe, note shown with the result",
+          "note": "Data file the public calculator loads; select model year, model and kit in the calculator to see it.",
+          "verifiedBy": {
+            "url": "https://shocksetup.yeticycles.com/api/bikes",
+            "retrieved": "2027-01-01",
+            "quote": "We recommend 19.5mm or 30% as a starting point for your shock and 15-20% for your fork.",
+            "where": "Yeti shock setup calculator data, model LTe, year 27, kit note (XX AXS TURQ)"
+          }
+        },
+        "flipChip": {
+          "value": true,
+          "status": "verified",
+          "url": "https://yeticycles-prod.zaneray.com/cms/media/Nmzb2Zg0DQsH5cF3_MY27_OwnersManual_LTe_09.03.26.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "The LTe has a flip chip that adjusts the bikes leverage rate.",
+          "where": "Owner's manual, Suspension / tire setup",
+          "note": "A second flip chip adapts the frame to a 29 or 27.5 rear wheel.",
+          "verifiedBy": {
+            "url": "https://yeticycles-prod.zaneray.com/cms/media/Nmzb2Zg0DQsH5cF3_MY27_OwnersManual_LTe_09.03.26.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "REAR WHEEL FLIP CHIP FOR FULL 29” OR MULLET",
+            "where": "Features page; additionally a LEVERAGE RATE FLIP CHIP"
+          }
+        },
+        "leverageRateChips": {
+          "value": [
+            "30% Rate",
+            "25% Rate",
+            "35% Rate"
+          ],
+          "status": "single",
+          "url": "https://shocksetup.yeticycles.com/api/bikes",
+          "retrieved": "2027-01-01",
+          "quote": "\"year\":27,\"model\":\"LTe\" … \"name\":\"30% Rate\" … \"name\":\"25% Rate\" … \"name\":\"35% Rate\"",
+          "where": "Shock setup calculator data for 2027 LTe, kit \"XX AXS TURQ\", flip_chips (leverage-rate/progression settings)"
+        },
+        "leverageRateChipDefaultBySpec": {
+          "value": {
+            "XX AXS TURQ": "30% Rate",
+            "X0 AXS TURQ": "30% Rate",
+            "90 TURQ": "30% Rate"
+          },
+          "status": "single",
+          "url": "https://shocksetup.yeticycles.com/api/bikes",
+          "retrieved": "2027-01-01",
+          "quote": "\"year\":27,\"model\":\"LTe\" … \"name\":\"30% Rate\" … \"name\":\"25% Rate\" … \"name\":\"35% Rate\"",
+          "where": "same data, flip_chips entry with \"default\":true per kit"
+        },
+        "forkPressureFormulaPsiBySpec": {
+          "value": {
+            "XX AXS TURQ": "Math.floor(0.6242 * bw - 22.921)",
+            "X0 AXS TURQ": "Math.floor(0.4225 * bw + 27.545)",
+            "90 TURQ": "Math.floor(0.4225 * bw + 27.545)"
+          },
+          "status": "single",
+          "url": "https://shocksetup.yeticycles.com/api/bikes",
+          "retrieved": "2027-01-01",
+          "quote": "\"year\":27,\"model\":\"LTe\" … \"equation\":\"Math.floor(0.6242 * bw - 22.921)\" … \"equation\":\"Math.floor(0.4225 * bw + 27.545)\" … \"equation\":\"Math.floor(0.4225 * bw + 27.545)\"",
+          "where": "Shock setup calculator data for 2027 LTe, fork.equation per kit",
+          "note": "Copied verbatim, not evaluated. bw = rider weight in lbs; the calculator shows a range of +/-3 psi around the result, plus the leverage-chip modifier for the shock. Kit names are the calculator's."
+        },
+        "shockPressureFormulaPsiBySpec": {
+          "value": {
+            "XX AXS TURQ": "Math.floor(0.788 * bw +55.835)",
+            "X0 AXS TURQ": "Math.floor(0.788 * bw +55.835)",
+            "90 TURQ": "Math.floor(0.788 * bw +55.835)"
+          },
+          "status": "single",
+          "url": "https://shocksetup.yeticycles.com/api/bikes",
+          "retrieved": "2027-01-01",
+          "quote": "\"year\":27,\"model\":\"LTe\" … \"equation\":\"Math.floor(0.788 * bw +55.835)\" … \"equation\":\"Math.floor(0.788 * bw +55.835)\" … \"equation\":\"Math.floor(0.788 * bw +55.835)\"",
+          "where": "Shock setup calculator data for 2027 LTe, shock.equation per kit",
+          "note": "Copied verbatim, not evaluated. bw = rider weight in lbs; the calculator shows a range of +/-5 psi around the result, plus the leverage-chip modifier for the shock. Kit names are the calculator's."
+        },
+        "setupGuideUrl": {
+          "value": "https://shocksetup.yeticycles.com/calculator",
+          "status": "single",
+          "url": "https://yeticycles.com/en-us/bikes/lte/support",
+          "retrieved": "2027-01-01",
+          "quote": "https://shocksetup.yeticycles.com/calculator",
+          "where": "Support > FAQ (sag)"
+        },
+        "manualUrl": {
+          "value": "https://yeticycles-prod.zaneray.com/cms/media/Nmzb2Zg0DQsH5cF3_MY27_OwnersManual_LTe_09.03.26.pdf",
+          "status": "single",
+          "url": "https://yeticycles.com/en-us/manuals",
+          "retrieved": "2027-01-01",
+          "quote": "LTe OWNER'S MANUAL",
+          "where": "Manuals page link"
+        }
+      }
+    },
+    {
+      "id": "yeti-mte-2027",
+      "name": "Yeti MTe",
+      "modelYears": [
+        2027
+      ],
+      "fields": {
+        "modelYear": {
+          "value": 2027,
+          "status": "single",
+          "url": "https://yeticycles.com/en-us/manuals",
+          "retrieved": "2027-01-01",
+          "quote": "2027 OWNER'S MANUALS … MTe OWNER'S MANUAL",
+          "where": "Manuals page: model listed under the heading \"2027 OWNER'S MANUALS\"",
+          "note": "The build kit page itself prints no model year."
+        },
+        "rearTravelMm": {
+          "value": 145,
+          "status": "verified",
+          "url": "https://yeticycles-prod.zaneray.com/cms/media/nFulJCvzb_MLa8sb_MY27_OwnersManual_MTe_09.03.26.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "T R AV E L 145MM",
+          "where": "Owner's manual, \"Frame Standards\" table, row Travel (letter-spaced in the PDF text layer)",
+          "verifiedBy": {
+            "url": "https://yeticycles.com/en-us/bikes/mte/kits",
+            "retrieved": "2027-01-01",
+            "quote": "Travel\n145MM (5.7\")\n145MM (5.7\")\n145MM (5.7\")\n145MM (5.7\")",
+            "where": "Kit spec table, Travel row (rear; fork listed separately)"
+          }
+        },
+        "forkTravelMm": {
+          "value": 160,
+          "status": "verified",
+          "url": "https://yeticycles.com/en-us/bikes/mte/support",
+          "retrieved": "2027-01-01",
+          "quote": "The MTe is designed to run a 160mm travel fork.",
+          "where": "Support > FAQ \"What travel fork is the MTe designed to use?\" (in page data; accordion)",
+          "verifiedBy": {
+            "url": "https://yeticycles.com/en-us/bikes/mte/support",
+            "retrieved": "2027-01-01",
+            "quote": "The MTe is designed to run a 160mm travel fork.",
+            "where": "FAQ: What travel fork is the MTe designed to use? (Geometry page also prints a different metric, \"Vertical Fork Travel\")"
+          }
+        },
+        "wheelSize": {
+          "value": "29 or MX",
+          "status": "verified",
+          "url": "https://yeticycles-prod.zaneray.com/cms/media/nFulJCvzb_MLa8sb_MY27_OwnersManual_MTe_09.03.26.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "WHEEL SIZE 29” OR MX",
+          "where": "Owner's manual, \"Frame Standards\" table; flip chip for the rear wheel size",
+          "note": "The All Bikes page (https://yeticycles.com/en-us/bikes) prints \"MX / 29”\" in its menu but only \"29”\" on the model card.",
+          "verifiedBy": {
+            "url": "https://yeticycles-prod.zaneray.com/cms/media/nFulJCvzb_MLa8sb_MY27_OwnersManual_MTe_09.03.26.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "WHEEL SIZE 29” OR MX",
+            "where": "Owner's manual PDF linked under '2027 OWNER'S MANUALS', build specification table"
+          }
+        },
+        "sizes": {
+          "value": [
+            "SM",
+            "MD",
+            "LG",
+            "XL"
+          ],
+          "status": "verified",
+          "url": "https://yeticycles-prod.zaneray.com/cms/media/nFulJCvzb_MLa8sb_MY27_OwnersManual_MTe_09.03.26.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "FRAME SIZE SM, MD, LG, XL",
+          "where": "Owner's manual, \"Frame Standards\" table",
+          "verifiedBy": {
+            "url": "https://yeticycles.com/en-us/bikes/mte/geometry",
+            "retrieved": "2027-01-01",
+            "quote": "SM MD LG XL A REACH",
+            "where": "Geometry table header"
+          }
+        },
+        "shockEyeToEyeMm": {
+          "value": 185,
+          "status": "verified",
+          "url": "https://yeticycles-prod.zaneray.com/cms/media/nFulJCvzb_MLa8sb_MY27_OwnersManual_MTe_09.03.26.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "REAR SHOCK 185MM X 55MM",
+          "where": "Owner's manual, \"Frame Standards\" table, row Rear shock",
+          "verifiedBy": {
+            "url": "https://yeticycles-prod.zaneray.com/cms/media/nFulJCvzb_MLa8sb_MY27_OwnersManual_MTe_09.03.26.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "REAR SHOCK 185MM X 55MM",
+            "where": "Owner's manual PDF linked under '2027 OWNER'S MANUALS', build specification table"
+          }
+        },
+        "shockStrokeMm": {
+          "value": 55,
+          "status": "verified",
+          "url": "https://yeticycles-prod.zaneray.com/cms/media/nFulJCvzb_MLa8sb_MY27_OwnersManual_MTe_09.03.26.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "REAR SHOCK 185MM X 55MM",
+          "where": "Owner's manual, \"Frame Standards\" table, row Rear shock",
+          "verifiedBy": {
+            "url": "https://yeticycles-prod.zaneray.com/cms/media/nFulJCvzb_MLa8sb_MY27_OwnersManual_MTe_09.03.26.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "REAR SHOCK 185MM X 55MM",
+            "where": "Owner's manual PDF linked under '2027 OWNER'S MANUALS', build specification table"
+          }
+        },
+        "shockMount": {
+          "value": "trunnion",
+          "status": "verified",
+          "url": "https://yeticycles-prod.zaneray.com/cms/media/nFulJCvzb_MLa8sb_MY27_OwnersManual_MTe_09.03.26.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "SHOCK HARDWARE TOP: TRUNNION MOUNT, BOTTOM: M8X40MM",
+          "where": "Owner's manual, \"Frame Standards\" table, row Shock hardware",
+          "verifiedBy": {
+            "url": "https://yeticycles.com/en-us/bikes/mte/support",
+            "retrieved": "2027-01-01",
+            "quote": "The MTe uses a 185 x 55mm Trunnion shock.",
+            "where": "FAQ: What type of shock does the MTe use?; manual also: SHOCK HARDWARE TOP: TRUNNION MOUNT"
+          }
+        },
+        "shockHardware": {
+          "value": "TOP: TRUNNION MOUNT, BOTTOM: M8X40MM",
+          "status": "single",
+          "url": "https://yeticycles-prod.zaneray.com/cms/media/nFulJCvzb_MLa8sb_MY27_OwnersManual_MTe_09.03.26.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "SHOCK HARDWARE TOP: TRUNNION MOUNT, BOTTOM: M8X40MM",
+          "where": "Owner's manual, \"Frame Standards\" table"
+        },
+        "stockForkBySpec": {
+          "value": {
+            "XX AXS": "FOX FACTORY 36 GRIP X/160MM",
+            "X0 AXS": "FOX FACTORY 36 GRIP X2/160MM",
+            "90 FACTORY": "FOX FACTORY 36 GRIP X2/160MM",
+            "90 PERFORMANCE": "FOX PERFORMANCE 36/160MM"
+          },
+          "status": "verified",
+          "url": "https://yeticycles.com/en-us/bikes/mte/kits",
+          "retrieved": "2027-01-01",
+          "quote": "Fork FOX FACTORY 36 GRIP X/160MM FOX FACTORY 36 GRIP X2/160MM FOX FACTORY 36 GRIP X2/160MM FOX PERFORMANCE 36/160MM Rear Shock",
+          "where": "Build kits table, row Fork (columns in kit order as in the page header)",
+          "verifiedBy": {
+            "url": "https://yeticycles.com/en-us/bikes/mte/kits",
+            "retrieved": "2027-01-01",
+            "quote": "Fork\nFOX FACTORY 36 GRIP X/160MM\nFOX FACTORY 36 GRIP X2/160MM\nFOX FACTORY 36 GRIP X2/160MM\nFOX PERFORMANCE 36/160MM",
+            "where": "Kit spec table, columns in order XX AXS, X0 AXS, 90 FACTORY, 90 PERFORMANCE"
+          }
+        },
+        "stockShockBySpec": {
+          "value": {
+            "XX AXS": "FOX FACTORY FLOAT",
+            "X0 AXS": "FOX FACTORY FLOAT X",
+            "90 FACTORY": "FOX FACTORY FLOAT X",
+            "90 PERFORMANCE": "FOX PERFORMANCE FLOAT X"
+          },
+          "status": "verified",
+          "url": "https://yeticycles.com/en-us/bikes/mte/kits",
+          "retrieved": "2027-01-01",
+          "quote": "Rear Shock FOX FACTORY FLOAT FOX FACTORY FLOAT X FOX FACTORY FLOAT X FOX PERFORMANCE FLOAT X Wheelset",
+          "where": "Build kits table, row Rear Shock",
+          "verifiedBy": {
+            "url": "https://yeticycles.com/en-us/bikes/mte/kits",
+            "retrieved": "2027-01-01",
+            "quote": "Rear Shock\nFOX FACTORY FLOAT\nFOX FACTORY FLOAT X\nFOX FACTORY FLOAT X\nFOX PERFORMANCE FLOAT X",
+            "where": "Kit spec table, columns in order XX AXS, X0 AXS, 90 FACTORY, 90 PERFORMANCE"
+          }
+        },
+        "springRateBySize": {
+          "value": null,
+          "status": "missing",
+          "note": "Stock shocks of the listed kits are air (Float family); Yeti prints no coil spring rates per size."
+        },
+        "sagPercent": {
+          "value": 30,
+          "status": "verified",
+          "url": "https://yeticycles.com/en-us/bikes/mte/support",
+          "retrieved": "2027-01-01",
+          "quote": "We would advise starting with 30% sag, or 16.5mm of shock stroke",
+          "where": "Support > FAQ \"What percentage sag do you recommend for the MTe?\" (in page data; accordion)",
+          "verifiedBy": {
+            "url": "https://yeticycles.com/en-us/bikes/mte/support",
+            "retrieved": "2027-01-01",
+            "quote": "We would advise starting with 30% sag, or 16.5mm of shock stroke",
+            "where": "FAQ: What percentage sag do you recommend for the MTe?"
+          }
+        },
+        "sagMm": {
+          "value": 16.5,
+          "status": "single",
+          "url": "https://yeticycles.com/en-us/bikes/mte/support",
+          "retrieved": "2027-01-01",
+          "quote": "We would advise starting with 30% sag, or 16.5mm of shock stroke",
+          "where": "as sagPercent"
+        },
+        "forkSagPercent": {
+          "value": [
+            15,
+            20
+          ],
+          "status": "verified",
+          "url": "https://shocksetup.yeticycles.com/api/bikes",
+          "retrieved": "2027-01-01",
+          "quote": "\"year\":27,\"model\":\"MTe\" … We recommend 16.5mm or 30% as a starting point for your shock and 15-20% for your fork.",
+          "where": "Shock setup calculator (https://shocksetup.yeticycles.com/calculator), data for 2027 MTe, note shown with the result",
+          "note": "Data file the public calculator loads; select model year, model and kit in the calculator to see it.",
+          "verifiedBy": {
+            "url": "https://shocksetup.yeticycles.com/api/bikes",
+            "retrieved": "2027-01-01",
+            "quote": "We recommend 16.5mm or 30% as a starting point for your shock and 15-20% for your fork.",
+            "where": "Yeti shock setup calculator data, model MTe, year 27, kit note (X0 AXS TURQ)"
+          }
+        },
+        "flipChip": {
+          "value": true,
+          "status": "verified",
+          "url": "https://yeticycles-prod.zaneray.com/cms/media/nFulJCvzb_MLa8sb_MY27_OwnersManual_MTe_09.03.26.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "The MTe has a flip chip that adjusts the bikes leverage rate.",
+          "where": "Owner's manual, Suspension / tire setup",
+          "note": "A second flip chip adapts the frame to a 29 or 27.5 rear wheel.",
+          "verifiedBy": {
+            "url": "https://yeticycles-prod.zaneray.com/cms/media/nFulJCvzb_MLa8sb_MY27_OwnersManual_MTe_09.03.26.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "REAR WHEEL FLIP CHIP FOR FULL 29” OR MULLET",
+            "where": "Features page; additionally a LEVERAGE RATE FLIP CHIP"
+          }
+        },
+        "leverageRateChips": {
+          "value": [
+            "14.4%",
+            "12",
+            "22.8%",
+            "25"
+          ],
+          "status": "single",
+          "url": "https://shocksetup.yeticycles.com/api/bikes",
+          "retrieved": "2027-01-01",
+          "quote": "\"year\":27,\"model\":\"MTe\" … \"name\":\"14.4%\" … \"name\":\"12\" … \"name\":\"22.8%\" … \"name\":\"25\"",
+          "where": "Shock setup calculator data for 2027 MTe, kit \"X0 AXS TURQ\", flip_chips (leverage-rate/progression settings)"
+        },
+        "leverageRateChipDefaultBySpec": {
+          "value": {
+            "X0 AXS TURQ": "14.4%",
+            "XX AXS TURQ": "12%",
+            "90 TURQ": "14.4%"
+          },
+          "status": "single",
+          "url": "https://shocksetup.yeticycles.com/api/bikes",
+          "retrieved": "2027-01-01",
+          "quote": "\"year\":27,\"model\":\"MTe\" … \"name\":\"14.4%\" … \"name\":\"12\" … \"name\":\"22.8%\" … \"name\":\"25\"",
+          "where": "same data, flip_chips entry with \"default\":true per kit"
+        },
+        "forkPressureFormulaPsiBySpec": {
+          "value": {
+            "X0 AXS TURQ": "Math.ceil(0.3946*bw+23.591)",
+            "XX AXS TURQ": "Math.ceil(0.3946*bw+23.591)",
+            "90 TURQ": "Math.ceil(0.3946*bw+23.591)"
+          },
+          "status": "single",
+          "url": "https://shocksetup.yeticycles.com/api/bikes",
+          "retrieved": "2027-01-01",
+          "quote": "\"year\":27,\"model\":\"MTe\" … \"equation\":\"Math.ceil(0.3946*bw+23.591)\" … \"equation\":\"Math.ceil(0.3946*bw+23.591)\" … \"equation\":\"Math.ceil(0.3946*bw+23.591)\"",
+          "where": "Shock setup calculator data for 2027 MTe, fork.equation per kit",
+          "note": "Copied verbatim, not evaluated. bw = rider weight in lbs; the calculator shows a range of +/-3 psi around the result, plus the leverage-chip modifier for the shock. Kit names are the calculator's."
+        },
+        "shockPressureFormulaPsiBySpec": {
+          "value": {
+            "X0 AXS TURQ": "Math.floor(bw * 1.2459 - 21.282)",
+            "XX AXS TURQ": "Math.ceil(0.9903 * bw - 17.129)",
+            "90 TURQ": "Math.floor(bw * 1.2459 - 21.282)"
+          },
+          "status": "single",
+          "url": "https://shocksetup.yeticycles.com/api/bikes",
+          "retrieved": "2027-01-01",
+          "quote": "\"year\":27,\"model\":\"MTe\" … \"equation\":\"Math.floor(bw * 1.2459 - 21.282)\" … \"equation\":\"Math.ceil(0.9903 * bw - 17.129)\" … \"equation\":\"Math.floor(bw * 1.2459 - 21.282)\"",
+          "where": "Shock setup calculator data for 2027 MTe, shock.equation per kit",
+          "note": "Copied verbatim, not evaluated. bw = rider weight in lbs; the calculator shows a range of +/-5 psi around the result, plus the leverage-chip modifier for the shock. Kit names are the calculator's."
+        },
+        "setupGuideUrl": {
+          "value": "https://shocksetup.yeticycles.com/calculator",
+          "status": "single",
+          "url": "https://yeticycles.com/en-us/bikes/mte/support",
+          "retrieved": "2027-01-01",
+          "quote": "https://shocksetup.yeticycles.com/calculator",
+          "where": "Support > FAQ (sag)"
+        },
+        "manualUrl": {
+          "value": "https://yeticycles-prod.zaneray.com/cms/media/nFulJCvzb_MLa8sb_MY27_OwnersManual_MTe_09.03.26.pdf",
+          "status": "single",
+          "url": "https://yeticycles.com/en-us/manuals",
+          "retrieved": "2027-01-01",
+          "quote": "MTe OWNER'S MANUAL",
+          "where": "Manuals page link"
+        }
+      }
+    },
+    {
+      "id": "yeti-sb160-2027",
+      "name": "Yeti SB160",
+      "modelYears": [
+        2027
+      ],
+      "fields": {
+        "modelYear": {
+          "value": 2027,
+          "status": "single",
+          "url": "https://yeticycles.com/en-us/manuals",
+          "retrieved": "2027-01-01",
+          "quote": "2027 OWNER'S MANUALS … SB160 OWNER'S MANUAL",
+          "where": "Manuals page: model listed under the heading \"2027 OWNER'S MANUALS\"",
+          "note": "The build kit page itself prints no model year. The model's support page links the MY26 manual PDF (file dated 9.22.25), used here. The 2027 shock setup calculator lists only the C2 90 kit; the year of the Team Issue XTR Di2 kit is not stated."
+        },
+        "rearTravelMm": {
+          "value": 160,
+          "status": "verified",
+          "url": "https://yeticycles-prod.zaneray.com/cms/media/aNVK_p5xUNkB1Gvs_MY26_OwnersManual_SB160_9.22.25.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "T R AV E L 160MM",
+          "where": "Owner's manual, \"Frame Standards\" table, row Travel (letter-spaced in the PDF text layer)",
+          "verifiedBy": {
+            "url": "https://yeticycles.com/en-us/bikes/sb160/kits",
+            "retrieved": "2027-01-01",
+            "quote": "Travel\n160MM (6.3\")\n160MM (6.3\")\n160MM (6.3\")",
+            "where": "Kit spec table, Travel row (rear; fork listed separately)"
+          }
+        },
+        "forkTravelMm": {
+          "value": 170,
+          "status": "verified",
+          "url": "https://yeticycles.com/en-us/bikes/sb160/support",
+          "retrieved": "2027-01-01",
+          "quote": "The SB160 is designed to run a 170mm travel fork.",
+          "where": "Support > FAQ \"What travel fork is the SB160 designed to use?\" (in page data; accordion)",
+          "verifiedBy": {
+            "url": "https://yeticycles.com/en-us/bikes/sb160/support",
+            "retrieved": "2027-01-01",
+            "quote": "The SB160 is designed to run a 170mm travel fork.",
+            "where": "FAQ: What travel fork is the SB160 designed to use? (Geometry page also prints a different metric, \"Vertical Fork Travel\")"
+          }
+        },
+        "wheelSize": {
+          "value": "29",
+          "status": "verified",
+          "url": "https://yeticycles-prod.zaneray.com/cms/media/aNVK_p5xUNkB1Gvs_MY26_OwnersManual_SB160_9.22.25.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "WHEEL SIZE 29”",
+          "where": "Owner's manual, \"Frame Standards\" table",
+          "verifiedBy": {
+            "url": "https://yeticycles-prod.zaneray.com/cms/media/aNVK_p5xUNkB1Gvs_MY26_OwnersManual_SB160_9.22.25.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "WHEEL SIZE 29”",
+            "where": "Owner's manual PDF linked under '2027 OWNER'S MANUALS', build specification table (file itself is MY26 edition)"
+          }
+        },
+        "sizes": {
+          "value": [
+            "SM",
+            "MD",
+            "LG",
+            "XL",
+            "XXL"
+          ],
+          "status": "verified",
+          "url": "https://yeticycles-prod.zaneray.com/cms/media/aNVK_p5xUNkB1Gvs_MY26_OwnersManual_SB160_9.22.25.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "FRAME SIZE SM, MD, LG, XL, XXL",
+          "where": "Owner's manual, \"Frame Standards\" table",
+          "verifiedBy": {
+            "url": "https://yeticycles.com/en-us/bikes/sb160/geometry",
+            "retrieved": "2027-01-01",
+            "quote": "SM MD LG XL XXL A REACH",
+            "where": "Geometry table header"
+          }
+        },
+        "shockEyeToEyeMm": {
+          "value": 230,
+          "status": "verified",
+          "url": "https://yeticycles-prod.zaneray.com/cms/media/aNVK_p5xUNkB1Gvs_MY26_OwnersManual_SB160_9.22.25.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "REAR SHOCK 230MM X 65MM",
+          "where": "Owner's manual, \"Frame Standards\" table, row Rear shock",
+          "verifiedBy": {
+            "url": "https://yeticycles-prod.zaneray.com/cms/media/aNVK_p5xUNkB1Gvs_MY26_OwnersManual_SB160_9.22.25.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "REAR SHOCK 230MM X 65MM",
+            "where": "Owner's manual PDF linked under '2027 OWNER'S MANUALS', build specification table (file itself is MY26 edition)"
+          }
+        },
+        "shockStrokeMm": {
+          "value": 65,
+          "status": "verified",
+          "url": "https://yeticycles-prod.zaneray.com/cms/media/aNVK_p5xUNkB1Gvs_MY26_OwnersManual_SB160_9.22.25.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "REAR SHOCK 230MM X 65MM",
+          "where": "Owner's manual, \"Frame Standards\" table, row Rear shock",
+          "verifiedBy": {
+            "url": "https://yeticycles-prod.zaneray.com/cms/media/aNVK_p5xUNkB1Gvs_MY26_OwnersManual_SB160_9.22.25.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "REAR SHOCK 230MM X 65MM",
+            "where": "Owner's manual PDF linked under '2027 OWNER'S MANUALS', build specification table (file itself is MY26 edition)"
+          }
+        },
+        "shockMount": {
+          "value": null,
+          "status": "missing",
+          "note": "Not named: manual and support FAQ only say \"The SB160 uses a 230 x 65mm shock\"; hardware printed as \"FRONT: M8X36MM REAR: CUSTOM INSERT\"."
+        },
+        "shockHardware": {
+          "value": "FRONT: M8X36MM REAR: CUSTOM INSERT",
+          "status": "single",
+          "url": "https://yeticycles-prod.zaneray.com/cms/media/aNVK_p5xUNkB1Gvs_MY26_OwnersManual_SB160_9.22.25.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "SHOCK HARDWARE FRONT: M8X36MM REAR: CUSTOM INSERT",
+          "where": "Owner's manual, \"Frame Standards\" table"
+        },
+        "stockForkBySpec": {
+          "value": {
+            "TEAM ISSUE XTR Di2": "FOX FACTORY PODIUM 170MM",
+            "C2 90": "FOX PERFORMANCE 38/170MM"
+          },
+          "status": "verified",
+          "url": "https://yeticycles.com/en-us/bikes/sb160/kits",
+          "retrieved": "2027-01-01",
+          "quote": "Fork FOX FACTORY PODIUM 170MM FOX PERFORMANCE 38/170MM Rear Shock",
+          "where": "Build kits table, row Fork (columns in kit order as in the page header)",
+          "verifiedBy": {
+            "url": "https://yeticycles.com/en-us/bikes/sb160/kits",
+            "retrieved": "2027-01-01",
+            "quote": "Fork\nFOX FACTORY PODIUM 170MM\nFOX PERFORMANCE 38/170MM",
+            "where": "Kit spec table, columns in order TEAM ISSUE XTR Di2, C2 90, FRAME ONLY"
+          }
+        },
+        "stockShockBySpec": {
+          "value": {
+            "TEAM ISSUE XTR Di2": "FOX FACTORY DHX NEO SLS SPRING",
+            "C2 90": "FOX PERFORMANCE FLOAT X",
+            "FRAME ONLY": "FOX FACTORY FLOAT X2"
+          },
+          "status": "verified",
+          "url": "https://yeticycles.com/en-us/bikes/sb160/kits",
+          "retrieved": "2027-01-01",
+          "quote": "Rear Shock FOX FACTORY DHX NEO SLS SPRING FOX PERFORMANCE FLOAT X FOX FACTORY FLOAT X2 Wheelset",
+          "where": "Build kits table, row Rear Shock",
+          "verifiedBy": {
+            "url": "https://yeticycles.com/en-us/bikes/sb160/kits",
+            "retrieved": "2027-01-01",
+            "quote": "Rear Shock\nFOX FACTORY DHX NEO SLS SPRING\nFOX PERFORMANCE FLOAT X\nFOX FACTORY FLOAT X2",
+            "where": "Kit spec table, columns in order TEAM ISSUE XTR Di2, C2 90, FRAME ONLY"
+          }
+        },
+        "springRateBySize": {
+          "value": null,
+          "status": "missing",
+          "note": "Team Issue XTR Di2 kit has a coil shock (\"FOX FACTORY DHX NEO SLS SPRING\") but no spring rates are printed on the kits page, in the manual or the 2027 setup calculator data."
+        },
+        "sagPercent": {
+          "value": 30,
+          "status": "verified",
+          "url": "https://yeticycles.com/en-us/bikes/sb160/support",
+          "retrieved": "2027-01-01",
+          "quote": "We would advise starting with 30% sag, or 19.5mm of shock stroke",
+          "where": "Support > FAQ \"What percentage sag do you recommend for the SB160?\" (in page data; accordion)",
+          "verifiedBy": {
+            "url": "https://yeticycles.com/en-us/bikes/sb160/support",
+            "retrieved": "2027-01-01",
+            "quote": "We would advise starting with 30% sag, or 19.5mm of shock stroke",
+            "where": "FAQ: What percentage sag do you recommend for the SB160?"
+          }
+        },
+        "sagMm": {
+          "value": 19.5,
+          "status": "single",
+          "url": "https://yeticycles.com/en-us/bikes/sb160/support",
+          "retrieved": "2027-01-01",
+          "quote": "We would advise starting with 30% sag, or 19.5mm of shock stroke",
+          "where": "as sagPercent"
+        },
+        "forkSagPercent": {
+          "value": [
+            15,
+            20
+          ],
+          "status": "verified",
+          "url": "https://shocksetup.yeticycles.com/api/bikes",
+          "retrieved": "2027-01-01",
+          "quote": "\"year\":27,\"model\":\"SB160\" … We recommend 19.5mm or 30% as a starting point for your shock and 15-20% for your fork.",
+          "where": "Shock setup calculator (https://shocksetup.yeticycles.com/calculator), data for 2027 SB160, note shown with the result",
+          "note": "Data file the public calculator loads; select model year, model and kit in the calculator to see it.",
+          "verifiedBy": {
+            "url": "https://shocksetup.yeticycles.com/api/bikes",
+            "retrieved": "2027-01-01",
+            "quote": "We recommend 19.5mm or 30% as a starting point for your shock and 15-20% for your fork.",
+            "where": "Yeti shock setup calculator data, model SB160, year 27, kit note (C2 90)"
+          }
+        },
+        "flipChip": {
+          "value": null,
+          "status": "missing",
+          "note": "No flip chip mentioned in the manual, product page or support FAQ; absence not stated explicitly."
+        },
+        "forkPressureFormulaPsiBySpec": {
+          "value": {
+            "C2 90": "Math.floor(0.4275 * bw + 18.225)"
+          },
+          "status": "single",
+          "url": "https://shocksetup.yeticycles.com/api/bikes",
+          "retrieved": "2027-01-01",
+          "quote": "\"year\":27,\"model\":\"SB160\" … \"equation\":\"Math.floor(0.4275 * bw + 18.225)\"",
+          "where": "Shock setup calculator data for 2027 SB160, fork.equation per kit",
+          "note": "Copied verbatim, not evaluated. bw = rider weight in lbs; the calculator shows a range of +/-3 psi around the result, plus the leverage-chip modifier for the shock. Kit names are the calculator's."
+        },
+        "shockPressureFormulaPsiBySpec": {
+          "value": {
+            "C2 90": "Math.floor(1.0288 * bw - 6.6821)"
+          },
+          "status": "single",
+          "url": "https://shocksetup.yeticycles.com/api/bikes",
+          "retrieved": "2027-01-01",
+          "quote": "\"year\":27,\"model\":\"SB160\" … \"equation\":\"Math.floor(1.0288 * bw - 6.6821)\"",
+          "where": "Shock setup calculator data for 2027 SB160, shock.equation per kit",
+          "note": "Copied verbatim, not evaluated. bw = rider weight in lbs; the calculator shows a range of +/-5 psi around the result, plus the leverage-chip modifier for the shock. Kit names are the calculator's."
+        },
+        "setupGuideUrl": {
+          "value": "https://shocksetup.yeticycles.com/calculator",
+          "status": "single",
+          "url": "https://yeticycles.com/en-us/bikes/sb160/support",
+          "retrieved": "2027-01-01",
+          "quote": "https://shocksetup.yeticycles.com/calculator",
+          "where": "Support > FAQ (sag)"
+        },
+        "manualUrl": {
+          "value": "https://yeticycles-prod.zaneray.com/cms/media/aNVK_p5xUNkB1Gvs_MY26_OwnersManual_SB160_9.22.25.pdf",
+          "status": "single",
+          "url": "https://yeticycles.com/en-us/manuals",
+          "retrieved": "2027-01-01",
+          "quote": "SB160 OWNER'S MANUAL",
+          "where": "Manuals page link"
+        }
+      }
+    }
+  ]
+}
