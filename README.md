@@ -91,6 +91,12 @@ Santa Cruz Megatower 90, Trek Slash 9.8 XT Di2 Gen 6, Cube Stereo C:62 SLT und Y
 Elite (Canyon) von 2027 sind mit dem Katalog verknüpft; die übrigen Dämpfer dieser Bikes werden als eigenes
 Teil vorbefüllt.
 
+**Katalog-Recherche 2027-01:** Serienteile von 17 Bikes ohne Motor: Mondraker Foxy Carbon RR / R 2026 und Summum R 2027,
+Commencal Supreme DH V5.2, Clash V3, Meta SX V5 und T.E.M.P.O. V2 (2027), Radon JAB MX 2024 und JAB 2025 — Quelle ist jeweils die
+Produktseite des Herstellers (Links in `catalog.json`), jeder Wert in zwei unabhängigen Durchgängen bestätigt. Federraten je Größe
+beim Summum R und beim Supreme RockShox. Mit dem Katalog verknüpft sind nur Teile, die nach Modell, Jahr und Maß genau passen (Fox 36/38,
+Float X2 bis 2025); die übrigen werden als eigenes Teil vorbefüllt.
+
 **Husqvarna Mountain Cross MC2 2023** ([Herstellerseite, Spezifikationen](https://www.husqvarna-bicycles.com/de-at/models/offroad/mountain-cross/mountain-cross-mc22023.html), abgerufen 2026-10-02): RockShox 35 Gold RL (150 mm), RockShox Deluxe Select+ **Luft** 230×62,5 mm, Motor Shimano EP6. Bei den Bikes oben, deren Recherche-Notiz „Air shock" sagt, ist der Dämpfer jetzt als Luftdämpfer markiert.
 
 **Luftdämpfer:** RockShox veröffentlicht keine Drucktabelle für Dämpfer — der Druck wird über den Sag eingestellt, Startpunkt ist der Rahmenhersteller ([RockShox Support](https://support.rockshox.com/hc/en-us/articles/4412440335643-How-much-air-should-I-have-in-my-RockShox-rear-shock-for-my-rider-weight)). Die App startet deshalb mit einer Faustregel (Fahrergewicht mit Ausrüstung in lbs, auf 5 psi gerundet, temperaturkorrigiert wie die Gabel) und zeigt das als „Startwert", nie als Herstellerwert.

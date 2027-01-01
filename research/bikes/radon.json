@@ -1,0 +1,1598 @@
+{
+  "maker": "radon",
+  "models": [
+    {
+      "id": "radon-jab-mx-2024",
+      "name": "Radon JAB MX",
+      "modelYears": [
+        2024
+      ],
+      "fields": {
+        "modelYear": {
+          "value": [
+            2024
+          ],
+          "status": "single",
+          "url": "https://a.storyblok.com/f/167185/x/ea85957b4a/radon_specheft_2024.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "JAB MX 9.0 MX MY 2024",
+          "where": "Bike Specs 2024, spec page JAB MX 9.0 (also JAB MX 10.0 and 10.0 HD)",
+          "note": "All three builds: travel, sizes, shock size, fork and shock are identical in the 2024 spec book and on the live pages, which print no year. Exploded drawing: \"MODELYEAR: 2024 -\"."
+        },
+        "rearTravelMm": {
+          "value": 160,
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-9-0/",
+          "retrieved": "2027-01-01",
+          "quote": "Federweg Rear 160mm",
+          "where": "product page JAB MX 9.0, section Ausstattung, row \"Federweg Rear\"",
+          "otherEvidence": [
+            {
+              "spec": "JAB MX 10.0",
+              "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-10-0/",
+              "retrieved": "2027-01-01",
+              "quote": "Federweg Rear 160mm"
+            },
+            {
+              "spec": "JAB MX 10.0 HD",
+              "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-10-0-hd/",
+              "retrieved": "2027-01-01",
+              "quote": "Federweg Rear 160mm"
+            }
+          ],
+          "note": "Same value on all build pages; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-9-0/",
+            "retrieved": "2027-01-01",
+            "quote": "\"label\":\"Federweg Rear\",\"value\":\"160mm\"",
+            "where": "Spec table (\"Ausstattung\") data embedded in the product page; same on all kit pages: https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-9-0/, https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-10-0/, https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-10-0-hd/; identical in Radon Specheft 2024 (https://a.storyblok.com/f/167185/x/ea85957b4a/radon_specheft_2024.pdf) PDF pages [30, 31, 32]"
+          }
+        },
+        "forkTravelMm": {
+          "value": {
+            "JAB MX 9.0": 160,
+            "JAB MX 10.0": 160,
+            "JAB MX 10.0 HD": 170
+          },
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-9-0/",
+          "retrieved": "2027-01-01",
+          "quote": "Federweg Front 160mm",
+          "where": "product page JAB MX 9.0, section Ausstattung, row \"Federweg Front\"",
+          "otherEvidence": [
+            {
+              "spec": "JAB MX 10.0",
+              "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-10-0/",
+              "retrieved": "2027-01-01",
+              "quote": "Federweg Front 160mm"
+            },
+            {
+              "spec": "JAB MX 10.0 HD",
+              "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-10-0-hd/",
+              "retrieved": "2027-01-01",
+              "quote": "Federweg Front 170mm"
+            }
+          ],
+          "note": "One page per build kit; the other pages' quotes are in otherEvidence. The frame drawing (https://a.storyblok.com/f/167185/x/366fe6a374/jab_mx_29.pdf) prints \"TRAVEL : 160MM 29\"\" for the frame; the 10.0 HD is sold with 170 mm.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-9-0/",
+            "retrieved": "2027-01-01",
+            "quote": "JAB MX 9.0: \"label\":\"Federweg Front\",\"value\":\"160mm\" | JAB MX 10.0: \"label\":\"Federweg Front\",\"value\":\"160mm\" | JAB MX 10.0 HD: \"label\":\"Federweg Front\",\"value\":\"170mm\"",
+            "where": "Spec table (\"Ausstattung\") data embedded in the product page; one page per kit: https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-9-0/, https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-10-0/, https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-10-0-hd/; identical in Radon Specheft 2024 (https://a.storyblok.com/f/167185/x/ea85957b4a/radon_specheft_2024.pdf) PDF pages [30, 31, 32]"
+          }
+        },
+        "wheelSize": {
+          "value": "MX",
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-9-0/",
+          "retrieved": "2027-01-01",
+          "quote": "Laufradgröße MX",
+          "where": "product page JAB MX 9.0, section Ausstattung, row \"Laufradgröße\"",
+          "otherEvidence": [
+            {
+              "spec": "JAB MX 10.0",
+              "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-10-0/",
+              "retrieved": "2027-01-01",
+              "quote": "Laufradgröße MX"
+            },
+            {
+              "spec": "JAB MX 10.0 HD",
+              "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-10-0-hd/",
+              "retrieved": "2027-01-01",
+              "quote": "Laufradgröße MX"
+            }
+          ],
+          "note": "Same value on all build pages; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-9-0/",
+            "retrieved": "2027-01-01",
+            "quote": "\"label\":\"Laufradgröße\",\"value\":\"MX\"",
+            "where": "Spec table (\"Ausstattung\") data embedded in the product page; same on all kit pages: https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-9-0/, https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-10-0/, https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-10-0-hd/; identical in Radon Specheft 2024 (https://a.storyblok.com/f/167185/x/ea85957b4a/radon_specheft_2024.pdf) PDF pages [30, 31, 32]"
+          }
+        },
+        "sizes": {
+          "value": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-9-0/",
+          "retrieved": "2027-01-01",
+          "quote": "Rahmengrößen S, M, L, XL",
+          "where": "product page JAB MX 9.0, section Ausstattung, row \"Rahmengrößen\"",
+          "otherEvidence": [
+            {
+              "spec": "JAB MX 10.0",
+              "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-10-0/",
+              "retrieved": "2027-01-01",
+              "quote": "Rahmengrößen S, M, L, XL"
+            },
+            {
+              "spec": "JAB MX 10.0 HD",
+              "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-10-0-hd/",
+              "retrieved": "2027-01-01",
+              "quote": "Rahmengrößen S, M, L, XL"
+            }
+          ],
+          "note": "Same value on all build pages; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-9-0/",
+            "retrieved": "2027-01-01",
+            "quote": "\"label\":\"Rahmengrößen\",\"value\":\"S, M, L, XL\"",
+            "where": "Spec table (\"Ausstattung\") data embedded in the product page; same on all kit pages: https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-9-0/, https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-10-0/, https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-10-0-hd/; identical in Radon Specheft 2024 (https://a.storyblok.com/f/167185/x/ea85957b4a/radon_specheft_2024.pdf) PDF pages [30, 31, 32]"
+          }
+        },
+        "shockEyeToEyeMm": {
+          "value": 205,
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-9-0/",
+          "retrieved": "2027-01-01",
+          "quote": "Einbaumaß: 205 x 60mm",
+          "where": "product page JAB MX 9.0, section Ausstattung, row \"Dämpfer\", detail list of the row (in the page data; opens on click)",
+          "otherEvidence": [
+            {
+              "spec": "JAB MX 10.0",
+              "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-10-0/",
+              "retrieved": "2027-01-01",
+              "quote": "Einbaumaß: 205 x 60mm"
+            },
+            {
+              "spec": "JAB MX 10.0 HD",
+              "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-10-0-hd/",
+              "retrieved": "2027-01-01",
+              "quote": "Einbaumaß: 205 x 60mm"
+            }
+          ],
+          "note": "Same value on all build pages; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-9-0/",
+            "retrieved": "2027-01-01",
+            "quote": "Einbaumaß: 205 x 60mm",
+            "where": "Spec table (\"Ausstattung\") data embedded in the product page; same on all kit pages: https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-9-0/, https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-10-0/, https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-10-0-hd/; identical in Radon Specheft 2024 (https://a.storyblok.com/f/167185/x/ea85957b4a/radon_specheft_2024.pdf) PDF pages [30, 31, 32]; also https://a.storyblok.com/f/167185/x/366fe6a374/jab_mx_29.pdf: \"LENGTH: 205X60MM\""
+          }
+        },
+        "shockStrokeMm": {
+          "value": 60,
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-9-0/",
+          "retrieved": "2027-01-01",
+          "quote": "Einbaumaß: 205 x 60mm",
+          "where": "product page JAB MX 9.0, section Ausstattung, row \"Dämpfer\", detail list of the row (in the page data; opens on click)",
+          "otherEvidence": [
+            {
+              "spec": "JAB MX 10.0",
+              "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-10-0/",
+              "retrieved": "2027-01-01",
+              "quote": "Einbaumaß: 205 x 60mm"
+            },
+            {
+              "spec": "JAB MX 10.0 HD",
+              "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-10-0-hd/",
+              "retrieved": "2027-01-01",
+              "quote": "Einbaumaß: 205 x 60mm"
+            }
+          ],
+          "note": "Same value on all build pages; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-9-0/",
+            "retrieved": "2027-01-01",
+            "quote": "Einbaumaß: 205 x 60mm",
+            "where": "Spec table (\"Ausstattung\") data embedded in the product page; same on all kit pages: https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-9-0/, https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-10-0/, https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-10-0-hd/; identical in Radon Specheft 2024 (https://a.storyblok.com/f/167185/x/ea85957b4a/radon_specheft_2024.pdf) PDF pages [30, 31, 32]; also https://a.storyblok.com/f/167185/x/366fe6a374/jab_mx_29.pdf: \"LENGTH: 205X60MM\""
+          }
+        },
+        "shockHardware": {
+          "value": "oben: Trunnion, unten: 8 x 30mm",
+          "status": "single",
+          "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-9-0/",
+          "retrieved": "2027-01-01",
+          "quote": "Buchsenmaß: oben: Trunnion, unten: 8 x 30mm",
+          "where": "product page JAB MX 9.0, row \"Dämpfer\", detail list; identical on all build pages"
+        },
+        "shockMount": {
+          "value": "trunnion",
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-9-0/",
+          "retrieved": "2027-01-01",
+          "quote": "Buchsenmaß: oben: Trunnion, unten: 8 x 30mm",
+          "where": "product page JAB MX 9.0, row \"Dämpfer\", detail list; identical on all build pages",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-9-0/",
+            "retrieved": "2027-01-01",
+            "quote": "Buchsenmaß: oben: Trunnion, unten: 8 x 30mm",
+            "where": "Spec table (\"Ausstattung\") data embedded in the product page; same on all kit pages: https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-9-0/, https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-10-0/, https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-10-0-hd/; identical in Radon Specheft 2024 (https://a.storyblok.com/f/167185/x/ea85957b4a/radon_specheft_2024.pdf) PDF pages [30, 31, 32]"
+          }
+        },
+        "stockForkBySpec": {
+          "value": {
+            "JAB MX 9.0": "RockShox Lyrik Ultimate, Charger 3.1 RC2, DebonAir+, Boost",
+            "JAB MX 10.0": "Fox 36 Performance Elite, FIT GRIP2, Boost",
+            "JAB MX 10.0 HD": "Fox 38 Factory, FIT GRIP2, Kashima, Boost"
+          },
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-9-0/",
+          "retrieved": "2027-01-01",
+          "quote": "Gabel RockShox Lyrik Ultimate, Charger 3.1 RC2, DebonAir+, Boost",
+          "where": "product page JAB MX 9.0, section Ausstattung, row \"Gabel\"",
+          "otherEvidence": [
+            {
+              "spec": "JAB MX 10.0",
+              "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-10-0/",
+              "retrieved": "2027-01-01",
+              "quote": "Gabel Fox 36 Performance Elite, FIT GRIP2, Boost"
+            },
+            {
+              "spec": "JAB MX 10.0 HD",
+              "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-10-0-hd/",
+              "retrieved": "2027-01-01",
+              "quote": "Gabel Fox 38 Factory, FIT GRIP2, Kashima, Boost"
+            }
+          ],
+          "note": "One page per build kit; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-9-0/",
+            "retrieved": "2027-01-01",
+            "quote": "\"label\":\"Gabel\",\"value\":\"RockShox Lyrik Ultimate, Charger 3.1 RC2, DebonAir+, Boost \" | \"label\":\"Gabel\",\"value\":\"Fox 36 Performance Elite, FIT GRIP2, Boost\" | \"label\":\"Gabel\",\"value\":\"Fox 38 Factory, FIT GRIP2, Kashima, Boost\"",
+            "where": "Spec table, one page per kit: JAB MX 9.0: https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-9-0/, JAB MX 10.0: https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-10-0/, JAB MX 10.0 HD: https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-10-0-hd/; identical in Radon Specheft 2024 (https://a.storyblok.com/f/167185/x/ea85957b4a/radon_specheft_2024.pdf) PDF pages [30, 31, 32]"
+          }
+        },
+        "stockShockBySpec": {
+          "value": {
+            "JAB MX 9.0": "Fox Float X2 Performance, 2-Pos., EVOL LV",
+            "JAB MX 10.0": "Fox Float X2 Performance Elite, 2-Pos., EVOL LV",
+            "JAB MX 10.0 HD": "Fox Float X2 Factory, 2-Pos., EVOL LV, Kashima"
+          },
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-9-0/",
+          "retrieved": "2027-01-01",
+          "quote": "Dämpfer Fox Float X2 Performance, 2-Pos., EVOL LV",
+          "where": "product page JAB MX 9.0, section Ausstattung, row \"Dämpfer\"",
+          "otherEvidence": [
+            {
+              "spec": "JAB MX 10.0",
+              "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-10-0/",
+              "retrieved": "2027-01-01",
+              "quote": "Dämpfer Fox Float X2 Performance Elite, 2-Pos., EVOL LV"
+            },
+            {
+              "spec": "JAB MX 10.0 HD",
+              "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-10-0-hd/",
+              "retrieved": "2027-01-01",
+              "quote": "Dämpfer Fox Float X2 Factory, 2-Pos., EVOL LV, Kashima"
+            }
+          ],
+          "note": "One page per build kit; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-9-0/",
+            "retrieved": "2027-01-01",
+            "quote": "\"label\":\"Dämpfer\",\"value\":\"Fox Float X2 Performance, 2-Pos., EVOL LV\" | \"label\":\"Dämpfer\",\"value\":\"Fox Float X2 Performance Elite, 2-Pos., EVOL LV\" | \"label\":\"Dämpfer\",\"value\":\"Fox Float X2 Factory, 2-Pos., EVOL LV, Kashima\"",
+            "where": "Spec table, one page per kit: JAB MX 9.0: https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-9-0/, JAB MX 10.0: https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-10-0/, JAB MX 10.0 HD: https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-10-0-hd/; identical in Radon Specheft 2024 (https://a.storyblok.com/f/167185/x/ea85957b4a/radon_specheft_2024.pdf) PDF pages [30, 31, 32]"
+          }
+        },
+        "sagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "Only a general Radon FAQ dated 2014-09-17 ('ca. 25%', all bikes) - not model-specific and older than the bike; current manual gives no number"
+        },
+        "forkSagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "Only a general Radon FAQ dated 2014-09-17 ('ca. 25%', all bikes) - not model-specific and older than the bike; current manual gives no number"
+        },
+        "setupGuideUrl": {
+          "value": "https://www.radon-bikes.de/service/supportfaq/wie-stimme-ich-meine-federung-richtig-ab/",
+          "status": "single",
+          "url": "https://www.radon-bikes.de/service/supportfaq/wie-stimme-ich-meine-federung-richtig-ab/",
+          "retrieved": "2027-01-01",
+          "quote": "Wie stimme ich meine Federung richtig ab?",
+          "where": "FAQ title; general guide, no model-specific one found"
+        },
+        "flipChip": {
+          "value": null,
+          "status": "missing",
+          "note": "No flip chip mentioned on the product pages or in the exploded drawing (angle headset instead); absence is not stated either."
+        },
+        "adjustableHeadAngle": {
+          "value": true,
+          "status": "single",
+          "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-mx-9-0/",
+          "retrieved": "2027-01-01",
+          "quote": "Winkelsteuersatz zur Geometrie-Variation",
+          "where": "row \"Rahmen\", detail list (in the page data)",
+          "note": "Angle headset, not a flip chip"
+        }
+      }
+    },
+    {
+      "id": "radon-jab-29-2025",
+      "name": "Radon JAB (29)",
+      "modelYears": [
+        2025
+      ],
+      "fields": {
+        "modelYear": {
+          "value": [
+            2025
+          ],
+          "status": "single",
+          "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-9-0-2025/",
+          "retrieved": "2027-01-01",
+          "quote": "JAB 9.0 2025 - RADON Bikes",
+          "where": "page title (browser tab)",
+          "note": "The JAB 10.0 page title is \"JAB 10.0 2025 - RADON Bikes\". Frame drawing \"JAB MX / 29\": \"MODELYEAR: 2024 -\"."
+        },
+        "rearTravelMm": {
+          "value": 150,
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-9-0-2025/",
+          "retrieved": "2027-01-01",
+          "quote": "Federweg Rear 150mm",
+          "where": "product page JAB 9.0, section Ausstattung, row \"Federweg Rear\"",
+          "otherEvidence": [
+            {
+              "spec": "JAB 10.0",
+              "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-10-0-2025/",
+              "retrieved": "2027-01-01",
+              "quote": "Federweg Rear 150mm"
+            }
+          ],
+          "note": "Same value on all build pages; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-9-0-2025/",
+            "retrieved": "2027-01-01",
+            "quote": "\"label\":\"Federweg Rear\",\"value\":\"150mm\"",
+            "where": "Spec table (\"Ausstattung\") data embedded in the product page; same on all kit pages: https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-9-0-2025/, https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-10-0-2025/"
+          }
+        },
+        "forkTravelMm": {
+          "value": 160,
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-9-0-2025/",
+          "retrieved": "2027-01-01",
+          "quote": "Federweg Front 160mm",
+          "where": "product page JAB 9.0, section Ausstattung, row \"Federweg Front\"",
+          "otherEvidence": [
+            {
+              "spec": "JAB 10.0",
+              "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-10-0-2025/",
+              "retrieved": "2027-01-01",
+              "quote": "Federweg Front 160mm"
+            }
+          ],
+          "note": "Same value on all build pages; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-9-0-2025/",
+            "retrieved": "2027-01-01",
+            "quote": "\"label\":\"Federweg Front\",\"value\":\"160mm\"",
+            "where": "Spec table (\"Ausstattung\") data embedded in the product page; same on all kit pages: https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-9-0-2025/, https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-10-0-2025/"
+          }
+        },
+        "wheelSize": {
+          "value": "29",
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-9-0-2025/",
+          "retrieved": "2027-01-01",
+          "quote": "Laufradgröße 29",
+          "where": "product page JAB 9.0, section Ausstattung, row \"Laufradgröße\"",
+          "otherEvidence": [
+            {
+              "spec": "JAB 10.0",
+              "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-10-0-2025/",
+              "retrieved": "2027-01-01",
+              "quote": "Laufradgröße 29"
+            }
+          ],
+          "note": "Same value on all build pages; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-9-0-2025/",
+            "retrieved": "2027-01-01",
+            "quote": "\"label\":\"Laufradgröße\",\"value\":\"29\"",
+            "where": "Spec table (\"Ausstattung\") data embedded in the product page; same on all kit pages: https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-9-0-2025/, https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-10-0-2025/"
+          }
+        },
+        "sizes": {
+          "value": [
+            "M",
+            "L",
+            "XL"
+          ],
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-9-0-2025/",
+          "retrieved": "2027-01-01",
+          "quote": "Rahmengrößen M, L, XL",
+          "where": "product page JAB 9.0, section Ausstattung, row \"Rahmengrößen\"",
+          "otherEvidence": [
+            {
+              "spec": "JAB 10.0",
+              "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-10-0-2025/",
+              "retrieved": "2027-01-01",
+              "quote": "Rahmengrößen M, L, XL"
+            }
+          ],
+          "note": "Same value on all build pages; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-9-0-2025/",
+            "retrieved": "2027-01-01",
+            "quote": "\"label\":\"Rahmengrößen\",\"value\":\"M, L, XL\"",
+            "where": "Spec table (\"Ausstattung\") data embedded in the product page; same on all kit pages: https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-9-0-2025/, https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-10-0-2025/"
+          }
+        },
+        "shockEyeToEyeMm": {
+          "value": 205,
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-9-0-2025/",
+          "retrieved": "2027-01-01",
+          "quote": "Einbaumaß: 205 x 60mm",
+          "where": "product page JAB 9.0, section Ausstattung, row \"Dämpfer\", detail list of the row (in the page data; opens on click)",
+          "otherEvidence": [
+            {
+              "spec": "JAB 10.0",
+              "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-10-0-2025/",
+              "retrieved": "2027-01-01",
+              "quote": "Einbaumaß: 205 x 60mm"
+            }
+          ],
+          "note": "Same value on all build pages; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-9-0-2025/",
+            "retrieved": "2027-01-01",
+            "quote": "Einbaumaß: 205 x 60mm",
+            "where": "Spec table (\"Ausstattung\") data embedded in the product page; same on all kit pages: https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-9-0-2025/, https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-10-0-2025/; also https://a.storyblok.com/f/167185/x/366fe6a374/jab_mx_29.pdf: \"LENGTH: 205X60MM\""
+          }
+        },
+        "shockStrokeMm": {
+          "value": 60,
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-9-0-2025/",
+          "retrieved": "2027-01-01",
+          "quote": "Einbaumaß: 205 x 60mm",
+          "where": "product page JAB 9.0, section Ausstattung, row \"Dämpfer\", detail list of the row (in the page data; opens on click)",
+          "otherEvidence": [
+            {
+              "spec": "JAB 10.0",
+              "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-10-0-2025/",
+              "retrieved": "2027-01-01",
+              "quote": "Einbaumaß: 205 x 60mm"
+            }
+          ],
+          "note": "Same value on all build pages; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-9-0-2025/",
+            "retrieved": "2027-01-01",
+            "quote": "Einbaumaß: 205 x 60mm",
+            "where": "Spec table (\"Ausstattung\") data embedded in the product page; same on all kit pages: https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-9-0-2025/, https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-10-0-2025/; also https://a.storyblok.com/f/167185/x/366fe6a374/jab_mx_29.pdf: \"LENGTH: 205X60MM\""
+          }
+        },
+        "shockHardware": {
+          "value": "oben: Trunnion, unten: 8 x 30mm",
+          "status": "single",
+          "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-9-0-2025/",
+          "retrieved": "2027-01-01",
+          "quote": "Buchsenmaß: oben: Trunnion, unten: 8 x 30mm",
+          "where": "product page JAB 9.0, row \"Dämpfer\", detail list; identical on all build pages"
+        },
+        "shockMount": {
+          "value": "trunnion",
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-9-0-2025/",
+          "retrieved": "2027-01-01",
+          "quote": "Buchsenmaß: oben: Trunnion, unten: 8 x 30mm",
+          "where": "product page JAB 9.0, row \"Dämpfer\", detail list; identical on all build pages",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-9-0-2025/",
+            "retrieved": "2027-01-01",
+            "quote": "Buchsenmaß: oben: Trunnion, unten: 8 x 30mm",
+            "where": "Spec table (\"Ausstattung\") data embedded in the product page; same on all kit pages: https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-9-0-2025/, https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-10-0-2025/"
+          }
+        },
+        "stockForkBySpec": {
+          "value": {
+            "JAB 9.0": "RockShox Lyrik Select+, Charger 3.1 RC2, DebonAir+, Boost",
+            "JAB 10.0": "Fox 38 Factory, FIT GRIP X2, Boost"
+          },
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-9-0-2025/",
+          "retrieved": "2027-01-01",
+          "quote": "Gabel RockShox Lyrik Select+, Charger 3.1 RC2, DebonAir+, Boost",
+          "where": "product page JAB 9.0, section Ausstattung, row \"Gabel\"",
+          "otherEvidence": [
+            {
+              "spec": "JAB 10.0",
+              "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-10-0-2025/",
+              "retrieved": "2027-01-01",
+              "quote": "Gabel Fox 38 Factory, FIT GRIP X2, Boost"
+            }
+          ],
+          "note": "One page per build kit; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-9-0-2025/",
+            "retrieved": "2027-01-01",
+            "quote": "\"label\":\"Gabel\",\"value\":\"RockShox Lyrik Select+, Charger 3.1 RC2, DebonAir+, Boost \" | \"label\":\"Gabel\",\"value\":\"Fox 38 Factory, FIT GRIP X2, Boost\"",
+            "where": "Spec table, one page per kit: JAB 9.0: https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-9-0-2025/, JAB 10.0: https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-10-0-2025/"
+          }
+        },
+        "stockShockBySpec": {
+          "value": {
+            "JAB 9.0": "RockShox Vivid Select+, Touch Down RCT, DebonAir",
+            "JAB 10.0": "Fox Float X2 Factory, 2-Pos., EVOL LV"
+          },
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-9-0-2025/",
+          "retrieved": "2027-01-01",
+          "quote": "Dämpfer RockShox Vivid Select+, Touch Down RCT, DebonAir",
+          "where": "product page JAB 9.0, section Ausstattung, row \"Dämpfer\"",
+          "otherEvidence": [
+            {
+              "spec": "JAB 10.0",
+              "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-10-0-2025/",
+              "retrieved": "2027-01-01",
+              "quote": "Dämpfer Fox Float X2 Factory, 2-Pos., EVOL LV"
+            }
+          ],
+          "note": "One page per build kit; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-9-0-2025/",
+            "retrieved": "2027-01-01",
+            "quote": "\"label\":\"Dämpfer\",\"value\":\"RockShox Vivid Select+, Touch Down RCT, DebonAir\" | \"label\":\"Dämpfer\",\"value\":\"Fox Float X2 Factory, 2-Pos., EVOL LV\"",
+            "where": "Spec table, one page per kit: JAB 9.0: https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-9-0-2025/, JAB 10.0: https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-10-0-2025/"
+          }
+        },
+        "sagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "Only a general Radon FAQ dated 2014-09-17 ('ca. 25%', all bikes) - not model-specific and older than the bike; current manual gives no number"
+        },
+        "forkSagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "Only a general Radon FAQ dated 2014-09-17 ('ca. 25%', all bikes) - not model-specific and older than the bike; current manual gives no number"
+        },
+        "setupGuideUrl": {
+          "value": "https://www.radon-bikes.de/service/supportfaq/wie-stimme-ich-meine-federung-richtig-ab/",
+          "status": "single",
+          "url": "https://www.radon-bikes.de/service/supportfaq/wie-stimme-ich-meine-federung-richtig-ab/",
+          "retrieved": "2027-01-01",
+          "quote": "Wie stimme ich meine Federung richtig ab?",
+          "where": "FAQ title; general guide, no model-specific one found"
+        },
+        "flipChip": {
+          "value": null,
+          "status": "missing",
+          "note": "No flip chip mentioned on the product pages or in the exploded drawing (angle headset instead); absence is not stated either."
+        },
+        "adjustableHeadAngle": {
+          "value": true,
+          "status": "single",
+          "url": "https://www.radon-bikes.de/mountainbike/fullsuspension/jab/jab-9-0-2025/",
+          "retrieved": "2027-01-01",
+          "quote": "Winkelsteuersatz zur Geometrie-Variation",
+          "where": "row \"Rahmen\", detail list (in the page data)",
+          "note": "Angle headset, not a flip chip"
+        }
+      }
+    },
+    {
+      "id": "radon-deft-800-2025",
+      "name": "Radon DEFT 800",
+      "modelYears": [
+        2025
+      ],
+      "fields": {
+        "modelYear": {
+          "value": [
+            2025
+          ],
+          "status": "single",
+          "url": "https://a.storyblok.com/f/167185/x/3b4b092ccd/deft_800.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "DEFT 800 … MODELYEAR: 2025 -",
+          "where": "exploded drawing DEFT 800, title block",
+          "note": "Confirmed by the scanned certificate of conformity MY2025 (https://a.storyblok.com/f/167185/x/f8d53bc37c/radon_konformitatserklaerung_my_2025.pdf): \"RADON DEFT Hybrid CX 2025\", model year 2025."
+        },
+        "rearTravelMm": {
+          "value": 170,
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-80-800-2025/",
+          "retrieved": "2027-01-01",
+          "quote": "Federweg Rear 170mm",
+          "where": "product page DEFT 8.0 800, section Ausstattung, row \"Federweg Rear\"",
+          "otherEvidence": [
+            {
+              "spec": "DEFT 9.0 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-90-800-2025/",
+              "retrieved": "2027-01-01",
+              "quote": "Federweg Rear 170mm"
+            },
+            {
+              "spec": "DEFT 10.0 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-100-800-2025/",
+              "retrieved": "2027-01-01",
+              "quote": "Federweg Rear 170mm"
+            }
+          ],
+          "note": "Same value on all build pages; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-80-800-2025/",
+            "retrieved": "2027-01-01",
+            "quote": "\"label\":\"Federweg Rear\",\"value\":\"170mm\"",
+            "where": "Spec table (\"Ausstattung\") data embedded in the product page; same on all kit pages: https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-80-800-2025/, https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-90-800-2025/, https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-100-800-2025/"
+          }
+        },
+        "forkTravelMm": {
+          "value": 170,
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-80-800-2025/",
+          "retrieved": "2027-01-01",
+          "quote": "Federweg Front 170mm",
+          "where": "product page DEFT 8.0 800, section Ausstattung, row \"Federweg Front\"",
+          "otherEvidence": [
+            {
+              "spec": "DEFT 9.0 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-90-800-2025/",
+              "retrieved": "2027-01-01",
+              "quote": "Federweg Front 170mm"
+            },
+            {
+              "spec": "DEFT 10.0 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-100-800-2025/",
+              "retrieved": "2027-01-01",
+              "quote": "Federweg Front 170mm"
+            }
+          ],
+          "note": "Same value on all build pages; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-80-800-2025/",
+            "retrieved": "2027-01-01",
+            "quote": "\"label\":\"Federweg Front\",\"value\":\"170mm\"",
+            "where": "Spec table (\"Ausstattung\") data embedded in the product page; same on all kit pages: https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-80-800-2025/, https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-90-800-2025/, https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-100-800-2025/"
+          }
+        },
+        "wheelSize": {
+          "value": "29",
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-80-800-2025/",
+          "retrieved": "2027-01-01",
+          "quote": "Laufradgröße 29\"",
+          "where": "product page DEFT 8.0 800, section Ausstattung, row \"Laufradgröße\"",
+          "otherEvidence": [
+            {
+              "spec": "DEFT 9.0 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-90-800-2025/",
+              "retrieved": "2027-01-01",
+              "quote": "Laufradgröße 29\""
+            },
+            {
+              "spec": "DEFT 10.0 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-100-800-2025/",
+              "retrieved": "2027-01-01",
+              "quote": "Laufradgröße 29\""
+            }
+          ],
+          "note": "Same value on all build pages; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-80-800-2025/",
+            "retrieved": "2027-01-01",
+            "quote": "\"label\":\"Laufradgröße\",\"value\":\"29\\\"\"",
+            "where": "Spec table (\"Ausstattung\") data embedded in the product page; same on all kit pages: https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-80-800-2025/, https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-90-800-2025/, https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-100-800-2025/"
+          }
+        },
+        "sizes": {
+          "value": [
+            "M",
+            "L",
+            "XL"
+          ],
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-80-800-2025/",
+          "retrieved": "2027-01-01",
+          "quote": "Rahmengrößen M, L, XL",
+          "where": "product page DEFT 8.0 800, section Ausstattung, row \"Rahmengrößen\"",
+          "otherEvidence": [
+            {
+              "spec": "DEFT 9.0 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-90-800-2025/",
+              "retrieved": "2027-01-01",
+              "quote": "Rahmengrößen M, L, XL"
+            },
+            {
+              "spec": "DEFT 10.0 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-100-800-2025/",
+              "retrieved": "2027-01-01",
+              "quote": "Rahmengrößen M, L, XL"
+            }
+          ],
+          "note": "Same value on all build pages; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-80-800-2025/",
+            "retrieved": "2027-01-01",
+            "quote": "\"label\":\"Rahmengrößen\",\"value\":\"M, L, XL\"",
+            "where": "Spec table (\"Ausstattung\") data embedded in the product page; same on all kit pages: https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-80-800-2025/, https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-90-800-2025/, https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-100-800-2025/"
+          }
+        },
+        "shockEyeToEyeMm": {
+          "value": 205,
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-80-800-2025/",
+          "retrieved": "2027-01-01",
+          "quote": "Einbaumaß: 205 x 65mm",
+          "where": "product page DEFT 8.0 800, section Ausstattung, row \"Dämpfer\", detail list of the row (in the page data; opens on click)",
+          "otherEvidence": [
+            {
+              "spec": "DEFT 9.0 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-90-800-2025/",
+              "retrieved": "2027-01-01",
+              "quote": "Einbaumaß: 205 x 65mm"
+            },
+            {
+              "spec": "DEFT 10.0 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-100-800-2025/",
+              "retrieved": "2027-01-01",
+              "quote": "Einbaumaß: 205 x 65mm"
+            }
+          ],
+          "note": "Same value on all build pages; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-80-800-2025/",
+            "retrieved": "2027-01-01",
+            "quote": "Einbaumaß: 205 x 65mm",
+            "where": "Spec table (\"Ausstattung\") data embedded in the product page; same on all kit pages: https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-80-800-2025/, https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-90-800-2025/, https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-100-800-2025/; also https://a.storyblok.com/f/167185/x/3b4b092ccd/deft_800.pdf: \"LENGTH: 205 MM X 65 MM TRUNION\""
+          }
+        },
+        "shockStrokeMm": {
+          "value": 65,
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-80-800-2025/",
+          "retrieved": "2027-01-01",
+          "quote": "Einbaumaß: 205 x 65mm",
+          "where": "product page DEFT 8.0 800, section Ausstattung, row \"Dämpfer\", detail list of the row (in the page data; opens on click)",
+          "otherEvidence": [
+            {
+              "spec": "DEFT 9.0 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-90-800-2025/",
+              "retrieved": "2027-01-01",
+              "quote": "Einbaumaß: 205 x 65mm"
+            },
+            {
+              "spec": "DEFT 10.0 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-100-800-2025/",
+              "retrieved": "2027-01-01",
+              "quote": "Einbaumaß: 205 x 65mm"
+            }
+          ],
+          "note": "Same value on all build pages; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-80-800-2025/",
+            "retrieved": "2027-01-01",
+            "quote": "Einbaumaß: 205 x 65mm",
+            "where": "Spec table (\"Ausstattung\") data embedded in the product page; same on all kit pages: https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-80-800-2025/, https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-90-800-2025/, https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-100-800-2025/; also https://a.storyblok.com/f/167185/x/3b4b092ccd/deft_800.pdf: \"LENGTH: 205 MM X 65 MM TRUNION\""
+          }
+        },
+        "shockHardware": {
+          "value": "Oben: Trunnion, Unten: DU-Bushing 12.7mm",
+          "status": "single",
+          "url": "https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-80-800-2025/",
+          "retrieved": "2027-01-01",
+          "quote": "Buchsenmaß: Oben: Trunnion, Unten: DU-Bushing 12.7mm",
+          "where": "product page DEFT 8.0 800, row \"Dämpfer\", detail list; identical on all build pages"
+        },
+        "shockMount": {
+          "value": "trunnion",
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-80-800-2025/",
+          "retrieved": "2027-01-01",
+          "quote": "Buchsenmaß: Oben: Trunnion, Unten: DU-Bushing 12.7mm",
+          "where": "product page DEFT 8.0 800, row \"Dämpfer\", detail list; identical on all build pages",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-80-800-2025/",
+            "retrieved": "2027-01-01",
+            "quote": "Buchsenmaß: Oben: Trunnion, Unten: DU-Bushing 12.7mm",
+            "where": "Spec table (\"Ausstattung\") data embedded in the product page; same on all kit pages: https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-80-800-2025/, https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-90-800-2025/, https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-100-800-2025/"
+          }
+        },
+        "stockForkBySpec": {
+          "value": {
+            "DEFT 8.0 800": "Fox 38 Performance, FIT GRIP 3-Pos., E-Tuned, Boost",
+            "DEFT 9.0 800": "Fox 38 Performance Elite, FIT GRIP X, E-Tuned, Boost",
+            "DEFT 10.0 800": "Fox 38 Factory, FIT GRIP X2, E-Optimized, Boost"
+          },
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-80-800-2025/",
+          "retrieved": "2027-01-01",
+          "quote": "Gabel Fox 38 Performance, FIT GRIP 3-Pos., E-Tuned, Boost",
+          "where": "product page DEFT 8.0 800, section Ausstattung, row \"Gabel\"",
+          "otherEvidence": [
+            {
+              "spec": "DEFT 9.0 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-90-800-2025/",
+              "retrieved": "2027-01-01",
+              "quote": "Gabel Fox 38 Performance Elite, FIT GRIP X, E-Tuned, Boost"
+            },
+            {
+              "spec": "DEFT 10.0 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-100-800-2025/",
+              "retrieved": "2027-01-01",
+              "quote": "Gabel Fox 38 Factory, FIT GRIP X2, E-Optimized, Boost"
+            }
+          ],
+          "note": "One page per build kit; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-80-800-2025/",
+            "retrieved": "2027-01-01",
+            "quote": "\"label\":\"Gabel\",\"value\":\"Fox 38 Performance, FIT GRIP 3-Pos., E-Tuned, Boost\" | \"label\":\"Gabel\",\"value\":\"Fox 38 Performance Elite, FIT GRIP X, E-Tuned, Boost\" | \"label\":\"Gabel\",\"value\":\"Fox 38 Factory, FIT GRIP X2, E-Optimized, Boost\"",
+            "where": "Spec table, one page per kit: DEFT 8.0 800: https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-80-800-2025/, DEFT 9.0 800: https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-90-800-2025/, DEFT 10.0 800: https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-100-800-2025/"
+          }
+        },
+        "stockShockBySpec": {
+          "value": {
+            "DEFT 8.0 800": "Fox Float X Performance, 2-Pos., EVOL LV",
+            "DEFT 9.0 800": "Fox Float X Performance Elite, 2-Pos., EVOL LV",
+            "DEFT 10.0 800": "Fox Float X2 Factory, 2-Pos., EVOL LV, Kashima"
+          },
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-80-800-2025/",
+          "retrieved": "2027-01-01",
+          "quote": "Dämpfer Fox Float X Performance, 2-Pos., EVOL LV",
+          "where": "product page DEFT 8.0 800, section Ausstattung, row \"Dämpfer\"",
+          "otherEvidence": [
+            {
+              "spec": "DEFT 9.0 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-90-800-2025/",
+              "retrieved": "2027-01-01",
+              "quote": "Dämpfer Fox Float X Performance Elite, 2-Pos., EVOL LV"
+            },
+            {
+              "spec": "DEFT 10.0 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-100-800-2025/",
+              "retrieved": "2027-01-01",
+              "quote": "Dämpfer Fox Float X2 Factory, 2-Pos., EVOL LV, Kashima"
+            }
+          ],
+          "note": "One page per build kit; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-80-800-2025/",
+            "retrieved": "2027-01-01",
+            "quote": "\"label\":\"Dämpfer\",\"value\":\"Fox Float X Performance, 2-Pos., EVOL LV\" | \"label\":\"Dämpfer\",\"value\":\"Fox Float X Performance Elite, 2-Pos., EVOL LV\" | \"label\":\"Dämpfer\",\"value\":\"Fox Float X2 Factory, 2-Pos., EVOL LV, Kashima\"",
+            "where": "Spec table, one page per kit: DEFT 8.0 800: https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-80-800-2025/, DEFT 9.0 800: https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-90-800-2025/, DEFT 10.0 800: https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-100-800-2025/"
+          }
+        },
+        "sagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "Only a general Radon FAQ dated 2014-09-17 ('ca. 25%', all bikes) - not model-specific and older than the bike; current manual gives no number"
+        },
+        "forkSagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "Only a general Radon FAQ dated 2014-09-17 ('ca. 25%', all bikes) - not model-specific and older than the bike; current manual gives no number"
+        },
+        "setupGuideUrl": {
+          "value": "https://www.radon-bikes.de/service/supportfaq/wie-stimme-ich-meine-federung-richtig-ab/",
+          "status": "single",
+          "url": "https://www.radon-bikes.de/service/supportfaq/wie-stimme-ich-meine-federung-richtig-ab/",
+          "retrieved": "2027-01-01",
+          "quote": "Wie stimme ich meine Federung richtig ab?",
+          "where": "FAQ title; general guide, no model-specific one found"
+        },
+        "flipChip": {
+          "value": null,
+          "status": "missing",
+          "note": "No flip chip mentioned on the product pages or in the exploded drawing; absence is not stated either."
+        },
+        "motor": {
+          "value": "Bosch Performance Line CX Gen5 Smart System",
+          "status": "single",
+          "url": "https://www.radon-bikes.de/e-bike/mountainbike/deft/deft-80-800-2025/",
+          "retrieved": "2027-01-01",
+          "quote": "Motor Bosch Performance Line CX Gen5 Smart System",
+          "where": "section Ausstattung, row \"Motor\"; same on all build pages"
+        }
+      }
+    },
+    {
+      "id": "radon-render-800-2026",
+      "name": "Radon RENDER 800",
+      "modelYears": [
+        2026
+      ],
+      "fields": {
+        "modelYear": {
+          "value": [
+            2026
+          ],
+          "status": "single",
+          "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-8-0-800-2026/",
+          "retrieved": "2027-01-01",
+          "quote": "RENDER 8.0 800 2026 - RADON Bikes",
+          "where": "page title (browser tab)",
+          "note": "All four page titles carry 2026. Scanned declaration of conformity (https://a.storyblok.com/f/167185/x/4393d4aa02/konformitatserklarung_radon_2026.pdf): \"RADON RENDER HYBRID 2026\", model year 2026."
+        },
+        "rearTravelMm": {
+          "value": 140,
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-8-0-800-2026/",
+          "retrieved": "2027-01-01",
+          "quote": "Federweg Rear 140mm",
+          "where": "product page RENDER 8.0 800, section Ausstattung, row \"Federweg Rear\"",
+          "otherEvidence": [
+            {
+              "spec": "RENDER 9.0 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-9-0-800-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Federweg Rear 140mm"
+            },
+            {
+              "spec": "RENDER 10.0 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-10-0-800-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Federweg Rear 140mm"
+            },
+            {
+              "spec": "RENDER 10.0 HD 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-10-0-hd-800-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Federweg Rear 140mm"
+            }
+          ],
+          "note": "Same value on all build pages; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-8-0-800-2026/",
+            "retrieved": "2027-01-01",
+            "quote": "\"label\":\"Federweg Rear\",\"value\":\"140mm\"",
+            "where": "Spec table (\"Ausstattung\") data embedded in the product page; same on all kit pages: https://www.radon-bikes.de/e-bike/mountainbike/render/render-8-0-800-2026/, https://www.radon-bikes.de/e-bike/mountainbike/render/render-9-0-800-2026/, https://www.radon-bikes.de/e-bike/mountainbike/render/render-10-0-800-2026/, https://www.radon-bikes.de/e-bike/mountainbike/render/render-10-0-hd-800-2026/"
+          }
+        },
+        "forkTravelMm": {
+          "value": 160,
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-8-0-800-2026/",
+          "retrieved": "2027-01-01",
+          "quote": "Federweg Front 160mm",
+          "where": "product page RENDER 8.0 800, section Ausstattung, row \"Federweg Front\"",
+          "otherEvidence": [
+            {
+              "spec": "RENDER 9.0 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-9-0-800-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Federweg Front 160mm"
+            },
+            {
+              "spec": "RENDER 10.0 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-10-0-800-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Federweg Front 160mm"
+            },
+            {
+              "spec": "RENDER 10.0 HD 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-10-0-hd-800-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Federweg Front 160mm"
+            }
+          ],
+          "note": "Same value on all build pages; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-8-0-800-2026/",
+            "retrieved": "2027-01-01",
+            "quote": "\"label\":\"Federweg Front\",\"value\":\"160mm\"",
+            "where": "Spec table (\"Ausstattung\") data embedded in the product page; same on all kit pages: https://www.radon-bikes.de/e-bike/mountainbike/render/render-8-0-800-2026/, https://www.radon-bikes.de/e-bike/mountainbike/render/render-9-0-800-2026/, https://www.radon-bikes.de/e-bike/mountainbike/render/render-10-0-800-2026/, https://www.radon-bikes.de/e-bike/mountainbike/render/render-10-0-hd-800-2026/"
+          }
+        },
+        "wheelSize": {
+          "value": "29",
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-8-0-800-2026/",
+          "retrieved": "2027-01-01",
+          "quote": "Laufradgröße 29\"",
+          "where": "product page RENDER 8.0 800, section Ausstattung, row \"Laufradgröße\"",
+          "otherEvidence": [
+            {
+              "spec": "RENDER 9.0 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-9-0-800-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Laufradgröße 29\""
+            },
+            {
+              "spec": "RENDER 10.0 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-10-0-800-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Laufradgröße 29\""
+            },
+            {
+              "spec": "RENDER 10.0 HD 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-10-0-hd-800-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Laufradgröße 29\""
+            }
+          ],
+          "note": "Same value on all build pages; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-8-0-800-2026/",
+            "retrieved": "2027-01-01",
+            "quote": "\"label\":\"Laufradgröße\",\"value\":\"29\\\"\"",
+            "where": "Spec table (\"Ausstattung\") data embedded in the product page; same on all kit pages: https://www.radon-bikes.de/e-bike/mountainbike/render/render-8-0-800-2026/, https://www.radon-bikes.de/e-bike/mountainbike/render/render-9-0-800-2026/, https://www.radon-bikes.de/e-bike/mountainbike/render/render-10-0-800-2026/, https://www.radon-bikes.de/e-bike/mountainbike/render/render-10-0-hd-800-2026/"
+          }
+        },
+        "sizes": {
+          "value": [
+            "M",
+            "L",
+            "XL"
+          ],
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-8-0-800-2026/",
+          "retrieved": "2027-01-01",
+          "quote": "Rahmengrößen M, L, XL",
+          "where": "product page RENDER 8.0 800, section Ausstattung, row \"Rahmengrößen\"",
+          "otherEvidence": [
+            {
+              "spec": "RENDER 9.0 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-9-0-800-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Rahmengrößen M, L, XL"
+            },
+            {
+              "spec": "RENDER 10.0 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-10-0-800-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Rahmengrößen M, L, XL"
+            },
+            {
+              "spec": "RENDER 10.0 HD 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-10-0-hd-800-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Rahmengrößen M, L, XL"
+            }
+          ],
+          "note": "Same value on all build pages; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-8-0-800-2026/",
+            "retrieved": "2027-01-01",
+            "quote": "\"label\":\"Rahmengrößen\",\"value\":\"M, L, XL\"",
+            "where": "Spec table (\"Ausstattung\") data embedded in the product page; same on all kit pages: https://www.radon-bikes.de/e-bike/mountainbike/render/render-8-0-800-2026/, https://www.radon-bikes.de/e-bike/mountainbike/render/render-9-0-800-2026/, https://www.radon-bikes.de/e-bike/mountainbike/render/render-10-0-800-2026/, https://www.radon-bikes.de/e-bike/mountainbike/render/render-10-0-hd-800-2026/"
+          }
+        },
+        "shockEyeToEyeMm": {
+          "value": 210,
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-8-0-800-2026/",
+          "retrieved": "2027-01-01",
+          "quote": "Einbaumaß: 210 x 55mm",
+          "where": "product page RENDER 8.0 800, section Ausstattung, row \"Dämpfer\", detail list of the row (in the page data; opens on click)",
+          "otherEvidence": [
+            {
+              "spec": "RENDER 9.0 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-9-0-800-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Einbaumaß: 210 x 55mm"
+            },
+            {
+              "spec": "RENDER 10.0 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-10-0-800-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Einbaumaß: 210 x 55mm"
+            },
+            {
+              "spec": "RENDER 10.0 HD 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-10-0-hd-800-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Einbaumaß: 210 x 55mm"
+            }
+          ],
+          "note": "Same value on all build pages; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-8-0-800-2026/",
+            "retrieved": "2027-01-01",
+            "quote": "Einbaumaß: 210 x 55mm",
+            "where": "Spec table (\"Ausstattung\") data embedded in the product page; same on all kit pages: https://www.radon-bikes.de/e-bike/mountainbike/render/render-8-0-800-2026/, https://www.radon-bikes.de/e-bike/mountainbike/render/render-9-0-800-2026/, https://www.radon-bikes.de/e-bike/mountainbike/render/render-10-0-800-2026/, https://www.radon-bikes.de/e-bike/mountainbike/render/render-10-0-hd-800-2026/"
+          }
+        },
+        "shockStrokeMm": {
+          "value": 55,
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-8-0-800-2026/",
+          "retrieved": "2027-01-01",
+          "quote": "Einbaumaß: 210 x 55mm",
+          "where": "product page RENDER 8.0 800, section Ausstattung, row \"Dämpfer\", detail list of the row (in the page data; opens on click)",
+          "otherEvidence": [
+            {
+              "spec": "RENDER 9.0 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-9-0-800-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Einbaumaß: 210 x 55mm"
+            },
+            {
+              "spec": "RENDER 10.0 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-10-0-800-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Einbaumaß: 210 x 55mm"
+            },
+            {
+              "spec": "RENDER 10.0 HD 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-10-0-hd-800-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Einbaumaß: 210 x 55mm"
+            }
+          ],
+          "note": "Same value on all build pages; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-8-0-800-2026/",
+            "retrieved": "2027-01-01",
+            "quote": "Einbaumaß: 210 x 55mm",
+            "where": "Spec table (\"Ausstattung\") data embedded in the product page; same on all kit pages: https://www.radon-bikes.de/e-bike/mountainbike/render/render-8-0-800-2026/, https://www.radon-bikes.de/e-bike/mountainbike/render/render-9-0-800-2026/, https://www.radon-bikes.de/e-bike/mountainbike/render/render-10-0-800-2026/, https://www.radon-bikes.de/e-bike/mountainbike/render/render-10-0-hd-800-2026/"
+          }
+        },
+        "shockHardware": {
+          "value": "Body: 8 x 30mm, Shaft: DU-Bushing 12.7mm",
+          "status": "single",
+          "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-8-0-800-2026/",
+          "retrieved": "2027-01-01",
+          "quote": "Buchsenmaß: Body: 8 x 30mm, Shaft: DU-Bushing 12.7mm",
+          "where": "product page RENDER 8.0 800, row \"Dämpfer\", detail list; identical on all build pages"
+        },
+        "shockMount": {
+          "value": null,
+          "status": "missing",
+          "note": "Mount type not named. The product pages only print the hardware: \"Buchsenmaß: Body: 8 x 30mm, Shaft: DU-Bushing 12.7mm\" (see shockHardware)."
+        },
+        "stockForkBySpec": {
+          "value": {
+            "RENDER 8.0 800": "Fox 36 Rhythm, FIT GRIP, 3-Pos., E-Tuned, Boost",
+            "RENDER 9.0 800": "Fox 36 Performance, FIT GRIP, 3-Pos., E-Tuned, Boost",
+            "RENDER 10.0 800": "Fox 36 Factory, FIT GRIP X, E-Tuned, Boost",
+            "RENDER 10.0 HD 800": "Rock Shox Lyrik Ultimate, Charger 3.2 RC2, Boost"
+          },
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-8-0-800-2026/",
+          "retrieved": "2027-01-01",
+          "quote": "Gabel Fox 36 Rhythm, FIT GRIP, 3-Pos., E-Tuned, Boost",
+          "where": "product page RENDER 8.0 800, section Ausstattung, row \"Gabel\"",
+          "otherEvidence": [
+            {
+              "spec": "RENDER 9.0 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-9-0-800-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Gabel Fox 36 Performance, FIT GRIP, 3-Pos., E-Tuned, Boost"
+            },
+            {
+              "spec": "RENDER 10.0 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-10-0-800-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Gabel Fox 36 Factory, FIT GRIP X, E-Tuned, Boost"
+            },
+            {
+              "spec": "RENDER 10.0 HD 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-10-0-hd-800-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Gabel Rock Shox Lyrik Ultimate, Charger 3.2 RC2, Boost"
+            }
+          ],
+          "note": "One page per build kit; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-8-0-800-2026/",
+            "retrieved": "2027-01-01",
+            "quote": "\"label\":\"Gabel\",\"value\":\"Fox 36 Rhythm, FIT GRIP, 3-Pos., E-Tuned, Boost\" | \"label\":\"Gabel\",\"value\":\"Fox 36 Performance, FIT GRIP, 3-Pos., E-Tuned, Boost\" | \"label\":\"Gabel\",\"value\":\"Fox 36 Factory, FIT GRIP X, E-Tuned, Boost\" | \"label\":\"Gabel\",\"value\":\"Rock Shox Lyrik Ultimate, Charger 3.2 RC2, Boost\"",
+            "where": "Spec table, one page per kit: RENDER 8.0 800: https://www.radon-bikes.de/e-bike/mountainbike/render/render-8-0-800-2026/, RENDER 9.0 800: https://www.radon-bikes.de/e-bike/mountainbike/render/render-9-0-800-2026/, RENDER 10.0 800: https://www.radon-bikes.de/e-bike/mountainbike/render/render-10-0-800-2026/, RENDER 10.0 HD 800: https://www.radon-bikes.de/e-bike/mountainbike/render/render-10-0-hd-800-2026/"
+          }
+        },
+        "stockShockBySpec": {
+          "value": {
+            "RENDER 8.0 800": "Fox Float Rhytm R, 2-Pos.",
+            "RENDER 9.0 800": "Fox Float X Performance, 2-Pos., EVOL LV",
+            "RENDER 10.0 800": "Fox Float X Factory, 2-Pos., EVOL LV, Kashima",
+            "RENDER 10.0 HD 800": "Rock Shox Super Deluxe Ultimate"
+          },
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-8-0-800-2026/",
+          "retrieved": "2027-01-01",
+          "quote": "Dämpfer Fox Float Rhytm R, 2-Pos.",
+          "where": "product page RENDER 8.0 800, section Ausstattung, row \"Dämpfer\"",
+          "otherEvidence": [
+            {
+              "spec": "RENDER 9.0 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-9-0-800-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Dämpfer Fox Float X Performance, 2-Pos., EVOL LV"
+            },
+            {
+              "spec": "RENDER 10.0 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-10-0-800-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Dämpfer Fox Float X Factory, 2-Pos., EVOL LV, Kashima"
+            },
+            {
+              "spec": "RENDER 10.0 HD 800",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-10-0-hd-800-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Dämpfer Rock Shox Super Deluxe Ultimate"
+            }
+          ],
+          "note": "One page per build kit; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-8-0-800-2026/",
+            "retrieved": "2027-01-01",
+            "quote": "\"label\":\"Dämpfer\",\"value\":\"Fox Float Rhytm R, 2-Pos.\" | \"label\":\"Dämpfer\",\"value\":\"Fox Float X Performance, 2-Pos., EVOL LV\" | \"label\":\"Dämpfer\",\"value\":\"Fox Float X Factory, 2-Pos., EVOL LV, Kashima\" | \"label\":\"Dämpfer\",\"value\":\"Rock Shox Super Deluxe Ultimate\"",
+            "where": "Spec table, one page per kit: RENDER 8.0 800: https://www.radon-bikes.de/e-bike/mountainbike/render/render-8-0-800-2026/, RENDER 9.0 800: https://www.radon-bikes.de/e-bike/mountainbike/render/render-9-0-800-2026/, RENDER 10.0 800: https://www.radon-bikes.de/e-bike/mountainbike/render/render-10-0-800-2026/, RENDER 10.0 HD 800: https://www.radon-bikes.de/e-bike/mountainbike/render/render-10-0-hd-800-2026/"
+          }
+        },
+        "sagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "Only a general Radon FAQ dated 2014-09-17 ('ca. 25%', all bikes) - not model-specific and older than the bike; current manual gives no number"
+        },
+        "forkSagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "Only a general Radon FAQ dated 2014-09-17 ('ca. 25%', all bikes) - not model-specific and older than the bike; current manual gives no number"
+        },
+        "setupGuideUrl": {
+          "value": "https://www.radon-bikes.de/service/supportfaq/wie-stimme-ich-meine-federung-richtig-ab/",
+          "status": "single",
+          "url": "https://www.radon-bikes.de/service/supportfaq/wie-stimme-ich-meine-federung-richtig-ab/",
+          "retrieved": "2027-01-01",
+          "quote": "Wie stimme ich meine Federung richtig ab?",
+          "where": "FAQ title; general guide, no model-specific one found"
+        },
+        "flipChip": {
+          "value": null,
+          "status": "missing",
+          "note": "No flip chip mentioned on the product pages; absence is not stated either. Radon lists no exploded drawing for this frame."
+        },
+        "motor": {
+          "value": "Bosch Performance Line CX Gen5 Smart System",
+          "status": "single",
+          "url": "https://www.radon-bikes.de/e-bike/mountainbike/render/render-8-0-800-2026/",
+          "retrieved": "2027-01-01",
+          "quote": "Motor Bosch Performance Line CX Gen5 Smart System",
+          "where": "section Ausstattung, row \"Motor\"; same on all build pages"
+        }
+      }
+    },
+    {
+      "id": "radon-recap-2026",
+      "name": "Radon RECAP",
+      "modelYears": [
+        2026
+      ],
+      "fields": {
+        "modelYear": {
+          "value": [
+            2026
+          ],
+          "status": "single",
+          "url": "https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-80-2026/",
+          "retrieved": "2027-01-01",
+          "quote": "RECAP 8.0 2026 - RADON Bikes",
+          "where": "page title (browser tab)",
+          "note": "All three page titles carry 2026. Scanned declaration of conformity (https://a.storyblok.com/f/167185/x/4393d4aa02/konformitatserklarung_radon_2026.pdf): \"RADON RECAP HYBRID 2026\", model year 2026."
+        },
+        "rearTravelMm": {
+          "value": 150,
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-80-2026/",
+          "retrieved": "2027-01-01",
+          "quote": "Federweg Rear 150mm",
+          "where": "product page RECAP 8.0, section Ausstattung, row \"Federweg Rear\"",
+          "otherEvidence": [
+            {
+              "spec": "RECAP 9.0",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-90-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Federweg Rear 150mm"
+            },
+            {
+              "spec": "RECAP 10.0",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-100-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Federweg Rear 150mm"
+            }
+          ],
+          "note": "Same value on all build pages; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-80-2026/",
+            "retrieved": "2027-01-01",
+            "quote": "\"label\":\"Federweg Rear\",\"value\":\"150mm\"",
+            "where": "Spec table (\"Ausstattung\") data embedded in the product page; same on all kit pages: https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-80-2026/, https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-90-2026/, https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-100-2026/"
+          }
+        },
+        "forkTravelMm": {
+          "value": 150,
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-80-2026/",
+          "retrieved": "2027-01-01",
+          "quote": "Federweg Front 150mm",
+          "where": "product page RECAP 8.0, section Ausstattung, row \"Federweg Front\"",
+          "otherEvidence": [
+            {
+              "spec": "RECAP 9.0",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-90-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Federweg Front 150mm"
+            },
+            {
+              "spec": "RECAP 10.0",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-100-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Federweg Front 150mm"
+            }
+          ],
+          "note": "Same value on all build pages; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-80-2026/",
+            "retrieved": "2027-01-01",
+            "quote": "\"label\":\"Federweg Front\",\"value\":\"150mm\"",
+            "where": "Spec table (\"Ausstattung\") data embedded in the product page; same on all kit pages: https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-80-2026/, https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-90-2026/, https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-100-2026/"
+          }
+        },
+        "wheelSize": {
+          "value": "29",
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-80-2026/",
+          "retrieved": "2027-01-01",
+          "quote": "Laufradgröße 29\"",
+          "where": "product page RECAP 8.0, section Ausstattung, row \"Laufradgröße\"",
+          "otherEvidence": [
+            {
+              "spec": "RECAP 9.0",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-90-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Laufradgröße 29\""
+            },
+            {
+              "spec": "RECAP 10.0",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-100-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Laufradgröße 29\""
+            }
+          ],
+          "note": "Same value on all build pages; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-80-2026/",
+            "retrieved": "2027-01-01",
+            "quote": "\"label\":\"Laufradgröße\",\"value\":\"29\\\"\"",
+            "where": "Spec table (\"Ausstattung\") data embedded in the product page; same on all kit pages: https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-80-2026/, https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-90-2026/, https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-100-2026/"
+          }
+        },
+        "sizes": {
+          "value": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-80-2026/",
+          "retrieved": "2027-01-01",
+          "quote": "Rahmengrößen S, M, L, XL",
+          "where": "product page RECAP 8.0, section Ausstattung, row \"Rahmengrößen\"",
+          "otherEvidence": [
+            {
+              "spec": "RECAP 9.0",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-90-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Rahmengrößen S, M, L, XL"
+            },
+            {
+              "spec": "RECAP 10.0",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-100-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Rahmengrößen S, M, L, XL"
+            }
+          ],
+          "note": "Same value on all build pages; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-80-2026/",
+            "retrieved": "2027-01-01",
+            "quote": "\"label\":\"Rahmengrößen\",\"value\":\"S, M, L, XL\"",
+            "where": "Spec table (\"Ausstattung\") data embedded in the product page; same on all kit pages: https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-80-2026/, https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-90-2026/, https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-100-2026/"
+          }
+        },
+        "shockEyeToEyeMm": {
+          "value": 205,
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-80-2026/",
+          "retrieved": "2027-01-01",
+          "quote": "Einbaumaß: 205 x 65mm",
+          "where": "product page RECAP 8.0, section Ausstattung, row \"Dämpfer\", detail list of the row (in the page data; opens on click)",
+          "otherEvidence": [
+            {
+              "spec": "RECAP 9.0",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-90-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Einbaumaß: 205 x 65mm"
+            },
+            {
+              "spec": "RECAP 10.0",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-100-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Einbaumaß: 205 x 65mm"
+            }
+          ],
+          "note": "Same value on all build pages; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-80-2026/",
+            "retrieved": "2027-01-01",
+            "quote": "Einbaumaß: 205 x 65mm",
+            "where": "Spec table (\"Ausstattung\") data embedded in the product page; same on all kit pages: https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-80-2026/, https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-90-2026/, https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-100-2026/"
+          }
+        },
+        "shockStrokeMm": {
+          "value": 65,
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-80-2026/",
+          "retrieved": "2027-01-01",
+          "quote": "Einbaumaß: 205 x 65mm",
+          "where": "product page RECAP 8.0, section Ausstattung, row \"Dämpfer\", detail list of the row (in the page data; opens on click)",
+          "otherEvidence": [
+            {
+              "spec": "RECAP 9.0",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-90-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Einbaumaß: 205 x 65mm"
+            },
+            {
+              "spec": "RECAP 10.0",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-100-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Einbaumaß: 205 x 65mm"
+            }
+          ],
+          "note": "Same value on all build pages; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-80-2026/",
+            "retrieved": "2027-01-01",
+            "quote": "Einbaumaß: 205 x 65mm",
+            "where": "Spec table (\"Ausstattung\") data embedded in the product page; same on all kit pages: https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-80-2026/, https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-90-2026/, https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-100-2026/"
+          }
+        },
+        "shockHardware": {
+          "value": "Oben: Trunnion, Unten: DU-Bushing 8x20mm",
+          "status": "single",
+          "url": "https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-80-2026/",
+          "retrieved": "2027-01-01",
+          "quote": "Buchsenmaß: Oben: Trunnion, Unten: DU-Bushing 8x20mm",
+          "where": "product page RECAP 8.0, row \"Dämpfer\", detail list; identical on all build pages"
+        },
+        "shockMount": {
+          "value": "trunnion",
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-80-2026/",
+          "retrieved": "2027-01-01",
+          "quote": "Buchsenmaß: Oben: Trunnion, Unten: DU-Bushing 8x20mm",
+          "where": "product page RECAP 8.0, row \"Dämpfer\", detail list; identical on all build pages",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-80-2026/",
+            "retrieved": "2027-01-01",
+            "quote": "Buchsenmaß: Oben: Trunnion, Unten: DU-Bushing 8x20mm",
+            "where": "Spec table (\"Ausstattung\") data embedded in the product page; same on all kit pages: https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-80-2026/, https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-90-2026/, https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-100-2026/"
+          }
+        },
+        "stockForkBySpec": {
+          "value": {
+            "RECAP 8.0": "Fox 36 Performance, FIT GRIP, 3-Pos., E-Tuned, Boost",
+            "RECAP 9.0": "Fox 36 Performance Elite, FIT GRIP X2, E-Tuned, Boost",
+            "RECAP 10.0": "Fox 36 Factory, FIT GRIP X2, E-Tuned, Boost"
+          },
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-80-2026/",
+          "retrieved": "2027-01-01",
+          "quote": "Gabel Fox 36 Performance, FIT GRIP, 3-Pos., E-Tuned, Boost",
+          "where": "product page RECAP 8.0, section Ausstattung, row \"Gabel\"",
+          "otherEvidence": [
+            {
+              "spec": "RECAP 9.0",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-90-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Gabel Fox 36 Performance Elite, FIT GRIP X2, E-Tuned, Boost"
+            },
+            {
+              "spec": "RECAP 10.0",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-100-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Gabel Fox 36 Factory, FIT GRIP X2, E-Tuned, Boost"
+            }
+          ],
+          "note": "One page per build kit; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-80-2026/",
+            "retrieved": "2027-01-01",
+            "quote": "\"label\":\"Gabel\",\"value\":\"Fox 36 Performance, FIT GRIP, 3-Pos., E-Tuned, Boost\" | \"label\":\"Gabel\",\"value\":\"Fox 36 Performance Elite, FIT GRIP X2, E-Tuned, Boost\" | \"label\":\"Gabel\",\"value\":\"Fox 36 Factory, FIT GRIP X2, E-Tuned, Boost\"",
+            "where": "Spec table, one page per kit: RECAP 8.0: https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-80-2026/, RECAP 9.0: https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-90-2026/, RECAP 10.0: https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-100-2026/"
+          }
+        },
+        "stockShockBySpec": {
+          "value": {
+            "RECAP 8.0": "Fox Float X Performance, 2-Pos., EVOL LV",
+            "RECAP 9.0": "Fox Float X Performance Elite, 2-Pos., EVOL LV",
+            "RECAP 10.0": "Fox Float X2 Factory, 2-Pos., EVOL LV, Kashima"
+          },
+          "status": "verified",
+          "url": "https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-80-2026/",
+          "retrieved": "2027-01-01",
+          "quote": "Dämpfer Fox Float X Performance, 2-Pos., EVOL LV",
+          "where": "product page RECAP 8.0, section Ausstattung, row \"Dämpfer\"",
+          "otherEvidence": [
+            {
+              "spec": "RECAP 9.0",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-90-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Dämpfer Fox Float X Performance Elite, 2-Pos., EVOL LV"
+            },
+            {
+              "spec": "RECAP 10.0",
+              "url": "https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-100-2026/",
+              "retrieved": "2027-01-01",
+              "quote": "Dämpfer Fox Float X2 Factory, 2-Pos., EVOL LV, Kashima"
+            }
+          ],
+          "note": "One page per build kit; the other pages' quotes are in otherEvidence.",
+          "verifiedBy": {
+            "url": "https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-80-2026/",
+            "retrieved": "2027-01-01",
+            "quote": "\"label\":\"Dämpfer\",\"value\":\"Fox Float X Performance, 2-Pos., EVOL LV\" | \"label\":\"Dämpfer\",\"value\":\"Fox Float X Performance Elite, 2-Pos., EVOL LV\" | \"label\":\"Dämpfer\",\"value\":\"Fox Float X2 Factory, 2-Pos., EVOL LV, Kashima\"",
+            "where": "Spec table, one page per kit: RECAP 8.0: https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-80-2026/, RECAP 9.0: https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-90-2026/, RECAP 10.0: https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-100-2026/"
+          }
+        },
+        "sagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "Only a general Radon FAQ dated 2014-09-17 ('ca. 25%', all bikes) - not model-specific and older than the bike; current manual gives no number"
+        },
+        "forkSagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "Only a general Radon FAQ dated 2014-09-17 ('ca. 25%', all bikes) - not model-specific and older than the bike; current manual gives no number"
+        },
+        "setupGuideUrl": {
+          "value": "https://www.radon-bikes.de/service/supportfaq/wie-stimme-ich-meine-federung-richtig-ab/",
+          "status": "single",
+          "url": "https://www.radon-bikes.de/service/supportfaq/wie-stimme-ich-meine-federung-richtig-ab/",
+          "retrieved": "2027-01-01",
+          "quote": "Wie stimme ich meine Federung richtig ab?",
+          "where": "FAQ title; general guide, no model-specific one found"
+        },
+        "flipChip": {
+          "value": null,
+          "status": "missing",
+          "note": "No flip chip mentioned on the product pages; absence is not stated either. Radon lists no exploded drawing for this frame."
+        },
+        "adjustableHeadAngle": {
+          "value": true,
+          "status": "single",
+          "url": "https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-90-2026/",
+          "retrieved": "2027-01-01",
+          "quote": "einstellbaren Lenkwinkel",
+          "where": "product description",
+          "note": "How it is adjusted is not stated"
+        },
+        "motor": {
+          "value": "Bosch Performance Line CX Gen5 Smart System",
+          "status": "single",
+          "url": "https://www.radon-bikes.de/e-bike/mountainbike/recap/recap-80-2026/",
+          "retrieved": "2027-01-01",
+          "quote": "Motor Bosch Performance Line CX Gen5 Smart System",
+          "where": "section Ausstattung, row \"Motor\"; same on all build pages"
+        }
+      }
+    }
+  ]
+}

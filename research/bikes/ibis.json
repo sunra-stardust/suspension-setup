@@ -1,0 +1,2977 @@
+{
+  "maker": "ibis",
+  "models": [
+    {
+      "id": "ibis-oso-hd-v2",
+      "name": "Ibis Oso HD (V2)",
+      "modelYears": [],
+      "fields": {
+        "modelYear": {
+          "value": null,
+          "status": "missing",
+          "note": "Setup guide file name contains '2026' (Oso_HD_SetUp_Guide_2026_D10.pdf) and mentions '2026 Float X2 shocks'. No model year printed for the bike itself."
+        },
+        "rearTravelMm": {
+          "value": 165,
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/bikes/oso-hd",
+          "retrieved": "2027-01-01",
+          "quote": "Rear Travel 165mm",
+          "where": "bike page, Specs & FAQs > Specs",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/bikes/oso-hd",
+            "retrieved": "2027-01-01",
+            "quote": "Rear Travel 165mm",
+            "where": "Specs"
+          }
+        },
+        "forkTravelMm": {
+          "value": 180,
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/bikes/oso-hd",
+          "retrieved": "2027-01-01",
+          "quote": "Front Travel 180mm",
+          "where": "bike page, Specs & FAQs > Specs",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/bikes/oso-hd",
+            "retrieved": "2027-01-01",
+            "quote": "Front Travel 180mm",
+            "where": "Specs"
+          }
+        },
+        "wheelSize": {
+          "value": {
+            "S": "MX",
+            "M": "MX",
+            "XM": "MX",
+            "L": "29",
+            "XL": "29"
+          },
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/bikes/oso-hd",
+          "retrieved": "2027-01-01",
+          "quote": "Wheel Size Size LG–XL: 29” wheels Size SM–XM: MX wheels",
+          "where": "bike page, Specs & FAQs > Specs",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/bikes/oso-hd",
+            "retrieved": "2027-01-01",
+            "quote": "Wheel Size Size LG–XL: 29” wheels Size SM–XM: MX wheels (MX or 29” option in all sizes via modular dropout system)",
+            "where": "Specs"
+          }
+        },
+        "sizes": {
+          "value": [
+            "S",
+            "M",
+            "XM",
+            "L",
+            "XL"
+          ],
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/bikes/oso-hd",
+          "retrieved": "2027-01-01",
+          "quote": "Sizes S / M / XM / L / XL",
+          "where": "bike page, Specs & FAQs > Specs",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/bikes/oso-hd",
+            "retrieved": "2027-01-01",
+            "quote": "Sizes S / M / XM / L / XL",
+            "where": "Specs"
+          }
+        },
+        "shockEyeToEyeMm": {
+          "value": 230,
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/build-kits/oso-2-hd-90-8932",
+          "retrieved": "2027-01-01",
+          "quote": "Shock Fox Factory Float X2, 230x65mm",
+          "where": "build kit 90 component table",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/build-kits/oso-2-hd-90-8932",
+            "retrieved": "2027-01-01",
+            "quote": "Shock Fox Factory Float X2, 230x65mm",
+            "where": "Build-kit page"
+          }
+        },
+        "shockStrokeMm": {
+          "value": 65,
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/build-kits/oso-2-hd-90-8932",
+          "retrieved": "2027-01-01",
+          "quote": "Shock Fox Factory Float X2, 230x65mm",
+          "where": "build kit 90 component table",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/build-kits/oso-2-hd-90-8932",
+            "retrieved": "2027-01-01",
+            "quote": "Shock Fox Factory Float X2, 230x65mm",
+            "where": "Build-kit page"
+          }
+        },
+        "shockMount": {
+          "value": null,
+          "status": "missing",
+          "note": "Words 'trunnion' or 'standard' not found on bike page, build-kit pages or setup guide. Only hardware is given: 'The Oso uses 8x30mm front shock eyelet hardware (Fox PN# 803-03-291) and 8x15mm rear eyelet hardware (Fox PN# 803-03-243).' (bike page FAQ)"
+        },
+        "stockForkBySpec": {
+          "value": {
+            "90": "Fox Factory 38, Grip X2, 180mm, 29”"
+          },
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/build-kits/oso-2-hd-90-8932",
+          "retrieved": "2027-01-01",
+          "quote": "Fork Fox Factory 38, Grip X2, 180mm, 29”",
+          "where": "build kit component tables linked from the bike page's builder; one page per kit: 90: https://www.ibiscycles.com/build-kits/oso-2-hd-90-8932",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/build-kits/oso-2-hd-90-8932",
+            "retrieved": "2027-01-01",
+            "quote": "90 (/build-kits/oso-2-hd-90-8932): Fork Fox Factory 38, Grip X2, 180mm, 29”",
+            "where": "Build-kit pages (one per kit): https://www.ibiscycles.com/build-kits/oso-2-hd-90-8932 https://www.ibiscycles.com/build-kits/oso-2-hd-frameonly-8932"
+          }
+        },
+        "stockShockBySpec": {
+          "value": {
+            "90": "Fox Factory Float X2, 230x65mm",
+            "Frame Only": "Fox Factory Float X2, 230x65mm"
+          },
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/build-kits/oso-2-hd-90-8932",
+          "retrieved": "2027-01-01",
+          "quote": "Shock Fox Factory Float X2, 230x65mm",
+          "where": "build kit component tables linked from the bike page's builder; one page per kit: 90: https://www.ibiscycles.com/build-kits/oso-2-hd-90-8932; Frame Only: https://www.ibiscycles.com/build-kits/oso-2-hd-frameonly-8932",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/build-kits/oso-2-hd-90-8932",
+            "retrieved": "2027-01-01",
+            "quote": "90 (/build-kits/oso-2-hd-90-8932): Shock Fox Factory Float X2, 230x65mm | Frame Only (/build-kits/oso-2-hd-frameonly-8932): Shock Fox Factory Float X2, 230x65mm",
+            "where": "Build-kit pages (one per kit): https://www.ibiscycles.com/build-kits/oso-2-hd-90-8932 https://www.ibiscycles.com/build-kits/oso-2-hd-frameonly-8932"
+          }
+        },
+        "forkSagPercent": {
+          "value": [
+            18,
+            25
+          ],
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/downloads/Oso_HD_SetUp_Guide_2026_D10.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "Optimum Sag: 18-25% of full travel at 180mm = 32.4mm to 44mm.",
+          "where": "setup guide, SET FORK SAG",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/downloads/Oso_HD_SetUp_Guide_2026_D10.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "Optimum Sag: 18-25% of full travel at 180mm",
+            "where": "Setup guide PDF, SET FORK SAG"
+          }
+        },
+        "sagPercent": {
+          "value": [
+            25,
+            30
+          ],
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/downloads/Oso_HD_SetUp_Guide_2026_D10.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "Optimum Sag: 25-30% of full travel, 65mm stroke = 16.25mm to 19.5mm.",
+          "where": "setup guide, SET SHOCK SAG",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/downloads/Oso_HD_SetUp_Guide_2026_D10.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "Optimum Sag: 25-30% of full travel, 65mm stroke",
+            "where": "Setup guide PDF, SET SHOCK SAG"
+          }
+        },
+        "flipChip": {
+          "value": null,
+          "status": "missing",
+          "note": "Not described as having a flip chip; wheel size and chainstay are changed via bolt-on modular dropouts. Absence not stated explicitly."
+        },
+        "setupGuideUrl": {
+          "value": "https://www.ibiscycles.com/downloads/Oso_HD_SetUp_Guide_2026_D10.pdf",
+          "status": "single",
+          "url": "https://www.ibiscycles.com/bikes/oso-hd",
+          "retrieved": "2027-01-01",
+          "quote": "Oso HD Setup Guide .pdf",
+          "where": "bike page, Setup tab, PDF link"
+        },
+        "motor": {
+          "value": "Bosch Performance Line CX (Gen 5)",
+          "status": "single",
+          "url": "https://www.ibiscycles.com/bikes/oso-hd",
+          "retrieved": "2027-01-01",
+          "quote": "Motor Bosch Performance Line CX (Gen 5)",
+          "where": "bike page, Specs & FAQs > Specs"
+        },
+        "shockHardware": {
+          "value": "front 8x30mm, rear 8x15mm",
+          "status": "single",
+          "url": "https://www.ibiscycles.com/bikes/oso-hd",
+          "retrieved": "2027-01-01",
+          "quote": "The Oso uses 8x30mm front shock eyelet hardware (Fox PN# 803-03-291) and 8x15mm rear eyelet hardware (Fox PN# 803-03-243).",
+          "where": "bike page, FAQ"
+        },
+        "forkPressureTable": {
+          "value": {
+            "unit": "psi",
+            "rows": [
+              {
+                "rider": "100-110 lb",
+                "riderKg": "44-49",
+                "value": "52-56",
+                "lsr": "13-12",
+                "hsr": "8-7",
+                "lsc": "16-15",
+                "hsc": "8-7",
+                "spacersSmooth": "3cc",
+                "spacersSmash": "5cc"
+              },
+              {
+                "rider": "110-120 lb",
+                "riderKg": "49-54",
+                "value": "56-60",
+                "lsr": "13-11",
+                "hsr": "8-6",
+                "lsc": "16-14",
+                "hsc": "8-6",
+                "spacersSmooth": "3cc",
+                "spacersSmash": "5cc"
+              },
+              {
+                "rider": "120-130 lb",
+                "riderKg": "54-59",
+                "value": "60-64",
+                "lsr": "12-10",
+                "hsr": "8-6",
+                "lsc": "15-13",
+                "hsc": "8-6",
+                "spacersSmooth": "3cc",
+                "spacersSmash": "5cc"
+              },
+              {
+                "rider": "130-140 lb",
+                "riderKg": "59-64",
+                "value": "64-68",
+                "lsr": "12-10",
+                "hsr": "7-5",
+                "lsc": "15-13",
+                "hsc": "8-6",
+                "spacersSmooth": "3cc",
+                "spacersSmash": "5cc"
+              },
+              {
+                "rider": "140-150 lb",
+                "riderKg": "64-68",
+                "value": "68-72",
+                "lsr": "11-9",
+                "hsr": "7-5",
+                "lsc": "14-12",
+                "hsc": "7-5",
+                "spacersSmooth": "3cc",
+                "spacersSmash": "5cc"
+              },
+              {
+                "rider": "150-160 lb",
+                "riderKg": "68-73",
+                "value": "72-76",
+                "lsr": "11-9",
+                "hsr": "7-5",
+                "lsc": "14-12",
+                "hsc": "7-5",
+                "spacersSmooth": "3cc",
+                "spacersSmash": "5cc"
+              },
+              {
+                "rider": "160-170 lb",
+                "riderKg": "73-77",
+                "value": "76-80",
+                "lsr": "10-8",
+                "hsr": "6-4",
+                "lsc": "13-11",
+                "hsc": "7-5",
+                "spacersSmooth": "3cc",
+                "spacersSmash": "5cc"
+              },
+              {
+                "rider": "170-180 lb",
+                "riderKg": "77-82",
+                "value": "80-84",
+                "lsr": "10-8",
+                "hsr": "6-4",
+                "lsc": "13-11",
+                "hsc": "6-4",
+                "spacersSmooth": "3cc",
+                "spacersSmash": "5cc"
+              },
+              {
+                "rider": "180-190 lb",
+                "riderKg": "82-86",
+                "value": "84-88",
+                "lsr": "9-7",
+                "hsr": "6-4",
+                "lsc": "12-10",
+                "hsc": "6-4",
+                "spacersSmooth": "3cc",
+                "spacersSmash": "5cc"
+              },
+              {
+                "rider": "190-200 lb",
+                "riderKg": "86-91",
+                "value": "88-92",
+                "lsr": "9-7",
+                "hsr": "5-3",
+                "lsc": "12-10",
+                "hsc": "6-4",
+                "spacersSmooth": "3cc",
+                "spacersSmash": "8cc"
+              },
+              {
+                "rider": "200-210 lb",
+                "riderKg": "91-95",
+                "value": "92-97",
+                "lsr": "8-6",
+                "hsr": "5-3",
+                "lsc": "11-9",
+                "hsc": "5-3",
+                "spacersSmooth": "3cc",
+                "spacersSmash": "8cc"
+              },
+              {
+                "rider": "210-220 lb",
+                "riderKg": "95-100",
+                "value": "97-101",
+                "lsr": "8-6",
+                "hsr": "5-3",
+                "lsc": "11-9",
+                "hsc": "5-3",
+                "spacersSmooth": "3cc",
+                "spacersSmash": "8cc"
+              },
+              {
+                "rider": "220-230 lb",
+                "riderKg": "100-104",
+                "value": "101-105",
+                "lsr": "7-5",
+                "hsr": "4-2",
+                "lsc": "10-8",
+                "hsc": "5-3",
+                "spacersSmooth": "3cc",
+                "spacersSmash": "8cc"
+              },
+              {
+                "rider": "230-240 lb",
+                "riderKg": "104-109",
+                "value": "105-109",
+                "lsr": "7-5",
+                "hsr": "4-2",
+                "lsc": "9-7",
+                "hsc": "4-2",
+                "spacersSmooth": "3cc",
+                "spacersSmash": "8cc"
+              },
+              {
+                "rider": "240-250 lb",
+                "riderKg": "109-113",
+                "value": "109-113",
+                "lsr": "6-4",
+                "hsr": "4-2",
+                "lsc": "8-6",
+                "hsc": "4-2",
+                "spacersSmooth": "3cc",
+                "spacersSmash": "8cc"
+              }
+            ]
+          },
+          "status": "single",
+          "url": "https://www.ibiscycles.com/downloads/Oso_HD_SetUp_Guide_2026_D10.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "100-110 44-49 52-56 13-12 8-7 16-15 8-7 3cc 5cc 110-120 49-54 56-60 13-11 8-6 16-14 8-6 3cc 5cc 120-130 54-59 60-64 12-10 8-6 15-13 8-6 3cc 5cc 130-140 59-64 64-68 12-10 7-5 15-13 8-6 3cc 5cc 140-150 64-68 68-72 11-9 7-5 14-12 7-5 3cc 5cc 150-160 68-73 72-76 11-9 7-5 14-12 7-5 3cc 5cc 160-170 73-77 76-80 10-8 6-4 13-11 7-5 3cc 5cc 170-180 77-82 80-84 10-8 6-4 13-11 6-4 3cc 5cc 180-190 82-86 84-88 9-7 6-4 12-10 6-4 3cc 5cc 190-200 86-91 88-92 9-7 5-3 12-10 6-4 3cc 8cc 200-210 91-95 92-97 8-6 5-3 11-9 5-3 3cc 8cc 210-220 95-100 97-101 8-6 5-3 11-9 5-3 3cc 8cc 220-230 100-104 101-105 7-5 4-2 10-8 5-3 3cc 8cc 230-240 104-109 105-109 7-5 4-2 9-7 4-2 3cc 8cc 240-250 109-113 109-113 6-4 4-2 8-6 4-2 3cc 8cc 8",
+          "where": "p. 3, table 'FOX FACTORY FLOAT 38: 29 | GRIP X2: AIR PRESSURES', psi vs rider weight with gear; dial columns are the printed click suggestions",
+          "note": "Clicks counted from closed (guide: turn full clockwise, then back out)."
+        },
+        "forkMaxPressurePsi": {
+          "value": 120,
+          "status": "single",
+          "url": "https://www.ibiscycles.com/downloads/Oso_HD_SetUp_Guide_2026_D10.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "MAX 120 13 8 16 8 16cc 16cc DO NOT EXCEED MAXIMUM AIR PRESSURE.",
+          "where": "p. 3, table 'FOX FACTORY FLOAT 38: 29 | GRIP X2: AIR PRESSURES', row MAX, column PSI"
+        },
+        "shockPressureTable": {
+          "value": {
+            "unit": "psi",
+            "rows": [
+              {
+                "rider": "100-110 lb",
+                "riderKg": "44-49",
+                "value": "110-120",
+                "lsr": "13-12",
+                "hsr": "7-6",
+                "lsc": "11-10",
+                "hsc": "7-6",
+                "spacersSmooth": "0",
+                "spacersSmash": "2cc"
+              },
+              {
+                "rider": "110-120 lb",
+                "riderKg": "49-54",
+                "value": "120-130",
+                "lsr": "13-11",
+                "hsr": "7-5",
+                "lsc": "11-9",
+                "hsc": "7-5",
+                "spacersSmooth": "0",
+                "spacersSmash": "2cc"
+              },
+              {
+                "rider": "120-130 lb",
+                "riderKg": "54-59",
+                "value": "130-140",
+                "lsr": "12-10",
+                "hsr": "7-5",
+                "lsc": "11-9",
+                "hsc": "7-5",
+                "spacersSmooth": "0",
+                "spacersSmash": "2cc"
+              },
+              {
+                "rider": "130-140 lb",
+                "riderKg": "59-64",
+                "value": "140-150",
+                "lsr": "12-10",
+                "hsr": "7-5",
+                "lsc": "10-8",
+                "hsc": "7-5",
+                "spacersSmooth": "0",
+                "spacersSmash": "2cc"
+              },
+              {
+                "rider": "140-150 lb",
+                "riderKg": "64-68",
+                "value": "150-160",
+                "lsr": "11-9",
+                "hsr": "6-4",
+                "lsc": "10-8",
+                "hsc": "6-4",
+                "spacersSmooth": "0",
+                "spacersSmash": "2cc"
+              },
+              {
+                "rider": "150-160 lb",
+                "riderKg": "68-73",
+                "value": "160-170",
+                "lsr": "11-9",
+                "hsr": "6-4",
+                "lsc": "10-8",
+                "hsc": "6-4",
+                "spacersSmooth": "0",
+                "spacersSmash": "2cc"
+              },
+              {
+                "rider": "160-170 lb",
+                "riderKg": "73-77",
+                "value": "170-180",
+                "lsr": "10-8",
+                "hsr": "6-4",
+                "lsc": "9-7",
+                "hsc": "6-4",
+                "spacersSmooth": "0",
+                "spacersSmash": "2cc"
+              },
+              {
+                "rider": "170-180 lb",
+                "riderKg": "77-82",
+                "value": "180-190",
+                "lsr": "10-8",
+                "hsr": "6-4",
+                "lsc": "9-7",
+                "hsc": "6-4",
+                "spacersSmooth": "0",
+                "spacersSmash": "2cc"
+              },
+              {
+                "rider": "180-190 lb",
+                "riderKg": "82-86",
+                "value": "190-200",
+                "lsr": "9-7",
+                "hsr": "5-3",
+                "lsc": "9-7",
+                "hsc": "5-3",
+                "spacersSmooth": "0",
+                "spacersSmash": "2cc"
+              },
+              {
+                "rider": "190-200 lb",
+                "riderKg": "86-91",
+                "value": "200-210",
+                "lsr": "9-7",
+                "hsr": "5-3",
+                "lsc": "8-6",
+                "hsc": "5-3",
+                "spacersSmooth": "0",
+                "spacersSmash": "3cc"
+              },
+              {
+                "rider": "200-210 lb",
+                "riderKg": "91-95",
+                "value": "210-220",
+                "lsr": "8-6",
+                "hsr": "5-3",
+                "lsc": "8-6",
+                "hsc": "5-3",
+                "spacersSmooth": "0",
+                "spacersSmash": "3cc"
+              },
+              {
+                "rider": "210-220 lb",
+                "riderKg": "95-100",
+                "value": "220-230",
+                "lsr": "8-6",
+                "hsr": "5-3",
+                "lsc": "8-6",
+                "hsc": "5-3",
+                "spacersSmooth": "0",
+                "spacersSmash": "3cc"
+              },
+              {
+                "rider": "220-230 lb",
+                "riderKg": "100-104",
+                "value": "230-240",
+                "lsr": "7-5",
+                "hsr": "4-2",
+                "lsc": "7-5",
+                "hsc": "4-2",
+                "spacersSmooth": "0",
+                "spacersSmash": "3cc"
+              },
+              {
+                "rider": "230-240 lb",
+                "riderKg": "104-109",
+                "value": "240-250",
+                "lsr": "7-5",
+                "hsr": "4-2",
+                "lsc": "7-5",
+                "hsc": "4-2",
+                "spacersSmooth": "0",
+                "spacersSmash": "3cc"
+              },
+              {
+                "rider": "240-250 lb",
+                "riderKg": "109-113",
+                "value": "250-260",
+                "lsr": "6-4",
+                "hsr": "4-2",
+                "lsc": "7-5",
+                "hsc": "4-2",
+                "spacersSmooth": "0",
+                "spacersSmash": "3cc"
+              }
+            ]
+          },
+          "status": "single",
+          "url": "https://www.ibiscycles.com/downloads/Oso_HD_SetUp_Guide_2026_D10.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "100-110 44-49 110-120 13-12 7-6 11-10 7-6 0 2cc 110-120 49-54 120-130 13-11 7-5 11-9 7-5 0 2cc 120-130 54-59 130-140 12-10 7-5 11-9 7-5 0 2cc 130-140 59-64 140-150 12-10 7-5 10-8 7-5 0 2cc 140-150 64-68 150-160 11-9 6-4 10-8 6-4 0 2cc 150-160 68-73 160-170 11-9 6-4 10-8 6-4 0 2cc 160-170 73-77 170-180 10-8 6-4 9-7 6-4 0 2cc 170-180 77-82 180-190 10-8 6-4 9-7 6-4 0 2cc 180-190 82-86 190-200 9-7 5-3 9-7 5-3 0 2cc 190-200 86-91 200-210 9-7 5-3 8-6 5-3 0 3cc 200-210 91-95 210-220 8-6 5-3 8-6 5-3 0 3cc 210-220 95-100 220-230 8-6 5-3 8-6 5-3 0 3cc 220-230 100-104 230-240 7-5 4-2 7-5 4-2 0 3cc 230-240 104-109 240-250 7-5 4-2 7-5 4-2 0 3cc 240-250 109-113 250-260 6-4 4-2 7-5 4-2 0 3cc",
+          "where": "p. 4, table 'FOX FACTORY FLOAT X2 | AIR PRESSURES', psi vs rider weight with gear; dial columns are the printed click suggestions",
+          "note": "Clicks: guide has adjusters turned to the closed position (full clockwise) first."
+        },
+        "shockMaxPressurePsi": {
+          "value": 350,
+          "status": "single",
+          "url": "https://www.ibiscycles.com/downloads/Oso_HD_SetUp_Guide_2026_D10.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "MAX 350 13 7 11 7 16cc 16cc DO NOT EXCEED MAXIMUM AIR PRESSURE.",
+          "where": "p. 4, table 'FOX FACTORY FLOAT X2 | AIR PRESSURES', row MAX, column PSI"
+        },
+        "forkSpacersStock": {
+          "value": "5cc",
+          "status": "single",
+          "url": "https://www.ibiscycles.com/downloads/Oso_HD_SetUp_Guide_2026_D10.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "The Fox 38 on the Oso HD ships with a 5cc volume spacer installed.",
+          "where": "p. 3"
+        },
+        "shockSpacersStock": {
+          "value": 0,
+          "status": "single",
+          "url": "https://www.ibiscycles.com/downloads/Oso_HD_SetUp_Guide_2026_D10.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "The Fox Float X2 on the Oso HD ships with NO volume spacers installed.",
+          "where": "p. 4"
+        }
+      }
+    },
+    {
+      "id": "ibis-oso-tr-v2",
+      "name": "Ibis Oso TR (V2)",
+      "modelYears": [],
+      "fields": {
+        "modelYear": {
+          "value": null,
+          "status": "missing",
+          "note": "Setup guide file name contains '2026' (Oso_TR_SetUp_Guide_2026_D8.pdf). No model year printed for the bike itself."
+        },
+        "rearTravelMm": {
+          "value": 150,
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/bikes/oso-tr",
+          "retrieved": "2027-01-01",
+          "quote": "Rear Travel 150mm",
+          "where": "bike page, Specs & FAQs > Specs",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/bikes/oso-tr",
+            "retrieved": "2027-01-01",
+            "quote": "Rear Travel 150mm",
+            "where": "Specs"
+          }
+        },
+        "forkTravelMm": {
+          "value": 160,
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/bikes/oso-tr",
+          "retrieved": "2027-01-01",
+          "quote": "Front Travel 160mm",
+          "where": "bike page, Specs & FAQs > Specs",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/bikes/oso-tr",
+            "retrieved": "2027-01-01",
+            "quote": "Front Travel 160mm",
+            "where": "Specs"
+          }
+        },
+        "wheelSize": {
+          "value": {
+            "S": "MX",
+            "M": "MX",
+            "XM": "29",
+            "L": "29",
+            "XL": "29"
+          },
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/bikes/oso-tr",
+          "retrieved": "2027-01-01",
+          "quote": "Wheel Size Size XM–XL: 29” wheels Size SM–MD: MX wheels",
+          "where": "bike page, Specs & FAQs > Specs",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/bikes/oso-tr",
+            "retrieved": "2027-01-01",
+            "quote": "Wheel Size Size XM–XL: 29” wheels Size SM–MD: MX wheels (MX or 29” option in all sizes via modular dropout system)",
+            "where": "Specs"
+          }
+        },
+        "sizes": {
+          "value": [
+            "S",
+            "M",
+            "XM",
+            "L",
+            "XL"
+          ],
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/bikes/oso-tr",
+          "retrieved": "2027-01-01",
+          "quote": "Sizes S / M / XM / L / XL",
+          "where": "bike page, Specs & FAQs > Specs",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/bikes/oso-tr",
+            "retrieved": "2027-01-01",
+            "quote": "Sizes S / M / XM / L / XL",
+            "where": "Specs"
+          }
+        },
+        "shockEyeToEyeMm": {
+          "value": 230,
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/build-kits/oso-2-tr-90-8932",
+          "retrieved": "2027-01-01",
+          "quote": "Shock RockShox Super Deluxe, Select+, 230x60mm",
+          "where": "build kit 90 component table (same in GX AXS)",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/build-kits/oso-2-tr-90-8932",
+            "retrieved": "2027-01-01",
+            "quote": "Shock RockShox Super Deluxe, Select+, 230x60mm",
+            "where": "Build-kit page"
+          }
+        },
+        "shockStrokeMm": {
+          "value": 60,
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/build-kits/oso-2-tr-90-8932",
+          "retrieved": "2027-01-01",
+          "quote": "Shock RockShox Super Deluxe, Select+, 230x60mm",
+          "where": "build kit 90 component table (same in GX AXS)",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/build-kits/oso-2-tr-90-8932",
+            "retrieved": "2027-01-01",
+            "quote": "Shock RockShox Super Deluxe, Select+, 230x60mm",
+            "where": "Build-kit page"
+          }
+        },
+        "shockMount": {
+          "value": null,
+          "status": "missing",
+          "note": "Words 'trunnion' or 'standard' not found on bike page, build-kit pages or setup guide. Only hardware is given: 'The Oso uses 8x30mm front shock eyelet hardware (Fox PN# 803-03-291) and 8x15mm rear eyelet hardware (Fox PN# 803-03-243).' (bike page FAQ)"
+        },
+        "stockForkBySpec": {
+          "value": {
+            "90": "RockShox Lyrik, Base, 160mm",
+            "GX AXS": "RockShox Lyrik, Ultimate, 160mm"
+          },
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/build-kits/oso-2-tr-90-8932",
+          "retrieved": "2027-01-01",
+          "quote": "Fork RockShox Lyrik, Base, 160mm",
+          "where": "build kit component tables linked from the bike page's builder; one page per kit: 90: https://www.ibiscycles.com/build-kits/oso-2-tr-90-8932; GX AXS: https://www.ibiscycles.com/build-kits/oso-2-tr-gx-axs-8932",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/build-kits/oso-2-tr-90-8932",
+            "retrieved": "2027-01-01",
+            "quote": "90 (/build-kits/oso-2-tr-90-8932): Fork RockShox Lyrik, Base, 160mm | GX AXS (/build-kits/oso-2-tr-gx-axs-8932): Fork RockShox Lyrik, Ultimate, 160mm",
+            "where": "Build-kit pages (one per kit): https://www.ibiscycles.com/build-kits/oso-2-tr-90-8932 https://www.ibiscycles.com/build-kits/oso-2-tr-gx-axs-8932 https://www.ibiscycles.com/build-kits/oso-2-tr-frameonly-8932"
+          }
+        },
+        "stockShockBySpec": {
+          "value": {
+            "90": "RockShox Super Deluxe, Select+, 230x60mm",
+            "GX AXS": "RockShox Super Deluxe, Select+, 230x60mm",
+            "Frame Only": "RockShox Super Deluxe, Select+, 230x60mm"
+          },
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/build-kits/oso-2-tr-90-8932",
+          "retrieved": "2027-01-01",
+          "quote": "Shock RockShox Super Deluxe, Select+, 230x60mm",
+          "where": "build kit component tables linked from the bike page's builder; one page per kit: 90: https://www.ibiscycles.com/build-kits/oso-2-tr-90-8932; GX AXS: https://www.ibiscycles.com/build-kits/oso-2-tr-gx-axs-8932; Frame Only: https://www.ibiscycles.com/build-kits/oso-2-tr-frameonly-8932",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/build-kits/oso-2-tr-90-8932",
+            "retrieved": "2027-01-01",
+            "quote": "90 (/build-kits/oso-2-tr-90-8932): Shock RockShox Super Deluxe, Select+, 230x60mm | GX AXS (/build-kits/oso-2-tr-gx-axs-8932): Shock RockShox Super Deluxe, Select+, 230x60mm | Frame Only (/build-kits/oso-2-tr-frameonly-8932): Shock RockShox Super Deluxe, Select+, 230x60mm",
+            "where": "Build-kit pages (one per kit): https://www.ibiscycles.com/build-kits/oso-2-tr-90-8932 https://www.ibiscycles.com/build-kits/oso-2-tr-gx-axs-8932 https://www.ibiscycles.com/build-kits/oso-2-tr-frameonly-8932"
+          }
+        },
+        "forkSagPercent": {
+          "value": [
+            18,
+            25
+          ],
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/downloads/Oso_TR_SetUp_Guide_2026_D8.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "Optimum Sag: 18-25% of full travel at 160mm = 28.8mm to 40mm.",
+          "where": "setup guide, SET FORK SAG",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/downloads/Oso_TR_SetUp_Guide_2026_D8.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "Optimum Sag: 18-25% of full travel at 160mm",
+            "where": "Setup guide PDF, SET FORK SAG"
+          }
+        },
+        "sagPercent": {
+          "value": [
+            25,
+            30
+          ],
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/downloads/Oso_TR_SetUp_Guide_2026_D8.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "Optimum Sag: 25-30% of full travel, 60mm stroke = 15mm to 18mm.",
+          "where": "setup guide, SET SHOCK SAG",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/downloads/Oso_TR_SetUp_Guide_2026_D8.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "Optimum Sag: 25-30% of full travel, 60mm stroke",
+            "where": "Setup guide PDF, SET SHOCK SAG"
+          }
+        },
+        "flipChip": {
+          "value": null,
+          "status": "missing",
+          "note": "Not described as having a flip chip; wheel size and chainstay are changed via bolt-on modular dropouts. Absence not stated explicitly."
+        },
+        "setupGuideUrl": {
+          "value": "https://www.ibiscycles.com/downloads/Oso_TR_SetUp_Guide_2026_D8.pdf",
+          "status": "single",
+          "url": "https://www.ibiscycles.com/bikes/oso-tr",
+          "retrieved": "2027-01-01",
+          "quote": "Oso TR Setup Guide .pdf",
+          "where": "bike page, Setup tab, PDF link"
+        },
+        "motor": {
+          "value": "Bosch Performance Line CX (Gen 5)",
+          "status": "single",
+          "url": "https://www.ibiscycles.com/bikes/oso-tr",
+          "retrieved": "2027-01-01",
+          "quote": "Motor Bosch Performance Line CX (Gen 5)",
+          "where": "bike page, Specs & FAQs > Specs"
+        },
+        "shockHardware": {
+          "value": "front 8x30mm, rear 8x15mm",
+          "status": "single",
+          "url": "https://www.ibiscycles.com/bikes/oso-tr",
+          "retrieved": "2027-01-01",
+          "quote": "The Oso uses 8x30mm front shock eyelet hardware (Fox PN# 803-03-291) and 8x15mm rear eyelet hardware (Fox PN# 803-03-243).",
+          "where": "bike page, FAQ"
+        },
+        "forkPressureTableLyrikBase": {
+          "value": {
+            "unit": "psi",
+            "rows": [
+              {
+                "rider": "100-110 lb",
+                "riderKg": "44-49",
+                "value": "50-55",
+                "rebound": "20-18",
+                "compression": "–2",
+                "spacersSmooth": "0",
+                "spacersSmash": "1"
+              },
+              {
+                "rider": "110-120 lb",
+                "riderKg": "49-54",
+                "value": "55-60",
+                "rebound": "19-17",
+                "compression": "–2-–1",
+                "spacersSmooth": "0",
+                "spacersSmash": "1"
+              },
+              {
+                "rider": "120-130 lb",
+                "riderKg": "54-59",
+                "value": "60-65",
+                "rebound": "18-16",
+                "compression": "–2-–1",
+                "spacersSmooth": "0",
+                "spacersSmash": "1"
+              },
+              {
+                "rider": "130-140 lb",
+                "riderKg": "59-64",
+                "value": "65-70",
+                "rebound": "17-15",
+                "compression": "–2-–1",
+                "spacersSmooth": "0",
+                "spacersSmash": "1"
+              },
+              {
+                "rider": "140-150 lb",
+                "riderKg": "64-68",
+                "value": "70-75",
+                "rebound": "16-14",
+                "compression": "-1-0",
+                "spacersSmooth": "0",
+                "spacersSmash": "1"
+              },
+              {
+                "rider": "150-160 lb",
+                "riderKg": "68-73",
+                "value": "75-80",
+                "rebound": "15-13",
+                "compression": "–1-0",
+                "spacersSmooth": "0",
+                "spacersSmash": "1"
+              },
+              {
+                "rider": "160-170 lb",
+                "riderKg": "73-77",
+                "value": "80-85",
+                "rebound": "14-12",
+                "compression": "–1-0",
+                "spacersSmooth": "0",
+                "spacersSmash": "1"
+              },
+              {
+                "rider": "170-180 lb",
+                "riderKg": "77-82",
+                "value": "85-90",
+                "rebound": "13-11",
+                "compression": "0-1",
+                "spacersSmooth": "0",
+                "spacersSmash": "1"
+              },
+              {
+                "rider": "180-190 lb",
+                "riderKg": "82-86",
+                "value": "90-95",
+                "rebound": "12-10",
+                "compression": "0-1",
+                "spacersSmooth": "0",
+                "spacersSmash": "1"
+              },
+              {
+                "rider": "190-200 lb",
+                "riderKg": "86-91",
+                "value": "90-95",
+                "rebound": "11-9",
+                "compression": "0-1",
+                "spacersSmooth": "0",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "200-210 lb",
+                "riderKg": "91-95",
+                "value": "95-100",
+                "rebound": "10-8",
+                "compression": "1-2",
+                "spacersSmooth": "0",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "210-220 lb",
+                "riderKg": "95-100",
+                "value": "95-100",
+                "rebound": "9-7",
+                "compression": "1-2",
+                "spacersSmooth": "0",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "220-230 lb",
+                "riderKg": "100-104",
+                "value": "100-105",
+                "rebound": "8-6",
+                "compression": "1-2",
+                "spacersSmooth": "0",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "230-240 lb",
+                "riderKg": "104-109",
+                "value": "105-110",
+                "rebound": "7-5",
+                "compression": "1-2",
+                "spacersSmooth": "0",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "240-250 lb",
+                "riderKg": "109-113",
+                "value": "110-115",
+                "rebound": "6-4",
+                "compression": "2",
+                "spacersSmooth": "0",
+                "spacersSmash": "2"
+              }
+            ]
+          },
+          "status": "single",
+          "url": "https://www.ibiscycles.com/downloads/Oso_TR_SetUp_Guide_2026_D8.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "100-110 44-49 50-55 20-18 –2 0 1 110-120 49-54 55-60 19-17 –2-–1 0 1 120-130 54-59 60-65 18-16 –2-–1 0 1 130-140 59-64 65-70 17-15 –2-–1 0 1 140-150 64-68 70-75 16-14 -1-0 0 1 150-160 68-73 75-80 15-13 –1-0 0 1 160-170 73-77 80-85 14-12 –1-0 0 1 170-180 77-82 85-90 13-11 0-1 0 1 180-190 82-86 90-95 12-10 0-1 0 1 190-200 86-91 90-95 11-9 0-1 0 2 200-210 91-95 95-100 10-8 1-2 0 2 210-220 95-100 95-100 9-7 1-2 0 2 220-230 100-104 100-105 8-6 1-2 0 2 230-240 104-109 105-110 7-5 1-2 0 2 240-250 109-113 110-115 6-4 2 0 2",
+          "where": "p. 4, table 'ROCKSHOX LYRIK : 29 | BASE : AIR PRESSURES', psi vs rider weight with gear; dial columns are the printed click suggestions",
+          "note": "Clicks as printed; direction ambiguous: text says turn to the OPEN position (full counter clockwise) first, but also 'More clicks is less damping'."
+        },
+        "forkMaxPressurePsiLyrikBase": {
+          "value": 163,
+          "status": "single",
+          "url": "https://www.ibiscycles.com/downloads/Oso_TR_SetUp_Guide_2026_D8.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "MAX 163 20 –2-2 6 6 DO NOT EXCEED MAXIMUM AIR PRESSURE.",
+          "where": "p. 4, table 'ROCKSHOX LYRIK : 29 | BASE : AIR PRESSURES', row MAX, column PSI"
+        },
+        "forkPressureTableLyrikUltimate": {
+          "value": {
+            "unit": "psi",
+            "rows": [
+              {
+                "rider": "100-110 lb",
+                "riderKg": "44-49",
+                "value": "100-110",
+                "rebound": "19-17",
+                "abo": "0-1",
+                "hsc": "–1-0",
+                "lsc": "–5-–3",
+                "spacersSmooth": "0",
+                "spacersSmash": "1"
+              },
+              {
+                "rider": "110-120 lb",
+                "riderKg": "49-54",
+                "value": "110-120",
+                "rebound": "18-16",
+                "abo": "0-1",
+                "hsc": "–1-0",
+                "lsc": "–4-–2",
+                "spacersSmooth": "0",
+                "spacersSmash": "1"
+              },
+              {
+                "rider": "120-130 lb",
+                "riderKg": "54-59",
+                "value": "120-130",
+                "rebound": "17-15",
+                "abo": "0-1",
+                "hsc": "–1-0",
+                "lsc": "–3-–1",
+                "spacersSmooth": "0",
+                "spacersSmash": "1"
+              },
+              {
+                "rider": "130-140 lb",
+                "riderKg": "59-64",
+                "value": "130-140",
+                "rebound": "16-14",
+                "abo": "1-2",
+                "hsc": "0-1",
+                "lsc": "–2-0",
+                "spacersSmooth": "0",
+                "spacersSmash": "1"
+              },
+              {
+                "rider": "140-150 lb",
+                "riderKg": "64-68",
+                "value": "140-150",
+                "rebound": "15-13",
+                "abo": "1-2",
+                "hsc": "0-1",
+                "lsc": "–1-1",
+                "spacersSmooth": "0",
+                "spacersSmash": "1"
+              },
+              {
+                "rider": "150-160 lb",
+                "riderKg": "68-73",
+                "value": "150-160",
+                "rebound": "14-12",
+                "abo": "1-2",
+                "hsc": "0-1",
+                "lsc": "0-2",
+                "spacersSmooth": "0",
+                "spacersSmash": "1"
+              },
+              {
+                "rider": "160-170 lb",
+                "riderKg": "73-77",
+                "value": "160-170",
+                "rebound": "13-11",
+                "abo": "2-3",
+                "hsc": "1-2",
+                "lsc": "0-2",
+                "spacersSmooth": "0",
+                "spacersSmash": "1"
+              },
+              {
+                "rider": "170-180 lb",
+                "riderKg": "77-82",
+                "value": "170-180",
+                "rebound": "12-10",
+                "abo": "2-3",
+                "hsc": "1-2",
+                "lsc": "1-3",
+                "spacersSmooth": "0",
+                "spacersSmash": "1"
+              },
+              {
+                "rider": "180-190 lb",
+                "riderKg": "82-86",
+                "value": "180-190",
+                "rebound": "11-9",
+                "abo": "2-3",
+                "hsc": "1-2",
+                "lsc": "1-3",
+                "spacersSmooth": "0",
+                "spacersSmash": "1"
+              },
+              {
+                "rider": "190-200 lb",
+                "riderKg": "86-91",
+                "value": "190-200",
+                "rebound": "10-8",
+                "abo": "3-4",
+                "hsc": "1-2",
+                "lsc": "2-4",
+                "spacersSmooth": "0",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "200-210 lb",
+                "riderKg": "91-95",
+                "value": "200-210",
+                "rebound": "9-7",
+                "abo": "3-4",
+                "hsc": "1-2",
+                "lsc": "2-4",
+                "spacersSmooth": "0",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "210-220 lb",
+                "riderKg": "95-100",
+                "value": "210-220",
+                "rebound": "8-6",
+                "abo": "3-4",
+                "hsc": "1-2",
+                "lsc": "3-5",
+                "spacersSmooth": "0",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "220-230 lb",
+                "riderKg": "100-104",
+                "value": "220-230",
+                "rebound": "7-5",
+                "abo": "4-5",
+                "hsc": "1-2",
+                "lsc": "3-5",
+                "spacersSmooth": "0",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "230-240 lb",
+                "riderKg": "104-109",
+                "value": "230-240",
+                "rebound": "6-4",
+                "abo": "4-5",
+                "hsc": "1-2",
+                "lsc": "4-6",
+                "spacersSmooth": "0",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "240-250 lb",
+                "riderKg": "109-113",
+                "value": "240-250",
+                "rebound": "5-3",
+                "abo": "4-5",
+                "hsc": "2",
+                "lsc": "4-6",
+                "spacersSmooth": "0",
+                "spacersSmash": "2"
+              }
+            ]
+          },
+          "status": "single",
+          "url": "https://www.ibiscycles.com/downloads/Oso_TR_SetUp_Guide_2026_D8.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "100-110 44-49 100-110 19-17 0-1 –1-0 –5-–3 0 1 110-120 49-54 110-120 18-16 0-1 –1-0 –4-–2 0 1 120-130 54-59 120-130 17-15 0-1 –1-0 –3-–1 0 1 130-140 59-64 130-140 16-14 1-2 0-1 –2-0 0 1 140-150 64-68 140-150 15-13 1-2 0-1 –1-1 0 1 150-160 68-73 150-160 14-12 1-2 0-1 0-2 0 1 160-170 73-77 160-170 13-11 2-3 1-2 0-2 0 1 170-180 77-82 170-180 12-10 2-3 1-2 1-3 0 1 180-190 82-86 180-190 11-9 2-3 1-2 1-3 0 1 190-200 86-91 190-200 10-8 3-4 1-2 2-4 0 2 200-210 91-95 200-210 9-7 3-4 1-2 2-4 0 2 210-220 95-100 210-220 8-6 3-4 1-2 3-5 0 2 220-230 100-104 220-230 7-5 4-5 1-2 3-5 0 2 230-240 104-109 230-240 6-4 4-5 1-2 4-6 0 2 240-250 109-113 240-250 5-3 4-5 2 4-6 0 2",
+          "where": "p. 3, table 'ROCKSHOX LYRIK : 29 | ULTIMATE AIR : PRESSURES', psi vs rider weight with gear; dial columns are the printed click suggestions",
+          "note": "Clicks as printed; direction ambiguous: text says turn to the OPEN position (full counter clockwise) first, but also 'More clicks is less damping'. CHECK: pressures (100-250 psi, max 300) are about twice those of the Lyrik Base table in the same guide (max 163); printed like this, verify against RockShox before use."
+        },
+        "forkMaxPressurePsiLyrikUltimate": {
+          "value": 300,
+          "status": "single",
+          "url": "https://www.ibiscycles.com/downloads/Oso_TR_SetUp_Guide_2026_D8.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "MAX 300 19 9 –2-2 –7-7 6 6 DO NOT EXCEED MAXIMUM AIR PRESSURE.",
+          "where": "p. 3, table 'ROCKSHOX LYRIK : 29 | ULTIMATE AIR : PRESSURES', row MAX, column PSI",
+          "note": "CHECK: Lyrik Base table in the same guide prints MAX 163; see forkPressureTableLyrikUltimate."
+        },
+        "shockPressureTable": {
+          "value": {
+            "unit": "psi",
+            "rows": [
+              {
+                "rider": "100-110 lb",
+                "riderKg": "44-49",
+                "value": "140-150",
+                "rebound": "15-13",
+                "compression": "–2",
+                "spacersSmooth": "0",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "110-120 lb",
+                "riderKg": "49-54",
+                "value": "150-160",
+                "rebound": "14-12",
+                "compression": "–2-–1",
+                "spacersSmooth": "0",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "120-130 lb",
+                "riderKg": "54-59",
+                "value": "160-170",
+                "rebound": "13-11",
+                "compression": "–2-–1",
+                "spacersSmooth": "0",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "130-140 lb",
+                "riderKg": "59-64",
+                "value": "170-180",
+                "rebound": "12-10",
+                "compression": "–2-–1",
+                "spacersSmooth": "0",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "140-150 lb",
+                "riderKg": "64-68",
+                "value": "180-190",
+                "rebound": "11-9",
+                "compression": "–1-0",
+                "spacersSmooth": "0",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "150-160 lb",
+                "riderKg": "68-73",
+                "value": "190-200",
+                "rebound": "10-8",
+                "compression": "–1-0",
+                "spacersSmooth": "0",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "160-170 lb",
+                "riderKg": "73-77",
+                "value": "200-210",
+                "rebound": "9-7",
+                "compression": "–1-0",
+                "spacersSmooth": "1",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "170-180 lb",
+                "riderKg": "77-82",
+                "value": "210-220",
+                "rebound": "8-6",
+                "compression": "0-1",
+                "spacersSmooth": "1",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "180-190 lb",
+                "riderKg": "82-86",
+                "value": "220-230",
+                "rebound": "7-5",
+                "compression": "0-1",
+                "spacersSmooth": "1",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "190-200 lb",
+                "riderKg": "86-91",
+                "value": "230-240",
+                "rebound": "6-4",
+                "compression": "0-1",
+                "spacersSmooth": "1",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "200-210 lb",
+                "riderKg": "91-95",
+                "value": "240-250",
+                "rebound": "6-4",
+                "compression": "1-2",
+                "spacersSmooth": "1",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "210-220 lb",
+                "riderKg": "95-100",
+                "value": "250-260",
+                "rebound": "5-3",
+                "compression": "1-2",
+                "spacersSmooth": "1",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "220-230 lb",
+                "riderKg": "100-104",
+                "value": "260-270",
+                "rebound": "5-3",
+                "compression": "1-2",
+                "spacersSmooth": "1",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "230-240 lb",
+                "riderKg": "104-109",
+                "value": "270-280",
+                "rebound": "4-2",
+                "compression": "1-2",
+                "spacersSmooth": "1",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "240-250 lb",
+                "riderKg": "109-113",
+                "value": "280-290",
+                "rebound": "4-2",
+                "compression": "2",
+                "spacersSmooth": "1",
+                "spacersSmash": "2"
+              }
+            ]
+          },
+          "status": "single",
+          "url": "https://www.ibiscycles.com/downloads/Oso_TR_SetUp_Guide_2026_D8.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "100-110 44-49 140-150 15-13 –2 0 2 110-120 49-54 150-160 14-12 –2-–1 0 2 120-130 54-59 160-170 13-11 –2-–1 0 2 130-140 59-64 170-180 12-10 –2-–1 0 2 140-150 64-68 180-190 11-9 –1-0 0 2 150-160 68-73 190-200 10-8 –1-0 0 2 160-170 73-77 200-210 9-7 –1-0 1 2 170-180 77-82 210-220 8-6 0-1 1 2 180-190 82-86 220-230 7-5 0-1 1 2 190-200 86-91 230-240 6-4 0-1 1 2 200-210 91-95 240-250 6-4 1-2 1 2 210-220 95-100 250-260 5-3 1-2 1 2 220-230 100-104 260-270 5-3 1-2 1 2 230-240 104-109 270-280 4-2 1-2 1 2 240-250 109-113 280-290 4-2 2 1 2",
+          "where": "p. 5, table 'ROCKSHOX SUPER DELUXE (w/LINEAR XL AIRCAN) | SELECT+ AIR PRESSURES', psi vs rider weight with gear; dial columns are the printed click suggestions",
+          "note": "Guide has adjusters turned to closed (full clockwise) before counting; compression is printed as -2 to 2."
+        },
+        "shockMaxPressurePsi": {
+          "value": 400,
+          "status": "single",
+          "url": "https://www.ibiscycles.com/downloads/Oso_TR_SetUp_Guide_2026_D8.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "MAX 400 15 –2-2 3 3 DO NOT EXCEED MAXIMUM AIR PRESSURE.",
+          "where": "p. 5, table 'ROCKSHOX SUPER DELUXE (w/LINEAR XL AIRCAN) | SELECT+ AIR PRESSURES', row MAX, column PSI"
+        },
+        "forkSpacersStock": {
+          "value": {
+            "90": 0,
+            "GX AXS": 0
+          },
+          "status": "single",
+          "url": "https://www.ibiscycles.com/downloads/Oso_TR_SetUp_Guide_2026_D8.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "The Rockshox Lyrik Ultimate on the Oso TR ships with zero volume spacers installed. … The Rockshox Lyrik Base on the Oso TR ships with zero volume spacers installed.",
+          "where": "p. 3 and p. 4"
+        },
+        "shockSpacersStock": {
+          "value": 2,
+          "status": "single",
+          "url": "https://www.ibiscycles.com/downloads/Oso_TR_SetUp_Guide_2026_D8.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "The Rockshox Super Deluxe on the Oso TR ships with a 2 volume spacers installed.",
+          "where": "p. 5"
+        }
+      }
+    },
+    {
+      "id": "ibis-ripmo-v3",
+      "name": "Ibis Ripmo (V3)",
+      "modelYears": [],
+      "fields": {
+        "modelYear": {
+          "value": null,
+          "status": "missing",
+          "note": "Bike page links three setup guides by component year: 'Fox 36 Grip X2 MY 26 & Float X2 MY26' (matches the current kits, used here), 'Fox 36 Grip X2 MY26 & Float X', 'Fox 36 Grip X MY25 & Float X', plus one for Marzocchi. No model year printed for the bike itself."
+        },
+        "rearTravelMm": {
+          "value": 150,
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/bikes/ripmo",
+          "retrieved": "2027-01-01",
+          "quote": "Rear Travel 150mm",
+          "where": "bike page, Specs & FAQs > Specs",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/bikes/ripmo",
+            "retrieved": "2027-01-01",
+            "quote": "Rear Travel 150mm",
+            "where": "Specs"
+          }
+        },
+        "forkTravelMm": {
+          "value": 160,
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/bikes/ripmo",
+          "retrieved": "2027-01-01",
+          "quote": "Front Travel 160mm",
+          "where": "bike page, Specs & FAQs > Specs",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/bikes/ripmo",
+            "retrieved": "2027-01-01",
+            "quote": "Front Travel 160mm",
+            "where": "Specs"
+          }
+        },
+        "wheelSize": {
+          "value": {
+            "S": "MX",
+            "M": "MX",
+            "XM": "29",
+            "L": "29",
+            "XL": "29"
+          },
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/bikes/ripmo",
+          "retrieved": "2027-01-01",
+          "quote": "Wheel Size Size XM–XL: 29” wheels Size SM–MD: MX wheels",
+          "where": "bike page, Specs & FAQs > Specs",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/bikes/ripmo",
+            "retrieved": "2027-01-01",
+            "quote": "Wheel Size Size XM–XL: 29” wheels Size SM–MD: MX wheels (MX or 29” option in all sizes via flip chip)",
+            "where": "Specs"
+          }
+        },
+        "sizes": {
+          "value": [
+            "S",
+            "M",
+            "XM",
+            "L",
+            "XL"
+          ],
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/bikes/ripmo",
+          "retrieved": "2027-01-01",
+          "quote": "Sizes Small (S), Medium (M), Extra medium (XM), Large (L) and Extra Large (XL)",
+          "where": "bike page, Specs & FAQs > Specs",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/bikes/ripmo",
+            "retrieved": "2027-01-01",
+            "quote": "Small (S), Medium (M), Extra medium (XM), Large (L) and Extra Large (XL)",
+            "where": "Specs"
+          }
+        },
+        "shockEyeToEyeMm": {
+          "value": 230,
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/bikes/ripmo",
+          "retrieved": "2027-01-01",
+          "quote": "Shock Specs 230mm x 60mm (coil shock compatible)",
+          "where": "bike page, Specs",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/bikes/ripmo",
+            "retrieved": "2027-01-01",
+            "quote": "Shock Specs 230mm x 60mm",
+            "where": "Specs"
+          }
+        },
+        "shockStrokeMm": {
+          "value": 60,
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/bikes/ripmo",
+          "retrieved": "2027-01-01",
+          "quote": "Shock Specs 230mm x 60mm (coil shock compatible)",
+          "where": "bike page, Specs",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/bikes/ripmo",
+            "retrieved": "2027-01-01",
+            "quote": "Shock Specs 230mm x 60mm",
+            "where": "Specs"
+          }
+        },
+        "shockMount": {
+          "value": null,
+          "status": "missing",
+          "note": "Words 'trunnion' or 'standard' not found on bike page, build-kit pages or setup guide."
+        },
+        "stockForkBySpec": {
+          "value": {
+            "Deore": "Fox Float 36, Factory Series, Grip X2, 160mm, 29”, 110mm x 15mm",
+            "Eagle 90 Transmission": "Fox Float 36, Factory Series, Grip X2, 160mm, 29”, 110mm x 15mm",
+            "XT": "Fox Float 36, Factory Series, Grip X2, 160mm, 29”, 110mm x 15mm",
+            "XT Di2": "Fox Float 36, Factory Series, Grip X2, 160mm, 29”, 110mm x 15mm",
+            "XTR Di2": "Fox Float 36, Factory Series, Grip X2, 160mm, 29”, 110mm x 15mm"
+          },
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/build-kits/ripmo-v3-deore",
+          "retrieved": "2027-01-01",
+          "quote": "Fork Fox Float 36, Factory Series, Grip X2, 160mm, 29”, 110mm x 15mm",
+          "where": "build kit component tables linked from the bike page's builder; one page per kit: Deore: https://www.ibiscycles.com/build-kits/ripmo-v3-deore; Eagle 90 Transmission: https://www.ibiscycles.com/build-kits/ripmo-v3-eagle-90-transmission-my25; XT: https://www.ibiscycles.com/build-kits/ripmo-v3-xt; XT Di2: https://www.ibiscycles.com/build-kits/ripmo-v3-xt-di2; XTR Di2: https://www.ibiscycles.com/build-kits/ripmo-v3-xtr-di2",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/build-kits/ripmo-v3-deore",
+            "retrieved": "2027-01-01",
+            "quote": "Deore (/build-kits/ripmo-v3-deore): Fork Fox Float 36, Factory Series, Grip X2, 160mm, 29”, 110mm x 15mm | Eagle 90 Transmission (/build-kits/ripmo-v3-eagle-90-transmission-my25): Fork Fox Float 36, Factory Series, Grip X2, 160mm, 29”, 110mm x 15mm | XT (/build-kits/ripmo-v3-xt): Fork Fox Float 36, Factory Series, Grip X2, 160mm, 29”, 110mm x 15mm | XT Di2 (/build-kits/ripmo-v3-xt-di2): Fork Fox Float 36, Factory Series, Grip X2, 160mm, 29”, 110mm x 15mm | XTR Di2 (/build-kits/ripmo-v3-xtr-di2): Fork Fox Float 36, Factory Series, Grip X2, 160mm, 29”, 110mm x 15mm",
+            "where": "Build-kit pages (one per kit): https://www.ibiscycles.com/build-kits/ripmo-v3-deore https://www.ibiscycles.com/build-kits/ripmo-v3-eagle-90-transmission-my25 https://www.ibiscycles.com/build-kits/ripmo-v3-xt https://www.ibiscycles.com/build-kits/ripmo-v3-xt-di2 https://www.ibiscycles.com/build-kits/ripmo-v3-xtr-di2 https://www.ibiscycles.com/build-kits/ripmo-v3-frame-only-317893"
+          }
+        },
+        "stockShockBySpec": {
+          "value": {
+            "Deore": "Fox Float X2 Factory Series with EVOL, 230mm x 60mm",
+            "Eagle 90 Transmission": "Fox Float X2 Factory Series with EVOL, 230mm x 60mm",
+            "XT": "Fox Float X2 Factory Series with EVOL, 230mm x 60mm",
+            "XT Di2": "Fox Float X2 Factory Series with EVOL, 230mm x 60mm",
+            "XTR Di2": "Fox Float X2 Factory Series with EVOL, 230mm x 60mm",
+            "Frame Only": "Fox Float X2 Factory Series with EVOL, 230mm x 60mm"
+          },
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/build-kits/ripmo-v3-deore",
+          "retrieved": "2027-01-01",
+          "quote": "Shock Fox Float X2 Factory Series with EVOL, 230mm x 60mm",
+          "where": "build kit component tables linked from the bike page's builder; one page per kit: Deore: https://www.ibiscycles.com/build-kits/ripmo-v3-deore; Eagle 90 Transmission: https://www.ibiscycles.com/build-kits/ripmo-v3-eagle-90-transmission-my25; XT: https://www.ibiscycles.com/build-kits/ripmo-v3-xt; XT Di2: https://www.ibiscycles.com/build-kits/ripmo-v3-xt-di2; XTR Di2: https://www.ibiscycles.com/build-kits/ripmo-v3-xtr-di2; Frame Only: https://www.ibiscycles.com/build-kits/ripmo-v3-frame-only-317893",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/build-kits/ripmo-v3-deore",
+            "retrieved": "2027-01-01",
+            "quote": "Deore (/build-kits/ripmo-v3-deore): Shock Fox Float X2 Factory Series with EVOL, 230mm x 60mm | Eagle 90 Transmission (/build-kits/ripmo-v3-eagle-90-transmission-my25): Shock Fox Float X2 Factory Series with EVOL, 230mm x 60mm | XT (/build-kits/ripmo-v3-xt): Shock Fox Float X2 Factory Series with EVOL, 230mm x 60mm | XT Di2 (/build-kits/ripmo-v3-xt-di2): Shock Fox Float X2 Factory Series with EVOL, 230mm x 60mm | XTR Di2 (/build-kits/ripmo-v3-xtr-di2): Shock Fox Float X2 Factory Series with EVOL, 230mm x 60mm | Frame Only (/build-kits/ripmo-v3-frame-only-317893): Shock Fox Float X2 Factory Series with EVOL, 230mm x 60mm",
+            "where": "Build-kit pages (one per kit): https://www.ibiscycles.com/build-kits/ripmo-v3-deore https://www.ibiscycles.com/build-kits/ripmo-v3-eagle-90-transmission-my25 https://www.ibiscycles.com/build-kits/ripmo-v3-xt https://www.ibiscycles.com/build-kits/ripmo-v3-xt-di2 https://www.ibiscycles.com/build-kits/ripmo-v3-xtr-di2 https://www.ibiscycles.com/build-kits/ripmo-v3-frame-only-317893"
+          }
+        },
+        "forkSagPercent": {
+          "value": [
+            18,
+            25
+          ],
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/downloads/RipmoV3_SetUp_Fox_Factory_2026_D3.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "Optimum Sag: 18-25% of full travel at 160mm = 28.8mm to 40mm.",
+          "where": "setup guide, SET FORK SAG",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/downloads/RipmoV3_SetUp_Fox_Factory_2026_D3.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "Optimum Sag: 18-25% of full travel at 160mm",
+            "where": "Setup guide PDF, SET FORK SAG"
+          }
+        },
+        "sagPercent": {
+          "value": [
+            25,
+            30
+          ],
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/downloads/RipmoV3_SetUp_Fox_Factory_2026_D3.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "Optimum Sag: 25-30% of full travel, 60mm stroke = 15mm to 18mm.",
+          "where": "setup guide, SET SHOCK SAG",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/downloads/RipmoV3_SetUp_Fox_Factory_2026_D3.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "Optimum Sag: 25-30% of full travel, 60mm stroke",
+            "where": "Setup guide PDF, SET SHOCK SAG"
+          }
+        },
+        "flipChip": {
+          "value": true,
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/bikes/ripmo",
+          "retrieved": "2027-01-01",
+          "quote": "Yes, the Ripmo 3 supports both 29” and 27.5” rear wheels. Ensure the flip chip is in the appropriate orientation for the wheel size that is installed.",
+          "where": "bike page, FAQ",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/bikes/ripmo",
+            "retrieved": "2027-01-01",
+            "quote": "We’ve added more adjustability with a new flip chip - now you can run 29” or 27.5”/29” mixed (MX) wheels on all sizes",
+            "where": "Flip It"
+          }
+        },
+        "setupGuideUrl": {
+          "value": "https://www.ibiscycles.com/downloads/RipmoV3_SetUp_Fox_Factory_2026_D3.pdf",
+          "status": "single",
+          "url": "https://www.ibiscycles.com/bikes/ripmo",
+          "retrieved": "2027-01-01",
+          "quote": "Ripmo Setup Guide - Fox 36 Grip X2 MY 26 & Float X2 MY26 .pdf",
+          "where": "bike page, Setup tab, PDF link"
+        },
+        "forkPressureTable": {
+          "value": {
+            "unit": "psi",
+            "rows": [
+              {
+                "rider": "100-110 lb",
+                "riderKg": "44-49",
+                "value": "43-47",
+                "lsr": "15-13",
+                "hsr": "8-6",
+                "lsc": "18-16",
+                "hsc": "11-9",
+                "spacersSmooth": "1",
+                "spacersSmash": "1"
+              },
+              {
+                "rider": "110-120 lb",
+                "riderKg": "49-54",
+                "value": "47-51",
+                "lsr": "15-13",
+                "hsr": "8-6",
+                "lsc": "18-16",
+                "hsc": "11-9",
+                "spacersSmooth": "1",
+                "spacersSmash": "1"
+              },
+              {
+                "rider": "120-130 lb",
+                "riderKg": "54-59",
+                "value": "51-55",
+                "lsr": "15-12",
+                "hsr": "8-6",
+                "lsc": "17-15",
+                "hsc": "11-9",
+                "spacersSmooth": "1",
+                "spacersSmash": "1"
+              },
+              {
+                "rider": "130-140 lb",
+                "riderKg": "59-64",
+                "value": "55-59",
+                "lsr": "15-12",
+                "hsr": "7-5",
+                "lsc": "17-15",
+                "hsc": "10-8",
+                "spacersSmooth": "1",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "140-150 lb",
+                "riderKg": "64-68",
+                "value": "59-63",
+                "lsr": "15-11",
+                "hsr": "7-5",
+                "lsc": "16-14",
+                "hsc": "10-8",
+                "spacersSmooth": "1",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "150-160 lb",
+                "riderKg": "68-73",
+                "value": "63-67",
+                "lsr": "14-10",
+                "hsr": "7-5",
+                "lsc": "16-14",
+                "hsc": "10-8",
+                "spacersSmooth": "1",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "160-170 lb",
+                "riderKg": "73-77",
+                "value": "67-71",
+                "lsr": "14-10",
+                "hsr": "6-4",
+                "lsc": "15-13",
+                "hsc": "9-7",
+                "spacersSmooth": "1",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "170-180 lb",
+                "riderKg": "77-82",
+                "value": "71-76",
+                "lsr": "14-10",
+                "hsr": "6-4",
+                "lsc": "15-13",
+                "hsc": "9-7",
+                "spacersSmooth": "1",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "180-190 lb",
+                "riderKg": "82-86",
+                "value": "76-80",
+                "lsr": "14-10",
+                "hsr": "6-4",
+                "lsc": "14-12",
+                "hsc": "9-7",
+                "spacersSmooth": "1",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "190-200 lb",
+                "riderKg": "86-91",
+                "value": "80-84",
+                "lsr": "12-8",
+                "hsr": "5-3",
+                "lsc": "13-11",
+                "hsc": "8-6",
+                "spacersSmooth": "1",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "200-210 lb",
+                "riderKg": "91-95",
+                "value": "84-88",
+                "lsr": "12-8",
+                "hsr": "5-3",
+                "lsc": "12-10",
+                "hsc": "8-6",
+                "spacersSmooth": "1",
+                "spacersSmash": "3"
+              },
+              {
+                "rider": "210-220 lb",
+                "riderKg": "95-100",
+                "value": "88-92",
+                "lsr": "12-8",
+                "hsr": "5-3",
+                "lsc": "11-9",
+                "hsc": "8-6",
+                "spacersSmooth": "1",
+                "spacersSmash": "3"
+              },
+              {
+                "rider": "220-230 lb",
+                "riderKg": "100-104",
+                "value": "92-97",
+                "lsr": "12-8",
+                "hsr": "4-2",
+                "lsc": "10-8",
+                "hsc": "7-5",
+                "spacersSmooth": "1",
+                "spacersSmash": "3"
+              },
+              {
+                "rider": "230-240 lb",
+                "riderKg": "104-109",
+                "value": "97-101",
+                "lsr": "12-8",
+                "hsr": "4-2",
+                "lsc": "9-7",
+                "hsc": "7-5",
+                "spacersSmooth": "1",
+                "spacersSmash": "3"
+              },
+              {
+                "rider": "240-250 lb",
+                "riderKg": "109-113",
+                "value": "101-105",
+                "lsr": "12-8",
+                "hsr": "4-2",
+                "lsc": "8-6",
+                "hsc": "7-5",
+                "spacersSmooth": "1",
+                "spacersSmash": "3"
+              }
+            ]
+          },
+          "status": "single",
+          "url": "https://www.ibiscycles.com/downloads/RipmoV3_SetUp_Fox_Factory_2026_D3.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "100-110 44-49 43-47 15-13 8-6 18-16 11-9 1 1 110-120 49-54 47-51 15-13 8-6 18-16 11-9 1 1 120-130 54-59 51-55 15-12 8-6 17-15 11-9 1 1 130-140 59-64 55-59 15-12 7-5 17-15 10-8 1 2 140-150 64-68 59-63 15-11 7-5 16-14 10-8 1 2 150-160 68-73 63-67 14-10 7-5 16-14 10-8 1 2 160-170 73-77 67-71 14-10 6-4 15-13 9-7 1 2 170-180 77-82 71-76 14-10 6-4 15-13 9-7 1 2 180-190 82-86 76-80 14-10 6-4 14-12 9-7 1 2 190-200 86-91 80-84 12-8 5-3 13-11 8-6 1 2 200-210 91-95 84-88 12-8 5-3 12-10 8-6 1 3 210-220 95-100 88-92 12-8 5-3 11-9 8-6 1 3 220-230 100-104 92-97 12-8 4-2 10-8 7-5 1 3 230-240 104-109 97-101 12-8 4-2 9-7 7-5 1 3 240-250 109-113 101-105 12-8 4-2 8-6 7-5 1 3",
+          "where": "p. 2, table 'FOX FACTORY FLOAT 36 : 29 | GRIP X2 : AIR PRESSURES', psi vs rider weight with gear; dial columns are the printed click suggestions",
+          "note": "Clicks: guide has adjusters turned to the closed position (full clockwise) first."
+        },
+        "forkMaxPressurePsi": {
+          "value": 120,
+          "status": "single",
+          "url": "https://www.ibiscycles.com/downloads/RipmoV3_SetUp_Fox_Factory_2026_D3.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "MAX 120 15 8 18 11 6 6 DO NOT EXCEED MAXIMUM AIR PRESSURE.",
+          "where": "p. 2, table 'FOX FACTORY FLOAT 36 : 29 | GRIP X2 : AIR PRESSURES', row MAX, column PSI"
+        },
+        "shockPressureTable": {
+          "value": {
+            "unit": "psi",
+            "rows": [
+              {
+                "rider": "100-110 lb",
+                "riderKg": "44-49",
+                "value": "95-105",
+                "lsr": "14-12",
+                "hsr": "8-6",
+                "spacersSmooth": "0",
+                "spacersSmash": "2cc"
+              },
+              {
+                "rider": "110-120 lb",
+                "riderKg": "49-54",
+                "value": "105-115",
+                "lsr": "14-12",
+                "hsr": "8-6",
+                "spacersSmooth": "0",
+                "spacersSmash": "2cc"
+              },
+              {
+                "rider": "120-130 lb",
+                "riderKg": "54-59",
+                "value": "115-125",
+                "lsr": "13-11",
+                "hsr": "7-5",
+                "spacersSmooth": "0",
+                "spacersSmash": "2cc"
+              },
+              {
+                "rider": "130-140 lb",
+                "riderKg": "59-64",
+                "value": "125-135",
+                "lsr": "13-11",
+                "hsr": "7-5",
+                "spacersSmooth": "0",
+                "spacersSmash": "2cc"
+              },
+              {
+                "rider": "140-150 lb",
+                "riderKg": "64-68",
+                "value": "135-145",
+                "lsr": "12-10",
+                "hsr": "6-4",
+                "spacersSmooth": "0",
+                "spacersSmash": "2cc"
+              },
+              {
+                "rider": "150-160 lb",
+                "riderKg": "68-73",
+                "value": "145-155",
+                "lsr": "12-10",
+                "hsr": "6-4",
+                "spacersSmooth": "0",
+                "spacersSmash": "2cc"
+              },
+              {
+                "rider": "160-170 lb",
+                "riderKg": "73-77",
+                "value": "155-165",
+                "lsr": "11-9",
+                "hsr": "5-3",
+                "spacersSmooth": "0",
+                "spacersSmash": "2cc"
+              },
+              {
+                "rider": "170-180 lb",
+                "riderKg": "77-82",
+                "value": "165-175",
+                "lsr": "11-9",
+                "hsr": "5-3",
+                "spacersSmooth": "0",
+                "spacersSmash": "2cc"
+              },
+              {
+                "rider": "180-190 lb",
+                "riderKg": "82-86",
+                "value": "175-185",
+                "lsr": "10-8",
+                "hsr": "5-3",
+                "spacersSmooth": "0",
+                "spacersSmash": "2cc"
+              },
+              {
+                "rider": "190-200 lb",
+                "riderKg": "86-91",
+                "value": "185-195",
+                "lsr": "10-8",
+                "hsr": "5-3",
+                "spacersSmooth": "2cc",
+                "spacersSmash": "4cc"
+              },
+              {
+                "rider": "200-210 lb",
+                "riderKg": "91-95",
+                "value": "195-205",
+                "lsr": "9-7",
+                "hsr": "4-2",
+                "spacersSmooth": "2cc",
+                "spacersSmash": "4cc"
+              },
+              {
+                "rider": "210-220 lb",
+                "riderKg": "95-100",
+                "value": "205-215",
+                "lsr": "9-7",
+                "hsr": "4-2",
+                "spacersSmooth": "2cc",
+                "spacersSmash": "4cc"
+              },
+              {
+                "rider": "220-230 lb",
+                "riderKg": "100-104",
+                "value": "215-225",
+                "lsr": "8-6",
+                "hsr": "4-2",
+                "spacersSmooth": "2cc",
+                "spacersSmash": "4cc"
+              },
+              {
+                "rider": "230-240 lb",
+                "riderKg": "104-109",
+                "value": "225-235",
+                "lsr": "8-6",
+                "hsr": "4-2",
+                "spacersSmooth": "2cc",
+                "spacersSmash": "4cc"
+              },
+              {
+                "rider": "240-250 lb",
+                "riderKg": "109-113",
+                "value": "235-245",
+                "lsr": "7-5",
+                "hsr": "3-1",
+                "spacersSmooth": "2cc",
+                "spacersSmash": "4cc"
+              }
+            ]
+          },
+          "status": "single",
+          "url": "https://www.ibiscycles.com/downloads/RipmoV3_SetUp_Fox_Factory_2026_D3.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "100-110 44-49 95-105 14-12 8-6 18-16 11-9 0 2cc 110-120 49-54 105-115 14-12 8-6 18-16 11-9 0 2cc 120-130 54-59 115-125 13-11 7-5 17-15 11-9 0 2cc 130-140 59-64 125-135 13-11 7-5 17-15 10-8 0 2cc 140-150 64-68 135-145 12-10 6-4 16-14 10-8 0 2cc 150-160 68-73 145-155 12-10 6-4 16-14 10-8 0 2cc 160-170 73-77 155-165 11-9 5-3 15-13 9-7 0 2cc 170-180 77-82 165-175 11-9 5-3 15-13 9-7 0 2cc 180-190 82-86 175-185 10-8 5-3 14-12 9-7 0 2cc 190-200 86-91 185-195 10-8 5-3 13-11 8-6 2cc 4cc 200-210 91-95 195-205 9-7 4-2 12-10 8-6 2cc 4cc 210-220 95-100 205-215 9-7 4-2 11-9 8-6 2cc 4cc 220-230 100-104 215-225 8-6 4-2 10-8 7-5 2cc 4cc 230-240 104-109 225-235 8-6 4-2 9-7 7-5 2cc 4cc 240-250 109-113 235-245 7-5 3-1 8-6 7-5 2cc 4cc",
+          "where": "p. 3, table 'FOX FACTORY FLOAT X2 | AIR PRESSURES', psi vs rider weight with gear; dial columns are the printed click suggestions",
+          "note": "LSC/HSC columns left out on purpose: they are identical to the fork table, HSC suggestions '11-9' exceed the table's own MAX of 9, and MAX LSC/HSC 18/9 disagrees with Ibis's Oso HD guide for the Float X2 (11/7); MAX LSR/HSR also differs (14/8 here, 13/7 there)."
+        },
+        "shockMaxPressurePsi": {
+          "value": 350,
+          "status": "single",
+          "url": "https://www.ibiscycles.com/downloads/RipmoV3_SetUp_Fox_Factory_2026_D3.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "MAX 350 14 8 18 9 16cc 16cc DO NOT EXCEED MAXIMUM AIR PRESSURE.",
+          "where": "p. 3, table 'FOX FACTORY FLOAT X2 | AIR PRESSURES', row MAX, column PSI"
+        },
+        "forkSpacersStock": {
+          "value": 2,
+          "status": "single",
+          "url": "https://www.ibiscycles.com/downloads/RipmoV3_SetUp_Fox_Factory_2026_D3.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "The Fox 36 on the Ripmo ships with 2 volume spacers installed.",
+          "where": "p. 2"
+        },
+        "shockSpacersStock": {
+          "value": "2cc",
+          "status": "single",
+          "url": "https://www.ibiscycles.com/downloads/RipmoV3_SetUp_Fox_Factory_2026_D3.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "The Fox Float X2 on the Ripmo ships with a 2cc volume spacer installed.",
+          "where": "p. 3"
+        }
+      }
+    },
+    {
+      "id": "ibis-ripmo-af-v2",
+      "name": "Ibis Ripmo AF (V2)",
+      "modelYears": [],
+      "fields": {
+        "modelYear": {
+          "value": null,
+          "status": "missing",
+          "note": "Setup guide file name contains '2025' (Ripmo_AF_SetUp_2025_D6F-1.pdf); frame-only kit URL contains 'my26'. No model year printed for the bike itself."
+        },
+        "rearTravelMm": {
+          "value": 150,
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/bikes/ripmo-af",
+          "retrieved": "2027-01-01",
+          "quote": "Rear Travel 150mm",
+          "where": "bike page, Specs & FAQs > Specs",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/bikes/ripmo-af",
+            "retrieved": "2027-01-01",
+            "quote": "Rear Travel 150mm",
+            "where": "Specs"
+          }
+        },
+        "forkTravelMm": {
+          "value": 160,
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/bikes/ripmo-af",
+          "retrieved": "2027-01-01",
+          "quote": "Front Travel 160mm",
+          "where": "bike page, Specs & FAQs > Specs",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/bikes/ripmo-af",
+            "retrieved": "2027-01-01",
+            "quote": "Front Travel 160mm",
+            "where": "Specs"
+          }
+        },
+        "wheelSize": {
+          "value": {
+            "S": "MX",
+            "M": "MX",
+            "XM": "29",
+            "L": "29",
+            "XL": "29"
+          },
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/bikes/ripmo-af",
+          "retrieved": "2027-01-01",
+          "quote": "Wheel Size Size XM–XL: 29” wheels Size SM–MD: MX wheels",
+          "where": "bike page, Specs & FAQs > Specs",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/bikes/ripmo-af",
+            "retrieved": "2027-01-01",
+            "quote": "Wheel Size Size XM–XL: 29” wheels Size SM–MD: MX wheels (MX or 29” option in all sizes via flip chip)",
+            "where": "Specs"
+          }
+        },
+        "sizes": {
+          "value": [
+            "S",
+            "M",
+            "XM",
+            "L",
+            "XL"
+          ],
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/bikes/ripmo-af",
+          "retrieved": "2027-01-01",
+          "quote": "Sizes Small (S), Medium (M), Extra medium (XM), Large (L) and Extra Large (XL)",
+          "where": "bike page, Specs & FAQs > Specs",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/bikes/ripmo-af",
+            "retrieved": "2027-01-01",
+            "quote": "Small (S), Medium (M), Extra medium (XM), Large (L) and Extra Large (XL)",
+            "where": "Specs"
+          }
+        },
+        "shockEyeToEyeMm": {
+          "value": 230,
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/bikes/ripmo-af",
+          "retrieved": "2027-01-01",
+          "quote": "Shock Specs 230mm x 60mm (coil shock compatible)",
+          "where": "bike page, Specs",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/bikes/ripmo-af",
+            "retrieved": "2027-01-01",
+            "quote": "Shock Specs 230mm x 60mm",
+            "where": "Specs"
+          }
+        },
+        "shockStrokeMm": {
+          "value": 60,
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/bikes/ripmo-af",
+          "retrieved": "2027-01-01",
+          "quote": "Shock Specs 230mm x 60mm (coil shock compatible)",
+          "where": "bike page, Specs",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/bikes/ripmo-af",
+            "retrieved": "2027-01-01",
+            "quote": "Shock Specs 230mm x 60mm",
+            "where": "Specs"
+          }
+        },
+        "shockMount": {
+          "value": null,
+          "status": "missing",
+          "note": "Words 'trunnion' or 'standard' not found on bike page, build-kit pages or setup guide."
+        },
+        "stockForkBySpec": {
+          "value": {
+            "Deore": "RockShox Lyrik, 15QRx110, 160mm"
+          },
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/build-kits/ripmo-af-v2-deore",
+          "retrieved": "2027-01-01",
+          "quote": "Fork RockShox Lyrik, 15QRx110, 160mm",
+          "where": "build kit component tables linked from the bike page's builder; one page per kit: Deore: https://www.ibiscycles.com/build-kits/ripmo-af-v2-deore",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/build-kits/ripmo-af-v2-deore",
+            "retrieved": "2027-01-01",
+            "quote": "Deore (/build-kits/ripmo-af-v2-deore): Fork RockShox Lyrik, 15QRx110, 160mm",
+            "where": "Build-kit pages (one per kit): https://www.ibiscycles.com/build-kits/ripmo-af-v2-deore"
+          }
+        },
+        "stockShockBySpec": {
+          "value": null,
+          "status": "missing",
+          "note": "Maker's documents disagree on the variant. Build kit pages Deore and Frame Only (https://www.ibiscycles.com/build-kits/ripmo-af-v2-deore, https://www.ibiscycles.com/build-kits/ripmo-af-frame-only-my26-24764): 'RockShox Super Deluxe Select 230mm x 60mm'; setup guide (https://www.ibiscycles.com/downloads/Ripmo_AF_SetUp_2025_D6F-1.pdf, p. 3): 'ROCKSHOX SUPER DELUXE SELECT+ (w/LINEAR XL AIRCAN) | AIR PRESSURES'."
+        },
+        "forkSagPercent": {
+          "value": [
+            18,
+            25
+          ],
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/downloads/Ripmo_AF_SetUp_2025_D6F-1.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "Optimum Sag: 18-25% of full travel at 160mm = 28.8mm to 40mm.",
+          "where": "setup guide, SET FORK SAG",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/downloads/Ripmo_AF_SetUp_2025_D6F-1.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "Optimum Sag: 18-25% of full travel at 160mm",
+            "where": "Setup guide PDF, SET FORK SAG"
+          }
+        },
+        "sagPercent": {
+          "value": [
+            25,
+            30
+          ],
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/downloads/Ripmo_AF_SetUp_2025_D6F-1.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "Optimum Sag: 25-30% of full travel, 60mm stroke = 15mm to 18mm.",
+          "where": "setup guide, SET SHOCK SAG",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/downloads/Ripmo_AF_SetUp_2025_D6F-1.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "Optimum Sag: 25-30% of full travel, 60mm stroke",
+            "where": "Setup guide PDF, SET SHOCK SAG"
+          }
+        },
+        "flipChip": {
+          "value": true,
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/bikes/ripmo-af",
+          "retrieved": "2027-01-01",
+          "quote": "Yes, the Ripmo AF V2 supports both 29” and 27.5” rear wheels. Ensure the flip chip is in the appropriate orientation for the wheel size that is installed.",
+          "where": "bike page, FAQ",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/bikes/ripmo-af",
+            "retrieved": "2027-01-01",
+            "quote": "We’ve added more adjustability with a new flip chip - now you can run 29” or 27.5”/29” mixed (MX) wheels on all sizes",
+            "where": "Flip It"
+          }
+        },
+        "setupGuideUrl": {
+          "value": "https://www.ibiscycles.com/downloads/Ripmo_AF_SetUp_2025_D6F-1.pdf",
+          "status": "single",
+          "url": "https://www.ibiscycles.com/bikes/ripmo-af",
+          "retrieved": "2027-01-01",
+          "quote": "Ripmo AF - Suspension Setup Guide .pdf",
+          "where": "bike page, Setup tab, PDF link"
+        },
+        "forkPressureTable": {
+          "value": {
+            "unit": "psi",
+            "rows": [
+              {
+                "rider": "100-110 lb",
+                "riderKg": "44-49",
+                "value": "40-45",
+                "rebound": "12-16",
+                "compression": "OPEN",
+                "spacersSmooth": "0",
+                "spacersSmash": "1"
+              },
+              {
+                "rider": "110-120 lb",
+                "riderKg": "49-54",
+                "value": "45-50",
+                "rebound": "11-15",
+                "compression": "OPEN",
+                "spacersSmooth": "0",
+                "spacersSmash": "1"
+              },
+              {
+                "rider": "120-130 lb",
+                "riderKg": "54-59",
+                "value": "50-55",
+                "rebound": "10-14",
+                "compression": "OPEN",
+                "spacersSmooth": "0",
+                "spacersSmash": "1"
+              },
+              {
+                "rider": "130-140 lb",
+                "riderKg": "59-64",
+                "value": "55-60",
+                "rebound": "9-13",
+                "compression": "OPEN",
+                "spacersSmooth": "0",
+                "spacersSmash": "1"
+              },
+              {
+                "rider": "140-150 lb",
+                "riderKg": "64-68",
+                "value": "60-65",
+                "rebound": "8-12",
+                "compression": "OPEN",
+                "spacersSmooth": "0",
+                "spacersSmash": "1"
+              },
+              {
+                "rider": "150-160 lb",
+                "riderKg": "68-73",
+                "value": "65-70",
+                "rebound": "7-11",
+                "compression": "OPEN",
+                "spacersSmooth": "0",
+                "spacersSmash": "1"
+              },
+              {
+                "rider": "160-170 lb",
+                "riderKg": "73-77",
+                "value": "70-75",
+                "rebound": "6-10",
+                "compression": "OPEN",
+                "spacersSmooth": "0",
+                "spacersSmash": "1"
+              },
+              {
+                "rider": "170-180 lb",
+                "riderKg": "77-82",
+                "value": "75-80",
+                "rebound": "5-9",
+                "compression": "OPEN",
+                "spacersSmooth": "0",
+                "spacersSmash": "1"
+              },
+              {
+                "rider": "180-190 lb",
+                "riderKg": "82-86",
+                "value": "80-85",
+                "rebound": "4-8",
+                "compression": "OPEN",
+                "spacersSmooth": "0",
+                "spacersSmash": "1"
+              },
+              {
+                "rider": "190-200 lb",
+                "riderKg": "86-91",
+                "value": "85-90",
+                "rebound": "3-7",
+                "compression": "OPEN",
+                "spacersSmooth": "0",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "200-210 lb",
+                "riderKg": "91-95",
+                "value": "90-95",
+                "rebound": "2-6",
+                "compression": "OPEN",
+                "spacersSmooth": "0",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "210-220 lb",
+                "riderKg": "95-100",
+                "value": "90-95",
+                "rebound": "1-5",
+                "compression": "OPEN",
+                "spacersSmooth": "0",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "220-230 lb",
+                "riderKg": "100-104",
+                "value": "95-100",
+                "rebound": "1-5",
+                "compression": "OPEN",
+                "spacersSmooth": "0",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "230-240 lb",
+                "riderKg": "104-109",
+                "value": "95-100",
+                "rebound": "1-5",
+                "compression": "OPEN",
+                "spacersSmooth": "0",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "240-250 lb",
+                "riderKg": "109-113",
+                "value": "100-105",
+                "rebound": "1-5",
+                "compression": "OPEN",
+                "spacersSmooth": "0",
+                "spacersSmash": "2"
+              }
+            ]
+          },
+          "status": "single",
+          "url": "https://www.ibiscycles.com/downloads/Ripmo_AF_SetUp_2025_D6F-1.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "100-110 44-49 40-45 12-16 OPEN 0 1 110-120 49-54 45-50 11-15 OPEN 0 1 120-130 54-59 50-55 10-14 OPEN 0 1 130-140 59-64 55-60 9-13 OPEN 0 1 140-150 64-68 60-65 8-12 OPEN 0 1 150-160 68-73 65-70 7-11 OPEN 0 1 160-170 73-77 70-75 6-10 OPEN 0 1 170-180 77-82 75-80 5-9 OPEN 0 1 180-190 82-86 80-85 4-8 OPEN 0 1 190-200 86-91 85-90 3-7 OPEN 0 2 200-210 91-95 90-95 2-6 OPEN 0 2 210-220 95-100 90-95 1-5 OPEN 0 2 220-230 100-104 95-100 1-5 OPEN 0 2 230-240 104-109 95-100 1-5 OPEN 0 2 240-250 109-113 100-105 1-5 OPEN 0 2",
+          "where": "p. 2, table 'ROCKSHOX LYRIK : 29 | AIR PRESSURES', psi vs rider weight with gear; dial columns are the printed click suggestions",
+          "note": "Clicks as printed; direction ambiguous: text says turn to the OPEN position (full counter clockwise) first, but also 'More clicks is less damping'."
+        },
+        "forkMaxPressurePsi": {
+          "value": 163,
+          "status": "single",
+          "url": "https://www.ibiscycles.com/downloads/Ripmo_AF_SetUp_2025_D6F-1.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "MAX 163 24 CLOSED 8 8 DO NOT EXCEED MAXIMUM AIR PRESSURE.",
+          "where": "p. 2, table 'ROCKSHOX LYRIK : 29 | AIR PRESSURES', row MAX, column PSI"
+        },
+        "shockPressureTable": {
+          "value": {
+            "unit": "psi",
+            "rows": [
+              {
+                "rider": "100-110 lb",
+                "riderKg": "44-49",
+                "value": "110-120",
+                "rebound": "13-15",
+                "compression": "OPEN",
+                "spacersSmooth": "0",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "110-120 lb",
+                "riderKg": "49-54",
+                "value": "120-130",
+                "rebound": "13-15",
+                "compression": "OPEN",
+                "spacersSmooth": "0",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "120-130 lb",
+                "riderKg": "54-59",
+                "value": "130-140",
+                "rebound": "12-14",
+                "compression": "OPEN",
+                "spacersSmooth": "0",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "130-140 lb",
+                "riderKg": "59-64",
+                "value": "140-150",
+                "rebound": "11-13",
+                "compression": "OPEN",
+                "spacersSmooth": "0",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "140-150 lb",
+                "riderKg": "64-68",
+                "value": "150-160",
+                "rebound": "10-12",
+                "compression": "OPEN",
+                "spacersSmooth": "0",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "150-160 lb",
+                "riderKg": "68-73",
+                "value": "160-170",
+                "rebound": "9-11",
+                "compression": "OPEN",
+                "spacersSmooth": "0",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "160-170 lb",
+                "riderKg": "73-77",
+                "value": "170-180",
+                "rebound": "8-10",
+                "compression": "OPEN",
+                "spacersSmooth": "1",
+                "spacersSmash": "3"
+              },
+              {
+                "rider": "170-180 lb",
+                "riderKg": "77-82",
+                "value": "180-190",
+                "rebound": "7-9",
+                "compression": "OPEN",
+                "spacersSmooth": "1",
+                "spacersSmash": "3"
+              },
+              {
+                "rider": "180-190 lb",
+                "riderKg": "82-86",
+                "value": "190-200",
+                "rebound": "6-7",
+                "compression": "OPEN",
+                "spacersSmooth": "1",
+                "spacersSmash": "3"
+              },
+              {
+                "rider": "190-200 lb",
+                "riderKg": "86-91",
+                "value": "200-210",
+                "rebound": "5-7",
+                "compression": "OPEN",
+                "spacersSmooth": "1",
+                "spacersSmash": "3"
+              },
+              {
+                "rider": "200-210 lb",
+                "riderKg": "91-95",
+                "value": "210-230",
+                "rebound": "4-6",
+                "compression": "OPEN",
+                "spacersSmooth": "1",
+                "spacersSmash": "3"
+              },
+              {
+                "rider": "210-220 lb",
+                "riderKg": "95-100",
+                "value": "220-240",
+                "rebound": "3-5",
+                "compression": "OPEN",
+                "spacersSmooth": "1",
+                "spacersSmash": "3"
+              },
+              {
+                "rider": "220-230 lb",
+                "riderKg": "100-104",
+                "value": "230-250",
+                "rebound": "2-4",
+                "compression": "OPEN",
+                "spacersSmooth": "1",
+                "spacersSmash": "3"
+              },
+              {
+                "rider": "230-240 lb",
+                "riderKg": "104-109",
+                "value": "240-260",
+                "rebound": "1-3",
+                "compression": "OPEN",
+                "spacersSmooth": "1",
+                "spacersSmash": "3"
+              },
+              {
+                "rider": "240-250 lb",
+                "riderKg": "109-113",
+                "value": "250-270",
+                "rebound": "1-2",
+                "compression": "OPEN",
+                "spacersSmooth": "1",
+                "spacersSmash": "3"
+              }
+            ]
+          },
+          "status": "single",
+          "url": "https://www.ibiscycles.com/downloads/Ripmo_AF_SetUp_2025_D6F-1.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "100-110 44-49 110-120 13-15 OPEN 0 2 110-120 49-54 120-130 13-15 OPEN 0 2 120-130 54-59 130-140 12-14 OPEN 0 2 130-140 59-64 140-150 11-13 OPEN 0 2 140-150 64-68 150-160 10-12 OPEN 0 2 150-160 68-73 160-170 9-11 OPEN 0 2 160-170 73-77 170-180 8-10 OPEN 1 3 170-180 77-82 180-190 7-9 OPEN 1 3 180-190 82-86 190-200 6-7 OPEN 1 3 190-200 86-91 200-210 5-7 OPEN 1 3 200-210 91-95 210-230 4-6 OPEN 1 3 210-220 95-100 220-240 3-5 OPEN 1 3 220-230 100-104 230-250 2-4 OPEN 1 3 230-240 104-109 240-260 1-3 OPEN 1 3 240-250 109-113 250-270 1-2 OPEN 1 3",
+          "where": "p. 3, table 'ROCKSHOX SUPER DELUXE SELECT+ (w/LINEAR XL AIRCAN) | AIR PRESSURES', psi vs rider weight with gear; dial columns are the printed click suggestions",
+          "note": "Table is for the Super Deluxe Select+; build kit page says Select (see stockShockBySpec)."
+        },
+        "shockMaxPressurePsi": {
+          "value": 360,
+          "status": "single",
+          "url": "https://www.ibiscycles.com/downloads/Ripmo_AF_SetUp_2025_D6F-1.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "MAX 360 15 CLOSED 8 8 DO NOT EXCEED MAXIMUM AIR PRESSURE.",
+          "where": "p. 3, table 'ROCKSHOX SUPER DELUXE SELECT+ (w/LINEAR XL AIRCAN) | AIR PRESSURES', row MAX, column PSI"
+        },
+        "forkSpacersStock": {
+          "value": 0,
+          "status": "single",
+          "url": "https://www.ibiscycles.com/downloads/Ripmo_AF_SetUp_2025_D6F-1.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "The Rockshox Lyrik on the Ripmo AF ships with zero volume spacers installed.",
+          "where": "p. 2"
+        },
+        "shockSpacersStock": {
+          "value": 2,
+          "status": "single",
+          "url": "https://www.ibiscycles.com/downloads/Ripmo_AF_SetUp_2025_D6F-1.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "The Rockshox Super Deluxe on the Ripmo AF ships with a 2 volume spacers installed.",
+          "where": "p. 3"
+        }
+      }
+    },
+    {
+      "id": "ibis-ripley-v5",
+      "name": "Ibis Ripley (V5)",
+      "modelYears": [],
+      "fields": {
+        "modelYear": {
+          "value": null,
+          "status": "missing",
+          "note": "Hint: bike page labels the guide for the current 36 SL kits 'Ripley Setup Guide MY25'; two older guides cover a Fox 34. No model year printed for the bike itself."
+        },
+        "rearTravelMm": {
+          "value": 130,
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/bikes/ripley",
+          "retrieved": "2027-01-01",
+          "quote": "Rear Travel 130mm",
+          "where": "bike page, Specs & FAQs > Specs",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/bikes/ripley",
+            "retrieved": "2027-01-01",
+            "quote": "Rear Travel 130mm",
+            "where": "Specs"
+          }
+        },
+        "forkTravelMm": {
+          "value": 140,
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/bikes/ripley",
+          "retrieved": "2027-01-01",
+          "quote": "Front Travel 140mm",
+          "where": "bike page, Specs & FAQs > Specs",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/bikes/ripley",
+            "retrieved": "2027-01-01",
+            "quote": "Front Travel 140mm",
+            "where": "Specs"
+          }
+        },
+        "wheelSize": {
+          "value": "29",
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/bikes/ripley",
+          "retrieved": "2027-01-01",
+          "quote": "Wheel Size 29” (MX optional via Flip Chip)",
+          "where": "bike page, Specs & FAQs > Specs",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/bikes/ripley",
+            "retrieved": "2027-01-01",
+            "quote": "Wheel Size 29” (MX optional via Flip Chip)",
+            "where": "Specs"
+          }
+        },
+        "sizes": {
+          "value": [
+            "S",
+            "M",
+            "XM",
+            "L",
+            "XL"
+          ],
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/bikes/ripley",
+          "retrieved": "2027-01-01",
+          "quote": "Sizes Small (S), Medium (M), Extra medium (XM), Large (L) and Extra Large (XL)",
+          "where": "bike page, Specs & FAQs > Specs",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/bikes/ripley",
+            "retrieved": "2027-01-01",
+            "quote": "Small (S), Medium (M), Extra medium (XM), Large (L) and Extra Large (XL)",
+            "where": "Specs"
+          }
+        },
+        "shockEyeToEyeMm": {
+          "value": 210,
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/bikes/ripley",
+          "retrieved": "2027-01-01",
+          "quote": "Shock Specs 210mm x 52.5mm",
+          "where": "bike page, Specs",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/bikes/ripley",
+            "retrieved": "2027-01-01",
+            "quote": "Shock Specs 210mm x 52.5mm",
+            "where": "Specs"
+          }
+        },
+        "shockStrokeMm": {
+          "value": 52.5,
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/bikes/ripley",
+          "retrieved": "2027-01-01",
+          "quote": "Shock Specs 210mm x 52.5mm",
+          "where": "bike page, Specs",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/bikes/ripley",
+            "retrieved": "2027-01-01",
+            "quote": "Shock Specs 210mm x 52.5mm",
+            "where": "Specs"
+          }
+        },
+        "shockMount": {
+          "value": null,
+          "status": "missing",
+          "note": "Words 'trunnion' or 'standard' not found on bike page, build-kit pages or setup guide."
+        },
+        "stockForkBySpec": {
+          "value": {
+            "Deore": "Fox Float SL 36, Factory Series, Grip X, 140mm, 29\", 110mm x 15mm",
+            "Eagle 90 Transmission": "Fox Float SL 36, Factory Series, Grip X, 140mm, 29\", 110mm x 15mm",
+            "XT": "Fox Factory 36SL 140mm, Grip X",
+            "XT Di2": "Fox Factory 36SL 140mm, Grip X",
+            "XTR Di2": "Fox Factory 36SL 140mm, Grip X"
+          },
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/build-kits/ripley-v5-deore",
+          "retrieved": "2027-01-01",
+          "quote": "Fork Fox Float SL 36, Factory Series, Grip X, 140mm, 29\", 110mm x 15mm",
+          "where": "build kit component tables linked from the bike page's builder; one page per kit: Deore: https://www.ibiscycles.com/build-kits/ripley-v5-deore; Eagle 90 Transmission: https://www.ibiscycles.com/build-kits/ripley-v5-eagle-90-transmission-my25; XT: https://www.ibiscycles.com/build-kits/ripley-v5-xt; XT Di2: https://www.ibiscycles.com/build-kits/ripley-v5-xt-di2; XTR Di2: https://www.ibiscycles.com/build-kits/ripley-v5-xtr-di2",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/build-kits/ripley-v5-deore",
+            "retrieved": "2027-01-01",
+            "quote": "Deore (/build-kits/ripley-v5-deore): Fork Fox Float SL 36, Factory Series, Grip X, 140mm, 29\", 110mm x 15mm | Eagle 90 Transmission (/build-kits/ripley-v5-eagle-90-transmission-my25): Fork Fox Float SL 36, Factory Series, Grip X, 140mm, 29\", 110mm x 15mm | XT (/build-kits/ripley-v5-xt): Fork Fox Factory 36SL 140mm, Grip X | XT Di2 (/build-kits/ripley-v5-xt-di2): Fork Fox Factory 36SL 140mm, Grip X | XTR Di2 (/build-kits/ripley-v5-xtr-di2): Fork Fox Factory 36SL 140mm, Grip X",
+            "where": "Build-kit pages (one per kit): https://www.ibiscycles.com/build-kits/ripley-v5-deore https://www.ibiscycles.com/build-kits/ripley-v5-eagle-90-transmission-my25 https://www.ibiscycles.com/build-kits/ripley-v5-xt https://www.ibiscycles.com/build-kits/ripley-v5-xt-di2 https://www.ibiscycles.com/build-kits/ripley-v5-xtr-di2 https://www.ibiscycles.com/build-kits/ripley-v5-frame-only-317893"
+          }
+        },
+        "stockShockBySpec": {
+          "value": {
+            "Deore": "Fox Float, Factory Series, Float w/EVOL, 210mm x 52.5mm",
+            "Eagle 90 Transmission": "Fox Float, Factory Series, Float w/EVOL, 210mm x 52.5mm",
+            "XT": "Fox Float, Factory Series, Float w/EVOL, 210mm x 52.5mm",
+            "XT Di2": "Fox Float, Factory Series, Float w/EVOL, 210mm x 52.5mm",
+            "XTR Di2": "Fox Float, Factory Series, Float w/EVOL, 210mm x 52.5mm",
+            "Frame Only (with rock guard)": "Fox Float, Factory Series, Float w/EVOL, 210mm x 52.5mm"
+          },
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/build-kits/ripley-v5-deore",
+          "retrieved": "2027-01-01",
+          "quote": "Shock Fox Float, Factory Series, Float w/EVOL, 210mm x 52.5mm",
+          "where": "build kit component tables linked from the bike page's builder; one page per kit: Deore: https://www.ibiscycles.com/build-kits/ripley-v5-deore; Eagle 90 Transmission: https://www.ibiscycles.com/build-kits/ripley-v5-eagle-90-transmission-my25; XT: https://www.ibiscycles.com/build-kits/ripley-v5-xt; XT Di2: https://www.ibiscycles.com/build-kits/ripley-v5-xt-di2; XTR Di2: https://www.ibiscycles.com/build-kits/ripley-v5-xtr-di2; Frame Only (with rock guard): https://www.ibiscycles.com/build-kits/ripley-v5-frame-only-317893",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/build-kits/ripley-v5-deore",
+            "retrieved": "2027-01-01",
+            "quote": "Deore (/build-kits/ripley-v5-deore): Shock Fox Float, Factory Series, Float w/EVOL, 210mm x 52.5mm | Eagle 90 Transmission (/build-kits/ripley-v5-eagle-90-transmission-my25): Shock Fox Float, Factory Series, Float w/EVOL, 210mm x 52.5mm | XT (/build-kits/ripley-v5-xt): Shock Fox Float, Factory Series, Float w/EVOL, 210mm x 52.5mm | XT Di2 (/build-kits/ripley-v5-xt-di2): Shock Fox Float, Factory Series, Float w/EVOL, 210mm x 52.5mm | XTR Di2 (/build-kits/ripley-v5-xtr-di2): Shock Fox Float, Factory Series, Float w/EVOL, 210mm x 52.5mm | Frame Only (with rock guard) (/build-kits/ripley-v5-frame-only-317893): Shock Fox Float, Factory Series, Float w/EVOL, 210mm x 52.5mm",
+            "where": "Build-kit pages (one per kit): https://www.ibiscycles.com/build-kits/ripley-v5-deore https://www.ibiscycles.com/build-kits/ripley-v5-eagle-90-transmission-my25 https://www.ibiscycles.com/build-kits/ripley-v5-xt https://www.ibiscycles.com/build-kits/ripley-v5-xt-di2 https://www.ibiscycles.com/build-kits/ripley-v5-xtr-di2 https://www.ibiscycles.com/build-kits/ripley-v5-frame-only-317893"
+          }
+        },
+        "forkSagPercent": {
+          "value": [
+            18,
+            25
+          ],
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/downloads/Setup-Guides/RipleyV5_SetUp_Fox_Factory_2025_D4F-1.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "Optimum Sag: 18-25% of full travel at 140mm = 25.2mm to 35mm.",
+          "where": "setup guide, SET FORK SAG",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/downloads/Setup-Guides/RipleyV5_SetUp_Fox_Factory_2025_D4F-1.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "Optimum Sag: 18-25% of full travel at 140mm",
+            "where": "Setup guide PDF, SET FORK SAG"
+          }
+        },
+        "sagPercent": {
+          "value": [
+            25,
+            30
+          ],
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/downloads/Setup-Guides/RipleyV5_SetUp_Fox_Factory_2025_D4F-1.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "Optimum Sag: 25-30% of full travel, 52.5mm stroke = 13.125mm to15.75mm.",
+          "where": "setup guide, SET SHOCK SAG",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/downloads/Setup-Guides/RipleyV5_SetUp_Fox_Factory_2025_D4F-1.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "Optimum Sag: 25-30% of full travel, 52.5mm stroke",
+            "where": "Setup guide PDF, SET SHOCK SAG"
+          }
+        },
+        "flipChip": {
+          "value": true,
+          "status": "verified",
+          "url": "https://www.ibiscycles.com/bikes/ripley",
+          "retrieved": "2027-01-01",
+          "quote": "Yes, the Ripley 5 supports both 29” and 27.5” rear wheels. Ensure the flip chip is in the appropriate orientation for the wheel size that is installed.",
+          "where": "bike page, FAQ",
+          "verifiedBy": {
+            "url": "https://www.ibiscycles.com/bikes/ripley",
+            "retrieved": "2027-01-01",
+            "quote": "We’ve added more adjustability with a new flip chip - now you can run 29” or 27.5”/29” mixed (MX) wheels on all sizes",
+            "where": "Flip It"
+          }
+        },
+        "setupGuideUrl": {
+          "value": "https://www.ibiscycles.com/downloads/Setup-Guides/RipleyV5_SetUp_Fox_Factory_2025_D4F-1.pdf",
+          "status": "single",
+          "url": "https://www.ibiscycles.com/bikes/ripley",
+          "retrieved": "2027-01-01",
+          "quote": "Ripley Setup Guide MY25 .pdf",
+          "where": "bike page, Setup tab, PDF link"
+        },
+        "forkPressureTable": {
+          "value": {
+            "unit": "psi",
+            "rows": [
+              {
+                "rider": "100-110 lb",
+                "riderKg": "44-49",
+                "value": "43-47",
+                "lsr": "17-15",
+                "lsc": "16-14",
+                "hsc": "15-13",
+                "spacersSmooth": "1",
+                "spacersSmash": "1"
+              },
+              {
+                "rider": "110-120 lb",
+                "riderKg": "49-54",
+                "value": "47-51",
+                "lsr": "16-14",
+                "lsc": "16-14",
+                "hsc": "12-10",
+                "spacersSmooth": "1",
+                "spacersSmash": "1"
+              },
+              {
+                "rider": "120-130 lb",
+                "riderKg": "54-59",
+                "value": "51-55",
+                "lsr": "15-13",
+                "lsc": "15-13",
+                "hsc": "11-9",
+                "spacersSmooth": "1",
+                "spacersSmash": "1"
+              },
+              {
+                "rider": "130-140 lb",
+                "riderKg": "59-64",
+                "value": "55-59",
+                "lsr": "14-12",
+                "lsc": "15-13",
+                "hsc": "11-9",
+                "spacersSmooth": "1",
+                "spacersSmash": "1"
+              },
+              {
+                "rider": "140-150 lb",
+                "riderKg": "64-68",
+                "value": "59-63",
+                "lsr": "13-11",
+                "lsc": "13-11",
+                "hsc": "10-8",
+                "spacersSmooth": "1",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "150-160 lb",
+                "riderKg": "68-73",
+                "value": "63-67",
+                "lsr": "12-10",
+                "lsc": "13-11",
+                "hsc": "10-8",
+                "spacersSmooth": "1",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "160-170 lb",
+                "riderKg": "73-77",
+                "value": "67-71",
+                "lsr": "11-9",
+                "lsc": "12-10",
+                "hsc": "9-7",
+                "spacersSmooth": "1",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "170-180 lb",
+                "riderKg": "77-82",
+                "value": "71-76",
+                "lsr": "10-8",
+                "lsc": "12-10",
+                "hsc": "9-7",
+                "spacersSmooth": "1",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "180-190 lb",
+                "riderKg": "82-86",
+                "value": "76-80",
+                "lsr": "9-7",
+                "lsc": "10-8",
+                "hsc": "8-6",
+                "spacersSmooth": "1",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "190-200 lb",
+                "riderKg": "86-91",
+                "value": "80-84",
+                "lsr": "8-6",
+                "lsc": "10-8",
+                "hsc": "8-6",
+                "spacersSmooth": "1",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "200-210 lb",
+                "riderKg": "91-95",
+                "value": "84-88",
+                "lsr": "7-5",
+                "lsc": "9-7",
+                "hsc": "7-5",
+                "spacersSmooth": "1",
+                "spacersSmash": "2"
+              },
+              {
+                "rider": "210-220 lb",
+                "riderKg": "95-100",
+                "value": "88-92",
+                "lsr": "6-4",
+                "lsc": "9-7",
+                "hsc": "6-4",
+                "spacersSmooth": "1",
+                "spacersSmash": "3"
+              },
+              {
+                "rider": "220-230 lb",
+                "riderKg": "100-104",
+                "value": "92-97",
+                "lsr": "5-3",
+                "lsc": "8-6",
+                "hsc": "5-3",
+                "spacersSmooth": "1",
+                "spacersSmash": "3"
+              },
+              {
+                "rider": "230-240 lb",
+                "riderKg": "104-109",
+                "value": "97-101",
+                "lsr": "4-2",
+                "lsc": "8-6",
+                "hsc": "4-2",
+                "spacersSmooth": "1",
+                "spacersSmash": "3"
+              },
+              {
+                "rider": "240-250 lb",
+                "riderKg": "109-113",
+                "value": "101-105",
+                "lsr": "3-1",
+                "lsc": "7-5",
+                "hsc": "3-1",
+                "spacersSmooth": "1",
+                "spacersSmash": "3"
+              }
+            ]
+          },
+          "status": "single",
+          "url": "https://www.ibiscycles.com/downloads/Setup-Guides/RipleyV5_SetUp_Fox_Factory_2025_D4F-1.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "100-110 44-49 43-47 17-15 16-14 15-13 1 1 110-120 49-54 47-51 16-14 16-14 12-10 1 1 120-130 54-59 51-55 15-13 15-13 11-9 1 1 130-140 59-64 55-59 14-12 15-13 11-9 1 1 140-150 64-68 59-63 13-11 13-11 10-8 1 2 150-160 68-73 63-67 12-10 13-11 10-8 1 2 160-170 73-77 67-71 11-9 12-10 9-7 1 2 170-180 77-82 71-76 10-8 12-10 9-7 1 2 180-190 82-86 76-80 9-7 10-8 8-6 1 2 190-200 86-91 80-84 8-6 10-8 8-6 1 2 200-210 91-95 84-88 7-5 9-7 7-5 1 2 210-220 95-100 88-92 6-4 9-7 6-4 1 3 220-230 100-104 92-97 5-3 8-6 5-3 1 3 230-240 104-109 97-101 4-2 8-6 4-2 1 3 240-250 109-113 101-105 3-1 7-5 3-1 1 3",
+          "where": "p. 2, table 'FOX FACTORY FLOAT 36 SL : 29 | GRIP X : AIR PRESSURES', psi vs rider weight with gear; dial columns are the printed click suggestions",
+          "note": "Clicks: guide has adjusters turned to the closed position (full clockwise) first."
+        },
+        "forkMaxPressurePsi": {
+          "value": 120,
+          "status": "single",
+          "url": "https://www.ibiscycles.com/downloads/Setup-Guides/RipleyV5_SetUp_Fox_Factory_2025_D4F-1.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "MAX 120 17 16 15 6 6 DO NOT EXCEED MAXIMUM AIR PRESSURE.",
+          "where": "p. 2, table 'FOX FACTORY FLOAT 36 SL : 29 | GRIP X : AIR PRESSURES', row MAX, column PSI"
+        },
+        "shockPressureTable": {
+          "value": {
+            "unit": "psi",
+            "rows": [
+              {
+                "rider": "100-110 lb",
+                "riderKg": "44-49",
+                "value": "100-110",
+                "lsr": "10-8",
+                "openModeAdjust": "1",
+                "lever": "OPEN",
+                "spacersSmooth": "0.2",
+                "spacersSmash": "0.4"
+              },
+              {
+                "rider": "110-120 lb",
+                "riderKg": "49-54",
+                "value": "110-120",
+                "lsr": "10-8",
+                "openModeAdjust": "1",
+                "lever": "OPEN",
+                "spacersSmooth": "0.2",
+                "spacersSmash": "0.4"
+              },
+              {
+                "rider": "120-130 lb",
+                "riderKg": "54-59",
+                "value": "120-130",
+                "lsr": "10-8",
+                "openModeAdjust": "1",
+                "lever": "OPEN",
+                "spacersSmooth": "0.2",
+                "spacersSmash": "0.4"
+              },
+              {
+                "rider": "130-140 lb",
+                "riderKg": "59-64",
+                "value": "130-140",
+                "lsr": "9-7",
+                "openModeAdjust": "1",
+                "lever": "OPEN",
+                "spacersSmooth": "0.2",
+                "spacersSmash": "0.4"
+              },
+              {
+                "rider": "140-150 lb",
+                "riderKg": "64-68",
+                "value": "140-150",
+                "lsr": "9-7",
+                "openModeAdjust": "1",
+                "lever": "OPEN",
+                "spacersSmooth": "0.2",
+                "spacersSmash": "0.4"
+              },
+              {
+                "rider": "150-160 lb",
+                "riderKg": "68-73",
+                "value": "150-160",
+                "lsr": "9-7",
+                "openModeAdjust": "2",
+                "lever": "OPEN",
+                "spacersSmooth": "0.2",
+                "spacersSmash": "0.4"
+              },
+              {
+                "rider": "160-170 lb",
+                "riderKg": "73-77",
+                "value": "160-170",
+                "lsr": "8-6",
+                "openModeAdjust": "2",
+                "lever": "OPEN",
+                "spacersSmooth": "0.2",
+                "spacersSmash": "0.4"
+              },
+              {
+                "rider": "170-180 lb",
+                "riderKg": "77-82",
+                "value": "170-180",
+                "lsr": "8-6",
+                "openModeAdjust": "2",
+                "lever": "OPEN",
+                "spacersSmooth": "0.3",
+                "spacersSmash": "0.4"
+              },
+              {
+                "rider": "180-190 lb",
+                "riderKg": "82-86",
+                "value": "180-190",
+                "lsr": "8-6",
+                "openModeAdjust": "2",
+                "lever": "OPEN",
+                "spacersSmooth": "0.3",
+                "spacersSmash": "0.4"
+              },
+              {
+                "rider": "190-200 lb",
+                "riderKg": "86-91",
+                "value": "190-200",
+                "lsr": "7-5",
+                "openModeAdjust": "2",
+                "lever": "OPEN",
+                "spacersSmooth": "0.3",
+                "spacersSmash": "0.4"
+              },
+              {
+                "rider": "200-210 lb",
+                "riderKg": "91-95",
+                "value": "200-210",
+                "lsr": "7-5",
+                "openModeAdjust": "2",
+                "lever": "OPEN",
+                "spacersSmooth": "0.3",
+                "spacersSmash": "0.4"
+              },
+              {
+                "rider": "210-220 lb",
+                "riderKg": "95-100",
+                "value": "210-220",
+                "lsr": "7-5",
+                "openModeAdjust": "3",
+                "lever": "OPEN",
+                "spacersSmooth": "0.3",
+                "spacersSmash": "0.4"
+              },
+              {
+                "rider": "220-230 lb",
+                "riderKg": "100-104",
+                "value": "220-230",
+                "lsr": "6-4",
+                "openModeAdjust": "3",
+                "lever": "OPEN",
+                "spacersSmooth": "0.3",
+                "spacersSmash": "0.4"
+              },
+              {
+                "rider": "230-240 lb",
+                "riderKg": "104-109",
+                "value": "230-240",
+                "lsr": "6-4",
+                "openModeAdjust": "3",
+                "lever": "OPEN",
+                "spacersSmooth": "0.3",
+                "spacersSmash": "0.4"
+              },
+              {
+                "rider": "240-250 lb",
+                "riderKg": "109-113",
+                "value": "240-250",
+                "lsr": "6-4",
+                "openModeAdjust": "3",
+                "lever": "OPEN",
+                "spacersSmooth": "0.3",
+                "spacersSmash": "0.4"
+              }
+            ]
+          },
+          "status": "single",
+          "url": "https://www.ibiscycles.com/downloads/Setup-Guides/RipleyV5_SetUp_Fox_Factory_2025_D4F-1.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "100-110 44-49 100-110 10-8 1 OPEN 0.2 0.4 110-120 49-54 110-120 10-8 1 OPEN 0.2 0.4 120-130 54-59 120-130 10-8 1 OPEN 0.2 0.4 130-140 59-64 130-140 9-7 1 OPEN 0.2 0.4 140-150 64-68 140-150 9-7 1 OPEN 0.2 0.4 150-160 68-73 150-160 9-7 2 OPEN 0.2 0.4 160-170 73-77 160-170 8-6 2 OPEN 0.2 0.4 170-180 77-82 170-180 8-6 2 OPEN 0.3 0.4 180-190 82-86 180-190 8-6 2 OPEN 0.3 0.4 190-200 86-91 190-200 7-5 2 OPEN 0.3 0.4 200-210 91-95 200-210 7-5 2 OPEN 0.3 0.4 210-220 95-100 210-220 7-5 3 OPEN 0.3 0.4 220-230 100-104 220-230 6-4 3 OPEN 0.3 0.4 230-240 104-109 230-240 6-4 3 OPEN 0.3 0.4 240-250 109-113 240-250 6-4 3 OPEN 0.3 0.4",
+          "where": "p. 3, table 'FOX FACTORY FLOAT | AIR PRESSURES', psi vs rider weight with gear; dial columns are the printed click suggestions",
+          "note": "Clicks: guide has the rebound adjuster turned to the closed position (full clockwise) first. Same psi and LSR rows in the two older Ripley V5 guides."
+        },
+        "shockMaxPressurePsi": {
+          "value": null,
+          "status": "missing",
+          "note": "Maker's documents disagree for the same Fox Float table: 350 psi ('MAX 350 10 3 CLOSED 1 1', https://www.ibiscycles.com/downloads/Setup-Guides/RipleyV5_SetUp_Fox_Factory_2025_D4F-1.pdf, p. 3) vs 300 psi ('MAX 300 10 3 CLOSED 1 1', https://www.ibiscycles.com/downloads/Setup-Guides/Ibis_Ripley_V5_2025_FoxFactory_Suspension_Tuning_Guide.pdf.pdf and https://www.ibiscycles.com/downloads/Setup-Guides/Ibis_RipleyV5_2025_FoxPerformance_Suspension_Tuning_Guide.pdf.pdf, p. 3)."
+        },
+        "forkSpacersStock": {
+          "value": 1,
+          "status": "single",
+          "url": "https://www.ibiscycles.com/downloads/Setup-Guides/RipleyV5_SetUp_Fox_Factory_2025_D4F-1.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "The Fox 36 SL on the Ripley ships with 1 volume spacer installed.",
+          "where": "p. 2"
+        },
+        "shockSpacersStock": {
+          "value": "0.4",
+          "status": "single",
+          "url": "https://www.ibiscycles.com/downloads/Setup-Guides/RipleyV5_SetUp_Fox_Factory_2025_D4F-1.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "The Fox Float on the Ripley ships with a .4 volume spacer installed.",
+          "where": "p. 3",
+          "note": "unit not printed"
+        }
+      }
+    }
+  ]
+}

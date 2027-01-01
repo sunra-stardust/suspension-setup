@@ -1,0 +1,1052 @@
+{
+  "maker": "cane-creek",
+  "products": [
+    {
+      "id": "cane-creek-invert-enduro",
+      "name": "Cane Creek Invert Enduro",
+      "type": "fork",
+      "modelYears": [],
+      "catalogId": null,
+      "fields": {
+        "modelYear": {
+          "value": null,
+          "status": "missing",
+          "note": "Manual page states no model year; footer only '© 2026'. Product and collection pages on canecreek.com answered 429 (rate limit) on every try, so they were not read."
+        },
+        "travelMm": {
+          "value": [
+            160,
+            170,
+            180
+          ],
+          "status": "verified",
+          "url": "https://www.canecreek.com/pages/invert-enduro-instructions-user-manual",
+          "retrieved": "2027-01-01",
+          "quote": "160mm Travel | 170mm Travel | 180mm Travel",
+          "where": "manual page, Fork Features Overview",
+          "verifiedBy": {
+            "url": "https://www.canecreek.com/pages/invert-enduro-instructions-user-manual",
+            "retrieved": "2027-01-01",
+            "quote": "160mm Travel | 170mm Travel | 180mm Travel",
+            "where": "Fork Features Overview"
+          }
+        },
+        "wheelSize": {
+          "value": [
+            "29"
+          ],
+          "status": "verified",
+          "url": "https://www.canecreek.com/pages/invert-enduro-instructions-user-manual",
+          "retrieved": "2027-01-01",
+          "quote": "Tire Clearance 29 x 2.6\"",
+          "where": "manual page, Fork Features Overview",
+          "note": "Printed as tire clearance; no separate wheel size line.",
+          "verifiedBy": {
+            "url": "https://www.canecreek.com/pages/invert-enduro-instructions-user-manual",
+            "retrieved": "2027-01-01",
+            "quote": "Tire Clearance 29 x 2.6\"",
+            "where": "Fork Features Overview; printed as tire clearance, the only wheel size named"
+          }
+        },
+        "stanchionMm": {
+          "value": 38,
+          "status": "verified",
+          "url": "https://www.canecreek.com/pages/invert-enduro",
+          "retrieved": "2027-01-01",
+          "quote": "45mm diameter upper tubes paired with 38mm lower tubes",
+          "where": "Invert Enduro page, E-Bike Ready",
+          "note": "Inverted fork: the sliding (lower) tubes are 38 mm, the upper tubes 45 mm.",
+          "verifiedBy": {
+            "url": "https://www.canecreek.com/blogs/journal/invert-enduro-press-release",
+            "retrieved": "2027-01-01",
+            "quote": "Stanchion Tube Diameter: 38mm",
+            "where": "Technical Details (upper tube is 45mm)"
+          }
+        },
+        "axleToCrownMm": {
+          "value": {
+            "160": 576,
+            "170": 586,
+            "180": 596
+          },
+          "status": "single",
+          "url": "https://www.canecreek.com/pages/invert-enduro-instructions-user-manual",
+          "retrieved": "2027-01-01",
+          "quote": "576mm | 586mm | 596mm 160mm Travel | 170mm Travel | 180mm Travel",
+          "where": "manual page, Fork Features Overview"
+        },
+        "offsetMm": {
+          "value": 44,
+          "status": "single",
+          "url": "https://www.canecreek.com/pages/invert-enduro-instructions-user-manual",
+          "retrieved": "2027-01-01",
+          "quote": "Offset 44mm",
+          "where": "manual page, Fork Features Overview"
+        },
+        "damper": {
+          "value": null,
+          "status": "missing",
+          "note": "No damper name in the manual. The damper service page only says it is serviced with the HELM MKII damper instructions. Product and collection pages on canecreek.com answered 429 (rate limit) on every try, so they were not read."
+        },
+        "springType": {
+          "value": "air",
+          "status": "verified",
+          "url": "https://www.canecreek.com/pages/invert-enduro-instructions-user-manual",
+          "retrieved": "2027-01-01",
+          "quote": "Set initial pressure to 45% of your body weight in lbs (PSI), including riding gear.",
+          "where": "manual page, step 8 Sag",
+          "verifiedBy": {
+            "url": "https://www.canecreek.com/blogs/journal/invert-enduro-press-release",
+            "retrieved": "2027-01-01",
+            "quote": "Air spring only",
+            "where": "Technical Details"
+          }
+        },
+        "lscMax": {
+          "value": 10,
+          "status": "verified",
+          "url": "https://www.canecreek.com/pages/invert-enduro-instructions-user-manual",
+          "retrieved": "2027-01-01",
+          "quote": "Low Speed Compression 10 Clicks Factory Neutral: 5",
+          "where": "manual page, Fork Features Overview",
+          "verifiedBy": {
+            "url": "https://www.canecreek.com/pages/invert-enduro-instructions-user-manual",
+            "retrieved": "2027-01-01",
+            "quote": "Low Speed Compression 10 Clicks",
+            "where": "Fork Features Overview"
+          }
+        },
+        "hscMax": {
+          "value": 10,
+          "status": "verified",
+          "url": "https://www.canecreek.com/pages/invert-enduro-instructions-user-manual",
+          "retrieved": "2027-01-01",
+          "quote": "High Speed Compression 10 Clicks Factory Neutral: 5",
+          "where": "manual page, Fork Features Overview",
+          "verifiedBy": {
+            "url": "https://www.canecreek.com/pages/invert-enduro-instructions-user-manual",
+            "retrieved": "2027-01-01",
+            "quote": "High Speed Compression 10 Clicks",
+            "where": "Fork Features Overview"
+          }
+        },
+        "reboundMax": {
+          "value": 10,
+          "status": "verified",
+          "url": "https://www.canecreek.com/pages/invert-enduro-instructions-user-manual",
+          "retrieved": "2027-01-01",
+          "quote": "Rebound 10 Clicks Factory Neutral: 5",
+          "where": "manual page, Fork Features Overview",
+          "verifiedBy": {
+            "url": "https://www.canecreek.com/pages/invert-enduro-instructions-user-manual",
+            "retrieved": "2027-01-01",
+            "quote": "Rebound 10 Clicks",
+            "where": "Fork Features Overview"
+          }
+        },
+        "reboundMode": {
+          "value": "single",
+          "status": "verified",
+          "url": "https://www.canecreek.com/pages/invert-enduro-instructions-user-manual",
+          "retrieved": "2027-01-01",
+          "quote": "turn adjuster on the top of the brake side leg labeled 'Rebound.'",
+          "where": "manual page, step 10",
+          "verifiedBy": {
+            "url": "https://www.canecreek.com/blogs/journal/invert-enduro-press-release",
+            "retrieved": "2027-01-01",
+            "quote": "It offers independent high and low speed compression, paired with a single rebound adjuster.",
+            "where": "Internals, Adjustments, and Setup"
+          }
+        },
+        "lscStart": {
+          "value": 5,
+          "status": "verified",
+          "url": "https://www.canecreek.com/pages/invert-enduro-instructions-user-manual",
+          "retrieved": "2027-01-01",
+          "quote": "Low Speed Compression 10 Clicks Factory Neutral: 5",
+          "where": "manual page, Fork Features Overview",
+          "note": "Middle of the 10-click range, so the same from either end.",
+          "verifiedBy": {
+            "url": "https://www.canecreek.com/pages/invert-enduro-instructions-user-manual",
+            "retrieved": "2027-01-01",
+            "quote": "Low Speed Compression 10 Clicks Factory Neutral: 5",
+            "where": "Fork Features Overview"
+          }
+        },
+        "hscStart": {
+          "value": 5,
+          "status": "verified",
+          "url": "https://www.canecreek.com/pages/invert-enduro-instructions-user-manual",
+          "retrieved": "2027-01-01",
+          "quote": "High Speed Compression 10 Clicks Factory Neutral: 5",
+          "where": "manual page, Fork Features Overview",
+          "note": "Middle of the range.",
+          "verifiedBy": {
+            "url": "https://www.canecreek.com/pages/invert-enduro-instructions-user-manual",
+            "retrieved": "2027-01-01",
+            "quote": "High Speed Compression 10 Clicks Factory Neutral: 5",
+            "where": "Fork Features Overview"
+          }
+        },
+        "reboundStart": {
+          "value": 5,
+          "status": "single",
+          "url": "https://www.canecreek.com/pages/invert-enduro-instructions-user-manual",
+          "retrieved": "2027-01-01",
+          "quote": "Rebound 10 Clicks Factory Neutral: 5",
+          "where": "manual page, Fork Features Overview",
+          "note": "Middle of the range."
+        },
+        "startPressureRule": {
+          "value": "45% of rider weight in lbs (incl. gear) = psi",
+          "status": "single",
+          "url": "https://www.canecreek.com/pages/invert-enduro-instructions-user-manual",
+          "retrieved": "2027-01-01",
+          "quote": "Weight (lbs) x 0.45 = starting pressure (PSI)",
+          "where": "manual page, step 8 Sag"
+        },
+        "pressureTable": {
+          "value": null,
+          "status": "missing",
+          "note": "No per-weight table in the manual; only the 45% rule (startPressureRule)."
+        },
+        "maxPressurePsi": {
+          "value": 150,
+          "status": "verified",
+          "url": "https://www.canecreek.com/pages/invert-enduro-instructions-user-manual",
+          "retrieved": "2027-01-01",
+          "quote": "Air Pressure 150psi MAX",
+          "where": "manual page, Fork Features Overview",
+          "verifiedBy": {
+            "url": "https://www.canecreek.com/pages/invert-enduro-instructions-user-manual",
+            "retrieved": "2027-01-01",
+            "quote": "150psi MAX",
+            "where": "Fork Features Overview, Air Pressure"
+          }
+        },
+        "sagPercent": {
+          "value": 25,
+          "status": "verified",
+          "url": "https://www.canecreek.com/pages/invert-enduro-instructions-user-manual",
+          "retrieved": "2027-01-01",
+          "quote": "Cane Creek recommends 25% sag as a starting point for Invert Enduro.",
+          "where": "manual page, Air Spring Setup",
+          "verifiedBy": {
+            "url": "https://www.canecreek.com/pages/invert-enduro-instructions-user-manual",
+            "retrieved": "2027-01-01",
+            "quote": "Cane Creek recommends 25% sag as a starting point for Invert Enduro.",
+            "where": "Air Spring Setup"
+          }
+        },
+        "volumePositions": {
+          "value": 8,
+          "status": "single",
+          "url": "https://www.canecreek.com/pages/invert-enduro-instructions-user-manual",
+          "retrieved": "2027-01-01",
+          "quote": "Volume Reduction 8 Positions Factory Neutral: 1 of 8 (8 = MAX progressive)",
+          "where": "manual page, Fork Features Overview",
+          "note": "Indexed piston instead of spacers; factory setting 1 of 8."
+        },
+        "spacersMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No volume spacers: air volume is set with an indexed piston, see volumePositions."
+        },
+        "manualUrl": {
+          "value": "https://www.canecreek.com/pages/invert-enduro-instructions-user-manual",
+          "status": "single",
+          "url": "https://www.canecreek.com/pages/invert-enduro-instructions-user-manual",
+          "retrieved": "2027-01-01",
+          "quote": "Invert Enduro User Manual",
+          "where": "page title"
+        }
+      }
+    },
+    {
+      "id": "cane-creek-tigon",
+      "name": "Cane Creek Tigon",
+      "type": "shock",
+      "modelYears": [],
+      "catalogId": null,
+      "fields": {
+        "modelYear": {
+          "value": null,
+          "status": "missing",
+          "note": "Manual file is dated 2025-04-01 and drawings 11/15/2022; neither states a model year. Product and collection pages on canecreek.com answered 429 (rate limit) on every try, so they were not read."
+        },
+        "sizes": {
+          "value": [
+            "185x50",
+            "185x52.5",
+            "185x55",
+            "205x60",
+            "205x62.5",
+            "205x65",
+            "210x50",
+            "210x52.5",
+            "210x55",
+            "230x60",
+            "230x62.5",
+            "230x65"
+          ],
+          "status": "verified",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/DB-Tigon_185-Trunnion_User-Spec-Drawing_REV01_17-Nov-2022_6ae2b08b-5ae8-4799-8d8c-2a6c9940064b.pdf?v=1731684631",
+          "retrieved": "2027-01-01",
+          "quote": "185x55 Fully Compressed 185x52.5 Fully Compressed 185x50 Fully Compressed",
+          "where": "user spec drawing 185mm Trunnion",
+          "note": "One drawing per eye-to-eye length. 185 and 205 are trunnion, 210 and 230 standard. Other drawings: https://cdn.shopify.com/s/files/1/0579/5987/4639/files/DB-Tigon_205-Trunnion_User-Spec-Drawing_REV01_17-Nov-2022_63161960-7788-4cd4-a6cb-941d3254b2c1.pdf?v=1731684670 \"205x65 Fully Compressed 205x62.5 Fully Compressed 205x60 Fully Compressed\"; https://cdn.shopify.com/s/files/1/0579/5987/4639/files/DB-Tigon_210_User-Spec-Drawing_REV01_17-Nov-2022-1_3cb90e27-f00d-4634-aa3a-bbf5a13c6f76.pdf?v=1731684712 \"210x55 Fully Compressed 210x52.5 Fully Compressed 210x50 Fully Compressed\"; https://cdn.shopify.com/s/files/1/0579/5987/4639/files/DB-Tigon_230_User-Spec-Drawing_REV01_17-Nov-2022_db3b4107-4042-460b-a95b-5e2e44db8e76.pdf?v=1731684756 \"230x65 Fully Compressed 230x62.5 Fully Compressed 230x60 Fully Compressed\". The 230 drawing has one dimension printed 210.00 although titled 230mm Eye to Eye.",
+          "verifiedBy": {
+            "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/DB-Tigon_185-Trunnion_User-Spec-Drawing_REV01_17-Nov-2022_6ae2b08b-5ae8-4799-8d8c-2a6c9940064b.pdf?v=1731684631",
+            "retrieved": "2027-01-01",
+            "quote": "185x55 Fully Compressed 185x52.5 Fully Compressed 185x50 Fully Compressed",
+            "where": "User spec drawings, one PDF per length; 185/205 are trunnion, 210/230 standard"
+          }
+        },
+        "mount": {
+          "value": [
+            "standard",
+            "trunnion"
+          ],
+          "status": "verified",
+          "url": "https://www.canecreek.com/pages/tigon-set-up-procedure",
+          "retrieved": "2027-01-01",
+          "quote": "All 210 standard and 185 Trunnion shocks come with 1x 2mm spacer.",
+          "where": "set up page, step 2",
+          "verifiedBy": {
+            "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Tigon_Manual_2025_04_01.pdf?v=1745937267",
+            "retrieved": "2027-01-01",
+            "quote": "210 Standard / 185 Trunnion | 230 Standard / 205 Trunnion",
+            "where": "Coil Installation, p.14"
+          }
+        },
+        "springType": {
+          "value": "coil",
+          "status": "verified",
+          "url": "https://www.canecreek.com/pages/tigon-set-up-procedure",
+          "retrieved": "2027-01-01",
+          "quote": "the rider’s body weight is still primarily supported by the coil spring",
+          "where": "set up page, RAMP Tube Technology",
+          "note": "Coil plus a small air spring (Ramp Tube) for progression.",
+          "verifiedBy": {
+            "url": "https://www.canecreek.com/pages/shock-range-explained",
+            "retrieved": "2027-01-01",
+            "quote": "The Air-Charged Coil Shock",
+            "where": "Tigon section; main spring is a coil, plus Ramp Tube air chamber (max 30 psi)"
+          }
+        },
+        "lscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "Maker prints positions, not clicks; see lscPositions."
+        },
+        "lscPositions": {
+          "value": 12,
+          "status": "single",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Tigon_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "LSC 12 positions",
+          "where": "manual, Features Overview (printed p. 6)",
+          "note": "Manual: count may vary slightly with some shock builds."
+        },
+        "hscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "Maker prints a turn, not clicks; see hscTurns."
+        },
+        "hscTurns": {
+          "value": 1,
+          "status": "single",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Tigon_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "HSC 1 turn",
+          "where": "manual, Features Overview (printed p. 6)"
+        },
+        "reboundMax": {
+          "value": null,
+          "status": "missing",
+          "note": "Maker prints positions, not clicks; see reboundPositions."
+        },
+        "reboundPositions": {
+          "value": 15,
+          "status": "single",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Tigon_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "LSR 15 positions",
+          "where": "manual, Features Overview (printed p. 6)",
+          "note": "Low-speed rebound. Count may vary slightly with some shock builds."
+        },
+        "hsrMax": {
+          "value": null,
+          "status": "missing",
+          "note": "The manual lists only LSC, LSR, HSC and climb switch; it does not say explicitly that there is no high-speed rebound adjuster."
+        },
+        "reboundMode": {
+          "value": "single",
+          "status": "verified",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Tigon_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "LSC 12 positions … LSR 15 positions … HSC 1 turn … CS 2 positions",
+          "where": "manual, Features Overview (printed p. 6)",
+          "note": "Only one rebound adjuster is listed.",
+          "verifiedBy": {
+            "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Tigon_Manual_2025_04_01.pdf?v=1745937267",
+            "retrieved": "2027-01-01",
+            "quote": "LSR 15 positions",
+            "where": "Features Overview table, p.6: only LSC, LSR, HSC and CS are listed, no high speed rebound adjuster"
+          }
+        },
+        "hasClimbLever": {
+          "value": true,
+          "status": "verified",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Tigon_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "Climb Switch CS 2 positions",
+          "where": "manual, Features Overview (printed p. 6)",
+          "verifiedBy": {
+            "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Tigon_Manual_2025_04_01.pdf?v=1745937267",
+            "retrieved": "2027-01-01",
+            "quote": "Climb Switch CS 2 positions",
+            "where": "Features Overview table, p.6"
+          }
+        },
+        "maxPressurePsi": {
+          "value": null,
+          "status": "missing",
+          "note": "No main air spring; the 30 psi limit applies only to the Ramp Tube, see rampTubeMaxPsi."
+        },
+        "rampTubeMaxPsi": {
+          "value": 30,
+          "status": "single",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Tigon_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "maximum of 30psi can be added to the Ramp Tube.",
+          "where": "manual, Ramp Tube Adjustment (printed p. 17)"
+        },
+        "springRateRangeLbs": {
+          "value": [
+            350,
+            650
+          ],
+          "status": "single",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Tigon_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "Minimum Spring Rate = 350lbs, Maximum Spring Rate = 650lbs",
+          "where": "manual, Features Overview (printed p. 6)"
+        },
+        "preloadTurns": {
+          "value": [
+            1,
+            6
+          ],
+          "status": "single",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Tigon_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "Coil Preload 1 turn 6 turns",
+          "where": "manual, Features Overview (printed p. 6)",
+          "note": "Minimum and maximum; the manual advises ideally no more than three."
+        },
+        "sagPercent": {
+          "value": [
+            25,
+            35
+          ],
+          "status": "verified",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Tigon_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "Typical recommended sag for shocks is between 25% and 35% of the shock’s travel.",
+          "where": "manual, Setting Sag (printed p. 15)",
+          "note": "Recommended starting point 30%. Set with 0 psi in the Ramp Tube.",
+          "verifiedBy": {
+            "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Tigon_Manual_2025_04_01.pdf?v=1745937267",
+            "retrieved": "2027-01-01",
+            "quote": "recommended sag for shocks is between 25% and 35% of the shock’s travel.",
+            "where": "Setting Sag; same page recommends a starting point of 30%, p.15"
+          }
+        },
+        "manualUrl": {
+          "value": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Tigon_Manual_2025_04_01.pdf?v=1745937267",
+          "status": "single",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Tigon_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "Cane Creek Tigon rear shock.",
+          "where": "manual, Introduction"
+        }
+      }
+    },
+    {
+      "id": "cane-creek-kitsuma-air",
+      "name": "Cane Creek Kitsuma Air",
+      "type": "shock",
+      "modelYears": [],
+      "catalogId": null,
+      "fields": {
+        "modelYear": {
+          "value": null,
+          "status": "missing",
+          "note": "Manual file is dated 2025-04-01; no model year stated. Product page URL contains 'g2' (second generation). Product and collection pages on canecreek.com answered 429 (rate limit) on every try, so they were not read."
+        },
+        "sizes": {
+          "value": null,
+          "status": "missing",
+          "note": "Manual gives no eye-to-eye x stroke list (only eye-to-eye lengths in the volume reducer note, see eyeToEyeMm); the linked user spec drawing (9/16/2020) is for the first-generation DB Kitsuma and has no size table. Product and collection pages on canecreek.com answered 429 (rate limit) on every try, so they were not read."
+        },
+        "mount": {
+          "value": null,
+          "status": "missing",
+          "note": "Manual p. 6 table has a Trunnion column, but no explicit list of mounts for this generation."
+        },
+        "springType": {
+          "value": "air",
+          "status": "verified",
+          "url": "https://www.canecreek.com/pages/shock-range-explained",
+          "retrieved": "2027-01-01",
+          "quote": "Max downhill performance in an air shock format.",
+          "where": "shock range page, Kitsuma Air",
+          "verifiedBy": {
+            "url": "https://www.canecreek.com/pages/shock-range-explained",
+            "retrieved": "2027-01-01",
+            "quote": "Max downhill performance in an air shock format.",
+            "where": "Kitsuma Air section"
+          }
+        },
+        "lscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "Maker prints positions, not clicks; see lscPositions."
+        },
+        "lscPositions": {
+          "value": 11,
+          "status": "single",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Kitsuma_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "LSC 11",
+          "where": "manual, Features Overview (p. 6)",
+          "note": "Manual: count may vary slightly with some shock builds."
+        },
+        "hscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "Maker prints positions, not clicks; see hscPositions."
+        },
+        "hscPositions": {
+          "value": 11,
+          "status": "single",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Kitsuma_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "HSC 11",
+          "where": "manual, Features Overview (p. 6)",
+          "note": "Manual: count may vary slightly with some shock builds. Older DB Kitsuma manual (2022-02-25, first generation) prints 13 positions for HSC and HSR; that is the earlier shock, not a contradiction."
+        },
+        "reboundMax": {
+          "value": null,
+          "status": "missing",
+          "note": "Maker prints positions, not clicks; see reboundPositions."
+        },
+        "reboundPositions": {
+          "value": 11,
+          "status": "single",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Kitsuma_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "LSR 11",
+          "where": "manual, Features Overview (p. 6)",
+          "note": "Low-speed rebound. Manual: count may vary slightly with some shock builds."
+        },
+        "hsrMax": {
+          "value": null,
+          "status": "missing",
+          "note": "Maker prints positions, not clicks; see hsrPositions."
+        },
+        "hsrPositions": {
+          "value": 11,
+          "status": "single",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Kitsuma_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "HSR 11",
+          "where": "manual, Features Overview (p. 6)",
+          "note": "Manual: count may vary slightly with some shock builds. Older DB Kitsuma manual (2022-02-25, first generation) prints 13 positions for HSC and HSR; that is the earlier shock, not a contradiction."
+        },
+        "reboundMode": {
+          "value": "split",
+          "status": "verified",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Kitsuma_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "LSR 11 … HSR 11",
+          "where": "manual, Features Overview (p. 6)",
+          "verifiedBy": {
+            "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Kitsuma_Manual_2025_04_01.pdf?v=1745937267",
+            "retrieved": "2027-01-01",
+            "quote": "High Speed Rebound (HSR) - Shaft rebound speed during quick and large rebound events",
+            "where": "Adjuster Basics, p.9; LSR and HSR, 11 positions each"
+          }
+        },
+        "hasClimbLever": {
+          "value": true,
+          "status": "verified",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Kitsuma_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "Climb Switch CS 3",
+          "where": "manual, Features Overview (p. 6)",
+          "note": "Three positions: Open, Climb, Firm.",
+          "verifiedBy": {
+            "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Kitsuma_Manual_2025_04_01.pdf?v=1745937267",
+            "retrieved": "2027-01-01",
+            "quote": "Climb Switch CS 3",
+            "where": "Features Overview table, p.6"
+          }
+        },
+        "eyeToEyeMm": {
+          "value": [
+            185,
+            205,
+            210,
+            225,
+            230,
+            250
+          ],
+          "status": "single",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Kitsuma_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "Max volume reducer amounts for 185, 210, 205, 230 shocks : 9 single-width strips Max volume reducer amount for 225, 250 shocks: 11 single-width strips",
+          "where": "manual, Air Volume Adjustment (p. 20)",
+          "note": "Lengths named in the volume reducer note; strokes not given."
+        },
+        "maxPressurePsi": {
+          "value": 300,
+          "status": "verified",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Kitsuma_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "Air Pressure 50psi 300psi",
+          "where": "manual, Features Overview (p. 6)",
+          "note": "Columns Minimum / Maximum.",
+          "verifiedBy": {
+            "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Kitsuma_Manual_2025_04_01.pdf?v=1745937267",
+            "retrieved": "2027-01-01",
+            "quote": "Air Pressure 50psi 300psi",
+            "where": "Features Overview table, p.6, columns Minimum / Maximum"
+          }
+        },
+        "startPressureRule": {
+          "value": "75-100% of rider weight in lbs = psi",
+          "status": "single",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Kitsuma_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "point is 75% - 100% of rider’s weight (lbs) in psi.",
+          "where": "manual, Setting Sag (p. 15)"
+        },
+        "volumeReducerMaxStrips": {
+          "value": {
+            "185, 205, 210, 230": 9,
+            "225, 250": 11
+          },
+          "status": "single",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Kitsuma_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "Max volume reducer amounts for 185, 210, 205, 230 shocks : 9 single-width strips Max volume reducer amount for 225, 250 shocks: 11 single-width strips",
+          "where": "manual, p. 20"
+        },
+        "sagPercent": {
+          "value": [
+            25,
+            35
+          ],
+          "status": "verified",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Kitsuma_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "recommended sag for shocks is between 25% and 35% of the shock’s stroke.",
+          "where": "manual, Setting Sag (p. 15)",
+          "note": "Recommended starting point 30%.",
+          "verifiedBy": {
+            "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Kitsuma_Manual_2025_04_01.pdf?v=1745937267",
+            "retrieved": "2027-01-01",
+            "quote": "recommended sag for shocks is between 25% and 35% of the shock’s stroke.",
+            "where": "Setting Sag; same page recommends a starting point of 30%"
+          }
+        },
+        "manualUrl": {
+          "value": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Kitsuma_Manual_2025_04_01.pdf?v=1745937267",
+          "status": "single",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Kitsuma_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "Cane Creek Kitsuma rear shock.",
+          "where": "manual, Introduction"
+        }
+      }
+    },
+    {
+      "id": "cane-creek-kitsuma-coil",
+      "name": "Cane Creek Kitsuma Coil",
+      "type": "shock",
+      "modelYears": [],
+      "catalogId": null,
+      "fields": {
+        "modelYear": {
+          "value": null,
+          "status": "missing",
+          "note": "Manual file is dated 2025-04-01; no model year stated. Product page URL contains 'g2' (second generation). Product and collection pages on canecreek.com answered 429 (rate limit) on every try, so they were not read."
+        },
+        "sizes": {
+          "value": null,
+          "status": "missing",
+          "note": "Manual gives no eye-to-eye x stroke list; the linked user spec drawing (9/16/2020) is for the first-generation DB Kitsuma and has no size table. Product and collection pages on canecreek.com answered 429 (rate limit) on every try, so they were not read."
+        },
+        "mount": {
+          "value": null,
+          "status": "missing",
+          "note": "Manual p. 6 table has a Trunnion column, but no explicit list of mounts for this generation."
+        },
+        "springType": {
+          "value": "coil",
+          "status": "verified",
+          "url": "https://www.canecreek.com/pages/shock-range-explained",
+          "retrieved": "2027-01-01",
+          "quote": "Coil spring offers best grip, heat management, and suspension sensitivity.",
+          "where": "shock range page, Kitsuma Coil",
+          "verifiedBy": {
+            "url": "https://www.canecreek.com/pages/shock-range-explained",
+            "retrieved": "2027-01-01",
+            "quote": "Coil spring offers best grip, heat management, and suspension sensitivity.",
+            "where": "Kitsuma Coil section"
+          }
+        },
+        "lscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "Maker prints positions, not clicks; see lscPositions."
+        },
+        "lscPositions": {
+          "value": 11,
+          "status": "single",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Kitsuma_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "LSC 11",
+          "where": "manual, Features Overview (p. 6)",
+          "note": "Manual: count may vary slightly with some shock builds."
+        },
+        "hscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "Maker prints positions, not clicks; see hscPositions."
+        },
+        "hscPositions": {
+          "value": 11,
+          "status": "single",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Kitsuma_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "HSC 11",
+          "where": "manual, Features Overview (p. 6)",
+          "note": "Manual: count may vary slightly with some shock builds. Older DB Kitsuma manual (2022-02-25, first generation) prints 13 positions for HSC and HSR; that is the earlier shock, not a contradiction."
+        },
+        "reboundMax": {
+          "value": null,
+          "status": "missing",
+          "note": "Maker prints positions, not clicks; see reboundPositions."
+        },
+        "reboundPositions": {
+          "value": 11,
+          "status": "single",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Kitsuma_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "LSR 11",
+          "where": "manual, Features Overview (p. 6)",
+          "note": "Low-speed rebound. Manual: count may vary slightly with some shock builds."
+        },
+        "hsrMax": {
+          "value": null,
+          "status": "missing",
+          "note": "Maker prints positions, not clicks; see hsrPositions."
+        },
+        "hsrPositions": {
+          "value": 11,
+          "status": "single",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Kitsuma_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "HSR 11",
+          "where": "manual, Features Overview (p. 6)",
+          "note": "Manual: count may vary slightly with some shock builds. Older DB Kitsuma manual (2022-02-25, first generation) prints 13 positions for HSC and HSR; that is the earlier shock, not a contradiction."
+        },
+        "reboundMode": {
+          "value": "split",
+          "status": "verified",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Kitsuma_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "LSR 11 … HSR 11",
+          "where": "manual, Features Overview (p. 6)",
+          "verifiedBy": {
+            "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Kitsuma_Manual_2025_04_01.pdf?v=1745937267",
+            "retrieved": "2027-01-01",
+            "quote": "High Speed Rebound (HSR) - Shaft rebound speed during quick and large rebound events",
+            "where": "Adjuster Basics, p.9; shared Air & Coil manual"
+          }
+        },
+        "hasClimbLever": {
+          "value": true,
+          "status": "verified",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Kitsuma_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "Climb Switch CS 3",
+          "where": "manual, Features Overview (p. 6)",
+          "note": "Three positions: Open, Climb, Firm.",
+          "verifiedBy": {
+            "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Kitsuma_Manual_2025_04_01.pdf?v=1745937267",
+            "retrieved": "2027-01-01",
+            "quote": "Climb Switch CS 3",
+            "where": "Features Overview table, p.6"
+          }
+        },
+        "preloadTurns": {
+          "value": [
+            1,
+            6
+          ],
+          "status": "single",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Kitsuma_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "Coil Preload 1 turn 6 turns",
+          "where": "manual, Features Overview (p. 6)",
+          "note": "Columns Minimum / Maximum."
+        },
+        "sagPercent": {
+          "value": [
+            25,
+            35
+          ],
+          "status": "verified",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Kitsuma_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "recommended sag for shocks is between 25% and 35% of the shock’s stroke.",
+          "where": "manual, Setting Sag (p. 15)",
+          "note": "Recommended starting point 30%.",
+          "verifiedBy": {
+            "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Kitsuma_Manual_2025_04_01.pdf?v=1745937267",
+            "retrieved": "2027-01-01",
+            "quote": "recommended sag for shocks is between 25% and 35% of the shock’s stroke.",
+            "where": "Setting Sag; same page recommends a starting point of 30%"
+          }
+        },
+        "manualUrl": {
+          "value": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Kitsuma_Manual_2025_04_01.pdf?v=1745937267",
+          "status": "single",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Kitsuma_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "Cane Creek Kitsuma rear shock.",
+          "where": "manual, Introduction"
+        }
+      }
+    },
+    {
+      "id": "cane-creek-air-il",
+      "name": "Cane Creek Air IL",
+      "type": "shock",
+      "modelYears": [],
+      "catalogId": null,
+      "fields": {
+        "modelYear": {
+          "value": null,
+          "status": "missing",
+          "note": "Manual file is dated 2025-04-01, drawings 2022/2023 (titled DBAir-IL G2); no model year stated. Product and collection pages on canecreek.com answered 429 (rate limit) on every try, so they were not read."
+        },
+        "sizes": {
+          "value": [
+            "165x40",
+            "165x45",
+            "185x50",
+            "185x55",
+            "190x40",
+            "190x45",
+            "210x50",
+            "210x55"
+          ],
+          "status": "verified",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Air-IL-Dimensions-1_67a71511-a4ca-4e9d-97a5-ffb134d1246b.pdf?v=1731684814",
+          "retrieved": "2027-01-01",
+          "quote": "165x40 Fully Compressed 165x45 Fully Compressed … 185x50 Fully Compressed 185x55 Fully Compressed … 190x40 Fully Compressed 190x45 Fully Compressed … 210x50 Fully Compressed 210x55 Fully Compressed",
+          "where": "user spec drawing, sheets 1-4",
+          "note": "165 and 185 trunnion, 190 and 210 standard. Sheet 1 (title block 165mm Trunnion) also carries a caption \"185mm Trunnion\".",
+          "verifiedBy": {
+            "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Air-IL-Dimensions-1_67a71511-a4ca-4e9d-97a5-ffb134d1246b.pdf?v=1731684814",
+            "retrieved": "2027-01-01",
+            "quote": "165x40 Fully Compressed | 165x45 Fully Compressed | 185x50 Fully Compressed | 185x55 Fully Compressed | 190x40 Fully Compressed | 190x45 Fully Compressed | 210x50 Fully Compressed | 210x55 Fully Compressed",
+            "where": "DBAir-IL G2 user spec drawing, 4 sheets; 165/185 trunnion, 190/210 eye to eye"
+          }
+        },
+        "mount": {
+          "value": [
+            "standard",
+            "trunnion"
+          ],
+          "status": "verified",
+          "url": "https://www.canecreek.com/pages/air-il-stroke-change",
+          "retrieved": "2027-01-01",
+          "quote": "The stroke change procedure is the same for Standard and Trunnion mount shocks.",
+          "where": "stroke change page, Service Notes",
+          "verifiedBy": {
+            "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/Air-IL-Dimensions-1_67a71511-a4ca-4e9d-97a5-ffb134d1246b.pdf?v=1731684814",
+            "retrieved": "2027-01-01",
+            "quote": "165mm Trunnion | 190mm Eye to Eye",
+            "where": "Title blocks of the sheets"
+          }
+        },
+        "springType": {
+          "value": "air",
+          "status": "verified",
+          "url": "https://www.canecreek.com/pages/shock-range-explained",
+          "retrieved": "2027-01-01",
+          "quote": "Offers better damping and smoother suspension performance than other inline air shocks.",
+          "where": "shock range page, Air IL",
+          "verifiedBy": {
+            "url": "https://www.canecreek.com/pages/shock-range-explained",
+            "retrieved": "2027-01-01",
+            "quote": "Offers better damping and smoother suspension performance than other inline air shocks.",
+            "where": "Air IL section"
+          }
+        },
+        "lscMax": {
+          "value": 25,
+          "status": "verified",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/DB_IL_G2_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "LSC 25 clicks",
+          "where": "manual, Features Overview (printed p. 7)",
+          "note": "Manual: count may vary slightly with some shock builds.",
+          "verifiedBy": {
+            "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/DB_IL_G2_Manual_2025_04_01.pdf?v=1745937267",
+            "retrieved": "2027-01-01",
+            "quote": "LSC 25 clicks",
+            "where": "Features Overview table, p.7"
+          }
+        },
+        "reboundMax": {
+          "value": 25,
+          "status": "verified",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/DB_IL_G2_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "LSR 25 clicks",
+          "where": "manual, Features Overview (printed p. 7)",
+          "note": "Low-speed rebound. Manual: count may vary slightly with some shock builds.",
+          "verifiedBy": {
+            "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/DB_IL_G2_Manual_2025_04_01.pdf?v=1745937267",
+            "retrieved": "2027-01-01",
+            "quote": "LSR 25 clicks",
+            "where": "Features Overview table, p.7; low speed rebound (HSR is separate: 4.5 turns)"
+          }
+        },
+        "hscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "Maker prints turns, not clicks; see hscTurns."
+        },
+        "hscTurns": {
+          "value": 4.5,
+          "status": "single",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/DB_IL_G2_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "HSC 4.5 turns",
+          "where": "manual, Features Overview (printed p. 7)"
+        },
+        "hsrMax": {
+          "value": null,
+          "status": "missing",
+          "note": "Maker prints turns, not clicks; see hsrTurns."
+        },
+        "hsrTurns": {
+          "value": 4.5,
+          "status": "single",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/DB_IL_G2_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "HSR 4.5 turns",
+          "where": "manual, Features Overview (printed p. 7)"
+        },
+        "reboundMode": {
+          "value": "split",
+          "status": "verified",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/DB_IL_G2_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "LSR 25 clicks … HSR 4.5 turns",
+          "where": "manual, Features Overview (printed p. 7)",
+          "verifiedBy": {
+            "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/DB_IL_G2_Manual_2025_04_01.pdf?v=1745937267",
+            "retrieved": "2027-01-01",
+            "quote": "High Speed Rebound (HSR) - Shaft rebound speed during quick and large rebound events",
+            "where": "Adjuster Basics, p.10"
+          }
+        },
+        "factoryNeutral": {
+          "value": {
+            "lscClicksFromClosed": 11,
+            "lsrClicksFromClosed": 13,
+            "hscTurnsFromClosed": 2.5,
+            "hsrTurnsFromClosed": 2.5
+          },
+          "status": "single",
+          "url": "https://www.canecreek.com/pages/air-il-stroke-change",
+          "retrieved": "2027-01-01",
+          "quote": "Set adjusters to factory neutral: HSC & HSR 2.5 turns from full bottom (or 2 turns from full open); LSC 11 clicks from full bottom; LSR 13 from full bottom.",
+          "where": "stroke change page, Final Testing and Set Up"
+        },
+        "hasClimbLever": {
+          "value": true,
+          "status": "verified",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/DB_IL_G2_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "Climb Switch CS 2 positions",
+          "where": "manual, Features Overview (printed p. 7)",
+          "verifiedBy": {
+            "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/DB_IL_G2_Manual_2025_04_01.pdf?v=1745937267",
+            "retrieved": "2027-01-01",
+            "quote": "Climb Switch CS 2 positions",
+            "where": "Features Overview table, p.7"
+          }
+        },
+        "maxPressurePsi": {
+          "value": 350,
+          "status": "verified",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/DB_IL_G2_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "Air Pressure 50psi 350psi",
+          "where": "manual, Features Overview (printed p. 7)",
+          "note": "Columns Minimum / Maximum.",
+          "verifiedBy": {
+            "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/DB_IL_G2_Manual_2025_04_01.pdf?v=1745937267",
+            "retrieved": "2027-01-01",
+            "quote": "Air Pressure 50psi 350psi",
+            "where": "Features Overview table, p.7, columns Minimum / Maximum"
+          }
+        },
+        "startPressureRule": {
+          "value": "120% of rider weight in lbs = psi",
+          "status": "single",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/DB_IL_G2_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "Recommended starting air pressure is 120% of riders body weight (lbs) in psi.",
+          "where": "manual, Setting Sag (printed p. 16)"
+        },
+        "sagPercent": {
+          "value": [
+            25,
+            35
+          ],
+          "status": "verified",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/DB_IL_G2_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "recommended sag for shocks is between 25% and 35% of the shock’s travel.",
+          "where": "manual, Setting Sag (printed p. 16)",
+          "note": "Recommended starting point 30%.",
+          "verifiedBy": {
+            "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/DB_IL_G2_Manual_2025_04_01.pdf?v=1745937267",
+            "retrieved": "2027-01-01",
+            "quote": "recommended sag for shocks is between 25% and 35% of the shock’s travel.",
+            "where": "Setting Sag; same page recommends a starting point of 30%"
+          }
+        },
+        "manualUrl": {
+          "value": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/DB_IL_G2_Manual_2025_04_01.pdf?v=1745937267",
+          "status": "single",
+          "url": "https://cdn.shopify.com/s/files/1/0579/5987/4639/files/DB_IL_G2_Manual_2025_04_01.pdf?v=1745937267",
+          "retrieved": "2027-01-01",
+          "quote": "Cane Creek IL rear shock.",
+          "where": "manual, Introduction"
+        }
+      }
+    }
+  ]
+}

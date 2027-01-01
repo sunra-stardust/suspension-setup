@@ -35,35 +35,59 @@
             "27.5\"",
             "29\""
           ],
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/fs-lyrk-ult-d2",
           "retrieved": "2026-09-30",
           "quote": "Wheel size 27.5\", 29\"",
-          "where": "Model page, Specifications"
+          "where": "Model page, Specifications",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/fs-lyrk-ult-d2",
+            "retrieved": "2027-01-01",
+            "quote": "Wheel size 27.5\", 29\"",
+            "where": "Service page, Specifications"
+          }
         },
         "stanchionMm": {
           "value": 35,
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/fs-lyrk-ult-d2",
           "retrieved": "2026-09-30",
           "quote": "Upper tube type 35mm tapered wall aluminum",
-          "where": "Model page, Specifications"
+          "where": "Model page, Specifications",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/fs-lyrk-ult-d2",
+            "retrieved": "2027-01-01",
+            "quote": "Upper tube type 35mm tapered wall aluminum",
+            "where": "Service page, Specifications"
+          }
         },
         "damper": {
           "value": "Charger 3.1 RC2 W/ButterCups",
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/fs-lyrk-ult-d2",
           "retrieved": "2026-09-30",
           "quote": "Damper Type Charger 3.1 RC2 W/ButterCups",
-          "where": "Model page, Specifications"
+          "where": "Model page, Specifications",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/fs-lyrk-ult-d2",
+            "retrieved": "2027-01-01",
+            "quote": "Damper Type Charger 3.1 RC2 W/ButterCups",
+            "where": "Service page, Specifications"
+          }
         },
         "springType": {
           "value": "DebonAir+ W/ButterCups (air)",
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/fs-lyrk-ult-d2",
           "retrieved": "2026-09-30",
           "quote": "Spring DebonAir+ W/ButterCups",
-          "where": "Model page, Specifications"
+          "where": "Model page, Specifications",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/fs-lyrk-ult-d2",
+            "retrieved": "2027-01-01",
+            "quote": "Spring DebonAir+ W/ButterCups",
+            "where": "Service page, Specifications"
+          }
         },
         "lscMax": {
           "value": 15,
@@ -130,19 +154,31 @@
         },
         "lscStart": {
           "value": "middle",
-          "status": "single",
+          "status": "verified",
           "url": "https://docs.sram.com/en-US/publications/5ODr3E6BhL1uWDnWhq4ATB/UM%20-%20Suspension",
           "retrieved": "2026-09-30",
           "quote": "Charger 3 RC2, Charger 3.1 RC2: Adjust the Low Speed (LSC) and High Speed (HSC) compression damper adjusters to the middle settings to start.",
-          "where": "UM - Suspension > Pressurize - DebonAir+ > Charger 3, 3.1 - RC2, step 11 (filtered to fs-lyrk-ult-d2)"
+          "where": "UM - Suspension > Pressurize - DebonAir+ > Charger 3, 3.1 - RC2, step 11 (filtered to fs-lyrk-ult-d2)",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/rockshox/learn/fork-deep-dives/compression-knob-logic",
+            "retrieved": "2027-01-01",
+            "quote": "For initial setup or anytime you need a setting reset, we recommend starting with Low Speed Compression (LSC) and High Speed Compression (HSC) set in the middle at \"0\" for a balanced feel.",
+            "where": "Compression Knob Logic, tab CHARGER 3/3.1"
+          }
         },
         "hscStart": {
           "value": "middle",
-          "status": "single",
+          "status": "verified",
           "url": "https://docs.sram.com/en-US/publications/5ODr3E6BhL1uWDnWhq4ATB/UM%20-%20Suspension",
           "retrieved": "2026-09-30",
           "quote": "Charger 3 RC2, Charger 3.1 RC2: Adjust the Low Speed (LSC) and High Speed (HSC) compression damper adjusters to the middle settings to start.",
-          "where": "UM - Suspension > Pressurize - DebonAir+ > Charger 3, 3.1 - RC2, step 11"
+          "where": "UM - Suspension > Pressurize - DebonAir+ > Charger 3, 3.1 - RC2, step 11",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/rockshox/learn/fork-deep-dives/compression-knob-logic",
+            "retrieved": "2027-01-01",
+            "quote": "For initial setup or anytime you need a setting reset, we recommend starting with Low Speed Compression (LSC) and High Speed Compression (HSC) set in the middle at \"0\" for a balanced feel.",
+            "where": "Compression Knob Logic, tab CHARGER 3/3.1"
+          }
         },
         "maxPressurePsi": {
           "value": 163,
@@ -164,19 +200,31 @@
             "150": 0,
             "160": 0
           },
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2026-front-suspension-specifications.pdf",
           "retrieved": "2026-09-30",
           "quote": "Lyrik Ultimate FS-LYRK-ULT-D2 ... 27.5\" B 140 | 1 ... 150 ... 0 ... 160 (same for 29\" B); model page: Volume reducer 0/5 Tokens, 1/5 Tokens",
-          "where": "2026 Front Suspension Specifications p.17 Technical Specifications, BOTTOMLESS TOKENS INSTALLED column (0 is a merged cell spanning 150-160 in the layout)"
+          "where": "2026 Front Suspension Specifications p.17 Technical Specifications, BOTTOMLESS TOKENS INSTALLED column (0 is a merged cell spanning 150-160 in the layout)",
+          "verifiedBy": {
+            "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2026-front-suspension-specifications.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "FS-LYRK-ULT-D2",
+            "where": "Technical Specifications, PDF page 17, BOTTOMLESS TOKENS INSTALLED, keyed by travel in mm; merged-cell table read from the rendered page, same for 27.5\" and 29\""
+          }
         },
         "spacersMax": {
           "value": 5,
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/fs-lyrk-ult-d2",
           "retrieved": "2026-09-30",
           "quote": "Volume reducer 0/5 Tokens, 1/5 Tokens",
-          "where": "Model page, Specifications"
+          "where": "Model page, Specifications",
+          "verifiedBy": {
+            "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2026-front-suspension-specifications.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "FS-LYRK-ULT-D2",
+            "where": "Technical Specifications, PDF page 17, BOTTOMLESS TOKENS MAX, keyed by travel in mm; merged-cell table read from the rendered page, same for 27.5\" and 29\""
+          }
         },
         "sagPercent": {
           "value": null,
@@ -260,11 +308,17 @@
               }
             ]
           },
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2026-front-suspension-specifications.pdf",
           "retrieved": "2026-09-30",
           "quote": "FORK AIR SPRING WHEEL TRAVEL (mm) <120 lbs ... >220 lbs MAX PSI E-Bikes add 10 psi ... 140 <60 psi 60-70 psi 70-80 psi 80-90 psi 90-100 psi 100-110 psi 110+ psi; 150-160 <50 psi 50-60 psi 60-70 psi 70-80 psi 80-90 psi 90-100 psi 100+ psi ... 163 psi",
-          "where": "2026 Front Suspension Specifications p.9, Lyrik (FS-LYRK-UFA-D2, FS-LYRK-ULT-D2, ...) DebonAir+ 27.5\" B / 29\" B"
+          "where": "2026 Front Suspension Specifications p.9, Lyrik (FS-LYRK-UFA-D2, FS-LYRK-ULT-D2, ...) DebonAir+ 27.5\" B / 29\" B",
+          "verifiedBy": {
+            "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2026-front-suspension-specifications.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "140 <60 psi 60-70 psi 70-80 psi 80-90 psi 90-100 psi 100-110 psi 110+ psi ... 150-160 <50 psi 50-60 psi 60-70 psi 70-80 psi 80-90 psi 90-100 psi 100+ psi",
+            "where": "Air Spring Pressure, PDF page 9, rows FS-LYRK-ULT-D2; MAX PSI 163 psi; header \"E-Bikes add 10 psi\""
+          }
         },
         "manualUrl": {
           "value": "https://docs.sram.com/en-US/publications/5ODr3E6BhL1uWDnWhq4ATB/UM%20-%20Suspension",
@@ -320,35 +374,59 @@
             "27.5\"",
             "29\""
           ],
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/fs-zeb-ult-a3",
           "retrieved": "2026-09-30",
           "quote": "Wheel size 27.5\", 29\"",
-          "where": "Model page, Specifications"
+          "where": "Model page, Specifications",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/fs-zeb-ult-a3",
+            "retrieved": "2027-01-01",
+            "quote": "Wheel size 27.5\", 29\"",
+            "where": "Service page, Specifications"
+          }
         },
         "stanchionMm": {
           "value": 38,
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/fs-zeb-ult-a3",
           "retrieved": "2026-09-30",
           "quote": "Upper tube type 38mm aluminum",
-          "where": "Model page, Specifications"
+          "where": "Model page, Specifications",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/fs-zeb-ult-a3",
+            "retrieved": "2027-01-01",
+            "quote": "Upper tube type 38mm aluminum",
+            "where": "Service page, Specifications"
+          }
         },
         "damper": {
           "value": "Charger 3.1 RC2 W/ButterCups",
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/fs-zeb-ult-a3",
           "retrieved": "2026-09-30",
           "quote": "Damper Type Charger 3.1 RC2 W/ButterCups",
-          "where": "Model page, Specifications"
+          "where": "Model page, Specifications",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/fs-zeb-ult-a3",
+            "retrieved": "2027-01-01",
+            "quote": "Damper Type Charger 3.1 RC2 W/ButterCups",
+            "where": "Service page, Specifications"
+          }
         },
         "springType": {
           "value": "DebonAir+ W/ButterCups (air)",
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/fs-zeb-ult-a3",
           "retrieved": "2026-09-30",
           "quote": "Spring DebonAir+ W/ButterCups",
-          "where": "Model page, Specifications"
+          "where": "Model page, Specifications",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/fs-zeb-ult-a3",
+            "retrieved": "2027-01-01",
+            "quote": "Spring DebonAir+ W/ButterCups, Dual Position Air",
+            "where": "Service page, Specifications"
+          }
         },
         "lscMax": {
           "value": 15,
@@ -415,19 +493,31 @@
         },
         "lscStart": {
           "value": "middle",
-          "status": "single",
+          "status": "verified",
           "url": "https://docs.sram.com/en-US/publications/5ODr3E6BhL1uWDnWhq4ATB/UM%20-%20Suspension",
           "retrieved": "2026-09-30",
           "quote": "Charger 3 RC2, Charger 3.1 RC2: Adjust the Low Speed (LSC) and High Speed (HSC) compression damper adjusters to the middle settings to start.",
-          "where": "UM - Suspension > Pressurize - DebonAir+ > Charger 3, 3.1 - RC2, step 11 (filtered to fs-zeb-ult-a3)"
+          "where": "UM - Suspension > Pressurize - DebonAir+ > Charger 3, 3.1 - RC2, step 11 (filtered to fs-zeb-ult-a3)",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/rockshox/learn/fork-deep-dives/compression-knob-logic",
+            "retrieved": "2027-01-01",
+            "quote": "For initial setup or anytime you need a setting reset, we recommend starting with Low Speed Compression (LSC) and High Speed Compression (HSC) set in the middle at \"0\" for a balanced feel.",
+            "where": "Compression Knob Logic, tab CHARGER 3/3.1"
+          }
         },
         "hscStart": {
           "value": "middle",
-          "status": "single",
+          "status": "verified",
           "url": "https://docs.sram.com/en-US/publications/5ODr3E6BhL1uWDnWhq4ATB/UM%20-%20Suspension",
           "retrieved": "2026-09-30",
           "quote": "Charger 3 RC2, Charger 3.1 RC2: Adjust the Low Speed (LSC) and High Speed (HSC) compression damper adjusters to the middle settings to start.",
-          "where": "UM - Suspension > Pressurize - DebonAir+ > Charger 3, 3.1 - RC2, step 11"
+          "where": "UM - Suspension > Pressurize - DebonAir+ > Charger 3, 3.1 - RC2, step 11",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/rockshox/learn/fork-deep-dives/compression-knob-logic",
+            "retrieved": "2027-01-01",
+            "quote": "For initial setup or anytime you need a setting reset, we recommend starting with Low Speed Compression (LSC) and High Speed Compression (HSC) set in the middle at \"0\" for a balanced feel.",
+            "where": "Compression Knob Logic, tab CHARGER 3/3.1"
+          }
         },
         "maxPressurePsi": {
           "value": 148,
@@ -451,27 +541,39 @@
             "180": 0,
             "190": 0
           },
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2026-front-suspension-specifications.pdf",
           "retrieved": "2026-10-01",
           "quote": "ZEB Ultimate FS-ZEB-ULT-A3 ... 150: BOTTOMLESS TOKENS INSTALLED 2 MAX 5; 160-170: installed 1; 180-190: installed 0; max 4 for 160-190",
           "where": "2026 Front Suspension Specifications p.25 Technical Specifications (Bottomless Tokens)",
-          "note": "Per-travel values (same for 27.5\" B and 29\" B) read from the rendered table page; row cells are merged across travels."
+          "note": "Per-travel values (same for 27.5\" B and 29\" B) read from the rendered table page; row cells are merged across travels.",
+          "verifiedBy": {
+            "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2026-front-suspension-specifications.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "FS-ZEB-ULT-A3",
+            "where": "Technical Specifications, PDF page 25, BOTTOMLESS TOKENS INSTALLED, keyed by travel in mm; merged-cell table read from the rendered page, same for 27.5\" and 29\""
+          }
         },
         "spacersMax": {
           "value": {
             "150": 5,
-            "160": 4,
+            "160": 5,
             "170": 4,
             "180": 4,
             "190": 4
           },
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2026-front-suspension-specifications.pdf",
-          "retrieved": "2026-10-01",
-          "quote": "ZEB Ultimate FS-ZEB-ULT-A3 ... 150: BOTTOMLESS TOKENS INSTALLED 2 MAX 5; 160-170: installed 1; 180-190: installed 0; max 4 for 160-190",
+          "retrieved": "2027-01-01",
+          "quote": "BOTTOMLESS TOKENS MAX ... 150-160: 5 / 170-190: 4",
           "where": "2026 Front Suspension Specifications p.25 Technical Specifications (Bottomless Tokens)",
-          "note": "Per-travel values (same for 27.5\" B and 29\" B) read from the rendered table page; row cells are merged across travels."
+          "note": "Corrected 2027-01-01 (was 4 for 160 mm): merged table cell misread in the first pass; page re-read.",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/fs-zeb-ult-a3",
+            "retrieved": "2027-01-01",
+            "quote": "Volume reducer 0/4 Tokens, 1/4 Tokens, 1/5 Tokens, 2/5 Tokens",
+            "where": "product page, tokens as installed/max pairs; table on p. 25 of the spec PDF gives the same per travel"
+          }
         },
         "volumeReducerAsPrinted": {
           "value": "0/4 Tokens, 1/4 Tokens, 1/5 Tokens, 2/5 Tokens",
@@ -598,11 +700,17 @@
               }
             ]
           },
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2026-front-suspension-specifications.pdf",
           "retrieved": "2026-09-30",
           "quote": "FORK AIR SPRING WHEEL TRAVEL (mm) <120 lbs ... >220 lbs MAX PSI E-Bikes add 10 psi ... 150-160 <45 psi 45-54 psi 54-62 psi 62-70 psi 70-78 psi 78-87 psi 87+ psi; 170-180 <37 psi 37-45 psi 45-54 psi 54-62 psi 62-70 psi 70-78 psi 78+ psi; 190 <29 psi 29-37 psi 37-46 psi 46-54 psi 54-62 psi 62-70 psi 70+ psi ... 148 psi",
-          "where": "2026 Front Suspension Specifications p.12, ZEB (FS-ZEB-UFA-A3, FS-ZEB-ULT-A3, ...) DebonAir+"
+          "where": "2026 Front Suspension Specifications p.12, ZEB (FS-ZEB-UFA-A3, FS-ZEB-ULT-A3, ...) DebonAir+",
+          "verifiedBy": {
+            "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2026-front-suspension-specifications.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "150-160 <45 psi 45-54 psi 54-62 psi 62-70 psi 70-78 psi 78-87 psi 87+ psi ... 170-180 <37 psi 37-45 psi 45-54 psi 54-62 psi 62-70 psi 70-78 psi 78+ psi ... 190 <29 psi 29-37 psi 37-46 psi 46-54 psi 54-62 psi 62-70 psi 70+ psi",
+            "where": "Air Spring Pressure, PDF page 12, rows FS-ZEB-ULT-A3; MAX PSI 148 psi; header \"E-Bikes add 10 psi\""
+          }
         },
         "manualUrl": {
           "value": "https://docs.sram.com/en-US/publications/5ODr3E6BhL1uWDnWhq4ATB/UM%20-%20Suspension",
@@ -648,35 +756,59 @@
             "27.5\"",
             "29\""
           ],
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/fs-lyrk-ult-e1",
           "retrieved": "2026-09-30",
           "quote": "Wheel size 27.5\", 29\"",
-          "where": "Model page, Specifications"
+          "where": "Model page, Specifications",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/fs-lyrk-ult-e1",
+            "retrieved": "2027-01-01",
+            "quote": "Wheel size 27.5\", 29\"",
+            "where": "Service page, Specifications"
+          }
         },
         "stanchionMm": {
           "value": 35,
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/fs-lyrk-ult-e1",
           "retrieved": "2026-09-30",
           "quote": "Upper tube type 35mm tapered wall aluminum",
-          "where": "Model page, Specifications"
+          "where": "Model page, Specifications",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/fs-lyrk-ult-e1",
+            "retrieved": "2027-01-01",
+            "quote": "Upper tube type 35mm tapered wall aluminum",
+            "where": "Service page, Specifications"
+          }
         },
         "damper": {
           "value": "Charger 3.2 RC2 W/ButterCup",
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/fs-lyrk-ult-e1",
           "retrieved": "2026-09-30",
           "quote": "Damper Type Charger 3.2 RC2 W/ButterCup",
-          "where": "Model page, Specifications"
+          "where": "Model page, Specifications",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/fs-lyrk-ult-e1",
+            "retrieved": "2027-01-01",
+            "quote": "Damper Type Charger 3.2 RC2 W/ButterCup",
+            "where": "Service page, Specifications"
+          }
         },
         "springType": {
           "value": "LinearXL W/ButterCup (air)",
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/fs-lyrk-ult-e1",
           "retrieved": "2026-09-30",
           "quote": "Spring LinearXL W/ButterCup",
-          "where": "Model page, Specifications"
+          "where": "Model page, Specifications",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/fs-lyrk-ult-e1",
+            "retrieved": "2027-01-01",
+            "quote": "Spring LinearXL W/ButterCup",
+            "where": "Service page, Specifications"
+          }
         },
         "lscMax": {
           "value": 15,
@@ -734,19 +866,31 @@
         },
         "lscStart": {
           "value": 0,
-          "status": "single",
+          "status": "verified",
           "url": "https://docs.sram.com/en-US/publications/5ODr3E6BhL1uWDnWhq4ATB/UM%20-%20Suspension",
           "retrieved": "2026-09-30",
           "quote": "11. Adjust the Low Speed (LSC) and High Speed (HSC) compression damper adjusters to the MIDDLE settings to start. [img] LSC - Position 0 / HSC - Position 0",
-          "where": "UM - Suspension > Pressurize - Linear XL > Charger 3.2 RC2, step 11"
+          "where": "UM - Suspension > Pressurize - Linear XL > Charger 3.2 RC2, step 11",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/rockshox/learn/fork-deep-dives/compression-knob-logic",
+            "retrieved": "2027-01-01",
+            "quote": "For initial setup or anytime you need a setting reset, we recommend starting with Low Speed Compression (LSC) and High Speed Compression (HSC) set in the middle at \"0\" for a balanced feel. ... -2 HSC and -7 LSC indicates the least amount of damper force / support (fully open) ... +2 HSC and +7 LSC indicates the most amount of damper force / support (fully closed)",
+            "where": "Compression Knob Logic, tab CHARGER 3.2"
+          }
         },
         "hscStart": {
           "value": 0,
-          "status": "single",
+          "status": "verified",
           "url": "https://docs.sram.com/en-US/publications/5ODr3E6BhL1uWDnWhq4ATB/UM%20-%20Suspension",
           "retrieved": "2026-09-30",
           "quote": "11. Adjust the Low Speed (LSC) and High Speed (HSC) compression damper adjusters to the MIDDLE settings to start. [img] LSC - Position 0 / HSC - Position 0",
-          "where": "UM - Suspension > Pressurize - Linear XL > Charger 3.2 RC2, step 11"
+          "where": "UM - Suspension > Pressurize - Linear XL > Charger 3.2 RC2, step 11",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/rockshox/learn/fork-deep-dives/compression-knob-logic",
+            "retrieved": "2027-01-01",
+            "quote": "For initial setup or anytime you need a setting reset, we recommend starting with Low Speed Compression (LSC) and High Speed Compression (HSC) set in the middle at \"0\" for a balanced feel. ... -2 HSC and -7 LSC indicates the least amount of damper force / support (fully open) ... +2 HSC and +7 LSC indicates the most amount of damper force / support (fully closed)",
+            "where": "Compression Knob Logic, tab CHARGER 3.2"
+          }
         },
         "aboClicks": {
           "value": 8,
@@ -777,12 +921,18 @@
             "160": 0,
             "170": 0
           },
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2027-front-suspension-specifications.pdf",
           "retrieved": "2026-10-01",
           "quote": "Lyrik Ultimate FS-LYRK-ULT-E1 ... 140: BOTTOMLESS TOKENS INSTALLED 1 MAX 5; 150-160: installed 0, max 4; 170: installed 0, max 3",
           "where": "2027 Front Suspension Specifications p.16 Technical Specifications (Bottomless Tokens)",
-          "note": "Per-travel values (same for 27.5\" B and 29\" B) read from the rendered table page; row cells are merged across travels."
+          "note": "Per-travel values (same for 27.5\" B and 29\" B) read from the rendered table page; row cells are merged across travels.",
+          "verifiedBy": {
+            "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2027-front-suspension-specifications.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "FS-LYRK-ULT-E1",
+            "where": "Technical Specifications, PDF page 16, BOTTOMLESS TOKENS INSTALLED, keyed by travel in mm; merged-cell table read from the rendered page, same for 27.5\" and 29\""
+          }
         },
         "spacersMax": {
           "value": {
@@ -791,12 +941,18 @@
             "160": 4,
             "170": 3
           },
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2027-front-suspension-specifications.pdf",
           "retrieved": "2026-10-01",
           "quote": "Lyrik Ultimate FS-LYRK-ULT-E1 ... 140: BOTTOMLESS TOKENS INSTALLED 1 MAX 5; 150-160: installed 0, max 4; 170: installed 0, max 3",
           "where": "2027 Front Suspension Specifications p.16 Technical Specifications (Bottomless Tokens)",
-          "note": "Per-travel values (same for 27.5\" B and 29\" B) read from the rendered table page; row cells are merged across travels."
+          "note": "Per-travel values (same for 27.5\" B and 29\" B) read from the rendered table page; row cells are merged across travels.",
+          "verifiedBy": {
+            "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2027-front-suspension-specifications.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "FS-LYRK-ULT-E1",
+            "where": "Technical Specifications, PDF page 16, BOTTOMLESS TOKENS MAX, keyed by travel in mm; merged-cell table read from the rendered page, same for 27.5\" and 29\""
+          }
         },
         "volumeReducerAsPrinted": {
           "value": "0/3 Tokens, 0/4 Tokens, 1/5 Tokens",
@@ -958,11 +1114,17 @@
               }
             ]
           },
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2027-front-suspension-specifications.pdf",
           "retrieved": "2026-09-30",
           "quote": "FORK AIR SPRING WHEEL TRAVEL (mm) <120 lbs ... >220 lbs MAX PSI E-Bikes add 10 psi ... 140 <114 psi 114-133 psi 133-150 psi 150-163 psi 163-174 psi 174-181 psi 181+ psi; 150 <104 psi 104-123 psi 123-140 psi 140-153 psi 153-164 psi 164-171 psi 171+ psi; 160 <94 psi 94-113 psi 113-130 psi 130-143 psi 143-154 psi 154-161 psi 161+ psi; 170 <84 psi 84-103 psi 103-120 psi 120-133 psi 133-144 psi 144-151 psi 151+ psi ... 300 psi",
-          "where": "2027 Front Suspension Specifications p.8, Lyrik (FS-LYRK-UFA-E1, FS-LYRK-ULT-E1, ...) Linear XL"
+          "where": "2027 Front Suspension Specifications p.8, Lyrik (FS-LYRK-UFA-E1, FS-LYRK-ULT-E1, ...) Linear XL",
+          "verifiedBy": {
+            "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2027-front-suspension-specifications.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "140 <114 psi 114-133 psi 133-150 psi 150-163 psi 163-174 psi 174-181 psi 181+ psi ... 150 <104 psi 104-123 psi 123-140 psi 140-153 psi 153-164 psi 164-171 psi 171+ psi ... 160 <94 psi 94-113 psi 113-130 psi 130-143 psi 143-154 psi 154-161 psi 161+ psi ... 170 <84 psi 84-103 psi 103-120 psi 120-133 psi 133-144 psi 144-151 psi 151+ psi",
+            "where": "Air Spring Pressure, PDF page 8, rows FS-LYRK-ULT-E1; MAX PSI 300 psi; header \"E-Bikes add 10 psi\""
+          }
         },
         "manualUrl": {
           "value": "https://docs.sram.com/en-US/publications/5ODr3E6BhL1uWDnWhq4ATB/UM%20-%20Suspension",
@@ -1008,35 +1170,59 @@
             "27.5\"",
             "29\""
           ],
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/fs-zeb-ult-b1",
           "retrieved": "2026-09-30",
           "quote": "Wheel size 27.5\", 29\"",
-          "where": "Model page, Specifications"
+          "where": "Model page, Specifications",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/fs-zeb-ult-b1",
+            "retrieved": "2027-01-01",
+            "quote": "Wheel size 27.5\", 29\"",
+            "where": "Service page, Specifications"
+          }
         },
         "stanchionMm": {
           "value": 38,
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/fs-zeb-ult-b1",
           "retrieved": "2026-09-30",
           "quote": "Upper tube type 38mm aluminum",
-          "where": "Model page, Specifications"
+          "where": "Model page, Specifications",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/fs-zeb-ult-b1",
+            "retrieved": "2027-01-01",
+            "quote": "Upper tube type 38mm aluminum",
+            "where": "Service page, Specifications"
+          }
         },
         "damper": {
           "value": "Charger 3.2 RC2 W/ButterCup",
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/fs-zeb-ult-b1",
           "retrieved": "2026-09-30",
           "quote": "Damper Type Charger 3.2 RC2 W/ButterCup",
-          "where": "Model page, Specifications"
+          "where": "Model page, Specifications",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/fs-zeb-ult-b1",
+            "retrieved": "2027-01-01",
+            "quote": "Damper Type Charger 3.2 RC2 W/ButterCup",
+            "where": "Service page, Specifications"
+          }
         },
         "springType": {
           "value": "LinearXL W/ButterCup (air)",
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/fs-zeb-ult-b1",
           "retrieved": "2026-09-30",
           "quote": "Spring LinearXL W/ButterCup",
-          "where": "Model page, Specifications"
+          "where": "Model page, Specifications",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/fs-zeb-ult-b1",
+            "retrieved": "2027-01-01",
+            "quote": "Spring LinearXL W/ButterCup",
+            "where": "Service page, Specifications"
+          }
         },
         "lscMax": {
           "value": 15,
@@ -1094,19 +1280,31 @@
         },
         "lscStart": {
           "value": 0,
-          "status": "single",
+          "status": "verified",
           "url": "https://docs.sram.com/en-US/publications/5ODr3E6BhL1uWDnWhq4ATB/UM%20-%20Suspension",
           "retrieved": "2026-09-30",
           "quote": "11. Adjust the Low Speed (LSC) and High Speed (HSC) compression damper adjusters to the MIDDLE settings to start. [img] LSC - Position 0 / HSC - Position 0",
-          "where": "UM - Suspension > Pressurize - Linear XL > Charger 3.2 RC2, step 11"
+          "where": "UM - Suspension > Pressurize - Linear XL > Charger 3.2 RC2, step 11",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/rockshox/learn/fork-deep-dives/compression-knob-logic",
+            "retrieved": "2027-01-01",
+            "quote": "For initial setup or anytime you need a setting reset, we recommend starting with Low Speed Compression (LSC) and High Speed Compression (HSC) set in the middle at \"0\" for a balanced feel. ... -2 HSC and -7 LSC indicates the least amount of damper force / support (fully open) ... +2 HSC and +7 LSC indicates the most amount of damper force / support (fully closed)",
+            "where": "Compression Knob Logic, tab CHARGER 3.2"
+          }
         },
         "hscStart": {
           "value": 0,
-          "status": "single",
+          "status": "verified",
           "url": "https://docs.sram.com/en-US/publications/5ODr3E6BhL1uWDnWhq4ATB/UM%20-%20Suspension",
           "retrieved": "2026-09-30",
           "quote": "11. Adjust the Low Speed (LSC) and High Speed (HSC) compression damper adjusters to the MIDDLE settings to start. [img] LSC - Position 0 / HSC - Position 0",
-          "where": "UM - Suspension > Pressurize - Linear XL > Charger 3.2 RC2, step 11"
+          "where": "UM - Suspension > Pressurize - Linear XL > Charger 3.2 RC2, step 11",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/rockshox/learn/fork-deep-dives/compression-knob-logic",
+            "retrieved": "2027-01-01",
+            "quote": "For initial setup or anytime you need a setting reset, we recommend starting with Low Speed Compression (LSC) and High Speed Compression (HSC) set in the middle at \"0\" for a balanced feel. ... -2 HSC and -7 LSC indicates the least amount of damper force / support (fully open) ... +2 HSC and +7 LSC indicates the most amount of damper force / support (fully closed)",
+            "where": "Compression Knob Logic, tab CHARGER 3.2"
+          }
         },
         "aboClicks": {
           "value": 8,
@@ -1131,18 +1329,32 @@
           }
         },
         "spacersStock": {
-          "value": {
-            "150": 1,
-            "160": 1,
-            "170": 0,
-            "180": 0
-          },
-          "status": "single",
-          "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2027-front-suspension-specifications.pdf",
-          "retrieved": "2026-10-01",
-          "quote": "ZEB Ultimate FS-ZEB-ULT-B1 ... 150: BOTTOMLESS TOKENS INSTALLED 1 MAX 5; 160: 1 / 4; 170: 0 / 4; 180: 0 / 3",
-          "where": "2027 Front Suspension Specifications p.24 Technical Specifications (Bottomless Tokens)",
-          "note": "Per-travel values (same for 27.5\" B and 29\" B) read from the rendered table page; row cells are merged across travels."
+          "value": null,
+          "status": "conflict",
+          "candidates": [
+            {
+              "value": {
+                "150": 1,
+                "160": 1,
+                "170": 0,
+                "180": 0
+              },
+              "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2027-front-suspension-specifications.pdf",
+              "quote": "ZEB Ultimate FS-ZEB-ULT-B1 ... 150: BOTTOMLESS TOKENS INSTALLED 1 MAX 5; 160: 1 / 4; 170: 0 / 4; 180: 0 / 3"
+            },
+            {
+              "value": {
+                "150": 1,
+                "160": 0,
+                "170": 0,
+                "180": 0
+              },
+              "url": "https://docs.sram.com/en-US/publications/1MdgH61bPulKX0ksJ8f3UH/SM%20-%202027%2B%20ZEB%20and%20Lyrik",
+              "quote": "ZEB (Gen B) FORK TRAVEL (MM) BOTTOMLESS TOKENS (GREY) FACTORY INSTALLED BOTTOMLESS TOKENS (GREY) MAXIMUM 150 1 5 160 0 4 170 0 4 180 0 3"
+            }
+          ],
+          "issue": "https://github.com/sunra-stardust/suspension-setup/issues/27",
+          "note": "Only 160 mm is open (1 or 0); 150, 170 and 180 mm agree."
         },
         "spacersMax": {
           "value": {
@@ -1151,12 +1363,18 @@
             "170": 4,
             "180": 3
           },
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2027-front-suspension-specifications.pdf",
           "retrieved": "2026-10-01",
           "quote": "ZEB Ultimate FS-ZEB-ULT-B1 ... 150: BOTTOMLESS TOKENS INSTALLED 1 MAX 5; 160: 1 / 4; 170: 0 / 4; 180: 0 / 3",
           "where": "2027 Front Suspension Specifications p.24 Technical Specifications (Bottomless Tokens)",
-          "note": "Per-travel values (same for 27.5\" B and 29\" B) read from the rendered table page; row cells are merged across travels."
+          "note": "Per-travel values (same for 27.5\" B and 29\" B) read from the rendered table page; row cells are merged across travels.",
+          "verifiedBy": {
+            "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2027-front-suspension-specifications.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "FS-ZEB-ULT-B1",
+            "where": "Technical Specifications, PDF page 24, BOTTOMLESS TOKENS MAX, keyed by travel in mm; merged-cell table read from the rendered page, same for 27.5\" and 29\""
+          }
         },
         "volumeReducerAsPrinted": {
           "value": "0/3 Tokens, 0/4 Tokens, 1/4 Tokens, 1/5 Tokens",
@@ -1318,11 +1536,17 @@
               }
             ]
           },
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2027-front-suspension-specifications.pdf",
           "retrieved": "2026-09-30",
           "quote": "FORK AIR SPRING WHEEL TRAVEL (mm) <120 lbs ... >220 lbs MAX PSI E-Bikes add 10 psi ... 150 <106 psi 106-125 psi 125-142 psi 142-157 psi 157-170 psi 170-181 psi 181+ psi; 160 <96 psi 96-115 psi 115-132 psi 132-147 psi 147-160 psi 160-171 psi 171+ psi; 170 <86 psi 86-105 psi 105-122 psi 122-137 psi 137-150 psi 150-161 psi 161+ psi; 180 <76 psi 76-95 psi 95-112 psi 112-127 psi 127-140 psi 140-151 psi 151+ psi ... 300 psi",
-          "where": "2027 Front Suspension Specifications p.11, ZEB (FS-ZEB-UFA-B1, FS-ZEB-ULT-B1, ...) Linear XL"
+          "where": "2027 Front Suspension Specifications p.11, ZEB (FS-ZEB-UFA-B1, FS-ZEB-ULT-B1, ...) Linear XL",
+          "verifiedBy": {
+            "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2027-front-suspension-specifications.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "150 <106 psi 106-125 psi 125-142 psi 142-157 psi 157-170 psi 170-181 psi 181+ psi ... 160 <96 psi 96-115 psi 115-132 psi 132-147 psi 147-160 psi 160-171 psi 171+ psi ... 170 <86 psi 86-105 psi 105-122 psi 122-137 psi 137-150 psi 150-161 psi 161+ psi ... 180 <76 psi 76-95 psi 95-112 psi 112-127 psi 127-140 psi 140-151 psi 151+ psi",
+            "where": "Air Spring Pressure, PDF page 11, rows FS-ZEB-ULT-B1; MAX PSI 300 psi; header \"E-Bikes add 10 psi\""
+          }
         },
         "manualUrl": {
           "value": "https://docs.sram.com/en-US/publications/5ODr3E6BhL1uWDnWhq4ATB/UM%20-%20Suspension",
@@ -1379,31 +1603,50 @@
           "where": "Model page, Specifications"
         },
         "mount": {
-          "value": {
-            "shaftEyelet": "Bearing, Standard, Trunnion",
-            "bodyEyelet": "Bearing, No Bushing, No Bushing - 90 Deg Rotation, Standard, Standard - 90 Deg Rotation"
-          },
-          "status": "single",
+          "value": [
+            "standard",
+            "trunnion"
+          ],
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/rs-sdlx-ult-c2",
           "retrieved": "2026-09-30",
           "quote": "Shaft Eyelet Bearing, Standard, Trunnion Body Eyelet Bearing, No Bushing, No Bushing - 90 Deg Rotation, Standard, Standard - 90 Deg Rotation",
-          "where": "Model page, Specifications (sizes marked (TR) = Trunnion)"
+          "where": "Model page, Specifications (sizes marked (TR) = Trunnion)",
+          "note": "Eyelets as printed: {\"shaftEyelet\": \"Bearing, Standard, Trunnion\", \"bodyEyelet\": \"Bearing, No Bushing, No Bushing - 90 Deg Rotation, Standard, Standard - 90 Deg Rotation\"}",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/rs-sdlx-ult-c2",
+            "retrieved": "2027-01-01",
+            "quote": "Shaft Eyelet Bearing, Standard, Trunnion Body Eyelet Bearing, Bearing - Integrated 8x20, No Bushing, No Bushing - 90 Deg Rotation, Standard, Standard - 90 Deg Rotation",
+            "where": "Service page, Specifications"
+          }
         },
         "springType": {
           "value": "air (DebonAir+)",
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/rs-sdlx-ult-c2",
           "retrieved": "2026-09-30",
           "quote": "DebonAir+ air springs maximize fine-tuning potential, allowing you to tune your air volume with Bottomless Tokens",
-          "where": "Model page, Features"
+          "where": "Model page, Features",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/rs-sdlx-ult-c2",
+            "retrieved": "2027-01-01",
+            "quote": "Linear air can w/1 pos token, standard/standard",
+            "where": "Service page, Weight Based On"
+          }
         },
         "damper": {
           "value": "RC2T, RC2T Hydraulic Bottom Out",
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/rs-sdlx-ult-c2",
           "retrieved": "2026-09-30",
           "quote": "Damper Type RC2T, RC2T Hydraulic Bottom Out",
-          "where": "Model page, Specifications"
+          "where": "Model page, Specifications",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/rs-sdlx-ult-c2",
+            "retrieved": "2027-01-01",
+            "quote": "Damper Type RC2T, RC2T Hydraulic Bottom Out",
+            "where": "Service page, Specifications"
+          }
         },
         "lscMax": {
           "value": null,
@@ -1485,11 +1728,17 @@
         },
         "spacersMax": {
           "value": 4,
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/rear-suspension/2023-super-deluxe-service-manual.pdf",
           "retrieved": "2026-09-30",
           "quote": "Depending on the specification, a 2023+ (Gen C) Super Deluxe rear shock may include 0 - 4 Bottomless Tokens, 0 - 1 negative volume Tokens.",
-          "where": "2023+ Super Deluxe Service Manual p.41 Bottomless Tokens and Travel Reducer (also exploded view RS-SDLX-ULT-C2 p.9: '14. Bottomless Tokens (0-4)')"
+          "where": "2023+ Super Deluxe Service Manual p.41 Bottomless Tokens and Travel Reducer (also exploded view RS-SDLX-ULT-C2 p.9: '14. Bottomless Tokens (0-4)')",
+          "verifiedBy": {
+            "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/rear-suspension/2023-super-deluxe-service-manual.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "may include 0 - 4 Bottomless Tokens, 0 - 1 negative volume",
+            "where": "2023+ Super Deluxe Service Manual (Gen C), PDF page 41; p. 43: \"Install up to four Bottomless Tokens.\""
+          }
         },
         "hydraulicBottomOut": {
           "value": "optional, non-adjustable",
@@ -1565,31 +1814,50 @@
           "where": "Model page, Specifications"
         },
         "mount": {
-          "value": {
-            "shaftEyelet": "Standard, Trunnion",
-            "bodyEyelet": "No Bushing, No Bushing - 90 Deg Rotation, Standard, Standard - 90 Deg Rotation"
-          },
-          "status": "single",
+          "value": [
+            "standard",
+            "trunnion"
+          ],
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/rs-sdlx-ult-d1",
           "retrieved": "2026-09-30",
           "quote": "Shaft Eyelet Standard, Trunnion Body Eyelet No Bushing, No Bushing - 90 Deg Rotation, Standard, Standard - 90 Deg Rotation",
-          "where": "Model page, Specifications (sizes marked (TR) = Trunnion)"
+          "where": "Model page, Specifications (sizes marked (TR) = Trunnion)",
+          "note": "Eyelets as printed: {\"shaftEyelet\": \"Standard, Trunnion\", \"bodyEyelet\": \"No Bushing, No Bushing - 90 Deg Rotation, Standard, Standard - 90 Deg Rotation\"}",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/rs-sdlx-ult-d1",
+            "retrieved": "2027-01-01",
+            "quote": "Shaft Eyelet Standard, Trunnion Body Eyelet Bearing - Integrated 8x20, No Bushing, No Bushing - 90 Deg Rotation, Standard, Standard - 90 Deg Rotation",
+            "where": "Service page, Specifications"
+          }
         },
         "springType": {
           "value": "air (LinearXL)",
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/rs-sdlx-ult-d1",
           "retrieved": "2026-09-30",
           "quote": "NEW LinearXL air spring delivers a consistent and predictable ride feel tunable with easy-to-adjust \"o-ring\" tokens",
-          "where": "Model page, Features"
+          "where": "Model page, Features",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/rockshox/models/rs-sdlx-ult-d1",
+            "retrieved": "2027-01-01",
+            "quote": "NEW LinearXL air spring delivers a consistent and predictable ride feel",
+            "where": "Product page"
+          }
         },
         "damper": {
           "value": "RC2T, RC2T Hydraulic Bottom Out",
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/rs-sdlx-ult-d1",
           "retrieved": "2026-09-30",
           "quote": "Damper Type RC2T, RC2T Hydraulic Bottom Out",
-          "where": "Model page, Specifications"
+          "where": "Model page, Specifications",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/rs-sdlx-ult-d1",
+            "retrieved": "2027-01-01",
+            "quote": "Damper Type RC2T, RC2T Hydraulic Bottom Out",
+            "where": "Service page, Specifications"
+          }
         },
         "lscMax": {
           "value": null,
@@ -1603,11 +1871,17 @@
         },
         "lscStart": {
           "value": 0,
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/rs-sdlx-ult-d1",
           "retrieved": "2026-09-30",
           "quote": "NEW Numbered Compression adjuster for intuitive adjustments—start at \"0\" and easily add or decrease damping",
-          "where": "Model page, Features"
+          "where": "Model page, Features",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/rockshox/learn/suspension-welcome-guide",
+            "retrieved": "2027-01-01",
+            "quote": "Make sure your Threshold lockout is unlocked (if you have it) and your Compression settings (including both High and Low Speed Compression if you have them) are the middle (0) setting.",
+            "where": "Suspension Welcome Guide, REAR SHOCK, 03. Initial Compression settings"
+          }
         },
         "reboundMode": {
           "value": "single",
@@ -1730,31 +2004,50 @@
           "where": "Model page, Specifications"
         },
         "mount": {
-          "value": {
-            "shaftEyelet": "Bearing, No Bushing, No Bushing - 90 Deg Rotation, Standard, Standard - 180 Deg Rotation, Standard - 75 Deg Rotation, Standard - 90 Deg Rotation",
-            "bodyEyelet": "Bearing, No Bushing, Standard, Standard - 90 Deg Rotation, Trunnion"
-          },
-          "status": "single",
+          "value": [
+            "standard",
+            "trunnion"
+          ],
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/rs-vivd-ult-c1",
           "retrieved": "2026-09-30",
           "quote": "Shaft Eyelet Bearing, No Bushing, No Bushing - 90 Deg Rotation, Standard, Standard - 180 Deg Rotation, Standard - 75 Deg Rotation, Standard - 90 Deg Rotation Body Eyelet Bearing, No Bushing, Standard, Standard - 90 Deg Rotation, Trunnion",
-          "where": "Model page, Specifications (sizes marked (TR) = Trunnion)"
+          "where": "Model page, Specifications (sizes marked (TR) = Trunnion)",
+          "note": "Eyelets as printed: {\"shaftEyelet\": \"Bearing, No Bushing, No Bushing - 90 Deg Rotation, Standard, Standard - 180 Deg Rotation, Standard - 75 Deg Rotation, Standard - 90 Deg Rotation\", \"bodyEyelet\": \"Bearing, No Bushing, Standard, Standard - 90 Deg Rotation, Trunnion\"}",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/rs-vivd-ult-c1",
+            "retrieved": "2027-01-01",
+            "quote": "Shaft Eyelet Bearing, Bearing - 180 Deg Rotation, No Bushing, No Bushing - 270 Deg Rotation, No Bushing - 90 Deg Rotation, Standard, Standard - 180 Deg Rotation, Standard - 75 Deg Rotation, Standard - 90 Deg Rotation Body Eyelet Bearing, No Bushing, Standard, Standard - 90 Deg Rotation, Trunnion",
+            "where": "Service page, Specifications"
+          }
         },
         "springType": {
           "value": "air",
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/rs-vivd-ult-c1",
           "retrieved": "2026-09-30",
           "quote": "The most coil-like air spring we’ve ever built featuring the latest in DebonAir technology",
-          "where": "Model page, Features"
+          "where": "Model page, Features",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/rockshox/models/rs-vivd-ult-c1",
+            "retrieved": "2027-01-01",
+            "quote": "The most coil-like air spring we’ve ever built featuring the latest in DebonAir technology",
+            "where": "Product page"
+          }
         },
         "damper": {
           "value": "TouchDown RC2T (Adj. Hydraulic Bottom Out)",
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/rs-vivd-ult-c1",
           "retrieved": "2026-09-30",
           "quote": "Damper Type RC2 Adj. Hydraulic Bottom Out, RC2T Adj. Hydraulic Bottom Out",
-          "where": "Model page, Specifications (RC2 variant without Threshold also exists, e.g. OEM)"
+          "where": "Model page, Specifications (RC2 variant without Threshold also exists, e.g. OEM)",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/rs-vivd-ult-c1",
+            "retrieved": "2027-01-01",
+            "quote": "Damper Type RC2 Adj. Hydraulic Bottom Out, RC2T Adj. Hydraulic Bottom Out",
+            "where": "Service page, Specifications"
+          }
         },
         "lscMax": {
           "value": null,
@@ -1768,19 +2061,31 @@
         },
         "lscStart": {
           "value": "middle",
-          "status": "single",
+          "status": "verified",
           "url": "https://docs.sram.com/en-US/publications/5ODr3E6BhL1uWDnWhq4ATB/UM%20-%20Suspension",
           "retrieved": "2026-09-30",
           "quote": "Vivid Air (Gen C-D): Before setting sag, rotate the Low Speed Compression (2.1) and High Speed Compression (2.2) adjusters to the middle setting.",
-          "where": "UM - Suspension > Set Sag - Air Rear Suspension, steps 1-2"
+          "where": "UM - Suspension > Set Sag - Air Rear Suspension, steps 1-2",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/rockshox/learn/vivid-air-setup",
+            "retrieved": "2027-01-01",
+            "quote": "Make sure your Compression and Rebound dials are all set in the middle of their adjustment range. This includes High Speed Compression (HSC) and Low Speed Compression (LSC) adjustments for Vivid Ultimate.",
+            "where": "Vivid Air Setup and Tuning, step 2"
+          }
         },
         "hscStart": {
           "value": "middle",
-          "status": "single",
+          "status": "verified",
           "url": "https://docs.sram.com/en-US/publications/5ODr3E6BhL1uWDnWhq4ATB/UM%20-%20Suspension",
           "retrieved": "2026-09-30",
           "quote": "Vivid Air (Gen C-D): Before setting sag, rotate the Low Speed Compression (2.1) and High Speed Compression (2.2) adjusters to the middle setting.",
-          "where": "UM - Suspension > Set Sag - Air Rear Suspension, steps 1-2"
+          "where": "UM - Suspension > Set Sag - Air Rear Suspension, steps 1-2",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/rockshox/learn/vivid-air-setup",
+            "retrieved": "2027-01-01",
+            "quote": "Make sure your Compression and Rebound dials are all set in the middle of their adjustment range. This includes High Speed Compression (HSC) and Low Speed Compression (LSC) adjustments for Vivid Ultimate.",
+            "where": "Vivid Air Setup and Tuning, step 2"
+          }
         },
         "reboundMode": {
           "value": "single",
@@ -1882,11 +2187,17 @@
             "205, 230 x 57.5-65": 6,
             "225, 250 x 67.5-75": 4
           },
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/rear-suspension/2024-vivid-service-manual.pdf",
           "retrieved": "2026-09-30",
           "quote": "Do not exceed the maximum number of Bottomless Tokens as indicated below. ... 165, 190 37.5 - 45 360 0 - 4 185, 210 47.5 - 55 360 0 - 4 300 5 - 6 205, 230 57.5 - 65 360 0 - 4 300 5 - 6 225, 250 67.5 - 75 300 0 - 4",
-          "where": "2024+ Vivid Service Manual p.50 (5-6 tokens only with max 300 psi)"
+          "where": "2024+ Vivid Service Manual p.50 (5-6 tokens only with max 300 psi)",
+          "verifiedBy": {
+            "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/rear-suspension/2024-vivid-service-manual.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "165, 190 37.5 - 45 360 0-4 ... 185, 210 47.5 - 55 ... 205, 230 57.5 - 65 ... 225, 250 67.5 - 75 300 0-4",
+            "where": "2024+ Vivid Service Manual (C1), PDF page 50, table Maximum Bottomless Tokens by shock length/stroke"
+          }
         },
         "sagPercent": {
           "value": 30,
@@ -1954,31 +2265,50 @@
           "where": "Model page, Specifications"
         },
         "mount": {
-          "value": {
-            "shaftEyelet": "No Bushing, No Bushing - 270 Deg Rotation, No Bushing - 90 Deg Rotation, Standard, Standard - 180 Deg Rotation, Standard - 270 Deg Rotation, Standard - 75 Deg Rotation, Standard - 90 Deg Rotation",
-            "bodyEyelet": "No Bushing, Standard, Standard - 90 Deg Rotation, Trunnion"
-          },
-          "status": "single",
+          "value": [
+            "standard",
+            "trunnion"
+          ],
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/rs-vivd-ult-d1",
           "retrieved": "2026-09-30",
           "quote": "Shaft Eyelet No Bushing, No Bushing - 270 Deg Rotation, No Bushing - 90 Deg Rotation, Standard, Standard - 180 Deg Rotation, Standard - 270 Deg Rotation, Standard - 75 Deg Rotation, Standard - 90 Deg Rotation Body Eyelet No Bushing, Standard, Standard - 90 Deg Rotation, Trunnion",
-          "where": "Model page, Specifications (sizes marked (TR) = Trunnion)"
+          "where": "Model page, Specifications (sizes marked (TR) = Trunnion)",
+          "note": "Eyelets as printed: {\"shaftEyelet\": \"No Bushing, No Bushing - 270 Deg Rotation, No Bushing - 90 Deg Rotation, Standard, Standard - 180 Deg Rotation, Standard - 270 Deg Rotation, Standard - 75 Deg Rotation, Standard - 90 Deg Rotation\", \"bodyEyelet\": \"No Bushing, Standard, Standard - 90 Deg Rotation, Trunnion\"}",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/rs-vivd-ult-d1",
+            "retrieved": "2027-01-01",
+            "quote": "Shaft Eyelet No Bushing, No Bushing - 270 Deg Rotation, No Bushing - 90 Deg Rotation, Standard, Standard - 180 Deg Rotation, Standard - 270 Deg Rotation, Standard - 294 Deg Rotation, Standard - 75 Deg Rotation, Standard - 90 Deg Rotation Body Eyelet No Bushing, Standard, Standard - 90 Deg Rotation, Trunnion",
+            "where": "Service page, Specifications"
+          }
         },
         "springType": {
           "value": "air (LinearXL)",
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/rs-vivd-ult-d1",
           "retrieved": "2026-09-30",
           "quote": "NEW LinearXL air spring delivers a consistent and predictable ride feel tunable with easy-to-change bottomless tokens",
-          "where": "Model page, Features"
+          "where": "Model page, Features",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/rockshox/models/rs-vivd-ult-d1",
+            "retrieved": "2027-01-01",
+            "quote": "NEW LinearXL air spring delivers a consistent and predictable ride feel",
+            "where": "Product page"
+          }
         },
         "damper": {
           "value": "RC2T Adj. Hydraulic Bottom Out",
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/rs-vivd-ult-d1",
           "retrieved": "2026-09-30",
           "quote": "Damper Type RC2T Adj. Hydraulic Bottom Out",
-          "where": "Model page, Specifications"
+          "where": "Model page, Specifications",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/rs-vivd-ult-d1",
+            "retrieved": "2027-01-01",
+            "quote": "Damper Type RC2T Adj. Hydraulic Bottom Out",
+            "where": "Service page, Specifications"
+          }
         },
         "lscMax": {
           "value": null,
@@ -1992,11 +2322,17 @@
         },
         "lscStart": {
           "value": 0,
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/rs-vivd-ult-d1",
           "retrieved": "2026-09-30",
           "quote": "NEW Numbered Compression adjuster for intuitive adjustments—start at \"0\" and easily add or decrease damping",
-          "where": "Model page, Features"
+          "where": "Model page, Features",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/rockshox/learn/suspension-welcome-guide",
+            "retrieved": "2027-01-01",
+            "quote": "Make sure your Threshold lockout is unlocked (if you have it) and your Compression settings (including both High and Low Speed Compression if you have them) are the middle (0) setting.",
+            "where": "Suspension Welcome Guide, REAR SHOCK, 03. Initial Compression settings"
+          }
         },
         "reboundMode": {
           "value": "single",
@@ -2127,35 +2463,59 @@
             "27.5",
             "29"
           ],
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/fs-zeb-selp-a3",
           "retrieved": "2026-09-30",
           "quote": "Wheel size 27.5\", 29\"",
-          "where": "Specifications"
+          "where": "Specifications",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/fs-zeb-selp-a3",
+            "retrieved": "2027-01-01",
+            "quote": "Wheel size 27.5\", 29\"",
+            "where": "Service page, Specifications"
+          }
         },
         "stanchionMm": {
           "value": 38,
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/fs-zeb-selp-a3",
           "retrieved": "2026-09-30",
           "quote": "Upper tube type 38mm aluminum",
-          "where": "Specifications"
+          "where": "Specifications",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/fs-zeb-selp-a3",
+            "retrieved": "2027-01-01",
+            "quote": "Upper tube type 38mm aluminum",
+            "where": "Service page, Specifications"
+          }
         },
         "damper": {
           "value": "Charger 3.1 RC2",
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/fs-zeb-selp-a3",
           "retrieved": "2026-09-30",
           "quote": "Damper Type Charger 3.1 RC2",
-          "where": "Specifications"
+          "where": "Specifications",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/fs-zeb-selp-a3",
+            "retrieved": "2027-01-01",
+            "quote": "Damper Type Charger 3.1 RC2",
+            "where": "Service page, Specifications"
+          }
         },
         "springType": {
           "value": "air (DebonAir+)",
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/fs-zeb-selp-a3",
           "retrieved": "2026-09-30",
           "quote": "Spring DebonAir+",
-          "where": "Specifications"
+          "where": "Specifications",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/fs-zeb-selp-a3",
+            "retrieved": "2027-01-01",
+            "quote": "Spring DebonAir+, Dual Position Air",
+            "where": "Service page, Specifications"
+          }
         },
         "offsetMm": {
           "value": [
@@ -2202,19 +2562,31 @@
         },
         "lscStart": {
           "value": "middle",
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/learn/charger-3-setup",
           "retrieved": "2026-09-30",
           "quote": "we recommend starting with Low Speed Compression (LSC) and High Speed Compression (HSC) set in the middle",
-          "where": "Charger 3 and 3.1 Damper Initial Setup"
+          "where": "Charger 3 and 3.1 Damper Initial Setup",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/rockshox/learn/fork-deep-dives/compression-knob-logic",
+            "retrieved": "2027-01-01",
+            "quote": "For initial setup or anytime you need a setting reset, we recommend starting with Low Speed Compression (LSC) and High Speed Compression (HSC) set in the middle at \"0\" for a balanced feel.",
+            "where": "Compression Knob Logic, tab CHARGER 3/3.1"
+          }
         },
         "hscStart": {
           "value": "middle",
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/learn/charger-3-setup",
           "retrieved": "2026-09-30",
           "quote": "we recommend starting with Low Speed Compression (LSC) and High Speed Compression (HSC) set in the middle",
-          "where": "Charger 3 and 3.1 Damper Initial Setup"
+          "where": "Charger 3 and 3.1 Damper Initial Setup",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/rockshox/learn/fork-deep-dives/compression-knob-logic",
+            "retrieved": "2027-01-01",
+            "quote": "For initial setup or anytime you need a setting reset, we recommend starting with Low Speed Compression (LSC) and High Speed Compression (HSC) set in the middle at \"0\" for a balanced feel.",
+            "where": "Compression Knob Logic, tab CHARGER 3/3.1"
+          }
         },
         "reboundMode": {
           "value": "single",
@@ -2375,11 +2747,17 @@
               }
             ]
           },
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2026-front-suspension-specifications.pdf",
           "retrieved": "2026-09-30",
           "quote": "150-160 | <45 psi | 45-54 psi | 54-62 psi | 62-70 psi | 70-78 psi | 78-87 psi | 87+ psi | 148 psi | 170-180 | <37 psi | 37-45 psi | 45-54 psi | 54-62 psi | 62-70 psi | 70-78 psi | 78+ psi | 190 | <29 psi | 29-37 psi | 37-46 psi | 46-54 psi | 54-62 psi | 62-70 psi | 70+ psi",
-          "where": "2026 Front Suspension Specifications p.12 (E-Bikes add 10 psi)"
+          "where": "2026 Front Suspension Specifications p.12 (E-Bikes add 10 psi)",
+          "verifiedBy": {
+            "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2026-front-suspension-specifications.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "150-160 <45 psi 45-54 psi 54-62 psi 62-70 psi 70-78 psi 78-87 psi 87+ psi ... 170-180 <37 psi 37-45 psi 45-54 psi 54-62 psi 62-70 psi 70-78 psi 78+ psi ... 190 <29 psi 29-37 psi 37-46 psi 46-54 psi 54-62 psi 62-70 psi 70+ psi",
+            "where": "Air Spring Pressure, PDF page 12, rows FS-ZEB-SELP-A3; MAX PSI 148 psi; header \"E-Bikes add 10 psi\""
+          }
         },
         "spacersStock": {
           "value": {
@@ -2389,11 +2767,17 @@
             "180": 0,
             "190": 0
           },
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2026-front-suspension-specifications.pdf",
           "retrieved": "2026-09-30",
           "quote": "BOTTOMLESS TOKENS INSTALLED ... 150: 2 / 160-170: 1 / 180-190: 0 (same for 27.5\" B and 29\" B)",
-          "where": "2026 Front Suspension Specifications p.25, Technical Specifications (ZEB Ultimate/Select+ A3 row group; read from table cells)"
+          "where": "2026 Front Suspension Specifications p.25, Technical Specifications (ZEB Ultimate/Select+ A3 row group; read from table cells)",
+          "verifiedBy": {
+            "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2026-front-suspension-specifications.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "FS-ZEB-SELP-A3",
+            "where": "Technical Specifications, PDF page 25, BOTTOMLESS TOKENS INSTALLED, keyed by travel in mm; merged-cell table read from the rendered page, same for 27.5\" and 29\""
+          }
         },
         "spacersMax": {
           "value": {
@@ -2403,11 +2787,17 @@
             "180": 4,
             "190": 4
           },
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2026-front-suspension-specifications.pdf",
           "retrieved": "2026-09-30",
           "quote": "BOTTOMLESS TOKENS MAX ... 150-160: 5 / 170-190: 4",
-          "where": "2026 Front Suspension Specifications p.25; product page agrees: 'Volume reducer 0/4 Tokens, 1/4 Tokens, 1/5 Tokens, 2/5 Tokens'"
+          "where": "2026 Front Suspension Specifications p.25; product page agrees: 'Volume reducer 0/4 Tokens, 1/4 Tokens, 1/5 Tokens, 2/5 Tokens'",
+          "verifiedBy": {
+            "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2026-front-suspension-specifications.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "FS-ZEB-SELP-A3",
+            "where": "Technical Specifications, PDF page 25, BOTTOMLESS TOKENS MAX, keyed by travel in mm; merged-cell table read from the rendered page, same for 27.5\" and 29\""
+          }
         },
         "sagPercent": {
           "value": null,
@@ -2483,35 +2873,59 @@
             "27.5",
             "29"
           ],
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/fs-zeb-selp-b1",
           "retrieved": "2026-09-30",
           "quote": "Wheel size 27.5\", 29\"",
-          "where": "Specifications"
+          "where": "Specifications",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/fs-zeb-selp-b1",
+            "retrieved": "2027-01-01",
+            "quote": "Wheel size 27.5\", 29\"",
+            "where": "Service page, Specifications"
+          }
         },
         "stanchionMm": {
           "value": 38,
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/fs-zeb-selp-b1",
           "retrieved": "2026-09-30",
           "quote": "Upper tube type 38mm aluminum",
-          "where": "Specifications"
+          "where": "Specifications",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/fs-zeb-selp-b1",
+            "retrieved": "2027-01-01",
+            "quote": "Upper tube type 38mm aluminum",
+            "where": "Service page, Specifications"
+          }
         },
         "damper": {
           "value": "Charger 3.2 RC2",
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/fs-zeb-selp-b1",
           "retrieved": "2026-09-30",
           "quote": "Damper Type Charger 3.2 RC2",
-          "where": "Specifications"
+          "where": "Specifications",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/fs-zeb-selp-b1",
+            "retrieved": "2027-01-01",
+            "quote": "Damper Type Charger 3.2 RC2",
+            "where": "Service page, Specifications"
+          }
         },
         "springType": {
           "value": "air (LinearXL)",
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/fs-zeb-selp-b1",
           "retrieved": "2026-09-30",
           "quote": "Spring LinearXL",
-          "where": "Specifications"
+          "where": "Specifications",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/fs-zeb-selp-b1",
+            "retrieved": "2027-01-01",
+            "quote": "Spring LinearXL",
+            "where": "Service page, Specifications"
+          }
         },
         "offsetMm": {
           "value": [
@@ -2573,19 +2987,31 @@
         },
         "lscStart": {
           "value": "0 (middle)",
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/learn/fork-deep-dives/compression-knob-logic",
           "retrieved": "2026-09-30",
           "quote": "we recommend starting with Low Speed Compression (LSC) and High Speed Compression (HSC) set in the middle at \"0\" for a balanced feel",
-          "where": "Compression Knob Logic, Charger 3.2"
+          "where": "Compression Knob Logic, Charger 3.2",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/rockshox/learn/fork-deep-dives/compression-knob-logic",
+            "retrieved": "2027-01-01",
+            "quote": "For initial setup or anytime you need a setting reset, we recommend starting with Low Speed Compression (LSC) and High Speed Compression (HSC) set in the middle at \"0\" for a balanced feel. ... -2 HSC and -7 LSC indicates the least amount of damper force / support (fully open) ... +2 HSC and +7 LSC indicates the most amount of damper force / support (fully closed)",
+            "where": "Compression Knob Logic, tab CHARGER 3.2"
+          }
         },
         "hscStart": {
           "value": "0 (middle)",
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/learn/fork-deep-dives/compression-knob-logic",
           "retrieved": "2026-09-30",
           "quote": "we recommend starting with Low Speed Compression (LSC) and High Speed Compression (HSC) set in the middle at \"0\" for a balanced feel",
-          "where": "Compression Knob Logic, Charger 3.2"
+          "where": "Compression Knob Logic, Charger 3.2",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/rockshox/learn/fork-deep-dives/compression-knob-logic",
+            "retrieved": "2027-01-01",
+            "quote": "For initial setup or anytime you need a setting reset, we recommend starting with Low Speed Compression (LSC) and High Speed Compression (HSC) set in the middle at \"0\" for a balanced feel. ... -2 HSC and -7 LSC indicates the least amount of damper force / support (fully open) ... +2 HSC and +7 LSC indicates the most amount of damper force / support (fully closed)",
+            "where": "Compression Knob Logic, tab CHARGER 3.2"
+          }
         },
         "reboundMode": {
           "value": null,
@@ -2778,24 +3204,45 @@
               }
             ]
           },
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2027-front-suspension-specifications.pdf",
           "retrieved": "2026-09-30",
           "quote": "150 | <106 psi | 106-125 psi | 125-142 psi | 142-157 psi | 157-170 psi | 170-181 psi | 181+ psi | 300 psi | 160 | <96 psi | 96-115 psi | 115-132 psi | 132-147 psi | 147-160 psi | 160-171 psi | 171+ psi | 170 | <86 psi | 86-105 psi | 105-122 psi | 122-137 psi | 137-150 psi | 150-161 psi | 161+ psi | 180 | <76 psi | 76-95 psi | 95-112 psi | 112-127 psi | 127-140 psi | 140-151 psi | 151+ psi",
-          "where": "2027 Front Suspension Specifications p.11 (E-Bikes add 10 psi)"
+          "where": "2027 Front Suspension Specifications p.11 (E-Bikes add 10 psi)",
+          "verifiedBy": {
+            "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2027-front-suspension-specifications.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "150 <106 psi 106-125 psi 125-142 psi 142-157 psi 157-170 psi 170-181 psi 181+ psi ... 160 <96 psi 96-115 psi 115-132 psi 132-147 psi 147-160 psi 160-171 psi 171+ psi ... 170 <86 psi 86-105 psi 105-122 psi 122-137 psi 137-150 psi 150-161 psi 161+ psi ... 180 <76 psi 76-95 psi 95-112 psi 112-127 psi 127-140 psi 140-151 psi 151+ psi",
+            "where": "Air Spring Pressure, PDF page 11, rows FS-ZEB-SELP-B1; MAX PSI 300 psi; header \"E-Bikes add 10 psi\""
+          }
         },
         "spacersStock": {
-          "value": {
-            "150": 1,
-            "160": 1,
-            "170": 0,
-            "180": 0
-          },
-          "status": "single",
-          "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2027-front-suspension-specifications.pdf",
-          "retrieved": "2026-09-30",
-          "quote": "BOTTOMLESS TOKENS INSTALLED ... 150-160: 1 / 170-180: 0 (same for 27.5\" B and 29\" B)",
-          "where": "2027 Front Suspension Specifications p.24 (read from table cells)"
+          "value": null,
+          "status": "conflict",
+          "candidates": [
+            {
+              "value": {
+                "150": 1,
+                "160": 1,
+                "170": 0,
+                "180": 0
+              },
+              "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2027-front-suspension-specifications.pdf",
+              "quote": "BOTTOMLESS TOKENS INSTALLED ... 150-160: 1 / 170-180: 0 (same for 27.5\" B and 29\" B)"
+            },
+            {
+              "value": {
+                "150": 1,
+                "160": 0,
+                "170": 0,
+                "180": 0
+              },
+              "url": "https://docs.sram.com/en-US/publications/1MdgH61bPulKX0ksJ8f3UH/SM%20-%202027%2B%20ZEB%20and%20Lyrik",
+              "quote": "ZEB (Gen B) FORK TRAVEL (MM) BOTTOMLESS TOKENS (GREY) FACTORY INSTALLED BOTTOMLESS TOKENS (GREY) MAXIMUM 150 1 5 160 0 4 170 0 4 180 0 3"
+            }
+          ],
+          "issue": "https://github.com/sunra-stardust/suspension-setup/issues/27",
+          "note": "Only 160 mm is open (1 or 0); 150, 170 and 180 mm agree."
         },
         "spacersMax": {
           "value": {
@@ -2804,11 +3251,17 @@
             "170": 4,
             "180": 3
           },
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2027-front-suspension-specifications.pdf",
           "retrieved": "2026-09-30",
           "quote": "BOTTOMLESS TOKENS MAX ... 150: 5 / 160-170: 4 / 180: 3",
-          "where": "2027 Front Suspension Specifications p.24; product page agrees: 'Volume reducer 0/3 Tokens, 0/4 Tokens, 1/4 Tokens, 1/5 Tokens'"
+          "where": "2027 Front Suspension Specifications p.24; product page agrees: 'Volume reducer 0/3 Tokens, 0/4 Tokens, 1/4 Tokens, 1/5 Tokens'",
+          "verifiedBy": {
+            "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2027-front-suspension-specifications.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "FS-ZEB-SELP-B1",
+            "where": "Technical Specifications, PDF page 24, BOTTOMLESS TOKENS MAX, keyed by travel in mm; merged-cell table read from the rendered page, same for 27.5\" and 29\""
+          }
         },
         "sagPercent": {
           "value": null,
@@ -2862,11 +3315,17 @@
         },
         "damper": {
           "value": "RCT (TouchDown), Adj. Hydraulic Bottom Out",
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/rs-vivd-selp-c1",
           "retrieved": "2026-09-30",
           "quote": "Damper Type RCT Adj. Hydraulic Bottom Out",
-          "where": "Specifications"
+          "where": "Specifications",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/rs-vivd-selp-c1",
+            "retrieved": "2027-01-01",
+            "quote": "Damper Type RCT Adj. Hydraulic Bottom Out",
+            "where": "Service page, Specifications"
+          }
         },
         "sizesAvailable": {
           "value": [
@@ -2911,24 +3370,35 @@
         },
         "mount": {
           "value": [
-            "Standard",
-            "Trunnion",
-            "Bearing",
-            "No Bushing"
+            "standard",
+            "trunnion"
           ],
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/rs-vivd-selp-c1",
           "retrieved": "2026-09-30",
           "quote": "Body Eyelet Bearing, No Bushing, Standard, Standard - 90 Deg Rotation, Trunnion",
-          "where": "Specifications"
+          "where": "Specifications",
+          "note": "Eyelets as printed: [\"Standard\", \"Trunnion\", \"Bearing\", \"No Bushing\"]",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/rs-vivd-selp-c1",
+            "retrieved": "2027-01-01",
+            "quote": "Shaft Eyelet Bearing, No Bushing, No Bushing - 270 Deg Rotation, No Bushing - 90 Deg Rotation, Standard, Standard - 180 Deg Rotation, Standard - 90 Deg Rotation Body Eyelet Bearing, No Bushing, Standard, Standard - 90 Deg Rotation, Trunnion",
+            "where": "Service page, Specifications"
+          }
         },
         "springType": {
           "value": "air",
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/rs-vivd-selp-c1",
           "retrieved": "2026-09-30",
           "quote": "With an air spring that acts like a coil",
-          "where": "Description"
+          "where": "Description",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/rockshox/models/rs-vivd-selp-c1",
+            "retrieved": "2027-01-01",
+            "quote": "The most coil-like air spring we’ve ever built featuring the latest in DebonAir technology",
+            "where": "Product page"
+          }
         },
         "adjusters": {
           "value": [
@@ -2983,11 +3453,17 @@
         },
         "hsrMax": {
           "value": null,
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/rear-suspension/2024-vivid-service-manual.pdf",
           "retrieved": "2026-09-30",
           "quote": "Vivid Select+ RTC (Rebound, Threshold, Low Speed Compression)",
-          "where": "2024 Vivid SM p.82 - adjuster list, no HSR"
+          "where": "2024 Vivid SM p.82 - adjuster list, no HSR",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/rockshox/models/rs-vivd-selp-c1",
+            "retrieved": "2027-01-01",
+            "quote": "NEW TouchDown RCT damper features Rebound adjustment, a singular Compression adjustment that affects High and Low Speed Compression, and an easy-to-adjust Threshold Lever",
+            "where": "Product page, Features"
+          }
         },
         "hasClimbLever": {
           "value": true,
@@ -3032,11 +3508,17 @@
         },
         "spacersStock": {
           "value": "0-4 depending on spec",
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/rear-suspension/2024-vivid-service-manual.pdf",
           "retrieved": "2026-09-30",
           "quote": "Depending on the specification, a Vivid C1 rear shock may include 0 - 4 Bottomless Tokens installed.",
-          "where": "2024 Vivid SM p.50"
+          "where": "2024 Vivid SM p.50",
+          "verifiedBy": {
+            "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/rear-suspension/2024-vivid-service-manual.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "Depending on the specification, a Vivid C1 rear shock may include 0 - 4 Bottomless Tokens installed.",
+            "where": "2024+ Vivid Service Manual, PDF page 50"
+          }
         },
         "spacersMax": {
           "value": {
@@ -3045,11 +3527,17 @@
             "205, 230": 6,
             "225, 250": 4
           },
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/rear-suspension/2024-vivid-service-manual.pdf",
           "retrieved": "2026-09-30",
           "quote": "Maximum Bottomless Tokens 165, 190: 0 - 4; 185, 210: 0 - 4 (360 psi) / 5 - 6 (300 psi); 205, 230: 0 - 4 / 5 - 6; 225, 250: 0 - 4",
-          "where": "2024 Vivid SM p.50 (6 only with max 300 psi)"
+          "where": "2024 Vivid SM p.50 (6 only with max 300 psi)",
+          "verifiedBy": {
+            "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/rear-suspension/2024-vivid-service-manual.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "165, 190 37.5 - 45 360 0-4 ... 185, 210 47.5 - 55 ... 205, 230 57.5 - 65 ... 225, 250 67.5 - 75 300 0-4",
+            "where": "2024+ Vivid Service Manual (C1), PDF page 50, table Maximum Bottomless Tokens by shock length/stroke"
+          }
         },
         "sagPercent": {
           "value": 30,
@@ -3102,11 +3590,17 @@
         },
         "damper": {
           "value": "RCT, Adj. Hydraulic Bottom Out",
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/rs-vivd-selp-d1",
           "retrieved": "2026-09-30",
           "quote": "Damper Type RCT Adj. Hydraulic Bottom Out",
-          "where": "Specifications"
+          "where": "Specifications",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/rs-vivd-selp-d1",
+            "retrieved": "2027-01-01",
+            "quote": "Damper Type RCT Adj. Hydraulic Bottom Out",
+            "where": "Service page, Specifications"
+          }
         },
         "sizesAvailable": {
           "value": [
@@ -3143,23 +3637,35 @@
         },
         "mount": {
           "value": [
-            "Standard",
-            "Trunnion",
-            "No Bushing"
+            "standard",
+            "trunnion"
           ],
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/rs-vivd-selp-d1",
           "retrieved": "2026-09-30",
           "quote": "Body Eyelet No Bushing, Standard, Trunnion",
-          "where": "Specifications"
+          "where": "Specifications",
+          "note": "Eyelets as printed: [\"Standard\", \"Trunnion\", \"No Bushing\"]",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/rs-vivd-selp-d1",
+            "retrieved": "2027-01-01",
+            "quote": "Shaft Eyelet No Bushing, No Bushing - 270 Deg Rotation, No Bushing - 90 Deg Rotation, Standard, Standard - 180 Deg Rotation, Standard - 75 Deg Rotation, Standard - 90 Deg Rotation Body Eyelet No Bushing, Standard, Trunnion",
+            "where": "Service page, Specifications"
+          }
         },
         "springType": {
           "value": "air (LinearXL)",
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/rs-vivd-selp-d1",
           "retrieved": "2026-09-30",
           "quote": "The LinearXL air spring delivers a coil-like feel",
-          "where": "Description"
+          "where": "Description",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/rockshox/models/rs-vivd-selp-d1",
+            "retrieved": "2027-01-01",
+            "quote": "NEW LinearXL air spring delivers a consistent and predictable ride feel",
+            "where": "Product page"
+          }
         },
         "lscMax": {
           "value": null,
@@ -3168,11 +3674,17 @@
         },
         "lscStart": {
           "value": "0",
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/rs-vivd-selp-d1",
           "retrieved": "2026-09-30",
           "quote": "NEW Numbered Compression adjuster for intuitive adjustments—start at \"0\" and easily add or decrease damping",
-          "where": "Features"
+          "where": "Features",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/rockshox/learn/suspension-welcome-guide",
+            "retrieved": "2027-01-01",
+            "quote": "Make sure your Threshold lockout is unlocked (if you have it) and your Compression settings (including both High and Low Speed Compression if you have them) are the middle (0) setting.",
+            "where": "Suspension Welcome Guide, REAR SHOCK, 03. Initial Compression settings"
+          }
         },
         "hscMax": {
           "value": null,
@@ -3226,24 +3738,52 @@
           "where": "Features (five settings)"
         },
         "maxPressurePsi": {
-          "value": {
-            "185, 210 x 47.5-55": "360 (0-4 tokens) / 300 (5-6 tokens)",
-            "205, 230 x 57.5-65": "360 (0-4 tokens) / 300 (5-6 tokens)",
-            "225, 250 x 67.5-75": "330 (0-2 tokens) / 300 (3-4 tokens)"
-          },
-          "status": "single",
-          "url": "https://docs.sram.com/en-US/publications/1pIDLHcYFPJtGbLJxgJGuo/SM%20-%202027%2B%20Vivid?models=rs-vivd-selp-d1",
-          "retrieved": "2026-09-30",
-          "quote": "Shock Length Shock Stroke (mm) MAX psi Maximum Bottomless Tokens 185, 210 47.5-55 360 0-4 185, 210 47.5-55 300 5-6 205, 230 57.5-65 360 0-4 205, 230 57.5-65 300 5-6 225, 250 67.5-75 330 0-2 225, 250 67.5-75 300 3-4",
-          "where": "SM 2027+ Vivid > Bottomless Tokens and Travel Reducers"
+          "value": null,
+          "status": "conflict",
+          "candidates": [
+            {
+              "value": {
+                "185, 210 x 47.5-55": "360 (0-4 tokens) / 300 (5-6 tokens)",
+                "205, 230 x 57.5-65": "360 (0-4 tokens) / 300 (5-6 tokens)",
+                "225, 250 x 67.5-75": "330 (0-2 tokens) / 300 (3-4 tokens)"
+              },
+              "url": "https://docs.sram.com/en-US/publications/1pIDLHcYFPJtGbLJxgJGuo/SM%20-%202027%2B%20Vivid?models=rs-vivd-selp-d1",
+              "quote": "Shock Length Shock Stroke (mm) MAX psi Maximum Bottomless Tokens 185, 210 47.5-55 360 0-4 185, 210 47.5-55 300 5-6 205, 230 57.5-65 360 0-4 205, 230 57.5-65 300 5-6 225, 250 67.5-75 330 0-2 225, 250 67.5-75 300 3-4"
+            },
+            {
+              "value": {
+                "185, 210 x 47.5-55": {
+                  "0-4 tokens": 360,
+                  "5-6 tokens": 300
+                },
+                "205, 230 x 57.5-65": {
+                  "0-4 tokens": 360,
+                  "5-6 tokens": 300
+                },
+                "225, 250 x 67.5-75": {
+                  "0-4 tokens": 300
+                }
+              },
+              "url": "https://docs.sram.com/en-US/publications/5ODr3E6BhL1uWDnWhq4ATB/UM%20-%20Suspension",
+              "quote": "Maximum PSI Bottomless Token (A) 185, 210 47.5-55 360 0-4 185, 210 47.5-55 300 5-6 205, 230 57.5-65 360 0-4 205, 230 57.5-65 300 5-6 225, 250 67.5-75 300 0-4"
+            }
+          ],
+          "issue": "https://github.com/sunra-stardust/suspension-setup/issues/27",
+          "note": "Only 225/250 mm with 0-2 tokens is open (330 or 300 psi)."
         },
         "spacersStock": {
           "value": "0-4 depending on spec",
-          "status": "single",
+          "status": "verified",
           "url": "https://docs.sram.com/en-US/publications/1pIDLHcYFPJtGbLJxgJGuo/SM%20-%202027%2B%20Vivid?models=rs-vivd-selp-d1",
           "retrieved": "2026-09-30",
           "quote": "Depending on the specification, a Vivid D1 rear shock may include 0 - 4 Bottomless Tokens installed.",
-          "where": "SM 2027+ Vivid > Bottomless Tokens and Travel Reducers"
+          "where": "SM 2027+ Vivid > Bottomless Tokens and Travel Reducers",
+          "verifiedBy": {
+            "url": "https://docs.sram.com/en-US/publications/1pIDLHcYFPJtGbLJxgJGuo/SM%20-%202027%2B%20Vivid",
+            "retrieved": "2027-01-01",
+            "quote": "Depending on the specification, a Vivid D1 rear shock may include 0 - 4 Bottomless Tokens installed.",
+            "where": "2027+ Vivid Service Manual"
+          }
         },
         "spacersMax": {
           "value": {
@@ -3251,11 +3791,17 @@
             "205, 230": 6,
             "225, 250": 4
           },
-          "status": "single",
+          "status": "verified",
           "url": "https://docs.sram.com/en-US/publications/1pIDLHcYFPJtGbLJxgJGuo/SM%20-%202027%2B%20Vivid?models=rs-vivd-selp-d1",
           "retrieved": "2026-09-30",
           "quote": "185, 210 47.5-55 300 5-6 ... 205, 230 57.5-65 300 5-6 ... 225, 250 67.5-75 300 3-4",
-          "where": "SM 2027+ Vivid (max count only at reduced max psi)"
+          "where": "SM 2027+ Vivid (max count only at reduced max psi)",
+          "verifiedBy": {
+            "url": "https://docs.sram.com/en-US/publications/1pIDLHcYFPJtGbLJxgJGuo/SM%20-%202027%2B%20Vivid",
+            "retrieved": "2027-01-01",
+            "quote": "Shock Length Shock Stroke (mm) MAX psi Maximum Bottomless Tokens 185, 210 47.5-55 360 0-4 185, 210 47.5-55 300 5-6 205, 230 57.5-65 360 0-4 205, 230 57.5-65 300 5-6 225, 250 67.5-75 330 0-2 225, 250 67.5-75 300 3-4",
+            "where": "2027+ Vivid Service Manual, Bottomless Tokens and Travel Reducers"
+          }
         },
         "sagPercent": {
           "value": null,
@@ -3358,12 +3904,18 @@
         },
         "reboundMax": {
           "value": 20,
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/rs-dlxc-sel-b1",
           "retrieved": "2026-10-01",
           "quote": "20 clicks of Rebound adjustment offer wider range of tunability and accommodate more rider types.",
           "where": "Model page, Features",
-          "note": "Maker says 'clicks'; whether positions or detent steps is not stated (see issue #13). Value recorded as printed."
+          "note": "Maker says 'clicks'; whether positions or detent steps is not stated (see issue #13). Value recorded as printed.",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/rockshox/models/rs-dlxc-sel-b1",
+            "retrieved": "2027-01-01",
+            "quote": "20 clicks of Rebound adjustment offer wider range of tunability",
+            "where": "Product page, Features; SRAM prints this as clicks"
+          }
         }
       }
     },
@@ -3430,20 +3982,32 @@
         },
         "springType": {
           "value": "air (LinearXL)",
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/rs-sdlx-ufa-d1",
           "retrieved": "2026-10-01",
           "quote": "NEW LinearXL air spring delivers a consistent and predictable ride feel tunable with easy-to-adjust \"o-ring\" tokens",
-          "where": "Model page, Features"
+          "where": "Model page, Features",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/rockshox/models/rs-sdlx-ufa-d1",
+            "retrieved": "2027-01-01",
+            "quote": "NEW LinearXL air spring delivers a consistent and predictable ride feel",
+            "where": "Product page"
+          }
         },
         "reboundMax": {
           "value": 15,
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/rs-sdlx-ufa-d1",
           "retrieved": "2026-10-01",
           "quote": "15 clicks of rebound adjustment providing uniform rebound curves paired with a broad adjustment range provide a consistent ride feel for a wide spectrum of rider weights",
           "where": "Model page, Features",
-          "note": "Maker says 'clicks'; whether positions or detent steps is not stated (see issue #13). Value recorded as printed."
+          "note": "Maker says 'clicks'; whether positions or detent steps is not stated (see issue #13). Value recorded as printed.",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/rockshox/models/rs-sdlx-ufa-d1",
+            "retrieved": "2027-01-01",
+            "quote": "15 clicks of rebound adjustment providing uniform rebound curves",
+            "where": "Product page, Features; SRAM prints this as clicks"
+          }
         }
       }
     },
@@ -3510,28 +4074,46 @@
         },
         "springType": {
           "value": "air (LinearXL)",
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/rs-vivd-sel-d1",
           "retrieved": "2026-10-01",
           "quote": "NEW LinearXL air spring delivers a consistent and predictable ride feel tunable with easy-to-change bottomless tokens",
-          "where": "Model page, Features"
+          "where": "Model page, Features",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/rockshox/models/rs-vivd-sel-d1",
+            "retrieved": "2027-01-01",
+            "quote": "NEW LinearXL air spring delivers a consistent and predictable ride feel",
+            "where": "Product page"
+          }
         },
         "reboundMax": {
           "value": 20,
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/rs-vivd-sel-d1",
           "retrieved": "2026-10-01",
           "quote": "20 clicks of Rebound adjustment providing uniform rebound curves paired with a broad adjustment range provide a consistent ride feel for a wide spectrum of rider weights",
           "where": "Model page, Features",
-          "note": "Maker says 'clicks'; whether positions or detent steps is not stated (see issue #13). Value recorded as printed."
+          "note": "Maker says 'clicks'; whether positions or detent steps is not stated (see issue #13). Value recorded as printed.",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/rockshox/models/rs-vivd-sel-d1",
+            "retrieved": "2027-01-01",
+            "quote": "20 clicks of Rebound adjustment providing uniform rebound curves",
+            "where": "Product page, Features; SRAM prints this as clicks"
+          }
         },
         "hasClimbLever": {
           "value": true,
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/rs-vivd-sel-d1",
           "retrieved": "2026-10-01",
           "quote": "NEW RT damper providing a threshold lever for climbing efficiency",
-          "where": "Model page, Features"
+          "where": "Model page, Features",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/rockshox/models/rs-vivd-sel-d1",
+            "retrieved": "2027-01-01",
+            "quote": "NEW RT damper providing a threshold lever for climbing efficiency",
+            "where": "Product page, Features"
+          }
         }
       }
     },
@@ -3582,21 +4164,33 @@
         },
         "springType": {
           "value": "coil",
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/rs-vivc-udh-d1",
           "retrieved": "2026-10-01",
           "quote": "There’s a reason everyone loves coil—the feel is unmistakable",
           "where": "Model page, Description",
-          "note": "Coil per page description of 'Vivid Coil Ultimate DH'."
+          "note": "Coil per page description of 'Vivid Coil Ultimate DH'.",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/rockshox/models/rs-vivc-udh-d1",
+            "retrieved": "2027-01-01",
+            "quote": "There’s a reason everyone loves coil",
+            "where": "Product page; product name \"Vivid Coil Ultimate DH\""
+          }
         },
         "reboundMax": {
           "value": 20,
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/rs-vivc-udh-d1",
           "retrieved": "2026-10-01",
           "quote": "20 clicks of Rebound adjustment providing uniform rebound curves paired with a broad adjustment range provide a consistent ride feel for a wide spectrum of rider weights",
           "where": "Model page, Features",
-          "note": "Maker says 'clicks'; whether positions or detent steps is not stated (see issue #13). Value recorded as printed."
+          "note": "Maker says 'clicks'; whether positions or detent steps is not stated (see issue #13). Value recorded as printed.",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/rockshox/models/rs-vivc-udh-d1",
+            "retrieved": "2027-01-01",
+            "quote": "20 clicks of Rebound adjustment providing uniform rebound curves",
+            "where": "Product page, Features; SRAM prints this as clicks"
+          }
         },
         "hboPositions": {
           "value": 5,
@@ -3641,11 +4235,17 @@
             "27.5\"",
             "29\""
           ],
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/fs-bxr-ult-d2",
           "retrieved": "2026-10-01",
           "quote": "Wheel size 27.5\", 29\"",
-          "where": "Model page, Specifications"
+          "where": "Model page, Specifications",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/fs-bxr-ult-d2",
+            "retrieved": "2027-01-01",
+            "quote": "Wheel size 27.5\", 29\"",
+            "where": "Service page, Specifications"
+          }
         },
         "stanchionMm": {
           "value": 38,
@@ -3677,11 +4277,17 @@
         },
         "springType": {
           "value": "DebonAir+ / Linear XL (air)",
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/fs-bxr-ult-d2",
           "retrieved": "2026-10-01",
           "quote": "Spring DebonAir+ W/ ButterCups, Linear XL W/ ButterCup",
-          "where": "Model page, Specifications"
+          "where": "Model page, Specifications",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/fs-bxr-ult-d2",
+            "retrieved": "2027-01-01",
+            "quote": "Spring DebonAir+ W/ButterCups, Linear XL W/ButterCup",
+            "where": "Service page, Specifications"
+          }
         },
         "volumeReducerAsPrinted": {
           "value": "0/6 Tokens, 1/6 Tokens",
@@ -3703,20 +4309,32 @@
             "190": 0,
             "200": 0
           },
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2027-front-suspension-specifications.pdf",
           "retrieved": "2026-10-01",
           "quote": "BoXXer Ultimate FS-BXR-ULT-D2 ... 180: BOTTOMLESS TOKENS INSTALLED 1 ... 190/200: 0 ... MAX 6",
           "where": "2027 Front Suspension Specifications p.13 Technical Specifications (Bottomless Tokens)",
-          "note": "Same for 27.5\" B and 29\" B."
+          "note": "Same for 27.5\" B and 29\" B.",
+          "verifiedBy": {
+            "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2027-front-suspension-specifications.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "FS-BXR-ULT-D2",
+            "where": "Technical Specifications, PDF page 13, BOTTOMLESS TOKENS INSTALLED, keyed by travel in mm; merged-cell table read from the rendered page, same for 27.5\" and 29\""
+          }
         },
         "spacersMax": {
           "value": 6,
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2027-front-suspension-specifications.pdf",
           "retrieved": "2026-10-01",
           "quote": "BoXXer Ultimate FS-BXR-ULT-D2 ... BOTTOMLESS TOKENS ... MAX 6",
-          "where": "2027 Front Suspension Specifications p.13 Technical Specifications (Bottomless Tokens)"
+          "where": "2027 Front Suspension Specifications p.13 Technical Specifications (Bottomless Tokens)",
+          "verifiedBy": {
+            "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2027-front-suspension-specifications.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "FS-BXR-ULT-D2",
+            "where": "Technical Specifications, PDF page 13, BOTTOMLESS TOKENS MAX, keyed by travel in mm; merged-cell table read from the rendered page, same for 27.5\" and 29\""
+          }
         }
       }
     },
@@ -3754,11 +4372,17 @@
             "27.5\"",
             "29\""
           ],
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/fs-lyrk-ufa-e1",
           "retrieved": "2026-10-01",
           "quote": "Wheel size 27.5\", 29\"",
-          "where": "Model page, Specifications"
+          "where": "Model page, Specifications",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/fs-lyrk-ufa-e1",
+            "retrieved": "2027-01-01",
+            "quote": "Wheel size 27.5\", 29\"",
+            "where": "Service page, Specifications"
+          }
         },
         "stanchionMm": {
           "value": 35,
@@ -3790,11 +4414,17 @@
         },
         "springType": {
           "value": "LinearXL W/ButterCup (air)",
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/en/rockshox/models/fs-lyrk-ufa-e1",
           "retrieved": "2026-10-01",
           "quote": "Spring LinearXL W/ButterCup",
-          "where": "Model page, Specifications"
+          "where": "Model page, Specifications",
+          "verifiedBy": {
+            "url": "https://www.sram.com/en/service/models/fs-lyrk-ufa-e1",
+            "retrieved": "2027-01-01",
+            "quote": "Spring LinearXL W/ButterCup",
+            "where": "Service page, Specifications"
+          }
         },
         "volumeReducerAsPrinted": {
           "value": "0/3 Tokens, 0/4 Tokens, 1/5 Tokens",
@@ -3817,12 +4447,18 @@
             "160": 0,
             "170": 0
           },
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2027-front-suspension-specifications.pdf",
           "retrieved": "2026-10-01",
           "quote": "Lyrik Ultimate FS-LYRK-ULT-E1 ... 140: BOTTOMLESS TOKENS INSTALLED 1 MAX 5; 150-160: installed 0, max 4; 170: installed 0, max 3",
           "where": "2027 Front Suspension Specifications p.16 Technical Specifications (Bottomless Tokens)",
-          "note": "Per-travel values (same for 27.5\" B and 29\" B) read from the rendered table page; row cells are merged across travels."
+          "note": "Per-travel values (same for 27.5\" B and 29\" B) read from the rendered table page; row cells are merged across travels.",
+          "verifiedBy": {
+            "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2027-front-suspension-specifications.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "FS-LYRK-UFA-E1",
+            "where": "Technical Specifications, PDF page 16, BOTTOMLESS TOKENS INSTALLED, keyed by travel in mm; merged-cell table read from the rendered page, same for 27.5\" and 29\""
+          }
         },
         "spacersMax": {
           "value": {
@@ -3831,12 +4467,18 @@
             "160": 4,
             "170": 3
           },
-          "status": "single",
+          "status": "verified",
           "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2027-front-suspension-specifications.pdf",
           "retrieved": "2026-10-01",
           "quote": "Lyrik Ultimate FS-LYRK-ULT-E1 ... 140: BOTTOMLESS TOKENS INSTALLED 1 MAX 5; 150-160: installed 0, max 4; 170: installed 0, max 3",
           "where": "2027 Front Suspension Specifications p.16 Technical Specifications (Bottomless Tokens)",
-          "note": "Per-travel values (same for 27.5\" B and 29\" B) read from the rendered table page; row cells are merged across travels."
+          "note": "Per-travel values (same for 27.5\" B and 29\" B) read from the rendered table page; row cells are merged across travels.",
+          "verifiedBy": {
+            "url": "https://www.sram.com/globalassets/document-hierarchy/service-manuals/rockshox/front-suspension/2027-front-suspension-specifications.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "FS-LYRK-UFA-E1",
+            "where": "Technical Specifications, PDF page 16, BOTTOMLESS TOKENS MAX, keyed by travel in mm; merged-cell table read from the rendered page, same for 27.5\" and 29\""
+          }
         },
         "aboClicks": {
           "value": 8,

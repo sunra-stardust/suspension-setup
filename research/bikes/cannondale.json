@@ -1,0 +1,1637 @@
+{
+  "maker": "cannondale",
+  "models": [
+    {
+      "id": "cannondale-bad-habit-2026",
+      "name": "Cannondale Bad Habit",
+      "modelYears": [
+        2026
+      ],
+      "fields": {
+        "modelYear": {
+          "value": 2026,
+          "status": "single",
+          "url": "https://www.cannondale.com/en-us/owners-manuals/mountain",
+          "retrieved": "2027-01-01",
+          "quote": "Bad Habit (2026)",
+          "where": "Heading above the linked manual supplement 200668"
+        },
+        "rearTravelMm": {
+          "value": 155,
+          "status": "verified",
+          "url": "https://dorelrl.widen.net/s/pbnpk9v2zt/026_200668-rev1-cd-oms-bad-habit-_en",
+          "retrieved": "2027-01-01",
+          "quote": "Rear Travel 155mm",
+          "where": "table \"Specifications\", p. 8",
+          "verifiedBy": {
+            "url": "https://dorelrl.widen.net/s/pbnpk9v2zt/026_200668-rev1-cd-oms-bad-habit-_en",
+            "retrieved": "2027-01-01",
+            "quote": "Rear Travel 155mm",
+            "where": "Owner's Manual Supplement PDF, PDF page 10"
+          }
+        },
+        "forkTravelMm": {
+          "value": 160,
+          "status": "verified",
+          "url": "https://www.cannondale.com/en-eu/bikes/mountain/enduro/bad-habit/bad-habit-1-smu",
+          "retrieved": "2027-01-01",
+          "quote": "Fork RockShox Lyrik Ultimate, 160mm",
+          "where": "Specs > Frameset > Fork (Bad Habit 1; Bad Habit 2 also 160mm)",
+          "verifiedBy": {
+            "url": "https://www.cannondale.com/en/bikes/mountain/enduro/bad-habit/bad-habit-1",
+            "retrieved": "2027-01-01",
+            "quote": "RockShox Lyrik Ultimate, 160mm",
+            "where": "product page, Specs > Fork"
+          }
+        },
+        "wheelSize": {
+          "value": "MX",
+          "status": "verified",
+          "url": "https://dorelrl.widen.net/s/pbnpk9v2zt/026_200668-rev1-cd-oms-bad-habit-_en",
+          "retrieved": "2027-01-01",
+          "quote": "Wheel Size 29/27.5 29/27.5 29/27.5 29/27.5",
+          "where": "Geometry table, p. 9",
+          "note": "29 front / 27.5 rear on all sizes",
+          "verifiedBy": {
+            "url": "https://dorelrl.widen.net/s/pbnpk9v2zt/026_200668-rev1-cd-oms-bad-habit-_en",
+            "retrieved": "2027-01-01",
+            "quote": "Wheel Size 29/27.5 29/27.5 29/27.5 29/27.5",
+            "where": "Owner's Manual Supplement PDF, PDF page 11"
+          }
+        },
+        "sizes": {
+          "value": [
+            "SM",
+            "MD",
+            "LG",
+            "XL"
+          ],
+          "status": "verified",
+          "url": "https://dorelrl.widen.net/s/pbnpk9v2zt/026_200668-rev1-cd-oms-bad-habit-_en",
+          "retrieved": "2027-01-01",
+          "quote": "Size SM MD LG XL",
+          "where": "Geometry table",
+          "verifiedBy": {
+            "url": "https://dorelrl.widen.net/s/pbnpk9v2zt/026_200668-rev1-cd-oms-bad-habit-_en",
+            "retrieved": "2027-01-01",
+            "quote": "Size SM MD LG XL",
+            "where": "Owner's Manual Supplement PDF, PDF page 11"
+          }
+        },
+        "shockEyeToEyeMm": {
+          "value": 210,
+          "status": "verified",
+          "url": "https://dorelrl.widen.net/s/pbnpk9v2zt/026_200668-rev1-cd-oms-bad-habit-_en",
+          "retrieved": "2027-01-01",
+          "quote": "Rear Shock: Eye-to-Eye / Stroke / 210x55mm/Frame:M8x25, Yoke: N/A",
+          "where": "table \"Specifications\", p. 8",
+          "verifiedBy": {
+            "url": "https://dorelrl.widen.net/s/pbnpk9v2zt/026_200668-rev1-cd-oms-bad-habit-_en",
+            "retrieved": "2027-01-01",
+            "quote": "Rear Shock: Eye-to-Eye / Stroke / 210x55mm/Frame:M8x25, Yoke: N/A",
+            "where": "Owner's Manual Supplement PDF, PDF page 10"
+          }
+        },
+        "shockStrokeMm": {
+          "value": 55,
+          "status": "verified",
+          "url": "https://dorelrl.widen.net/s/pbnpk9v2zt/026_200668-rev1-cd-oms-bad-habit-_en",
+          "retrieved": "2027-01-01",
+          "quote": "Rear Shock: Eye-to-Eye / Stroke / 210x55mm/Frame:M8x25, Yoke: N/A",
+          "where": "table \"Specifications\", p. 8",
+          "verifiedBy": {
+            "url": "https://dorelrl.widen.net/s/pbnpk9v2zt/026_200668-rev1-cd-oms-bad-habit-_en",
+            "retrieved": "2027-01-01",
+            "quote": "Rear Shock: Eye-to-Eye / Stroke / 210x55mm/Frame:M8x25, Yoke: N/A",
+            "where": "Owner's Manual Supplement PDF, PDF page 10"
+          }
+        },
+        "shockMount": {
+          "value": null,
+          "status": "missing",
+          "note": "Mount type not named. The manual supplement only prints the hardware: \"Frame:M8x25, Yoke: N/A\"."
+        },
+        "stockForkBySpec": {
+          "value": {
+            "Bad Habit 1": "RockShox Lyrik Ultimate, 160mm",
+            "Bad Habit 2": "RockShox Lyrik Select +, 160mm"
+          },
+          "status": "verified",
+          "url": "https://www.cannondale.com/en-eu/bikes/mountain/enduro/bad-habit/bad-habit-1-smu",
+          "retrieved": "2027-01-01",
+          "quote": "Fork RockShox Lyrik Ultimate, 160mm",
+          "where": "Specs > Frameset > Fork; every build kit has its own page, see sources",
+          "sources": [
+            {
+              "spec": "Bad Habit 1",
+              "url": "https://www.cannondale.com/en-eu/bikes/mountain/enduro/bad-habit/bad-habit-1-smu",
+              "quote": "Fork RockShox Lyrik Ultimate, 160mm"
+            },
+            {
+              "spec": "Bad Habit 1",
+              "url": "https://www.cannondale.com/en-us/bikes/mountain/enduro/bad-habit/bad-habit-1",
+              "quote": "Fork RockShox Lyrik Ultimate, 160mm"
+            },
+            {
+              "spec": "Bad Habit 2",
+              "url": "https://www.cannondale.com/en-eu/bikes/mountain/enduro/bad-habit/bad-habit-2-smu",
+              "quote": "Fork RockShox Lyrik Select +, 160mm"
+            },
+            {
+              "spec": "Bad Habit 2",
+              "url": "https://www.cannondale.com/en-us/bikes/mountain/enduro/bad-habit/bad-habit-2",
+              "quote": "Fork RockShox Lyrik Select +, 160mm"
+            }
+          ],
+          "verifiedBy": {
+            "url": "https://www.cannondale.com/en/bikes/mountain/enduro/bad-habit/bad-habit-1",
+            "retrieved": "2027-01-01",
+            "quote": "Bad Habit 1: RockShox Lyrik Ultimate, 160mm | Bad Habit 2: RockShox Lyrik Select +, 160mm",
+            "where": "Bad Habit 1: product page, Specs > Fork; Model Code C2301GU | Bad Habit 2: product page, Specs > Fork; Model Code C2312GU"
+          }
+        },
+        "stockShockBySpec": {
+          "value": {
+            "Bad Habit 1": "RockShox Vivid Ultimate, custom Bad Habit tune, 210x55mm",
+            "Bad Habit 2": "RockShox Vivid Select +, custom Bad Habit tune, 210x55mm",
+            "Bad Habit Frameset": "RockShox Vivid Ultimate, custom Bad Habit tune, 210x55mm"
+          },
+          "status": "verified",
+          "url": "https://www.cannondale.com/en-eu/bikes/mountain/enduro/bad-habit/bad-habit-1-smu",
+          "retrieved": "2027-01-01",
+          "quote": "Rear Shock RockShox Vivid Ultimate, custom Bad Habit tune, 210x55mm",
+          "where": "Specs > Frameset > Rear Shock; every build kit has its own page, see sources",
+          "sources": [
+            {
+              "spec": "Bad Habit 1",
+              "url": "https://www.cannondale.com/en-eu/bikes/mountain/enduro/bad-habit/bad-habit-1-smu",
+              "quote": "Rear Shock RockShox Vivid Ultimate, custom Bad Habit tune, 210x55mm"
+            },
+            {
+              "spec": "Bad Habit 1",
+              "url": "https://www.cannondale.com/en-us/bikes/mountain/enduro/bad-habit/bad-habit-1",
+              "quote": "Rear Shock RockShox Vivid Ultimate, custom Bad Habit tune, 210x55mm"
+            },
+            {
+              "spec": "Bad Habit 2",
+              "url": "https://www.cannondale.com/en-eu/bikes/mountain/enduro/bad-habit/bad-habit-2-smu",
+              "quote": "Rear Shock RockShox Vivid Select +, custom Bad Habit tune, 210x55mm"
+            },
+            {
+              "spec": "Bad Habit 2",
+              "url": "https://www.cannondale.com/en-us/bikes/mountain/enduro/bad-habit/bad-habit-2",
+              "quote": "Rear Shock RockShox Vivid Select +, custom Bad Habit tune, 210x55mm"
+            },
+            {
+              "spec": "Bad Habit Frameset",
+              "url": "https://www.cannondale.com/en-eu/bikes/mountain/enduro/bad-habit/bad-habit-frameset",
+              "quote": "Rear Shock RockShox Vivid Ultimate, custom Bad Habit tune, 210x55mm"
+            }
+          ],
+          "verifiedBy": {
+            "url": "https://www.cannondale.com/en/bikes/mountain/enduro/bad-habit/bad-habit-1",
+            "retrieved": "2027-01-01",
+            "quote": "Bad Habit 1: RockShox Vivid Ultimate, custom Bad Habit tune, 210x55mm | Bad Habit 2: RockShox Vivid Select +, custom Bad Habit tune, 210x55mm | Bad Habit Frameset: RockShox Vivid Ultimate, custom Bad Habit tune, 210x55mm",
+            "where": "Bad Habit 1: product page, Specs > Rear Shock; Model Code C2301GU | Bad Habit 2: product page, Specs > Rear Shock; Model Code C2312GU | Bad Habit Frameset: product page, Specs > Rear Shock; Model Code C2302GU"
+          }
+        },
+        "sagPercent": {
+          "value": [
+            25,
+            30
+          ],
+          "status": "verified",
+          "url": "https://dorelrl.widen.net/s/pbnpk9v2zt/026_200668-rev1-cd-oms-bad-habit-_en",
+          "retrieved": "2027-01-01",
+          "quote": "Sag 25-30% (14-16.5mm)",
+          "where": "table \"Specifications\", p. 8",
+          "note": "Maker prints percent and mm: 14-16.5mm",
+          "verifiedBy": {
+            "url": "https://dorelrl.widen.net/s/pbnpk9v2zt/026_200668-rev1-cd-oms-bad-habit-_en",
+            "retrieved": "2027-01-01",
+            "quote": "Sag 25-30% (14-16.5mm)",
+            "where": "Owner's Manual Supplement PDF, PDF page 10"
+          }
+        },
+        "forkSagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "Not in the manual supplement, the product pages or the general Cannondale owner's manual (138690 Rev 2)."
+        },
+        "flipChip": {
+          "value": null,
+          "status": "missing",
+          "note": "No flip chip mentioned in the product pages or the manual supplement (absence not stated, so not entered as false)."
+        },
+        "setupGuideUrl": {
+          "value": null,
+          "status": "missing",
+          "note": "No model-specific setup guide linked on the owner's-manual page or the product pages; the manual supplement only refers to the shock manufacturer."
+        },
+        "manualUrl": {
+          "value": "https://dorelrl.widen.net/s/pbnpk9v2zt/026_200668-rev1-cd-oms-bad-habit-_en",
+          "status": "single",
+          "url": "https://dorelrl.widen.net/s/pbnpk9v2zt/026_200668-rev1-cd-oms-bad-habit-_en",
+          "retrieved": "2027-01-01",
+          "quote": "Bad Habit Owner’s Manual Supplement",
+          "where": "Cover; 200668 Rev1 (06/26)"
+        }
+      }
+    },
+    {
+      "id": "cannondale-moterra-carbon-2025",
+      "name": "Cannondale Moterra (Carbon: Moterra 1, Moterra 2)",
+      "modelYears": [
+        2025
+      ],
+      "fields": {
+        "modelYear": {
+          "value": 2025,
+          "status": "single",
+          "url": "https://www.cannondale.com/en-us/owners-manuals/electric",
+          "retrieved": "2027-01-01",
+          "quote": "Moterra Carbon (2025)",
+          "where": "Heading above the linked manual supplement 197433"
+        },
+        "rearTravelMm": {
+          "value": null,
+          "status": "conflict",
+          "candidates": [
+            {
+              "value": {
+                "SM": 150,
+                "MD": 150,
+                "LG": 155,
+                "XL": 155
+              },
+              "url": "https://dorelrl.widen.net/s/gnn9sdmvwp/025_197433-rev01-cd-oms-moterra-carbon_en",
+              "quote": "SM/MD: 150mm, LG/XL: 155mm"
+            },
+            {
+              "value": 150,
+              "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-neo/moterra-1",
+              "quote": "Moterra Carbon, 29\" wheels, 150mm travel"
+            }
+          ],
+          "issue": "https://github.com/sunra-stardust/suspension-setup/issues/30"
+        },
+        "forkTravelMm": {
+          "value": 160,
+          "status": "verified",
+          "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-neo/moterra-1",
+          "retrieved": "2027-01-01",
+          "quote": "Fox Float Factory 38, 160mm",
+          "where": "Specs > Frameset > Fork (Moterra 1; Moterra 2 also 160mm)",
+          "verifiedBy": {
+            "url": "https://www.cannondale.com/en/bikes/electric/e-mountain/moterra-neo/moterra-1/2025",
+            "retrieved": "2027-01-01",
+            "quote": "Fox Float Factory 38, 160mm, GripX2 Damper, Kashima coating, 15x110mm Kabolt thru-axle, tapered steerer, 44mm offset",
+            "where": "product page, Specs > Fork"
+          }
+        },
+        "wheelSize": {
+          "value": "29",
+          "status": "verified",
+          "url": "https://dorelrl.widen.net/s/gnn9sdmvwp/025_197433-rev01-cd-oms-moterra-carbon_en",
+          "retrieved": "2027-01-01",
+          "quote": "Wheel Size 29 29 29 29",
+          "where": "Geometry table, p. 31",
+          "verifiedBy": {
+            "url": "https://dorelrl.widen.net/s/gnn9sdmvwp/025_197433-rev01-cd-oms-moterra-carbon_en",
+            "retrieved": "2027-01-01",
+            "quote": "Wheel Size 29 29 29 29",
+            "where": "Owner's Manual Supplement PDF, PDF page 33"
+          }
+        },
+        "sizes": {
+          "value": [
+            "SM",
+            "MD",
+            "LG",
+            "XL"
+          ],
+          "status": "verified",
+          "url": "https://dorelrl.widen.net/s/gnn9sdmvwp/025_197433-rev01-cd-oms-moterra-carbon_en",
+          "retrieved": "2027-01-01",
+          "quote": "Size SM MD LG XL",
+          "where": "Geometry table",
+          "verifiedBy": {
+            "url": "https://dorelrl.widen.net/s/gnn9sdmvwp/025_197433-rev01-cd-oms-moterra-carbon_en",
+            "retrieved": "2027-01-01",
+            "quote": "Size SM MD LG XL",
+            "where": "Owner's Manual Supplement PDF, PDF page 33"
+          }
+        },
+        "shockEyeToEyeMm": {
+          "value": 230,
+          "status": "verified",
+          "url": "https://dorelrl.widen.net/s/gnn9sdmvwp/025_197433-rev01-cd-oms-moterra-carbon_en",
+          "retrieved": "2027-01-01",
+          "quote": "Rear Shock: Eye-to-Eye / Stroke / Bushing 230x62.5mm/FT:M8x25, RR: N/A",
+          "where": "table \"Frame Specifications\"",
+          "verifiedBy": {
+            "url": "https://dorelrl.widen.net/s/gnn9sdmvwp/025_197433-rev01-cd-oms-moterra-carbon_en",
+            "retrieved": "2027-01-01",
+            "quote": "Rear Shock: Eye-to-Eye / Stroke / Bushing 230x62.5mm/FT:M8x25, RR: N/A",
+            "where": "Owner's Manual Supplement PDF, PDF page 14"
+          }
+        },
+        "shockStrokeMm": {
+          "value": 62.5,
+          "status": "verified",
+          "url": "https://dorelrl.widen.net/s/gnn9sdmvwp/025_197433-rev01-cd-oms-moterra-carbon_en",
+          "retrieved": "2027-01-01",
+          "quote": "Rear Shock: Eye-to-Eye / Stroke / Bushing 230x62.5mm/FT:M8x25, RR: N/A",
+          "where": "table \"Frame Specifications\"",
+          "verifiedBy": {
+            "url": "https://dorelrl.widen.net/s/gnn9sdmvwp/025_197433-rev01-cd-oms-moterra-carbon_en",
+            "retrieved": "2027-01-01",
+            "quote": "Rear Shock: Eye-to-Eye / Stroke / Bushing 230x62.5mm/FT:M8x25, RR: N/A",
+            "where": "Owner's Manual Supplement PDF, PDF page 14"
+          }
+        },
+        "shockMount": {
+          "value": null,
+          "status": "missing",
+          "note": "Mount type not named. The manual supplement only prints the hardware: \"FT:M8x25, RR: N/A\"."
+        },
+        "stockForkBySpec": {
+          "value": {
+            "Moterra 1": "Fox Float Factory 38, 160mm, GripX2 Damper, Kashima coating, 15x110mm Kabolt thru-axle, tapered steerer, 44mm offset",
+            "Moterra 2": "RockShox ZEB Select, 160mm, Charger RC, DebonAir+, 15x110mm Maxle, 44mm offset"
+          },
+          "status": "verified",
+          "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-neo/moterra-1",
+          "retrieved": "2027-01-01",
+          "quote": "Fork Fox Float Factory 38, 160mm, GripX2 Damper, Kashima coating, 15x110mm Kabolt thru-axle, tapered steerer, 44mm offset",
+          "where": "Specs > Frameset > Fork; every build kit has its own page, see sources",
+          "sources": [
+            {
+              "spec": "Moterra 1",
+              "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-neo/moterra-1",
+              "quote": "Fork Fox Float Factory 38, 160mm, GripX2 Damper, Kashima coating, 15x110mm Kabolt thru-axle, tapered steerer, 44mm offset"
+            },
+            {
+              "spec": "Moterra 1",
+              "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-neo/moterra-1-smu",
+              "quote": "Fork Fox Float Factory 38, 160mm, GripX2 Damper, Kashima coating, 15x110mm Kabolt thru-axle, tapered steerer, 44mm offset"
+            },
+            {
+              "spec": "Moterra 2",
+              "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-neo/moterra-2-smu",
+              "quote": "Fork RockShox ZEB Select, 160mm, Charger RC, DebonAir+, 15x110mm Maxle, 44mm offset"
+            },
+            {
+              "spec": "Moterra 2",
+              "url": "https://www.cannondale.com/en-us/bikes/electric/e-mountain/moterra-neo/moterra-2",
+              "quote": "Fork RockShox ZEB Select, 160mm, Charger RC, DebonAir+, 15x110mm Maxle, 44mm offset"
+            }
+          ],
+          "verifiedBy": {
+            "url": "https://www.cannondale.com/en/bikes/electric/e-mountain/moterra-neo/moterra-1/2025",
+            "retrieved": "2027-01-01",
+            "quote": "Moterra 1: Fox Float Factory 38, 160mm, GripX2 Damper, Kashima coating, 15x110mm Kabolt thru-axle, tapered steerer, 44mm offset | Moterra 2: RockShox ZEB Select, 160mm, Charger RC, DebonAir+, 15x110mm Maxle, 44mm offset",
+            "where": "Moterra 1: product page, Specs > Fork; Model Code C65014U | Moterra 2: product page, Specs > Fork; Model Code C65024U"
+          }
+        },
+        "stockShockBySpec": {
+          "value": {
+            "Moterra 1 (C65014U)": "Fox Float X Factory, Kashima coating, 2 pos adj, EVOL LV, 230x62.5mm",
+            "Moterra 1 (C6501GU SMU)": "Fox Float X Factory, Kashima, 2 pos adj, EVOL LV, 230x62.5mm",
+            "Moterra 2": "RockShox Deluxe Select+, DebonAir+, 2-Pos mode adjust, adjustable rebound, 230x62.5mm"
+          },
+          "status": "verified",
+          "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-neo/moterra-1",
+          "retrieved": "2027-01-01",
+          "quote": "Rear Shock Fox Float X Factory, Kashima coating, 2 pos adj, EVOL LV, 230x62.5mm",
+          "where": "Specs > Frameset > Rear Shock; every build kit has its own page, see sources",
+          "sources": [
+            {
+              "spec": "Moterra 1 (C65014U)",
+              "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-neo/moterra-1",
+              "quote": "Rear Shock Fox Float X Factory, Kashima coating, 2 pos adj, EVOL LV, 230x62.5mm"
+            },
+            {
+              "spec": "Moterra 1 (C6501GU SMU)",
+              "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-neo/moterra-1-smu",
+              "quote": "Rear Shock Fox Float X Factory, Kashima, 2 pos adj, EVOL LV, 230x62.5mm"
+            },
+            {
+              "spec": "Moterra 2",
+              "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-neo/moterra-2-smu",
+              "quote": "Rear Shock RockShox Deluxe Select+, DebonAir+, 2-Pos mode adjust, adjustable rebound, 230x62.5mm"
+            },
+            {
+              "spec": "Moterra 2",
+              "url": "https://www.cannondale.com/en-us/bikes/electric/e-mountain/moterra-neo/moterra-2",
+              "quote": "Rear Shock RockShox Deluxe Select+, DebonAir+, 2-Pos mode adjust, adjustable rebound, 230x62.5mm"
+            }
+          ],
+          "note": "Both Moterra 1 listings name the same shock, worded slightly differently.",
+          "verifiedBy": {
+            "url": "https://www.cannondale.com/en/bikes/electric/e-mountain/moterra-neo/moterra-1/2025",
+            "retrieved": "2027-01-01",
+            "quote": "Moterra 1 (C65014U): Fox Float X Factory, Kashima coating, 2 pos adj, EVOL LV, 230x62.5mm | Moterra 1 (C6501GU SMU): Fox Float X Factory, Kashima, 2 pos adj, EVOL LV, 230x62.5mm | Moterra 2: RockShox Deluxe Select+, DebonAir+, 2-Pos mode adjust, adjustable rebound, 230x62.5mm",
+            "where": "Moterra 1 (C65014U): product page, Specs > Rear Shock; Model Code C65014U | Moterra 1 (C6501GU SMU): product page, Specs > Rear Shock; Model Code C6501GU SMU | Moterra 2: product page, Specs > Rear Shock; Model Code C65024U"
+          }
+        },
+        "sagPercent": {
+          "value": 30,
+          "status": "verified",
+          "url": "https://dorelrl.widen.net/s/gnn9sdmvwp/025_197433-rev01-cd-oms-moterra-carbon_en",
+          "retrieved": "2027-01-01",
+          "quote": "Sag 30% (17.3mm), LT: 30% (17.5mm)",
+          "where": "table \"Frame Specifications\"",
+          "note": "Maker prints percent and mm: 17.3mm (the printed mm are not exactly 30% of the 62.5 mm stroke)",
+          "verifiedBy": {
+            "url": "https://dorelrl.widen.net/s/gnn9sdmvwp/025_197433-rev01-cd-oms-moterra-carbon_en",
+            "retrieved": "2027-01-01",
+            "quote": "Sag 30% (17.3mm), LT: 30% (17.5mm)",
+            "where": "Owner's Manual Supplement PDF, PDF page 14"
+          }
+        },
+        "forkSagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "Not in the manual supplement, the product pages or the general Cannondale owner's manual (138690 Rev 2)."
+        },
+        "flipChip": {
+          "value": null,
+          "status": "missing",
+          "note": "No flip chip mentioned in the product pages or the manual supplement (absence not stated, so not entered as false)."
+        },
+        "setupGuideUrl": {
+          "value": null,
+          "status": "missing",
+          "note": "No model-specific setup guide linked on the owner's-manual page or the product pages; the manual supplement only refers to the shock manufacturer."
+        },
+        "driveUnit": {
+          "value": "Bosch Performance Line CX",
+          "status": "single",
+          "url": "https://dorelrl.widen.net/s/gnn9sdmvwp/025_197433-rev01-cd-oms-moterra-carbon_en",
+          "retrieved": "2027-01-01",
+          "quote": "Drive System Bosch Performance Line CX",
+          "where": "table \"Frame Specifications\""
+        },
+        "manualUrl": {
+          "value": "https://dorelrl.widen.net/s/gnn9sdmvwp/025_197433-rev01-cd-oms-moterra-carbon_en",
+          "status": "single",
+          "url": "https://dorelrl.widen.net/s/gnn9sdmvwp/025_197433-rev01-cd-oms-moterra-carbon_en",
+          "retrieved": "2027-01-01",
+          "quote": "Moterra Carbon Owner’s Manual Supplement",
+          "where": "Cover; 197433 Rev1 (05/25)"
+        }
+      }
+    },
+    {
+      "id": "cannondale-moterra-alloy-2025",
+      "name": "Cannondale Moterra (Alloy: Moterra 3, Moterra 4, Moterra 4+)",
+      "modelYears": [
+        2025
+      ],
+      "fields": {
+        "modelYear": {
+          "value": 2025,
+          "status": "single",
+          "url": "https://www.cannondale.com/en-us/owners-manuals/electric",
+          "retrieved": "2027-01-01",
+          "quote": "Moterra Alloy & EQ (2025)",
+          "where": "Heading above the linked manual supplement 198391",
+          "note": "The Moterra EQ (130mm product page / 125mm manual) is a different set-up and not part of this entry."
+        },
+        "rearTravelMm": {
+          "value": 150,
+          "status": "verified",
+          "url": "https://dorelrl.widen.net/s/knkrn88pxz/025_198391-rev0-cd-oms-moterra-alloy_en",
+          "retrieved": "2027-01-01",
+          "quote": "(Moterra 3 and 4 have 150mm rear travel)",
+          "where": "Rear rack notes, p. 28; Frame Specifications table: \"Rear Travel 150mm\"",
+          "verifiedBy": {
+            "url": "https://dorelrl.widen.net/s/knkrn88pxz/025_198391-rev0-cd-oms-moterra-alloy_en",
+            "retrieved": "2027-01-01",
+            "quote": "Rear Travel 150mm",
+            "where": "Owner's Manual Supplement PDF, PDF page 13"
+          }
+        },
+        "forkTravelMm": {
+          "value": 160,
+          "status": "verified",
+          "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-neo/moterra-3",
+          "retrieved": "2027-01-01",
+          "quote": "RockShox Psylo Silver RC, 160mm",
+          "where": "Specs > Frameset > Fork (Moterra 3)",
+          "note": "The Moterra 4 and 4+ pages print \"160mmm\" (typo); their text says \"150mm rear suspension, 160mm at the front\".",
+          "verifiedBy": {
+            "url": "https://www.cannondale.com/en/bikes/electric/e-mountain/moterra-neo/moterra-3",
+            "retrieved": "2027-01-01",
+            "quote": "RockShox Psylo Silver RC, 160mm, Motion Control, SoloAir, 15x110mm Maxle, tapered steerer, 44mm offset",
+            "where": "product page, Specs > Fork"
+          }
+        },
+        "wheelSize": {
+          "value": "29",
+          "status": "verified",
+          "url": "https://dorelrl.widen.net/s/knkrn88pxz/025_198391-rev0-cd-oms-moterra-alloy_en",
+          "retrieved": "2027-01-01",
+          "quote": "Wheel Size 29 29 29 29",
+          "where": "Geometry table, p. 30",
+          "verifiedBy": {
+            "url": "https://dorelrl.widen.net/s/knkrn88pxz/025_198391-rev0-cd-oms-moterra-alloy_en",
+            "retrieved": "2027-01-01",
+            "quote": "Wheel Size 29 29 29 29",
+            "where": "Owner's Manual Supplement PDF, PDF page 32"
+          }
+        },
+        "sizes": {
+          "value": [
+            "SM",
+            "MD",
+            "LG",
+            "XL"
+          ],
+          "status": "verified",
+          "url": "https://dorelrl.widen.net/s/knkrn88pxz/025_198391-rev0-cd-oms-moterra-alloy_en",
+          "retrieved": "2027-01-01",
+          "quote": "Size SM MD LG XL",
+          "where": "Geometry table",
+          "verifiedBy": {
+            "url": "https://dorelrl.widen.net/s/knkrn88pxz/025_198391-rev0-cd-oms-moterra-alloy_en",
+            "retrieved": "2027-01-01",
+            "quote": "Size SM MD LG XL",
+            "where": "Owner's Manual Supplement PDF, PDF page 32"
+          }
+        },
+        "shockEyeToEyeMm": {
+          "value": 230,
+          "status": "verified",
+          "url": "https://dorelrl.widen.net/s/knkrn88pxz/025_198391-rev0-cd-oms-moterra-alloy_en",
+          "retrieved": "2027-01-01",
+          "quote": "Rear Shock: Eye-to-Eye / Stroke / Bushing 230x62.5mm/FT:M8x25, RR: N/A",
+          "where": "table \"Frame Specifications\"",
+          "verifiedBy": {
+            "url": "https://dorelrl.widen.net/s/knkrn88pxz/025_198391-rev0-cd-oms-moterra-alloy_en",
+            "retrieved": "2027-01-01",
+            "quote": "Rear Shock: Eye-to-Eye / Stroke / Bushing 230x62.5mm/FT:M8x25, RR: N/A",
+            "where": "Owner's Manual Supplement PDF, PDF page 13"
+          }
+        },
+        "shockStrokeMm": {
+          "value": 62.5,
+          "status": "verified",
+          "url": "https://dorelrl.widen.net/s/knkrn88pxz/025_198391-rev0-cd-oms-moterra-alloy_en",
+          "retrieved": "2027-01-01",
+          "quote": "Rear Shock: Eye-to-Eye / Stroke / Bushing 230x62.5mm/FT:M8x25, RR: N/A",
+          "where": "table \"Frame Specifications\"",
+          "verifiedBy": {
+            "url": "https://dorelrl.widen.net/s/knkrn88pxz/025_198391-rev0-cd-oms-moterra-alloy_en",
+            "retrieved": "2027-01-01",
+            "quote": "Rear Shock: Eye-to-Eye / Stroke / Bushing 230x62.5mm/FT:M8x25, RR: N/A",
+            "where": "Owner's Manual Supplement PDF, PDF page 13"
+          }
+        },
+        "shockMount": {
+          "value": null,
+          "status": "missing",
+          "note": "Mount type not named. The manual supplement only prints the hardware: \"FT:M8x25, RR: N/A\"."
+        },
+        "stockForkBySpec": {
+          "value": {
+            "Moterra 3": "RockShox Psylo Silver RC, 160mm, Motion Control, SoloAir, 15x110mm Maxle, tapered steerer, 44mm offset",
+            "Moterra 4": "SR Suntour Zeron 36-X Boost, 160mmm, EQ Air, compression & rebound adjust, 15x110mm thru-axle, tapered steerer, 44mm offset",
+            "Moterra 4+": "SR Suntour Zeron 36-X Boost, 160mmm, EQ Air, compression & rebound adjust, 15x110mm thru-axle, tapered steerer, 44mm offset"
+          },
+          "status": "verified",
+          "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-neo/moterra-3",
+          "retrieved": "2027-01-01",
+          "quote": "Fork RockShox Psylo Silver RC, 160mm, Motion Control, SoloAir, 15x110mm Maxle, tapered steerer, 44mm offset",
+          "where": "Specs > Frameset > Fork; every build kit has its own page, see sources",
+          "sources": [
+            {
+              "spec": "Moterra 3",
+              "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-neo/moterra-3",
+              "quote": "Fork RockShox Psylo Silver RC, 160mm, Motion Control, SoloAir, 15x110mm Maxle, tapered steerer, 44mm offset"
+            },
+            {
+              "spec": "Moterra 3",
+              "url": "https://www.cannondale.com/en-us/bikes/electric/e-mountain/moterra-neo/moterra-3-smu",
+              "quote": "Fork RockShox Psylo Silver RC, 160mm, Motion Control, SoloAir, 15x110mm Maxle, tapered steerer, 44mm offset"
+            },
+            {
+              "spec": "Moterra 4",
+              "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-neo/moterra-4",
+              "quote": "Fork SR Suntour Zeron 36-X Boost, 160mmm, EQ Air, compression & rebound adjust, 15x110mm thru-axle, tapered steerer, 44mm offset"
+            },
+            {
+              "spec": "Moterra 4+",
+              "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-neo/moterra-4-plus",
+              "quote": "Fork SR Suntour Zeron 36-X Boost, 160mmm, EQ Air, compression & rebound adjust, 15x110mm thru-axle, tapered steerer, 44mm offset"
+            }
+          ],
+          "note": "\"160mmm\" as printed.",
+          "verifiedBy": {
+            "url": "https://www.cannondale.com/en/bikes/electric/e-mountain/moterra-neo/moterra-3",
+            "retrieved": "2027-01-01",
+            "quote": "Moterra 3: RockShox Psylo Silver RC, 160mm, Motion Control, SoloAir, 15x110mm Maxle, tapered steerer, 44mm offset | Moterra 4: SR Suntour Zeron 36-X Boost, 160mmm, EQ Air, compression & rebound adjust, 15x110mm thru-axle, tapered steerer, 44mm offset | Moterra 4+: SR Suntour Zeron 36-X Boost, 160mmm, EQ Air, compression & rebound adjust, 15x110mm thru-axle, tapered steerer, 44mm offset",
+            "where": "Moterra 3: product page, Specs > Fork; Model Code C65194U | Moterra 4: product page, Specs > Fork; Model Code C65214U | Moterra 4+: product page, Specs > Fork; Model Code C6550GU"
+          }
+        },
+        "stockShockBySpec": {
+          "value": {
+            "Moterra 3": "RockShox Deluxe Select, DebonAir+, adjustable rebound, 230x62.5mm",
+            "Moterra 4": "RockShox Deluxe Select, DebonAir+, adjustable rebound, 230x62.5mm",
+            "Moterra 4+": "RockShox Deluxe Select, DebonAir+, adjustable rebound, 230x62.5mm"
+          },
+          "status": "verified",
+          "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-neo/moterra-3",
+          "retrieved": "2027-01-01",
+          "quote": "Rear Shock RockShox Deluxe Select, DebonAir+, adjustable rebound, 230x62.5mm",
+          "where": "Specs > Frameset > Rear Shock; every build kit has its own page, see sources",
+          "sources": [
+            {
+              "spec": "Moterra 3",
+              "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-neo/moterra-3",
+              "quote": "Rear Shock RockShox Deluxe Select, DebonAir+, adjustable rebound, 230x62.5mm"
+            },
+            {
+              "spec": "Moterra 3",
+              "url": "https://www.cannondale.com/en-us/bikes/electric/e-mountain/moterra-neo/moterra-3-smu",
+              "quote": "Rear Shock RockShox Deluxe Select, DebonAir+, adjustable rebound, 230x62.5mm"
+            },
+            {
+              "spec": "Moterra 4",
+              "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-neo/moterra-4",
+              "quote": "Rear Shock RockShox Deluxe Select, DebonAir+, adjustable rebound, 230x62.5mm"
+            },
+            {
+              "spec": "Moterra 4+",
+              "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-neo/moterra-4-plus",
+              "quote": "Rear Shock RockShox Deluxe Select, DebonAir+, adjustable rebound, 230x62.5mm"
+            }
+          ],
+          "verifiedBy": {
+            "url": "https://www.cannondale.com/en/bikes/electric/e-mountain/moterra-neo/moterra-3",
+            "retrieved": "2027-01-01",
+            "quote": "Moterra 3: RockShox Deluxe Select, DebonAir+, adjustable rebound, 230x62.5mm | Moterra 4: RockShox Deluxe Select, DebonAir+, adjustable rebound, 230x62.5mm | Moterra 4+: RockShox Deluxe Select, DebonAir+, adjustable rebound, 230x62.5mm",
+            "where": "Moterra 3: product page, Specs > Rear Shock; Model Code C65194U | Moterra 4: product page, Specs > Rear Shock; Model Code C65214U | Moterra 4+: product page, Specs > Rear Shock; Model Code C6550GU"
+          }
+        },
+        "sagPercent": {
+          "value": 30,
+          "status": "verified",
+          "url": "https://dorelrl.widen.net/s/knkrn88pxz/025_198391-rev0-cd-oms-moterra-alloy_en",
+          "retrieved": "2027-01-01",
+          "quote": "Sag 30% (18.75mm)",
+          "where": "table \"Frame Specifications\"",
+          "note": "Maker prints percent and mm: 18.75mm",
+          "verifiedBy": {
+            "url": "https://dorelrl.widen.net/s/knkrn88pxz/025_198391-rev0-cd-oms-moterra-alloy_en",
+            "retrieved": "2027-01-01",
+            "quote": "Sag 30% (18.75mm)",
+            "where": "Owner's Manual Supplement PDF, PDF page 13"
+          }
+        },
+        "forkSagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "Not in the manual supplement, the product pages or the general Cannondale owner's manual (138690 Rev 2)."
+        },
+        "flipChip": {
+          "value": null,
+          "status": "missing",
+          "note": "No flip chip mentioned in the product pages or the manual supplement (absence not stated, so not entered as false)."
+        },
+        "setupGuideUrl": {
+          "value": null,
+          "status": "missing",
+          "note": "No model-specific setup guide linked on the owner's-manual page or the product pages; the manual supplement only refers to the shock manufacturer."
+        },
+        "driveUnit": {
+          "value": "Bosch Performance Line CX",
+          "status": "single",
+          "url": "https://dorelrl.widen.net/s/knkrn88pxz/025_198391-rev0-cd-oms-moterra-alloy_en",
+          "retrieved": "2027-01-01",
+          "quote": "Drive System Bosch Performance Line CX",
+          "where": "table \"Frame Specifications\""
+        },
+        "manualUrl": {
+          "value": "https://dorelrl.widen.net/s/knkrn88pxz/025_198391-rev0-cd-oms-moterra-alloy_en",
+          "status": "single",
+          "url": "https://dorelrl.widen.net/s/knkrn88pxz/025_198391-rev0-cd-oms-moterra-alloy_en",
+          "retrieved": "2027-01-01",
+          "quote": "Moterra Alloy Owner’s Manual Supplement",
+          "where": "Cover; 198391 Rev0 (07/25)"
+        }
+      }
+    },
+    {
+      "id": "cannondale-moterra-lt-2025",
+      "name": "Cannondale Moterra LT",
+      "modelYears": [
+        2025
+      ],
+      "fields": {
+        "modelYear": {
+          "value": 2025,
+          "status": "single",
+          "url": "https://www.cannondale.com/en-us/owners-manuals/electric",
+          "retrieved": "2027-01-01",
+          "quote": "Moterra Carbon (2025)",
+          "where": "Heading above the linked manual supplement 197433, which covers Moterra and Moterra LT"
+        },
+        "rearTravelMm": {
+          "value": null,
+          "status": "conflict",
+          "candidates": [
+            {
+              "value": {
+                "SM": 160,
+                "MD": 160,
+                "LG": 165,
+                "XL": 165
+              },
+              "url": "https://dorelrl.widen.net/s/gnn9sdmvwp/025_197433-rev01-cd-oms-moterra-carbon_en",
+              "quote": "LT: SM/MD: 160mm, LG/XL:165mm"
+            },
+            {
+              "value": 165,
+              "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-neo-lt/moterra-lt-1",
+              "quote": "Moterra LT Carbon, 27.5\" rear wheel, 29\" front wheel, 165mm travel"
+            }
+          ],
+          "issue": "https://github.com/sunra-stardust/suspension-setup/issues/30"
+        },
+        "forkTravelMm": {
+          "value": 170,
+          "status": "verified",
+          "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-neo-lt/moterra-lt-1",
+          "retrieved": "2027-01-01",
+          "quote": "Fox Float Performance 38, 170mm",
+          "where": "Specs > Frameset > Fork",
+          "verifiedBy": {
+            "url": "https://www.cannondale.com/en/bikes/electric/e-mountain/moterra-neo-lt/moterra-lt-1",
+            "retrieved": "2027-01-01",
+            "quote": "Fox Float Performance 38, 170mm, Grip Damper 3Pos, 15x110mm Kabolt thru-axle, tapered steerer, 44mm offset",
+            "where": "product page, Specs > Fork"
+          }
+        },
+        "wheelSize": {
+          "value": "MX",
+          "status": "verified",
+          "url": "https://dorelrl.widen.net/s/gnn9sdmvwp/025_197433-rev01-cd-oms-moterra-carbon_en",
+          "retrieved": "2027-01-01",
+          "quote": "Wheel Size (front/rear) 29/27.5 29/27.5 29/27.5 29/27.5",
+          "where": "table \"Geometry - LT\"",
+          "note": "29 front / 27.5 rear on all sizes",
+          "verifiedBy": {
+            "url": "https://dorelrl.widen.net/s/gnn9sdmvwp/025_197433-rev01-cd-oms-moterra-carbon_en",
+            "retrieved": "2027-01-01",
+            "quote": "Wheel Size (front/rear) 29/27.5 29/27.5 29/27.5 29/27.5",
+            "where": "Owner's Manual Supplement PDF, PDF page 34"
+          }
+        },
+        "sizes": {
+          "value": [
+            "SM",
+            "MD",
+            "LG",
+            "XL"
+          ],
+          "status": "verified",
+          "url": "https://dorelrl.widen.net/s/gnn9sdmvwp/025_197433-rev01-cd-oms-moterra-carbon_en",
+          "retrieved": "2027-01-01",
+          "quote": "Size SM MD LG XL Wheel Size (front/rear)",
+          "where": "table \"Geometry - LT\"",
+          "verifiedBy": {
+            "url": "https://dorelrl.widen.net/s/gnn9sdmvwp/025_197433-rev01-cd-oms-moterra-carbon_en",
+            "retrieved": "2027-01-01",
+            "quote": "Size SM MD LG XL",
+            "where": "Owner's Manual Supplement PDF, PDF page 34"
+          }
+        },
+        "shockEyeToEyeMm": {
+          "value": 230,
+          "status": "verified",
+          "url": "https://dorelrl.widen.net/s/gnn9sdmvwp/025_197433-rev01-cd-oms-moterra-carbon_en",
+          "retrieved": "2027-01-01",
+          "quote": "LT:230x65mm/FT: M8x25 RR: N/A",
+          "where": "table \"Frame Specifications\", Rear Shock",
+          "verifiedBy": {
+            "url": "https://dorelrl.widen.net/s/gnn9sdmvwp/025_197433-rev01-cd-oms-moterra-carbon_en",
+            "retrieved": "2027-01-01",
+            "quote": "LT:230x65mm/FT: M8x25 RR: N/A",
+            "where": "Owner's Manual Supplement PDF, PDF page 14"
+          }
+        },
+        "shockStrokeMm": {
+          "value": 65,
+          "status": "verified",
+          "url": "https://dorelrl.widen.net/s/gnn9sdmvwp/025_197433-rev01-cd-oms-moterra-carbon_en",
+          "retrieved": "2027-01-01",
+          "quote": "LT:230x65mm/FT: M8x25 RR: N/A",
+          "where": "table \"Frame Specifications\", Rear Shock",
+          "verifiedBy": {
+            "url": "https://dorelrl.widen.net/s/gnn9sdmvwp/025_197433-rev01-cd-oms-moterra-carbon_en",
+            "retrieved": "2027-01-01",
+            "quote": "LT:230x65mm/FT: M8x25 RR: N/A",
+            "where": "Owner's Manual Supplement PDF, PDF page 14"
+          }
+        },
+        "shockMount": {
+          "value": null,
+          "status": "missing",
+          "note": "Mount type not named. The manual supplement only prints the hardware: \"FT: M8x25 RR: N/A\"."
+        },
+        "stockForkBySpec": {
+          "value": {
+            "Moterra LT 1": "Fox Float Performance 38, 170mm, Grip Damper 3Pos, 15x110mm Kabolt thru-axle, tapered steerer, 44mm offset"
+          },
+          "status": "verified",
+          "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-neo-lt/moterra-lt-1",
+          "retrieved": "2027-01-01",
+          "quote": "Fork Fox Float Performance 38, 170mm, Grip Damper 3Pos, 15x110mm Kabolt thru-axle, tapered steerer, 44mm offset",
+          "where": "Specs > Frameset > Fork; every build kit has its own page, see sources",
+          "sources": [
+            {
+              "spec": "Moterra LT 1",
+              "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-neo-lt/moterra-lt-1",
+              "quote": "Fork Fox Float Performance 38, 170mm, Grip Damper 3Pos, 15x110mm Kabolt thru-axle, tapered steerer, 44mm offset"
+            },
+            {
+              "spec": "Moterra LT 1",
+              "url": "https://www.cannondale.com/en-us/bikes/electric/e-mountain/moterra-neo-lt/moterra-lt-1-c65144u",
+              "quote": "Fork Fox Float Performance 38, 170mm, Grip Damper 3Pos, 15x110mm Kabolt thru-axle, tapered steerer, 44mm offset"
+            }
+          ],
+          "verifiedBy": {
+            "url": "https://www.cannondale.com/en/bikes/electric/e-mountain/moterra-neo-lt/moterra-lt-1",
+            "retrieved": "2027-01-01",
+            "quote": "Moterra LT 1: Fox Float Performance 38, 170mm, Grip Damper 3Pos, 15x110mm Kabolt thru-axle, tapered steerer, 44mm offset",
+            "where": "Moterra LT 1: product page, Specs > Fork; Model Code C65134U"
+          }
+        },
+        "stockShockBySpec": {
+          "value": {
+            "Moterra LT 1": "Fox DHX Performance, Coil, 2 pos adj, 230x65mm"
+          },
+          "status": "verified",
+          "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-neo-lt/moterra-lt-1",
+          "retrieved": "2027-01-01",
+          "quote": "Rear Shock Fox DHX Performance, Coil, 2 pos adj, 230x65mm",
+          "where": "Specs > Frameset > Rear Shock; every build kit has its own page, see sources",
+          "sources": [
+            {
+              "spec": "Moterra LT 1",
+              "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-neo-lt/moterra-lt-1",
+              "quote": "Rear Shock Fox DHX Performance, Coil, 2 pos adj, 230x65mm"
+            },
+            {
+              "spec": "Moterra LT 1",
+              "url": "https://www.cannondale.com/en-us/bikes/electric/e-mountain/moterra-neo-lt/moterra-lt-1-c65144u",
+              "quote": "Rear Shock Fox DHX Performance, Coil, 2 pos adj, 230x65mm"
+            }
+          ],
+          "verifiedBy": {
+            "url": "https://www.cannondale.com/en/bikes/electric/e-mountain/moterra-neo-lt/moterra-lt-1",
+            "retrieved": "2027-01-01",
+            "quote": "Moterra LT 1: Fox DHX Performance, Coil, 2 pos adj, 230x65mm",
+            "where": "Moterra LT 1: product page, Specs > Rear Shock; Model Code C65134U"
+          }
+        },
+        "shockSpringType": {
+          "value": "coil",
+          "status": "single",
+          "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-neo-lt/moterra-lt-1",
+          "retrieved": "2027-01-01",
+          "quote": "Fox DHX Performance, Coil, 2 pos adj, 230x65mm",
+          "where": "Specs > Frameset > Rear Shock"
+        },
+        "springRateBySize": {
+          "value": null,
+          "status": "missing",
+          "note": "The bike has a coil shock, but neither the Moterra LT 1 product pages (EU, US) nor manual supplement 197433 give a spring rate."
+        },
+        "sagPercent": {
+          "value": 30,
+          "status": "verified",
+          "url": "https://dorelrl.widen.net/s/gnn9sdmvwp/025_197433-rev01-cd-oms-moterra-carbon_en",
+          "retrieved": "2027-01-01",
+          "quote": "LT: 30% (17.5mm)",
+          "where": "table \"Frame Specifications\", Sag",
+          "note": "Maker prints percent and mm: 17.5mm (not exactly 30% of the 65 mm stroke)",
+          "verifiedBy": {
+            "url": "https://dorelrl.widen.net/s/gnn9sdmvwp/025_197433-rev01-cd-oms-moterra-carbon_en",
+            "retrieved": "2027-01-01",
+            "quote": "LT: 30% (17.5mm)",
+            "where": "Owner's Manual Supplement PDF, PDF page 14"
+          }
+        },
+        "forkSagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "Not in the manual supplement, the product pages or the general Cannondale owner's manual (138690 Rev 2)."
+        },
+        "flipChip": {
+          "value": null,
+          "status": "missing",
+          "note": "No flip chip mentioned in the product pages or the manual supplement (absence not stated, so not entered as false)."
+        },
+        "setupGuideUrl": {
+          "value": null,
+          "status": "missing",
+          "note": "No model-specific setup guide linked on the owner's-manual page or the product pages; the manual supplement only refers to the shock manufacturer."
+        },
+        "driveUnit": {
+          "value": "Bosch Performance Line CX",
+          "status": "single",
+          "url": "https://dorelrl.widen.net/s/gnn9sdmvwp/025_197433-rev01-cd-oms-moterra-carbon_en",
+          "retrieved": "2027-01-01",
+          "quote": "Drive System Bosch Performance Line CX",
+          "where": "table \"Frame Specifications\""
+        },
+        "manualUrl": {
+          "value": "https://dorelrl.widen.net/s/gnn9sdmvwp/025_197433-rev01-cd-oms-moterra-carbon_en",
+          "status": "single",
+          "url": "https://dorelrl.widen.net/s/gnn9sdmvwp/025_197433-rev01-cd-oms-moterra-carbon_en",
+          "retrieved": "2027-01-01",
+          "quote": "Moterra Carbon Owner’s Manual Supplement",
+          "where": "Cover; 197433 Rev1 (05/25); also covers the LT"
+        }
+      }
+    },
+    {
+      "id": "cannondale-moterra-sl-2024",
+      "name": "Cannondale Moterra SL",
+      "modelYears": [
+        2024
+      ],
+      "fields": {
+        "modelYear": {
+          "value": 2024,
+          "status": "single",
+          "url": "https://www.cannondale.com/en-us/owners-manuals/electric",
+          "retrieved": "2027-01-01",
+          "quote": "Moterra SL (2024)",
+          "where": "Heading above the linked manual supplement 193335",
+          "note": "The newer listings C65195U and C65165U (Grip X2 fork) carry no printed model year; no separate newer manual is linked."
+        },
+        "rearTravelMm": {
+          "value": 150,
+          "status": "verified",
+          "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-sl/moterra-sl-1-c65195u",
+          "retrieved": "2027-01-01",
+          "quote": "Moterra SL Carbon, 150mm travel",
+          "where": "Specs > Frameset > Frame (same on all SL pages); manual supplement gives no rear travel",
+          "verifiedBy": {
+            "url": "https://www.cannondale.com/en/bikes/electric/e-mountain/moterra-sl/moterra-sl-1/2024",
+            "retrieved": "2027-01-01",
+            "quote": "Moterra SL Carbon, 150mm travel, Proportional Response Tuned Suspension, FlexPivot Chainstay, direct mount internal battery, engineered plastic skid plate, 55mm chainline, internal cable routing, 29” FlipChip, 148x12mm Maxle thru-axle, UDH hanger, 200mm native post mount brake, angle adjust headset",
+            "where": "product page, Specs > Frame"
+          }
+        },
+        "forkTravelMm": {
+          "value": 160,
+          "status": "verified",
+          "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-sl/moterra-sl-1-c65195u",
+          "retrieved": "2027-01-01",
+          "quote": "Fox Float Factory 36, 160mm travel",
+          "where": "Specs > Frameset > Fork (all builds 160mm)",
+          "verifiedBy": {
+            "url": "https://www.cannondale.com/en/bikes/electric/e-mountain/moterra-sl/moterra-sl-1/2024",
+            "retrieved": "2027-01-01",
+            "quote": "Fox Float Factory 36, 160mm travel, Grip2 Damper, Kashima coating, 15x110mm Kabolt thru-axle, tapered steerer, 44mm offset",
+            "where": "product page, Specs > Fork"
+          }
+        },
+        "wheelSize": {
+          "value": "MX",
+          "status": "verified",
+          "url": "https://dorelrl.widen.net/s/czzf8pkrnz/024_193335-rev0-cd-oms-moterra-sl-_en",
+          "retrieved": "2027-01-01",
+          "quote": "Wheel Size 29/27.5 29/27.5 29/27.5 29/27.5",
+          "where": "Geometry table",
+          "note": "29 front / 27.5 rear as delivered (tyre specs of all pages: rear 27.5x2.4); 29/29 possible with the flip chip. The older listings (C65104U, C65204U, C65054U) print \"Wheel Size 29\" despite the 27.5 rear tyre.",
+          "verifiedBy": {
+            "url": "https://dorelrl.widen.net/s/czzf8pkrnz/024_193335-rev0-cd-oms-moterra-sl-_en",
+            "retrieved": "2027-01-01",
+            "quote": "Wheel Size 29/27.5 29/27.5 29/27.5 29/27.5",
+            "where": "Owner's Manual Supplement PDF, PDF page 35"
+          }
+        },
+        "sizes": {
+          "value": [
+            "SM",
+            "MD",
+            "LG",
+            "XL"
+          ],
+          "status": "verified",
+          "url": "https://dorelrl.widen.net/s/czzf8pkrnz/024_193335-rev0-cd-oms-moterra-sl-_en",
+          "retrieved": "2027-01-01",
+          "quote": "Size SM MD LG XL",
+          "where": "Geometry table",
+          "verifiedBy": {
+            "url": "https://dorelrl.widen.net/s/czzf8pkrnz/024_193335-rev0-cd-oms-moterra-sl-_en",
+            "retrieved": "2027-01-01",
+            "quote": "Size SM MD LG XL",
+            "where": "Owner's Manual Supplement PDF, PDF page 35"
+          }
+        },
+        "shockEyeToEyeMm": {
+          "value": 210,
+          "status": "verified",
+          "url": "https://dorelrl.widen.net/s/czzf8pkrnz/024_193335-rev0-cd-oms-moterra-sl-_en",
+          "retrieved": "2027-01-01",
+          "quote": "Rear Shock: 210x55mm / FT: M8x20 RR: N/A Eye-to-Eye / Stroke / Bushing Width",
+          "where": "table \"Frame Specifications\", p. 13",
+          "verifiedBy": {
+            "url": "https://dorelrl.widen.net/s/czzf8pkrnz/024_193335-rev0-cd-oms-moterra-sl-_en",
+            "retrieved": "2027-01-01",
+            "quote": "210x55mm / FT: M8x20 RR: N/A",
+            "where": "Owner's Manual Supplement PDF, PDF page 15"
+          }
+        },
+        "shockStrokeMm": {
+          "value": 55,
+          "status": "verified",
+          "url": "https://dorelrl.widen.net/s/czzf8pkrnz/024_193335-rev0-cd-oms-moterra-sl-_en",
+          "retrieved": "2027-01-01",
+          "quote": "Rear Shock: 210x55mm / FT: M8x20 RR: N/A Eye-to-Eye / Stroke / Bushing Width",
+          "where": "table \"Frame Specifications\", p. 13",
+          "verifiedBy": {
+            "url": "https://dorelrl.widen.net/s/czzf8pkrnz/024_193335-rev0-cd-oms-moterra-sl-_en",
+            "retrieved": "2027-01-01",
+            "quote": "210x55mm / FT: M8x20 RR: N/A",
+            "where": "Owner's Manual Supplement PDF, PDF page 15"
+          }
+        },
+        "shockMount": {
+          "value": null,
+          "status": "missing",
+          "note": "Mount type not named. The manual supplement only prints the hardware: \"FT: M8x20 RR: N/A\"."
+        },
+        "stockForkBySpec": {
+          "value": {
+            "Moterra SL 1 (C65195U)": "Fox Float Factory 36, 160mm travel, Grip X2 Damper, Kashima coating, 15x110mm Kabolt thru-axle, tapered steerer, 44mm offset",
+            "Moterra SL 1 (C65104U)": "Fox Float Factory 36, 160mm travel, Grip2 Damper, Kashima coating, 15x110mm Kabolt thru-axle, tapered steerer, 44mm offset",
+            "Moterra SL 2 (C65204U)": "Fox Performance 36, 160mm travel, Grip Damper, 3-position adjust, 15x110mm Kabolt thru-axle, tapered steerer, 44mm offset",
+            "Moterra SL LAB71 (C65165U)": "Fox Float Factory 36, 160mm travel, Grip X2 Damper, Kashima coating, 15x110mm Kabolt thru-axle, tapered steerer, 44mm offset",
+            "Moterra SL LAB71 (C65054U)": "Fox Float Factory 36, 160mm travel, Grip2 Damper, Kashima coating, 15x110mm Kabolt thru-axle, tapered steerer, 44mm offset"
+          },
+          "status": "verified",
+          "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-sl/moterra-sl-1-c65195u",
+          "retrieved": "2027-01-01",
+          "quote": "Fork Fox Float Factory 36, 160mm travel, Grip X2 Damper, Kashima coating, 15x110mm Kabolt thru-axle, tapered steerer, 44mm offset",
+          "where": "Specs > Frameset > Fork; every build kit has its own page, see sources",
+          "sources": [
+            {
+              "spec": "Moterra SL 1 (C65195U)",
+              "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-sl/moterra-sl-1-c65195u",
+              "quote": "Fork Fox Float Factory 36, 160mm travel, Grip X2 Damper, Kashima coating, 15x110mm Kabolt thru-axle, tapered steerer, 44mm offset"
+            },
+            {
+              "spec": "Moterra SL 1 (C65104U)",
+              "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-sl/moterra-sl-1",
+              "quote": "Fork Fox Float Factory 36, 160mm travel, Grip2 Damper, Kashima coating, 15x110mm Kabolt thru-axle, tapered steerer, 44mm offset"
+            },
+            {
+              "spec": "Moterra SL 2 (C65204U)",
+              "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-sl/moterra-sl-2",
+              "quote": "Fork Fox Performance 36, 160mm travel, Grip Damper, 3-position adjust, 15x110mm Kabolt thru-axle, tapered steerer, 44mm offset"
+            },
+            {
+              "spec": "Moterra SL LAB71 (C65165U)",
+              "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-sl/moterra-sl-lab71-c65165u",
+              "quote": "Fork Fox Float Factory 36, 160mm travel, Grip X2 Damper, Kashima coating, 15x110mm Kabolt thru-axle, tapered steerer, 44mm offset"
+            },
+            {
+              "spec": "Moterra SL LAB71 (C65054U)",
+              "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-sl/moterra-sl-lab71",
+              "quote": "Fork Fox Float Factory 36, 160mm travel, Grip2 Damper, Kashima coating, 15x110mm Kabolt thru-axle, tapered steerer, 44mm offset"
+            }
+          ],
+          "verifiedBy": {
+            "url": "https://www.cannondale.com/en/bikes/electric/e-mountain/moterra-sl/moterra-sl-1-c65195u",
+            "retrieved": "2027-01-01",
+            "quote": "Moterra SL 1 (C65195U): Fox Float Factory 36, 160mm travel, Grip X2 Damper, Kashima coating, 15x110mm Kabolt thru-axle, tapered steerer, 44mm offset | Moterra SL 1 (C65104U): Fox Float Factory 36, 160mm travel, Grip2 Damper, Kashima coating, 15x110mm Kabolt thru-axle, tapered steerer, 44mm offset | Moterra SL 2 (C65204U): Fox Performance 36, 160mm travel, Grip Damper, 3-position adjust, 15x110mm Kabolt thru-axle, tapered steerer, 44mm offset | Moterra SL LAB71 (C65165U): Fox Float Factory 36, 160mm travel, Grip X2 Damper, Kashima coating, 15x110mm Kabolt thru-axle, tapered steerer, 44mm offset | Moterra SL LAB71 (C65054U): Fox Float Factory 36, 160mm travel, Grip2 Damper, Kashima coating, 15x110mm Kabolt thru-axle, tapered steerer, 44mm offset",
+            "where": "Moterra SL 1 (C65195U): product page, Specs > Fork; Model Code C65195U | Moterra SL 1 (C65104U): product page, Specs > Fork; Model Code C65104U | Moterra SL 2 (C65204U): product page, Specs > Fork; Model Code C65204U | Moterra SL LAB71 (C65165U): product page, Specs > Fork; Model Code C65165U | Moterra SL LAB71 (C65054U): product page, Specs > Fork; Model Code C65054U"
+          }
+        },
+        "stockShockBySpec": {
+          "value": {
+            "Moterra SL 1 (C65195U)": "Fox Float X Factory, 2 pos adj, EVOL LV, 210x55mm",
+            "Moterra SL 1 (C65104U)": "Fox Float X Factory, 2 pos adj, EVOL LV, 210x55mm",
+            "Moterra SL 2 (C65204U)": "Fox Float X Performance Elite, 2 pos adj, EVOL LV, 210x55mm",
+            "Moterra SL LAB71 (C65165U)": "Fox Float X Factory, 2 pos adj, EVOL LV, 210x55mm",
+            "Moterra SL LAB71 (C65054U)": "Fox Float X Factory, 2 pos adj, EVOL LV, 210x55mm"
+          },
+          "status": "verified",
+          "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-sl/moterra-sl-1-c65195u",
+          "retrieved": "2027-01-01",
+          "quote": "Rear Shock Fox Float X Factory, 2 pos adj, EVOL LV, 210x55mm",
+          "where": "Specs > Frameset > Rear Shock; every build kit has its own page, see sources",
+          "sources": [
+            {
+              "spec": "Moterra SL 1 (C65195U)",
+              "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-sl/moterra-sl-1-c65195u",
+              "quote": "Rear Shock Fox Float X Factory, 2 pos adj, EVOL LV, 210x55mm"
+            },
+            {
+              "spec": "Moterra SL 1 (C65104U)",
+              "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-sl/moterra-sl-1",
+              "quote": "Rear Shock Fox Float X Factory, 2 pos adj, EVOL LV, 210x55mm"
+            },
+            {
+              "spec": "Moterra SL 2 (C65204U)",
+              "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-sl/moterra-sl-2",
+              "quote": "Rear Shock Fox Float X Performance Elite, 2 pos adj, EVOL LV, 210x55mm"
+            },
+            {
+              "spec": "Moterra SL LAB71 (C65165U)",
+              "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-sl/moterra-sl-lab71-c65165u",
+              "quote": "Rear Shock Fox Float X Factory, 2 pos adj, EVOL LV, 210x55mm"
+            },
+            {
+              "spec": "Moterra SL LAB71 (C65054U)",
+              "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-sl/moterra-sl-lab71",
+              "quote": "Rear Shock Fox Float X Factory, 2 pos adj, EVOL LV, 210x55mm"
+            }
+          ],
+          "verifiedBy": {
+            "url": "https://www.cannondale.com/en/bikes/electric/e-mountain/moterra-sl/moterra-sl-1-c65195u",
+            "retrieved": "2027-01-01",
+            "quote": "Moterra SL 1 (C65195U): Fox Float X Factory, 2 pos adj, EVOL LV, 210x55mm | Moterra SL 1 (C65104U): Fox Float X Factory, 2 pos adj, EVOL LV, 210x55mm | Moterra SL 2 (C65204U): Fox Float X Performance Elite, 2 pos adj, EVOL LV, 210x55mm | Moterra SL LAB71 (C65165U): Fox Float X Factory, 2 pos adj, EVOL LV, 210x55mm | Moterra SL LAB71 (C65054U): Fox Float X Factory, 2 pos adj, EVOL LV, 210x55mm",
+            "where": "Moterra SL 1 (C65195U): product page, Specs > Rear Shock; Model Code C65195U | Moterra SL 1 (C65104U): product page, Specs > Rear Shock; Model Code C65104U | Moterra SL 2 (C65204U): product page, Specs > Rear Shock; Model Code C65204U | Moterra SL LAB71 (C65165U): product page, Specs > Rear Shock; Model Code C65165U | Moterra SL LAB71 (C65054U): product page, Specs > Rear Shock; Model Code C65054U"
+          }
+        },
+        "sagPercent": {
+          "value": 30,
+          "status": "verified",
+          "url": "https://dorelrl.widen.net/s/czzf8pkrnz/024_193335-rev0-cd-oms-moterra-sl-_en",
+          "retrieved": "2027-01-01",
+          "quote": "Sag 30% rear, 16.5mm",
+          "where": "table \"Frame Specifications\", p. 13",
+          "note": "Maker prints percent and mm: 16.5mm",
+          "verifiedBy": {
+            "url": "https://dorelrl.widen.net/s/czzf8pkrnz/024_193335-rev0-cd-oms-moterra-sl-_en",
+            "retrieved": "2027-01-01",
+            "quote": "Sag 30% rear, 16.5mm",
+            "where": "Owner's Manual Supplement PDF, PDF page 15"
+          }
+        },
+        "forkSagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "Not in the manual supplement, the product pages or the general Cannondale owner's manual (138690 Rev 2)."
+        },
+        "flipChip": {
+          "value": true,
+          "status": "verified",
+          "url": "https://dorelrl.widen.net/s/czzf8pkrnz/024_193335-rev0-cd-oms-moterra-sl-_en",
+          "retrieved": "2027-01-01",
+          "quote": "Flip Chips - Rear Wheel Size MX (Mullet) 29 FRONT/ 27.5 REAR 29er 29 FRONT/ 29 REAR",
+          "where": "p. 26",
+          "note": "Adapts the frame to a 27.5 or 29 rear wheel",
+          "verifiedBy": {
+            "url": "https://dorelrl.widen.net/s/czzf8pkrnz/024_193335-rev0-cd-oms-moterra-sl-_en",
+            "retrieved": "2027-01-01",
+            "quote": "Flip Chips - Rear Wheel Size",
+            "where": "Owner's Manual Supplement PDF, PDF page 28"
+          }
+        },
+        "setupGuideUrl": {
+          "value": null,
+          "status": "missing",
+          "note": "No model-specific setup guide linked on the owner's-manual page or the product pages; the manual supplement only refers to the shock manufacturer."
+        },
+        "driveUnit": {
+          "value": "Shimano EP801",
+          "status": "single",
+          "url": "https://www.cannondale.com/en-eu/bikes/electric/e-mountain/moterra-sl/moterra-sl-1-c65195u",
+          "retrieved": "2027-01-01",
+          "quote": "Shimano EP801, 85Nm",
+          "where": "Specs > E-System > Drive Unit"
+        },
+        "manualUrl": {
+          "value": "https://dorelrl.widen.net/s/czzf8pkrnz/024_193335-rev0-cd-oms-moterra-sl-_en",
+          "status": "single",
+          "url": "https://dorelrl.widen.net/s/czzf8pkrnz/024_193335-rev0-cd-oms-moterra-sl-_en",
+          "retrieved": "2027-01-01",
+          "quote": "Moterra SL Owner’s Manual Supplement",
+          "where": "Cover; 193335 Rev0 (01/24)"
+        }
+      }
+    },
+    {
+      "id": "cannondale-jekyll-2021",
+      "name": "Cannondale Jekyll",
+      "modelYears": [
+        2021
+      ],
+      "fields": {
+        "modelYear": {
+          "value": 2021,
+          "status": "single",
+          "url": "https://www.cannondale.com/-/media/files/manual-uploads/my21/2021_cd_jekyll_suspension_set_up_guide.ashx",
+          "retrieved": "2027-01-01",
+          "quote": "2021 Jekyll Shock Recommended Setup",
+          "where": "Title",
+          "note": "The manuals page lists the manual as \"Jekyll (2021-2023)\" (https://www.cannondale.com/en-us/owners-manuals/mountain). No model year printed on the product pages (model codes C21…)."
+        },
+        "rearTravelMm": {
+          "value": 165,
+          "status": "verified",
+          "url": "https://www.cannondale.com/-/media/files/manual-uploads/my21/138251-rev1-cd-oms-my21-jekyll.ashx",
+          "retrieved": "2027-01-01",
+          "quote": "Rear Travel 165mm",
+          "where": "table \"Specifications\"",
+          "verifiedBy": {
+            "url": "https://www.cannondale.com/-/media/files/manual-uploads/my21/138251-rev1-cd-oms-my21-jekyll.ashx",
+            "retrieved": "2027-01-01",
+            "quote": "Rear Travel 165mm",
+            "where": "Owner's Manual Supplement PDF, PDF page 10"
+          }
+        },
+        "forkTravelMm": {
+          "value": 170,
+          "status": "verified",
+          "url": "https://www.cannondale.com/-/media/files/manual-uploads/my21/138251-rev1-cd-oms-my21-jekyll.ashx",
+          "retrieved": "2027-01-01",
+          "quote": "Fork (Travel/Offset) 170mm / 44mm",
+          "where": "table \"Specifications\"",
+          "verifiedBy": {
+            "url": "https://www.cannondale.com/-/media/files/manual-uploads/my21/138251-rev1-cd-oms-my21-jekyll.ashx",
+            "retrieved": "2027-01-01",
+            "quote": "Fork (Travel/Offset) 170mm / 44mm",
+            "where": "Owner's Manual Supplement PDF, PDF page 10"
+          }
+        },
+        "wheelSize": {
+          "value": "29",
+          "status": "verified",
+          "url": "https://www.cannondale.com/-/media/files/manual-uploads/my21/138251-rev1-cd-oms-my21-jekyll.ashx",
+          "retrieved": "2027-01-01",
+          "quote": "Wheel Size 29 29 29 29",
+          "where": "Geometry table",
+          "verifiedBy": {
+            "url": "https://www.cannondale.com/-/media/files/manual-uploads/my21/138251-rev1-cd-oms-my21-jekyll.ashx",
+            "retrieved": "2027-01-01",
+            "quote": "Wheel Size 29 29 29 29",
+            "where": "Owner's Manual Supplement PDF, PDF page 11"
+          }
+        },
+        "sizes": {
+          "value": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "status": "verified",
+          "url": "https://www.cannondale.com/-/media/files/manual-uploads/my21/138251-rev1-cd-oms-my21-jekyll.ashx",
+          "retrieved": "2027-01-01",
+          "quote": "Item Size S M L XL",
+          "where": "Geometry table",
+          "note": "The product pages and another line of the manual write SM, MD, LG, XL.",
+          "verifiedBy": {
+            "url": "https://www.cannondale.com/-/media/files/manual-uploads/my21/138251-rev1-cd-oms-my21-jekyll.ashx",
+            "retrieved": "2027-01-01",
+            "quote": "S M L XL",
+            "where": "Owner's Manual Supplement PDF, PDF page 11"
+          }
+        },
+        "shockEyeToEyeMm": {
+          "value": 205,
+          "status": "verified",
+          "url": "https://www.cannondale.com/-/media/files/manual-uploads/my21/138251-rev1-cd-oms-my21-jekyll.ashx",
+          "retrieved": "2027-01-01",
+          "quote": "Rear Shock: Eye-to-Eye / Stroke 205 mm / 65 mm",
+          "where": "table \"Specifications\"",
+          "verifiedBy": {
+            "url": "https://www.cannondale.com/-/media/files/manual-uploads/my21/138251-rev1-cd-oms-my21-jekyll.ashx",
+            "retrieved": "2027-01-01",
+            "quote": "Rear Shock: Eye-to-Eye / Stroke 205 mm / 65 mm /FT: M8 x 30 mm,",
+            "where": "Owner's Manual Supplement PDF, PDF page 10"
+          }
+        },
+        "shockStrokeMm": {
+          "value": 65,
+          "status": "verified",
+          "url": "https://www.cannondale.com/-/media/files/manual-uploads/my21/138251-rev1-cd-oms-my21-jekyll.ashx",
+          "retrieved": "2027-01-01",
+          "quote": "Rear Shock: Eye-to-Eye / Stroke 205 mm / 65 mm",
+          "where": "table \"Specifications\"",
+          "verifiedBy": {
+            "url": "https://www.cannondale.com/-/media/files/manual-uploads/my21/138251-rev1-cd-oms-my21-jekyll.ashx",
+            "retrieved": "2027-01-01",
+            "quote": "Rear Shock: Eye-to-Eye / Stroke 205 mm / 65 mm /FT: M8 x 30 mm,",
+            "where": "Owner's Manual Supplement PDF, PDF page 10"
+          }
+        },
+        "shockMount": {
+          "value": "trunnion",
+          "status": "verified",
+          "url": "https://www.cannondale.com/-/media/files/manual-uploads/my21/138251-rev1-cd-oms-my21-jekyll.ashx",
+          "retrieved": "2027-01-01",
+          "quote": "RR: Trunnion Frame Mount",
+          "where": "table \"Specifications\"",
+          "verifiedBy": {
+            "url": "https://www.cannondale.com/-/media/files/manual-uploads/my21/138251-rev1-cd-oms-my21-jekyll.ashx",
+            "retrieved": "2027-01-01",
+            "quote": "RR: Trunnion Frame Mount",
+            "where": "Owner's Manual Supplement PDF, PDF page 10"
+          }
+        },
+        "stockForkBySpec": {
+          "value": {
+            "Jekyll 1": "Fox Float Factory 38, 170mm, 15x110mm thru-axle, tapered steerer, 44mm offset",
+            "Jekyll 2": "RockShox Zeb Select, 170mm, 15x110mm thru-axle, tapered steerer, 44mm offset"
+          },
+          "status": "verified",
+          "url": "https://www.cannondale.com/en-us/bikes/mountain/trail-bikes/jekyll/jekyll-1-c21102u",
+          "retrieved": "2027-01-01",
+          "quote": "Fork Fox Float Factory 38, 170mm, 15x110mm thru-axle, tapered steerer, 44mm offset",
+          "where": "Specs > Frameset > Fork; every build kit has its own page, see sources",
+          "sources": [
+            {
+              "spec": "Jekyll 1",
+              "url": "https://www.cannondale.com/en-us/bikes/mountain/trail-bikes/jekyll/jekyll-1-c21102u",
+              "quote": "Fork Fox Float Factory 38, 170mm, 15x110mm thru-axle, tapered steerer, 44mm offset"
+            },
+            {
+              "spec": "Jekyll 2",
+              "url": "https://www.cannondale.com/en/bikes/mountain/trail-bikes/jekyll/jekyll-2-c21202u",
+              "quote": "Fork RockShox Zeb Select, 170mm, 15x110mm thru-axle, tapered steerer, 44mm offset"
+            }
+          ],
+          "verifiedBy": {
+            "url": "https://www.cannondale.com/en/bikes/mountain/trail-bikes/jekyll/jekyll-1-c21102u",
+            "retrieved": "2027-01-01",
+            "quote": "Jekyll 1: Fox Float Factory 38, 170mm, 15x110mm thru-axle, tapered steerer, 44mm offset | Jekyll 2: RockShox Zeb Select, 170mm, 15x110mm thru-axle, tapered steerer, 44mm offset",
+            "where": "Jekyll 1: product page, Specs > Fork; Model Code C21102U | Jekyll 2: product page, Specs > Fork; Model Code C21202U"
+          }
+        },
+        "stockShockBySpec": {
+          "value": {
+            "Jekyll 1": "Fox Float Factory X2, 205x65 Metric Trunnion, Air, Adjustable High Speed/Low Speed Compression, High Speed/Low Speed Rebound",
+            "Jekyll Carbon Frameset": "Fox Float Factory X2, 205x65 Metric Trunnion, Air, Adjustable High Speed/Low Speed Compression, High Speed/Low Speed Rebound"
+          },
+          "status": "verified",
+          "url": "https://www.cannondale.com/en-us/bikes/mountain/trail-bikes/jekyll/jekyll-1-c21102u",
+          "retrieved": "2027-01-01",
+          "quote": "Rear Shock Fox Float Factory X2, 205x65 Metric Trunnion, Air, Adjustable High Speed/Low Speed Compression, High Speed/Low Speed Rebound",
+          "where": "Specs > Frameset > Rear Shock; every build kit has its own page, see sources",
+          "sources": [
+            {
+              "spec": "Jekyll 1",
+              "url": "https://www.cannondale.com/en-us/bikes/mountain/trail-bikes/jekyll/jekyll-1-c21102u",
+              "quote": "Rear Shock Fox Float Factory X2, 205x65 Metric Trunnion, Air, Adjustable High Speed/Low Speed Compression, High Speed/Low Speed Rebound"
+            },
+            {
+              "spec": "Jekyll Carbon Frameset",
+              "url": "https://www.cannondale.com/en-us/bikes/mountain/trail-bikes/jekyll/jekyll-carbon-frameset",
+              "quote": "Rear Shock Fox Float Factory X2, 205x65 Metric Trunnion, Air, Adjustable High Speed/Low Speed Compression, High Speed/Low Speed Rebound"
+            }
+          ],
+          "note": "Jekyll 2 left out, two documents disagree: product page https://www.cannondale.com/en/bikes/mountain/trail-bikes/jekyll/jekyll-2-c21202u \"Fox Float X Performance Series, EVOL Air, piggyback reservoir\", setup guide https://www.cannondale.com/-/media/files/manual-uploads/my21/2021_cd_jekyll_suspension_set_up_guide.ashx \"Jekyll 2 : Fox Float DPX2\".",
+          "verifiedBy": {
+            "url": "https://www.cannondale.com/en/bikes/mountain/trail-bikes/jekyll/jekyll-1-c21102u",
+            "retrieved": "2027-01-01",
+            "quote": "Jekyll 1: Fox Float Factory X2, 205x65 Metric Trunnion, Air, Adjustable High Speed/Low Speed Compression, High Speed/Low Speed Rebound | Jekyll Carbon Frameset: Fox Float Factory X2, 205x65 Metric Trunnion, Air, Adjustable High Speed/Low Speed Compression, High Speed/Low Speed Rebound",
+            "where": "Jekyll 1: product page, Specs > Rear Shock; Model Code C21102U | Jekyll Carbon Frameset: product page, Specs > Rear Shock; Model Code C21181M"
+          }
+        },
+        "sagPercent": {
+          "value": [
+            25,
+            30
+          ],
+          "status": "verified",
+          "url": "https://www.cannondale.com/-/media/files/manual-uploads/my21/138251-rev1-cd-oms-my21-jekyll.ashx",
+          "retrieved": "2027-01-01",
+          "quote": "Sag 25%-30%, 15 mm - 20 mm",
+          "where": "table \"Specifications\"",
+          "note": "Maker prints percent and mm: 15 mm - 20 mm",
+          "verifiedBy": {
+            "url": "https://www.cannondale.com/-/media/files/manual-uploads/my21/138251-rev1-cd-oms-my21-jekyll.ashx",
+            "retrieved": "2027-01-01",
+            "quote": "Sag 25%-30%, 15 mm - 20 mm",
+            "where": "Owner's Manual Supplement PDF, PDF page 10"
+          }
+        },
+        "forkSagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "Not in the manual supplement, the product pages or the general Cannondale owner's manual (138690 Rev 2)."
+        },
+        "flipChip": {
+          "value": null,
+          "status": "missing",
+          "note": "No flip chip mentioned in the product pages or the manual supplement (absence not stated, so not entered as false)."
+        },
+        "setupGuideUrl": {
+          "value": "https://www.cannondale.com/-/media/files/manual-uploads/my21/2021_cd_jekyll_suspension_set_up_guide.ashx",
+          "status": "single",
+          "url": "https://www.cannondale.com/-/media/files/manual-uploads/my21/2021_cd_jekyll_suspension_set_up_guide.ashx",
+          "retrieved": "2027-01-01",
+          "quote": "2021 Jekyll Shock Recommended Setup",
+          "where": "Title; PDF linked as \"Suspension Setup Guide\" under Jekyll (2021-2023)",
+          "note": "The footer of the published PDF says \"DRAFT\"."
+        },
+        "shockSetupJekyll1": {
+          "value": {
+            "shock": "Fox Float Factory X2",
+            "unit": "psi",
+            "clicksFrom": "closed",
+            "rows": [
+              {
+                "rider": "120 lbs / 55 kg",
+                "psi": 144,
+                "hscClicks": 7,
+                "lscClicks": 13,
+                "hsrClicks": 6,
+                "lsrClicks": 9
+              },
+              {
+                "rider": "130 lbs / 59 kg",
+                "psi": 157,
+                "hscClicks": 7,
+                "lscClicks": 13,
+                "hsrClicks": 6,
+                "lsrClicks": 9
+              },
+              {
+                "rider": "140 lbs / 64 kg",
+                "psi": 170,
+                "hscClicks": 7,
+                "lscClicks": 13,
+                "hsrClicks": 6,
+                "lsrClicks": 9
+              },
+              {
+                "rider": "150 lbs / 68 kg",
+                "psi": 184,
+                "hscClicks": 7,
+                "lscClicks": 13,
+                "hsrClicks": 5,
+                "lsrClicks": 8
+              },
+              {
+                "rider": "160 lbs / 73 kg",
+                "psi": 197,
+                "hscClicks": 6,
+                "lscClicks": 12,
+                "hsrClicks": 5,
+                "lsrClicks": 8
+              },
+              {
+                "rider": "170 lbs / 77 kg",
+                "psi": 210,
+                "hscClicks": 6,
+                "lscClicks": 12,
+                "hsrClicks": 5,
+                "lsrClicks": 8
+              },
+              {
+                "rider": "180 lbs / 82 kg",
+                "psi": 223,
+                "hscClicks": 6,
+                "lscClicks": 12,
+                "hsrClicks": 4,
+                "lsrClicks": 7
+              },
+              {
+                "rider": "190 lbs / 86 kg",
+                "psi": 237,
+                "hscClicks": 6,
+                "lscClicks": 12,
+                "hsrClicks": 4,
+                "lsrClicks": 7
+              },
+              {
+                "rider": "200 lbs / 91 kg",
+                "psi": 250,
+                "hscClicks": 5,
+                "lscClicks": 11,
+                "hsrClicks": 4,
+                "lsrClicks": 7
+              },
+              {
+                "rider": "210 lbs / 95 kg",
+                "psi": 263,
+                "hscClicks": 5,
+                "lscClicks": 11,
+                "hsrClicks": 3,
+                "lsrClicks": 6
+              },
+              {
+                "rider": "220 lbs / 100 kg",
+                "psi": 277,
+                "hscClicks": 5,
+                "lscClicks": 11,
+                "hsrClicks": 3,
+                "lsrClicks": 6
+              },
+              {
+                "rider": "230 lbs / 105 kg",
+                "psi": 290,
+                "hscClicks": 5,
+                "lscClicks": 11,
+                "hsrClicks": 2,
+                "lsrClicks": 5
+              }
+            ]
+          },
+          "status": "single",
+          "url": "https://www.cannondale.com/-/media/files/manual-uploads/my21/2021_cd_jekyll_suspension_set_up_guide.ashx",
+          "retrieved": "2027-01-01",
+          "quote": "Jekyll 1 : Fox Float Factory X2 Rider Weight Rider Weight Air Spring High Speed Low Speed High Speed Low Speed Compression Compression Rebound Rebound (Lbs) (Kg) PSI Clicks from closed 120 55 144 7 13 6 9 130 59 157 7 13 6 9 140 64 170 7 13 6 9 150 68 184 7 13 5 8 160 73 197 6 12 5 8 170 77 210 6 12 5 8 180 82 223 6 12 4 7 190 86 237 6 12 4 7 200 91 250 5 11 4 7 210 95 263 5 11 3 6 220 100 277 5 11 3 6 230 105 290 5 11 2 5",
+          "where": "Table Jekyll 1",
+          "note": "Published PDF is marked \"DRAFT\"."
+        },
+        "shockSetupJekyll2": {
+          "value": {
+            "shock": "Fox Float DPX2",
+            "unit": "psi",
+            "clicksFrom": "closed",
+            "rows": [
+              {
+                "rider": "120 lbs / 55 kg",
+                "psi": 125,
+                "reboundClicks": 8
+              },
+              {
+                "rider": "130 lbs / 59 kg",
+                "psi": 141,
+                "reboundClicks": 8
+              },
+              {
+                "rider": "140 lbs / 64 kg",
+                "psi": 157,
+                "reboundClicks": 7
+              },
+              {
+                "rider": "150 lbs / 68 kg",
+                "psi": 172,
+                "reboundClicks": 7
+              },
+              {
+                "rider": "160 lbs / 73 kg",
+                "psi": 188,
+                "reboundClicks": 6
+              },
+              {
+                "rider": "170 lbs / 77 kg",
+                "psi": 203,
+                "reboundClicks": 6
+              },
+              {
+                "rider": "180 lbs / 82 kg",
+                "psi": 219,
+                "reboundClicks": 5
+              },
+              {
+                "rider": "190 lbs / 86 kg",
+                "psi": 235,
+                "reboundClicks": 5
+              },
+              {
+                "rider": "200 lbs / 91 kg",
+                "psi": 250,
+                "reboundClicks": 4
+              },
+              {
+                "rider": "210 lbs / 95 kg",
+                "psi": 266,
+                "reboundClicks": 3
+              },
+              {
+                "rider": "220 lbs / 100 kg",
+                "psi": 282,
+                "reboundClicks": 3
+              },
+              {
+                "rider": "230 lbs / 105 kg",
+                "psi": 297,
+                "reboundClicks": 2
+              }
+            ]
+          },
+          "status": "single",
+          "url": "https://www.cannondale.com/-/media/files/manual-uploads/my21/2021_cd_jekyll_suspension_set_up_guide.ashx",
+          "retrieved": "2027-01-01",
+          "quote": "Jekyll 2 : Fox Float DPX2 Rider Weight Rider Weight Air Spring Rebound (Lbs) (Kg) PSI Clicks from closed 120 55 125 8 130 59 141 8 140 64 157 7 150 68 172 7 160 73 188 6 170 77 203 6 180 82 219 5 190 86 235 5 200 91 250 4 210 95 266 3 220 100 282 3 230 105 297 2",
+          "where": "Table Jekyll 2",
+          "note": "The PDF names a Fox Float DPX2, the product page https://www.cannondale.com/en/bikes/mountain/trail-bikes/jekyll/jekyll-2-c21202u lists \"Fox Float X Performance Series\" for Jekyll 2; the table must not be used for the Float X. Published PDF is marked \"DRAFT\"."
+        },
+        "manualUrl": {
+          "value": "https://www.cannondale.com/-/media/files/manual-uploads/my21/138251-rev1-cd-oms-my21-jekyll.ashx",
+          "status": "single",
+          "url": "https://www.cannondale.com/-/media/files/manual-uploads/my21/138251-rev1-cd-oms-my21-jekyll.ashx",
+          "retrieved": "2027-01-01",
+          "quote": "Jekyll Owner’s Manual Supplement",
+          "where": "Cover; 138251 Rev 1 (02/21)"
+        }
+      }
+    }
+  ]
+}

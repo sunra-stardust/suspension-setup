@@ -1,0 +1,1160 @@
+{
+  "maker": "ext",
+  "products": [
+    {
+      "id": "ext-era-36",
+      "name": "EXT Era 36",
+      "type": "fork",
+      "modelYears": [],
+      "catalogId": null,
+      "fields": {
+        "modelYear": {
+          "value": null,
+          "status": "missing",
+          "note": "No model year stated. Hint: product page published 2026-11-30 (page metadata); manuals uploaded 2026/12."
+        },
+        "travelMm": {
+          "value": [
+            130,
+            140,
+            150,
+            160,
+            170
+          ],
+          "status": "verified",
+          "url": "https://extremeshox.com/product/era-36/",
+          "retrieved": "2027-01-01",
+          "quote": "Available travel: 130, 140, 150, 160, 170",
+          "where": "product page, Features",
+          "verifiedBy": {
+            "url": "https://extremeshox.com/product/era-36/",
+            "retrieved": "2027-01-01",
+            "quote": "Available travel: 130, 140, 150, 160, 170",
+            "where": "Features"
+          }
+        },
+        "wheelSize": {
+          "value": null,
+          "status": "missing",
+          "note": "No wheel size stated as such; manual p.11 only gives max tire 29” x 2.5” (see maxTire)."
+        },
+        "maxTire": {
+          "value": "29” x 2.5”",
+          "status": "single",
+          "url": "https://extremeshox.com/wp-content/uploads/2026/12/ERA36_User_Manual_2.4.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "29” x 2.5”",
+          "where": "user manual p.11, General dimensions, MAX TIRE DIMENSIONS"
+        },
+        "stanchionMm": {
+          "value": 36,
+          "status": "verified",
+          "url": "https://extremeshox.com/product/era-36/",
+          "retrieved": "2027-01-01",
+          "quote": "36 mm stanchions",
+          "where": "product page, Features",
+          "verifiedBy": {
+            "url": "https://extremeshox.com/product/era-36/",
+            "retrieved": "2027-01-01",
+            "quote": "36 mm stanchions",
+            "where": "Features"
+          }
+        },
+        "damper": {
+          "value": "High volume Cartridge with Ø22 mm piston",
+          "status": "verified",
+          "url": "https://extremeshox.com/product/era-36/",
+          "retrieved": "2027-01-01",
+          "quote": "High volume Cartridge with Ø22 mm piston, engineered circuit",
+          "where": "product page, Features",
+          "verifiedBy": {
+            "url": "https://extremeshox.com/product/era-36/",
+            "retrieved": "2027-01-01",
+            "quote": "High volume Cartridge with Ø22 mm piston, engineered circuit",
+            "where": "Features. Maker prints no proprietary damper name; the same page says \"Era 36 runs the same cartridge as Vaia\" and labels it \"Racing cartridge\"."
+          }
+        },
+        "springType": {
+          "value": "air",
+          "status": "verified",
+          "url": "https://extremeshox.com/product/era-36/",
+          "retrieved": "2027-01-01",
+          "quote": "AS3 with coil assisted air spring, with 2 adjustable positive air chambers and high volume negative chamber",
+          "where": "product page, Features",
+          "note": "Air spring assisted by a small coil in the first 15 mm; two positive chambers (+ and ++).",
+          "verifiedBy": {
+            "url": "https://extremeshox.com/product/era-36/",
+            "retrieved": "2027-01-01",
+            "quote": "AS3 with coil assisted air spring, with 2 adjustable positive air chambers and high volume negative chamber",
+            "where": "Features (air spring, coil-assisted in first 15 mm)"
+          }
+        },
+        "lscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count printed in the product page, quick manual or user manual (all read in full). User manual: \"Due to assembly tolerances, the total number of adjuster clicks may vary.\""
+        },
+        "hscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count printed in the product page, quick manual or user manual (all read in full). User manual: \"Due to assembly tolerances, the total number of adjuster clicks may vary.\""
+        },
+        "reboundMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count printed in the product page, quick manual or user manual (all read in full). User manual: \"Due to assembly tolerances, the total number of adjuster clicks may vary.\""
+        },
+        "reboundMode": {
+          "value": "single",
+          "status": "verified",
+          "url": "https://extremeshox.com/wp-content/uploads/2026/12/ERA36_User_Manual_2.4.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "Your fork has 3 damping adjustments on the right leg:",
+          "where": "user manual p.14; the three listed are LSC, HSC and one rebound adjuster",
+          "verifiedBy": {
+            "url": "https://extremeshox.com/wp-content/uploads/2026/12/ERA36_User_Manual_2.4.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "3. Rebound adjuster: semi-nickel colored like the crown, placed at the bottom of the right leg;",
+            "where": "User manual p.14 Adjustments: \"Your fork has 3 damping adjustments\" (LSC, HSC, rebound)"
+          }
+        },
+        "hsrMax": {
+          "value": null,
+          "status": "verified",
+          "url": "https://extremeshox.com/wp-content/uploads/2026/12/ERA36_User_Manual_2.4.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "Your fork has 3 damping adjustments on the right leg:",
+          "where": "user manual p.14; LSC, HSC and one rebound adjuster only",
+          "note": "No separate high-speed rebound adjuster.",
+          "verifiedBy": {
+            "url": "https://extremeshox.com/wp-content/uploads/2026/12/ERA36_User_Manual_2.4.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "Your fork has 3 damping adjustments on the right leg:",
+            "where": "User manual p.14: LSC, HSC, one rebound; high-speed rebound adjuster absent"
+          }
+        },
+        "lscStart": {
+          "value": null,
+          "status": "missing",
+          "note": "Maker refers to its RideMaster web app (extremeshox.com/ridemaster, a third-party calculator widget) for start values; the documents print none."
+        },
+        "hscStart": {
+          "value": null,
+          "status": "missing",
+          "note": "Maker refers to its RideMaster web app (extremeshox.com/ridemaster, a third-party calculator widget) for start values; the documents print none."
+        },
+        "pressureTable": {
+          "value": null,
+          "status": "missing",
+          "note": "User manual p.17 \"Suggested pressures\" has no table. Maker refers to its RideMaster web app (extremeshox.com/ridemaster, a third-party calculator widget) for start values; the documents print none."
+        },
+        "maxPressurePsi": {
+          "value": 200,
+          "status": "verified",
+          "url": "https://extremeshox.com/wp-content/uploads/2026/12/Era36-quick-manual.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "Do not exceed 200 psi/14 bar",
+          "where": "quick manual, Warnings",
+          "note": "Chamber not specified in the quick manual; the user manual states no limit.",
+          "verifiedBy": {
+            "url": "https://extremeshox.com/wp-content/uploads/2026/12/Era36-quick-manual.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "Do not exceed 200 psi/14 bar",
+            "where": "Quick manual p.1 warnings; one limit for the fork, not stated per chamber. The full user manual 2.4 prints no limit."
+          }
+        },
+        "spacersStock": {
+          "value": null,
+          "status": "missing",
+          "note": "Volume spacers not mentioned in page or manuals."
+        },
+        "spacersMax": {
+          "value": null,
+          "status": "missing",
+          "note": "Volume spacers not mentioned in page or manuals."
+        },
+        "sagPercent": {
+          "value": [
+            15,
+            20
+          ],
+          "status": "verified",
+          "url": "https://extremeshox.com/wp-content/uploads/2026/12/ERA36_User_Manual_2.4.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "It should be in the range of 15-20% of the total fork travel.",
+          "where": "user manual p.18, Sag setting",
+          "verifiedBy": {
+            "url": "https://extremeshox.com/wp-content/uploads/2026/12/ERA36_User_Manual_2.4.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "It should be in the range of 15-20% of the total fork travel.",
+            "where": "User manual p.18 Sag setting"
+          }
+        },
+        "axleToCrownMm": {
+          "value": {
+            "130": 542,
+            "140": 552,
+            "150": 562,
+            "160": 572,
+            "170": 582
+          },
+          "status": "single",
+          "url": "https://extremeshox.com/wp-content/uploads/2026/12/ERA36_User_Manual_2.4.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "542 ± 5 552 ± 5 562 ± 5 572 ± 5 582 ± 5",
+          "where": "user manual p.11, General dimensions",
+          "note": "Printed tolerance ± 5 mm."
+        },
+        "offsetMm": {
+          "value": 44,
+          "status": "single",
+          "url": "https://extremeshox.com/wp-content/uploads/2026/12/ERA36_User_Manual_2.4.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "OFFSET [mm] 44",
+          "where": "user manual p.11, General dimensions"
+        },
+        "manualUrl": {
+          "value": "https://extremeshox.com/wp-content/uploads/2026/12/ERA36_User_Manual_2.4.pdf",
+          "status": "single",
+          "url": "https://extremeshox.com/product/era-36/",
+          "retrieved": "2027-01-01",
+          "quote": "COMPLETE USER MANUAL Download PDF",
+          "where": "product page, Support"
+        }
+      }
+    },
+    {
+      "id": "ext-vaia",
+      "name": "EXT Vaia",
+      "type": "fork",
+      "modelYears": [],
+      "catalogId": null,
+      "fields": {
+        "modelYear": {
+          "value": null,
+          "status": "missing",
+          "note": "No model year stated. Hints: product page published 2024-11-21 (metadata); page says the 5-year warranty starts \"from the 21 st November 2024\"."
+        },
+        "travelMm": {
+          "value": [
+            170,
+            180,
+            190,
+            200
+          ],
+          "status": "verified",
+          "url": "https://l.ead.me/bfakzF",
+          "retrieved": "2027-01-01",
+          "quote": "200, 190, 180, 170",
+          "where": "user manual PDF p.11 (printed p.10), General dimensions, TRAVEL [mm]",
+          "verifiedBy": {
+            "url": "https://l.ead.me/bfakzF",
+            "retrieved": "2027-01-01",
+            "quote": "TRAVEL [mm] 200, 190, 180, 170",
+            "where": "complete user manual (PDF behind the \"User Manual\" link on the product page), p.10 General dimensions; product page lists the same"
+          }
+        },
+        "wheelSize": {
+          "value": null,
+          "status": "missing",
+          "note": "No wheel size stated as such; manual PDF p.11 only gives max tire 29”x2.5” (see maxTire)."
+        },
+        "maxTire": {
+          "value": "29”x2.5”",
+          "status": "single",
+          "url": "https://l.ead.me/bfakzF",
+          "retrieved": "2027-01-01",
+          "quote": "29”x2.5”",
+          "where": "user manual PDF p.11 (printed p.10), MAX TIRE DIMENSIONS"
+        },
+        "stanchionMm": {
+          "value": 38.5,
+          "status": "verified",
+          "url": "https://extremeshox.com/product/vaia/",
+          "retrieved": "2027-01-01",
+          "quote": "Tapered 38.5 stanchion tubes",
+          "where": "product page, Features",
+          "verifiedBy": {
+            "url": "https://l.ead.me/bfakzF",
+            "retrieved": "2027-01-01",
+            "quote": "STANCHION DIAMETER [mm] 38,5",
+            "where": "complete user manual (PDF behind the \"User Manual\" link on the product page), p.10; product page: \"Tapered 38.5 stanchion tubes\""
+          }
+        },
+        "damper": {
+          "value": "3 way-adjustable cartridge",
+          "status": "verified",
+          "url": "https://extremeshox.com/product/vaia/",
+          "retrieved": "2027-01-01",
+          "quote": "3 way-adjustable cartridge",
+          "where": "product page, section heading",
+          "verifiedBy": {
+            "url": "https://extremeshox.com/product/vaia/",
+            "retrieved": "2027-01-01",
+            "quote": "3 way-adjustable cartridge",
+            "where": "Product page features heading. Maker prints no proprietary damper name."
+          }
+        },
+        "springType": {
+          "value": "air",
+          "status": "verified",
+          "url": "https://extremeshox.com/product/vaia/",
+          "retrieved": "2027-01-01",
+          "quote": "HS3 air cartridge unit with 2 independent positive air chambers",
+          "where": "product page, Features",
+          "verifiedBy": {
+            "url": "https://extremeshox.com/product/vaia/",
+            "retrieved": "2027-01-01",
+            "quote": "HS3 air cartridge unit with 2 independent positive air chambers",
+            "where": "Features"
+          }
+        },
+        "lscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count printed in the product page, quick manual or user manual (all read in full). User manual: \"Due to assembly tolerances, the total number of the adjusters’ clicks may vary.\""
+        },
+        "hscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count printed in the product page, quick manual or user manual (all read in full). User manual: \"Due to assembly tolerances, the total number of the adjusters’ clicks may vary.\""
+        },
+        "reboundMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count printed in the product page, quick manual or user manual (all read in full). User manual: \"Due to assembly tolerances, the total number of the adjusters’ clicks may vary.\""
+        },
+        "reboundMode": {
+          "value": "single",
+          "status": "verified",
+          "url": "https://extremeshox.com/product/vaia/",
+          "retrieved": "2027-01-01",
+          "quote": "featuring independent high/low speed compression and rebound adjustments",
+          "where": "product page, 3 way-adjustable cartridge",
+          "verifiedBy": {
+            "url": "https://l.ead.me/bfakzF",
+            "retrieved": "2027-01-01",
+            "quote": "3. Rebound adjuster is red and placed at the bottom of the left leg;",
+            "where": "complete user manual (PDF behind the \"User Manual\" link on the product page), p.17: 3 damping adjustments (LSC, HSC, rebound)"
+          }
+        },
+        "hsrMax": {
+          "value": null,
+          "status": "verified",
+          "url": "https://extremeshox.com/product/vaia/",
+          "retrieved": "2027-01-01",
+          "quote": "3-way adjustable hydraulic cartridge is the core of the Vaia fork, featuring independent high/low speed compression and rebound adjustments",
+          "where": "product page, 3 way-adjustable cartridge",
+          "note": "No separate high-speed rebound adjuster.",
+          "verifiedBy": {
+            "url": "https://l.ead.me/bfakzF",
+            "retrieved": "2027-01-01",
+            "quote": "Your fork has 3 damping adjustments on the left leg:",
+            "where": "complete user manual (PDF behind the \"User Manual\" link on the product page), p.17: LSC, HSC, one rebound; high-speed rebound adjuster absent"
+          }
+        },
+        "lscStart": {
+          "value": null,
+          "status": "missing",
+          "note": "Maker refers to its RideMaster web app (extremeshox.com/ridemaster, a third-party calculator widget) for start values; the documents print none."
+        },
+        "hscStart": {
+          "value": null,
+          "status": "missing",
+          "note": "Maker refers to its RideMaster web app (extremeshox.com/ridemaster, a third-party calculator widget) for start values; the documents print none."
+        },
+        "pressureTable": {
+          "value": null,
+          "status": "missing",
+          "note": "User manual PDF pp.19-21 and quick manual print no rider-weight table; setup page extremeshox.com/vaia-setup/ has a \"suggested pressure\" heading without values in the page source. Maker refers to its RideMaster web app (extremeshox.com/ridemaster, a third-party calculator widget) for start values; the documents print none."
+        },
+        "maxPressurePsi": {
+          "value": 250,
+          "status": "verified",
+          "url": "https://l.ead.me/bfakzF",
+          "retrieved": "2027-01-01",
+          "quote": "Maximum pressure inflatable inside both air-chambers is MAX 250 psi.",
+          "where": "user manual PDF p.21 (printed p.20)",
+          "note": "Applies to both chambers. Quick manual agrees: \"Do not exceed 250 psi/17 bar\".",
+          "verifiedBy": {
+            "url": "https://l.ead.me/bfakzF",
+            "retrieved": "2027-01-01",
+            "quote": "Maximum pressure inflatable inside both air-chambers is MAX 250 psi.",
+            "where": "complete user manual (PDF behind the \"User Manual\" link on the product page), p.20; quick manual: \"Do not exceed 250 psi/17 bar\""
+          }
+        },
+        "spacersStock": {
+          "value": {
+            "negative": 2,
+            "++": 2
+          },
+          "status": "verified",
+          "url": "https://l.ead.me/bfakzF",
+          "retrieved": "2027-01-01",
+          "quote": "The fork as the standard configuration is shipped with 2 spacers on the negative (max 5pz.) and 2 on the ++ (max 3pz.)",
+          "where": "user manual PDF p.22 (printed p.21), Volume spacers",
+          "verifiedBy": {
+            "url": "https://l.ead.me/bfakzF",
+            "retrieved": "2027-01-01",
+            "quote": "The fork as the standard configuration is shipped with 2 spacers on the negative (max 5pz.) and 2 on the ++ (max 3pz.)",
+            "where": "complete user manual (PDF behind the \"User Manual\" link on the product page), p.21 Volume spacers; 1 additional ++ spacer in the box"
+          }
+        },
+        "spacersMax": {
+          "value": {
+            "negative": 5,
+            "++": 3
+          },
+          "status": "verified",
+          "url": "https://l.ead.me/bfakzF",
+          "retrieved": "2027-01-01",
+          "quote": "The fork as the standard configuration is shipped with 2 spacers on the negative (max 5pz.) and 2 on the ++ (max 3pz.)",
+          "where": "user manual PDF p.22 (printed p.21), Volume spacers",
+          "verifiedBy": {
+            "url": "https://l.ead.me/bfakzF",
+            "retrieved": "2027-01-01",
+            "quote": "The fork as the standard configuration is shipped with 2 spacers on the negative (max 5pz.) and 2 on the ++ (max 3pz.)",
+            "where": "complete user manual (PDF behind the \"User Manual\" link on the product page), p.21 Volume spacers"
+          }
+        },
+        "sagPercent": {
+          "value": [
+            15,
+            20
+          ],
+          "status": "verified",
+          "url": "https://l.ead.me/bfakzF",
+          "retrieved": "2027-01-01",
+          "quote": "It should be in the range of 15-20% of the total fork travel.",
+          "where": "user manual PDF p.26 (printed p.25), Sag setting",
+          "note": "Quick manual inflation step 4 words it differently (equalising strokes, not a sag recommendation): \"Compress the fork (around SAG position, 20/30 % of the travel)\".",
+          "verifiedBy": {
+            "url": "https://l.ead.me/bfakzF",
+            "retrieved": "2027-01-01",
+            "quote": "It should be in the range of 15-20% of the total fork travel.",
+            "where": "complete user manual (PDF behind the \"User Manual\" link on the product page), p.25; adds \"Check the min. SAG value suggested.\" with table 30 mm at 200. Quick manual inflation step mentions \"around SAG position, 20/30 % of the travel\", see alternatives."
+          }
+        },
+        "offsetMm": {
+          "value": [
+            44,
+            48
+          ],
+          "status": "single",
+          "url": "https://l.ead.me/bfakzF",
+          "retrieved": "2027-01-01",
+          "quote": "44 - 48",
+          "where": "user manual PDF p.11 (printed p.10), OFFSET [mm]"
+        },
+        "manualUrl": {
+          "value": "https://l.ead.me/bfakzF",
+          "status": "single",
+          "url": "https://extremeshox.com/product/vaia/",
+          "retrieved": "2027-01-01",
+          "quote": "USER MANUAL Download PDF",
+          "where": "product page, Support (link target)",
+          "note": "Opened via QR-code host l.ead.me. Quick manual on own domain: https://extremeshox.com/wp-content/uploads/2024/12/Vaia-Quick-Manual-1.pdf"
+        }
+      }
+    },
+    {
+      "id": "ext-aria-v2",
+      "name": "EXT Aria V2",
+      "type": "shock",
+      "modelYears": [],
+      "catalogId": null,
+      "fields": {
+        "modelYear": {
+          "value": null,
+          "status": "missing",
+          "note": "No model year stated. Hint: product page published 2026-09-23 (page metadata)."
+        },
+        "sizes": {
+          "value": [
+            "210 x 47.5",
+            "210 x 50",
+            "210 x 52.5",
+            "210 x 55",
+            "230 x 57.5",
+            "230 x 60",
+            "230 x 62.5",
+            "230 x 65",
+            "250 x 67.5",
+            "250 x 70",
+            "250 x 72.5",
+            "250 x 75",
+            "185 x 47.5",
+            "185 x 50",
+            "185 x 52.5",
+            "185 x 55",
+            "205 x 57.5",
+            "205 x 60",
+            "205 x 62.5",
+            "205 x 65",
+            "225 x 67.5",
+            "225 x 70",
+            "225 x 72.5",
+            "225 x 75"
+          ],
+          "status": "verified",
+          "url": "https://extremeshox.com/product/aria-v2/",
+          "retrieved": "2027-01-01",
+          "quote": "METRIC STANDARD 210 / 47.5 mm · 210 / 50 mm · 210 / 52.5 mm · 210 / 55 mm · 230 / 57.5 mm · 230 / 60 mm · 230 / 62.5 mm · 230 / 65 mm · 250 / 67.5 mm · 250 / 70 mm · 250 / 72.5 mm · 250 / 75 mm METRIC TRUNNION 185 / 47.5 mm · 185 / 50 mm · 185 / 52.5 mm · 185 / 55 mm · 205 / 57.5 mm · 205 / 60 mm · 205 / 62.5 mm · 205 / 65 mm · 225 / 67.5 mm · 225 / 70 mm · 225 / 72.5 mm · 225 / 75 mm",
+          "where": "product page, Available Length/Stroke",
+          "note": "210/230/250 are metric standard, 185/205/225 metric trunnion.",
+          "verifiedBy": {
+            "url": "https://extremeshox.com/product/aria-v2/",
+            "retrieved": "2027-01-01",
+            "quote": "METRIC STANDARD 210 / 47.5 mm · 210 / 50 mm · 210 / 52.5 mm · 210 / 55 mm · 230 / 57.5 mm · 230 / 60 mm · 230 / 62.5 mm · 230 / 65 mm · 250 / 67.5 mm · 250 / 70 mm · 250 / 72.5 mm · 250 / 75 mm METRIC TRUNNION 185 / 47.5 mm · 185 / 50 mm · 185 / 52.5 mm · 185 / 55 mm · 205 / 57.5 mm · 205 / 60 mm · 205 / 62.5 mm · 205 / 65 mm · 225 / 67.5 mm · 225 / 70 mm · 225 / 72.5 mm · 225 / 75 mm",
+            "where": "Available Length/Stroke; first 12 = METRIC STANDARD, last 12 = METRIC TRUNNION"
+          }
+        },
+        "mount": {
+          "value": [
+            "standard",
+            "trunnion"
+          ],
+          "status": "verified",
+          "url": "https://extremeshox.com/product/aria-v2/",
+          "retrieved": "2027-01-01",
+          "quote": "METRIC STANDARD…METRIC TRUNNION",
+          "where": "product page, Available Length/Stroke",
+          "verifiedBy": {
+            "url": "https://extremeshox.com/product/aria-v2/",
+            "retrieved": "2027-01-01",
+            "quote": "METRIC STANDARD 210 / 47.5 mm · 210 / 50 mm · 210 / 52.5 mm · 210 / 55 mm · 230 / 57.5 mm · 230 / 60 mm · 230 / 62.5 mm · 230 / 65 mm · 250 / 67.5 mm · 250 / 70 mm · 250 / 72.5 mm · 250 / 75 mm METRIC TRUNNION 185 / 47.5 mm · 185 / 50 mm · 185 / 52.5 mm · 185 / 55 mm · 205 / 57.5 mm · 205 / 60 mm · 205 / 62.5 mm · 205 / 65 mm · 225 / 67.5 mm · 225 / 70 mm · 225 / 72.5 mm · 225 / 75 mm",
+            "where": "Available Length/Stroke table: METRIC STANDARD and METRIC TRUNNION"
+          }
+        },
+        "springType": {
+          "value": "air",
+          "status": "verified",
+          "url": "https://extremeshox.com/product/aria-v2/",
+          "retrieved": "2027-01-01",
+          "quote": "Enduro/Trail air shock",
+          "where": "product page, subtitle",
+          "note": "Two positive chambers (+ and ++).",
+          "verifiedBy": {
+            "url": "https://extremeshox.com/product/aria-v2/",
+            "retrieved": "2027-01-01",
+            "quote": "Enduro/Trail air shock",
+            "where": "Page subtitle"
+          }
+        },
+        "lscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count printed in the product page, quick manual or user manual (all read in full). "
+        },
+        "hscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count printed in the product page, quick manual or user manual (all read in full). "
+        },
+        "reboundMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count printed in the product page, quick manual or user manual (all read in full). "
+        },
+        "hbcMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count printed in the product page, quick manual or user manual (all read in full). "
+        },
+        "reboundMode": {
+          "value": "single",
+          "status": "verified",
+          "url": "https://l.ead.me/bgjlgj",
+          "retrieved": "2027-01-01",
+          "quote": "You can adjust rebound with this knob.",
+          "where": "user manual p.17, Rebound adjuster",
+          "verifiedBy": {
+            "url": "https://l.ead.me/bgjlgj",
+            "retrieved": "2027-01-01",
+            "quote": "You can adjust rebound with this knob.",
+            "where": "complete user manual (PDF behind the \"User Manual\" link on the product page), p.17 Rebound adjuster; the only rebound control, called R"
+          }
+        },
+        "hsrMax": {
+          "value": null,
+          "status": "verified",
+          "url": "https://extremeshox.com/product/aria-v2/",
+          "retrieved": "2027-01-01",
+          "quote": "Monotube design with High-Speed and Low-Speed compression and rebound adjustment",
+          "where": "product page, Features",
+          "note": "Manual pp.8 and 17 show one rebound knob only.",
+          "verifiedBy": {
+            "url": "https://l.ead.me/bgjlgj",
+            "retrieved": "2027-01-01",
+            "quote": "You can adjust rebound with this knob.",
+            "where": "complete user manual (PDF behind the \"User Manual\" link on the product page), p.17: one rebound adjuster (R); no high-speed rebound adjuster"
+          }
+        },
+        "hasClimbLever": {
+          "value": true,
+          "status": "verified",
+          "url": "https://l.ead.me/bgjlgj",
+          "retrieved": "2027-01-01",
+          "quote": "LOK is activated by turning lever clockwise.",
+          "where": "user manual p.18, LOK (enduro version only)",
+          "verifiedBy": {
+            "url": "https://l.ead.me/bgjlgj",
+            "retrieved": "2027-01-01",
+            "quote": "LOK is activated by turning lever clockwise.",
+            "where": "complete user manual (PDF behind the \"User Manual\" link on the product page), p.18 \"LOK ENDURO VERSION ONLY\" (Aria V2 yes, Aria V2 DH no)"
+          }
+        },
+        "maxPressurePsi": {
+          "value": {
+            "+": 300,
+            "++": 600
+          },
+          "status": "verified",
+          "url": "https://l.ead.me/bgjlgj",
+          "retrieved": "2027-01-01",
+          "quote": "+ chamber 300 psi , ++ chamber 600 psi",
+          "where": "user manual p.16, MAX AIR PRESSURES",
+          "note": "Separate limit per chamber. Quick manual agrees.",
+          "verifiedBy": {
+            "url": "https://l.ead.me/bgjlgj",
+            "retrieved": "2027-01-01",
+            "quote": "+ chamber 300 psi , ++ chamber 600 psi",
+            "where": "complete user manual (PDF behind the \"User Manual\" link on the product page), p.16 Max air pressures; quick manual gives the same"
+          }
+        },
+        "pressureTable": {
+          "value": null,
+          "status": "missing",
+          "note": "No rider-weight table printed. Maker refers to its RideMaster web app (extremeshox.com/ridemaster, a third-party calculator widget) for start values; the documents print none."
+        },
+        "lscStart": {
+          "value": null,
+          "status": "missing",
+          "note": "Maker refers to its RideMaster web app (extremeshox.com/ridemaster, a third-party calculator widget) for start values; the documents print none."
+        },
+        "hscStart": {
+          "value": null,
+          "status": "missing",
+          "note": "Maker refers to its RideMaster web app (extremeshox.com/ridemaster, a third-party calculator widget) for start values; the documents print none."
+        },
+        "sagPercent": {
+          "value": [
+            27,
+            30
+          ],
+          "status": "verified",
+          "url": "https://l.ead.me/bgjlgj",
+          "retrieved": "2027-01-01",
+          "quote": "Usually on modern bikes a good starting point is between 27/30%.",
+          "where": "user manual p.14, Sag",
+          "note": "Manual gives priority to the bike maker's sag and adds: \"some DH frames might use as little as 22% of SAG\".",
+          "verifiedBy": {
+            "url": "https://l.ead.me/bgjlgj",
+            "retrieved": "2027-01-01",
+            "quote": "Usually on modern bikes a good starting point is between 27/30%.",
+            "where": "complete user manual (PDF behind the \"User Manual\" link on the product page), p.14; primary advice there is to start with the bike manufacturer's sag"
+          }
+        },
+        "manualUrl": {
+          "value": "https://l.ead.me/bgjlgj",
+          "status": "single",
+          "url": "https://extremeshox.com/product/aria-v2/",
+          "retrieved": "2027-01-01",
+          "quote": "USER MANUAL Download PDF",
+          "where": "product page, Support (link target)",
+          "note": "Opened via QR-code host l.ead.me. Quick manual on own domain: https://extremeshox.com/wp-content/uploads/2026/09/Quick-manual-Aria-V2-3.pdf"
+        }
+      }
+    },
+    {
+      "id": "ext-storia-v4",
+      "name": "EXT Storia V4",
+      "type": "shock",
+      "modelYears": [],
+      "catalogId": null,
+      "fields": {
+        "modelYear": {
+          "value": null,
+          "status": "missing",
+          "note": "No model year stated. Hint: product page published 2024-06-21 (page metadata); user manual PDF created 2024-10-25."
+        },
+        "sizes": {
+          "value": [
+            "210 x 47.5",
+            "210 x 50",
+            "210 x 52.5",
+            "210 x 55",
+            "230 x 57.5",
+            "230 x 60",
+            "230 x 62.5",
+            "230 x 65",
+            "250 x 67.5",
+            "250 x 70",
+            "250 x 72.5",
+            "250 x 75",
+            "185 x 47.5",
+            "185 x 50",
+            "185 x 52.5",
+            "185 x 55",
+            "205 x 57.5",
+            "205 x 60",
+            "205 x 62.5",
+            "205 x 65",
+            "225 x 67.5",
+            "225 x 70",
+            "225 x 72.5",
+            "225 x 75"
+          ],
+          "status": "verified",
+          "url": "https://extremeshox.com/product/storia-v4/",
+          "retrieved": "2027-01-01",
+          "quote": "METRIC STANDARD 210 / 47.5 mm 210 / 50 mm 210 / 52.5 mm 210 / 55 mm 230 / 57.5 mm 230 / 60 mm 230 / 62.5 mm 230 / 65 mm 250 / 67.5 mm 250 / 70 mm 250 / 72.5 mm 250 / 75 mm METRIC TRUNNION 185 / 47.5 mm 185 / 50 mm 185 / 52.5 mm 185 / 55 mm 205 / 57.5 mm 205 / 60 mm 205 / 62.5 mm 205 / 65 mm 225 / 67.5 mm 225 / 70 mm 225 / 72.5 mm 225 / 75 mm",
+          "where": "product page, Available Length/Stroke",
+          "note": "210/230/250 are metric standard, 185/205/225 metric trunnion.",
+          "verifiedBy": {
+            "url": "https://extremeshox.com/product/storia-v4/",
+            "retrieved": "2027-01-01",
+            "quote": "METRIC STANDARD 210 / 47.5 mm 210 / 50 mm 210 / 52.5 mm 210 / 55 mm 230 / 57.5 mm 230 / 60 mm 230 / 62.5 mm 230 / 65 mm 250 / 67.5 mm 250 / 70 mm 250 / 72.5 mm 250 / 75 mm METRIC TRUNNION 185 / 47.5 mm 185 / 50 mm 185 / 52.5 mm 185 / 55 mm 205 / 57.5 mm 205 / 60 mm 205 / 62.5 mm 205 / 65 mm 225 / 67.5 mm 225 / 70 mm 225 / 72.5 mm 225 / 75 mm",
+            "where": "Available Length/Stroke; first 12 = METRIC STANDARD, last 12 = METRIC TRUNNION"
+          }
+        },
+        "mount": {
+          "value": [
+            "standard",
+            "trunnion"
+          ],
+          "status": "verified",
+          "url": "https://extremeshox.com/product/storia-v4/",
+          "retrieved": "2027-01-01",
+          "quote": "METRIC STANDARD…METRIC TRUNNION",
+          "where": "product page, Available Length/Stroke",
+          "verifiedBy": {
+            "url": "https://l.ead.me/beisjE",
+            "retrieved": "2027-01-01",
+            "quote": "Metric measure (Standard or Trunnion mount)",
+            "where": "complete user manual (PDF behind the \"User Manual\" link on the product page), features Storia V4"
+          }
+        },
+        "springType": {
+          "value": "coil",
+          "status": "verified",
+          "url": "https://extremeshox.com/product/storia-v4/",
+          "retrieved": "2027-01-01",
+          "quote": "Spring Sold Separately",
+          "where": "product page, Price",
+          "note": "Manual p.8/9: \"30% lighter steel spring\".",
+          "verifiedBy": {
+            "url": "https://extremeshox.com/product/storia-v4/",
+            "retrieved": "2027-01-01",
+            "quote": "Spring Sold Separately",
+            "where": "Specifications; quick manual also limits the \"spring preload of 2 mm\""
+          }
+        },
+        "lscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count printed in the product page, quick manual or user manual (all read in full). User manual p.16: \"“Full soft” will vary depending on tolerances.\""
+        },
+        "hscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count printed in the product page, quick manual or user manual (all read in full). User manual p.16: \"“Full soft” will vary depending on tolerances.\""
+        },
+        "reboundMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count printed in the product page, quick manual or user manual (all read in full). User manual p.16: \"“Full soft” will vary depending on tolerances.\""
+        },
+        "hbcMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count printed in the product page, quick manual or user manual (all read in full). User manual p.16: \"“Full soft” will vary depending on tolerances.\""
+        },
+        "lscStart": {
+          "value": 10,
+          "status": "verified",
+          "url": "https://extremeshox.com/wp-content/uploads/2024/06/Arma-Storia-V4-Quick-Manual.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "10 10 9 5",
+          "where": "SUGGESTED SETUP table of the V4 quick manual (shared by Arma and Storia), p.2",
+          "note": "Column [LSC]. Same document: \"Full Closed = CLICK 0 (ZERO)\", so clicks from closed.",
+          "verifiedBy": {
+            "url": "https://extremeshox.com/wp-content/uploads/2024/06/Arma-Storia-V4-Quick-Manual.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "[HSC] [LSC] [R] [HBC] 10 10 9 5",
+            "where": "Suggested setup table, page 2; same table for Storia V4 and Arma V4; \"Full Closed = CLICK 0 (ZERO)\". Columns confirmed by word positions."
+          }
+        },
+        "hscStart": {
+          "value": 10,
+          "status": "verified",
+          "url": "https://extremeshox.com/wp-content/uploads/2024/06/Arma-Storia-V4-Quick-Manual.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "10 10 9 5",
+          "where": "SUGGESTED SETUP table of the V4 quick manual (shared by Arma and Storia), p.2",
+          "note": "Column [HSC]. Same document: \"Full Closed = CLICK 0 (ZERO)\", so clicks from closed.",
+          "verifiedBy": {
+            "url": "https://extremeshox.com/wp-content/uploads/2024/06/Arma-Storia-V4-Quick-Manual.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "[HSC] [LSC] [R] [HBC] 10 10 9 5",
+            "where": "Suggested setup table, page 2; \"Full Closed = CLICK 0 (ZERO)\""
+          }
+        },
+        "reboundStart": {
+          "value": 9,
+          "status": "single",
+          "url": "https://extremeshox.com/wp-content/uploads/2024/06/Arma-Storia-V4-Quick-Manual.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "10 10 9 5",
+          "where": "SUGGESTED SETUP table of the V4 quick manual (shared by Arma and Storia), p.2",
+          "note": "Column [R]. Same document: \"Full Closed = CLICK 0 (ZERO)\", so clicks from closed."
+        },
+        "hbcStart": {
+          "value": 5,
+          "status": "single",
+          "url": "https://extremeshox.com/wp-content/uploads/2024/06/Arma-Storia-V4-Quick-Manual.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "10 10 9 5",
+          "where": "SUGGESTED SETUP table of the V4 quick manual (shared by Arma and Storia), p.2",
+          "note": "Column [HBC]. Same document: \"Full Closed = CLICK 0 (ZERO)\", so clicks from closed."
+        },
+        "reboundMode": {
+          "value": "single",
+          "status": "verified",
+          "url": "https://l.ead.me/beisjE",
+          "retrieved": "2027-01-01",
+          "quote": "4 way adjustable (LSC-HSC-LSR-HBC)",
+          "where": "user manual p.9, Features Storia V4",
+          "verifiedBy": {
+            "url": "https://l.ead.me/beisjE",
+            "retrieved": "2027-01-01",
+            "quote": "4 way adjustable (LSC-HSC-LSR-HBC)",
+            "where": "complete user manual (PDF behind the \"User Manual\" link on the product page), features Storia V4. One rebound adjuster only; no separate high-speed rebound."
+          }
+        },
+        "hsrMax": {
+          "value": null,
+          "status": "verified",
+          "url": "https://l.ead.me/beisjE",
+          "retrieved": "2027-01-01",
+          "quote": "4 way adjustable (LSC-HSC-LSR-HBC)",
+          "where": "user manual p.9, Features Storia V4",
+          "note": "Only a low-speed rebound adjuster is listed.",
+          "verifiedBy": {
+            "url": "https://l.ead.me/beisjE",
+            "retrieved": "2027-01-01",
+            "quote": "4 way adjustable (LSC-HSC-LSR-HBC)",
+            "where": "complete user manual (PDF behind the \"User Manual\" link on the product page), features Storia V4: high-speed rebound adjuster absent"
+          }
+        },
+        "hasClimbLever": {
+          "value": true,
+          "status": "verified",
+          "url": "https://l.ead.me/beisjE",
+          "retrieved": "2027-01-01",
+          "quote": "LOK 2.0: optimized for every trail section",
+          "where": "user manual p.9, Features Storia V4",
+          "verifiedBy": {
+            "url": "https://l.ead.me/beisjE",
+            "retrieved": "2027-01-01",
+            "quote": "LOK is activated by turning lever clockwise.",
+            "where": "complete user manual (PDF behind the \"User Manual\" link on the product page), p.17 \"LOK 2.0 (only for STORIA V4)\""
+          }
+        },
+        "maxPressurePsi": {
+          "value": null,
+          "status": "missing",
+          "note": "Coil shock; only a factory reservoir pressure (55 psi) is stated, which the manual says never to change."
+        },
+        "preloadMaxTurns": {
+          "value": 2,
+          "status": "single",
+          "url": "https://l.ead.me/beisjE",
+          "retrieved": "2027-01-01",
+          "quote": "EXT SPRING MAX PRELOAD IS EQUAL TO 2 COMPLETE TURNS.",
+          "where": "user manual p.14"
+        },
+        "sagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "Shared V4 manual gives one range per discipline, not per shock; see sagPercentByUse."
+        },
+        "sagPercentByUse": {
+          "value": {
+            "trail": [
+              25,
+              28
+            ],
+            "enduro": [
+              28,
+              30
+            ],
+            "downhill": [
+              33,
+              35
+            ]
+          },
+          "status": "single",
+          "url": "https://l.ead.me/beisjE",
+          "retrieved": "2027-01-01",
+          "quote": "TRAIL ENDURO DOWNHILL 25/28% 28/30% 33/35%",
+          "where": "user manual p.14, Sag"
+        },
+        "manualUrl": {
+          "value": "https://l.ead.me/beisjE",
+          "status": "single",
+          "url": "https://extremeshox.com/product/storia-v4/",
+          "retrieved": "2027-01-01",
+          "quote": "USER MANUAL Download PDF",
+          "where": "product page, Support (link target)",
+          "note": "Opened via QR-code host l.ead.me. Quick manual on own domain: https://extremeshox.com/wp-content/uploads/2024/06/Arma-Storia-V4-Quick-Manual.pdf"
+        }
+      }
+    },
+    {
+      "id": "ext-arma-v4",
+      "name": "EXT Arma V4",
+      "type": "shock",
+      "modelYears": [],
+      "catalogId": null,
+      "fields": {
+        "modelYear": {
+          "value": null,
+          "status": "missing",
+          "note": "No model year stated. Hint: product page published 2024-06-21 (page metadata); user manual PDF created 2024-10-25."
+        },
+        "sizes": {
+          "value": [
+            "210 x 47.5",
+            "210 x 50",
+            "210 x 52.5",
+            "210 x 55",
+            "230 x 57.5",
+            "230 x 60",
+            "230 x 62.5",
+            "230 x 65",
+            "250 x 67.5",
+            "250 x 70",
+            "250 x 72.5",
+            "250 x 75",
+            "185 x 47.5",
+            "185 x 50",
+            "185 x 52.5",
+            "185 x 55",
+            "205 x 57.5",
+            "205 x 60",
+            "205 x 62.5",
+            "205 x 65",
+            "225 x 67.5",
+            "225 x 70",
+            "225 x 72.5",
+            "225 x 75"
+          ],
+          "status": "verified",
+          "url": "https://extremeshox.com/product/arma-v4/",
+          "retrieved": "2027-01-01",
+          "quote": "METRIC STANDARD 210 / 47.5 mm 210 / 50 mm 210 / 52.5 mm 210 / 55 mm 230 / 57.5 mm 230 / 60 mm 230 / 62.5 mm 230 / 65 mm 250 / 67.5 mm 250 / 70 mm 250 / 72.5 mm 250 / 75 mm METRIC TRUNNION 185 / 47.5 mm 185 / 50 mm 185 / 52.5 mm 185 / 55 mm 205 / 57.5 mm 205 / 60 mm 205 / 62.5 mm 205 / 65 mm 225 / 67.5 mm 225 / 70 mm 225 / 72.5 mm 225 / 75 mm",
+          "where": "product page, Available Length/Stroke",
+          "note": "210/230/250 are metric standard, 185/205/225 metric trunnion.",
+          "verifiedBy": {
+            "url": "https://extremeshox.com/product/arma-v4/",
+            "retrieved": "2027-01-01",
+            "quote": "METRIC STANDARD 210 / 47.5 mm 210 / 50 mm 210 / 52.5 mm 210 / 55 mm 230 / 57.5 mm 230 / 60 mm 230 / 62.5 mm 230 / 65 mm 250 / 67.5 mm 250 / 70 mm 250 / 72.5 mm 250 / 75 mm METRIC TRUNNION 185 / 47.5 mm 185 / 50 mm 185 / 52.5 mm 185 / 55 mm 205 / 57.5 mm 205 / 60 mm 205 / 62.5 mm 205 / 65 mm 225 / 67.5 mm 225 / 70 mm 225 / 72.5 mm 225 / 75 mm",
+            "where": "Available Length/Stroke; first 12 = METRIC STANDARD, last 12 = METRIC TRUNNION"
+          }
+        },
+        "mount": {
+          "value": [
+            "standard",
+            "trunnion"
+          ],
+          "status": "verified",
+          "url": "https://extremeshox.com/product/arma-v4/",
+          "retrieved": "2027-01-01",
+          "quote": "METRIC STANDARD…METRIC TRUNNION",
+          "where": "product page, Available Length/Stroke",
+          "verifiedBy": {
+            "url": "https://l.ead.me/beisjE",
+            "retrieved": "2027-01-01",
+            "quote": "Metric measure (Standard or Trunnion mount)",
+            "where": "complete user manual (PDF behind the \"User Manual\" link on the product page), features Arma V4"
+          }
+        },
+        "springType": {
+          "value": "coil",
+          "status": "verified",
+          "url": "https://extremeshox.com/product/arma-v4/",
+          "retrieved": "2027-01-01",
+          "quote": "Spring Sold Separately",
+          "where": "product page, Price",
+          "note": "Manual p.8/9: \"30% lighter steel spring\".",
+          "verifiedBy": {
+            "url": "https://extremeshox.com/product/arma-v4/",
+            "retrieved": "2027-01-01",
+            "quote": "Spring Sold Separately",
+            "where": "Specifications; quick manual also limits the \"spring preload of 2 mm\""
+          }
+        },
+        "lscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count printed in the product page, quick manual or user manual (all read in full). User manual p.16: \"“Full soft” will vary depending on tolerances.\""
+        },
+        "hscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count printed in the product page, quick manual or user manual (all read in full). User manual p.16: \"“Full soft” will vary depending on tolerances.\""
+        },
+        "reboundMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count printed in the product page, quick manual or user manual (all read in full). User manual p.16: \"“Full soft” will vary depending on tolerances.\""
+        },
+        "hbcMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No total click count printed in the product page, quick manual or user manual (all read in full). User manual p.16: \"“Full soft” will vary depending on tolerances.\""
+        },
+        "lscStart": {
+          "value": 10,
+          "status": "verified",
+          "url": "https://extremeshox.com/wp-content/uploads/2024/06/Arma-Storia-V4-Quick-Manual.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "10 10 9 5",
+          "where": "SUGGESTED SETUP table of the V4 quick manual (shared by Arma and Storia), p.2",
+          "note": "Column [LSC]. Same document: \"Full Closed = CLICK 0 (ZERO)\", so clicks from closed.",
+          "verifiedBy": {
+            "url": "https://extremeshox.com/wp-content/uploads/2024/06/Arma-Storia-V4-Quick-Manual.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "[HSC] [LSC] [R] [HBC] 10 10 9 5",
+            "where": "Suggested setup table, page 2; same table for Storia V4 and Arma V4; \"Full Closed = CLICK 0 (ZERO)\". Columns confirmed by word positions."
+          }
+        },
+        "hscStart": {
+          "value": 10,
+          "status": "verified",
+          "url": "https://extremeshox.com/wp-content/uploads/2024/06/Arma-Storia-V4-Quick-Manual.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "10 10 9 5",
+          "where": "SUGGESTED SETUP table of the V4 quick manual (shared by Arma and Storia), p.2",
+          "note": "Column [HSC]. Same document: \"Full Closed = CLICK 0 (ZERO)\", so clicks from closed.",
+          "verifiedBy": {
+            "url": "https://extremeshox.com/wp-content/uploads/2024/06/Arma-Storia-V4-Quick-Manual.pdf",
+            "retrieved": "2027-01-01",
+            "quote": "[HSC] [LSC] [R] [HBC] 10 10 9 5",
+            "where": "Suggested setup table, page 2; \"Full Closed = CLICK 0 (ZERO)\""
+          }
+        },
+        "reboundStart": {
+          "value": 9,
+          "status": "single",
+          "url": "https://extremeshox.com/wp-content/uploads/2024/06/Arma-Storia-V4-Quick-Manual.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "10 10 9 5",
+          "where": "SUGGESTED SETUP table of the V4 quick manual (shared by Arma and Storia), p.2",
+          "note": "Column [R]. Same document: \"Full Closed = CLICK 0 (ZERO)\", so clicks from closed."
+        },
+        "hbcStart": {
+          "value": 5,
+          "status": "single",
+          "url": "https://extremeshox.com/wp-content/uploads/2024/06/Arma-Storia-V4-Quick-Manual.pdf",
+          "retrieved": "2027-01-01",
+          "quote": "10 10 9 5",
+          "where": "SUGGESTED SETUP table of the V4 quick manual (shared by Arma and Storia), p.2",
+          "note": "Column [HBC]. Same document: \"Full Closed = CLICK 0 (ZERO)\", so clicks from closed."
+        },
+        "reboundMode": {
+          "value": "single",
+          "status": "verified",
+          "url": "https://l.ead.me/beisjE",
+          "retrieved": "2027-01-01",
+          "quote": "4 way adjustable (LSC-HSC-LSR-HBC)",
+          "where": "user manual p.8, Features Arma V4",
+          "verifiedBy": {
+            "url": "https://l.ead.me/beisjE",
+            "retrieved": "2027-01-01",
+            "quote": "4 way adjustable (LSC-HSC-LSR-HBC)",
+            "where": "complete user manual (PDF behind the \"User Manual\" link on the product page), features Arma V4. One rebound adjuster only; no separate high-speed rebound."
+          }
+        },
+        "hsrMax": {
+          "value": null,
+          "status": "verified",
+          "url": "https://l.ead.me/beisjE",
+          "retrieved": "2027-01-01",
+          "quote": "4 way adjustable (LSC-HSC-LSR-HBC)",
+          "where": "user manual p.8, Features Arma V4",
+          "note": "Only a low-speed rebound adjuster is listed.",
+          "verifiedBy": {
+            "url": "https://l.ead.me/beisjE",
+            "retrieved": "2027-01-01",
+            "quote": "4 way adjustable (LSC-HSC-LSR-HBC)",
+            "where": "complete user manual (PDF behind the \"User Manual\" link on the product page), features Arma V4: high-speed rebound adjuster absent"
+          }
+        },
+        "hasClimbLever": {
+          "value": false,
+          "status": "verified",
+          "url": "https://extremeshox.com/product/arma-v4/",
+          "retrieved": "2027-01-01",
+          "quote": "Available on Storia V4 only.",
+          "where": "product page, LOK description",
+          "verifiedBy": {
+            "url": "https://extremeshox.com/product/arma-v4/",
+            "retrieved": "2027-01-01",
+            "quote": "LOK can also be custom tuned based on rider preferences. Available on Storia V4 only.",
+            "where": "Product page features; manual: \"LOK 2.0 (only for STORIA V4)\""
+          }
+        },
+        "maxPressurePsi": {
+          "value": null,
+          "status": "missing",
+          "note": "Coil shock; only a factory reservoir pressure (55 psi) is stated, which the manual says never to change."
+        },
+        "preloadMaxTurns": {
+          "value": 2,
+          "status": "single",
+          "url": "https://l.ead.me/beisjE",
+          "retrieved": "2027-01-01",
+          "quote": "EXT SPRING MAX PRELOAD IS EQUAL TO 2 COMPLETE TURNS.",
+          "where": "user manual p.14"
+        },
+        "sagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "Shared V4 manual gives one range per discipline, not per shock; see sagPercentByUse."
+        },
+        "sagPercentByUse": {
+          "value": {
+            "trail": [
+              25,
+              28
+            ],
+            "enduro": [
+              28,
+              30
+            ],
+            "downhill": [
+              33,
+              35
+            ]
+          },
+          "status": "single",
+          "url": "https://l.ead.me/beisjE",
+          "retrieved": "2027-01-01",
+          "quote": "TRAIL ENDURO DOWNHILL 25/28% 28/30% 33/35%",
+          "where": "user manual p.14, Sag"
+        },
+        "manualUrl": {
+          "value": "https://l.ead.me/beisjE",
+          "status": "single",
+          "url": "https://extremeshox.com/product/arma-v4/",
+          "retrieved": "2027-01-01",
+          "quote": "USER MANUAL Download PDF",
+          "where": "product page, Support (link target)",
+          "note": "Opened via QR-code host l.ead.me. Quick manual on own domain: https://extremeshox.com/wp-content/uploads/2024/06/Arma-Storia-V4-Quick-Manual.pdf"
+        }
+      }
+    }
+  ]
+}

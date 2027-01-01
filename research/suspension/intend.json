@@ -1,0 +1,919 @@
+{
+  "maker": "intend",
+  "products": [
+    {
+      "id": "intend-flash-38",
+      "name": "Intend Flash 38",
+      "type": "fork",
+      "modelYears": [],
+      "catalogId": null,
+      "fields": {
+        "modelYear": {
+          "value": null,
+          "status": "missing",
+          "note": "No model year printed on product page, shop page, fork chart or setup guide. Hint: /products/smooth-operator/ says \"As of December 2025 all new forks are fitted with the Smooth Operator except Samurai / Essential.\""
+        },
+        "travelMm": {
+          "value": [
+            160,
+            170,
+            180,
+            190
+          ],
+          "status": "verified",
+          "url": "https://www.intend-bc.com/shop/flash-38/",
+          "retrieved": "2027-01-01",
+          "quote": "Travel: 160 | 170 | 180 | 190mm",
+          "where": "Shop page, short description",
+          "verifiedBy": {
+            "url": "https://www.intend-bc.com/shop/flash-38/",
+            "retrieved": "2027-01-01",
+            "quote": "Travel: 160 | 170 | 180 | 190mm",
+            "where": "Shop page Flash 38, product description; product page prints the same range"
+          }
+        },
+        "wheelSize": {
+          "value": [
+            "29"
+          ],
+          "status": "verified",
+          "url": "https://www.intend-bc.com/products/flash-38/",
+          "retrieved": "2027-01-01",
+          "quote": "Wheel Size 29” only",
+          "where": "Product page, Description",
+          "verifiedBy": {
+            "url": "https://www.intend-bc.com/products/flash-38/",
+            "retrieved": "2027-01-01",
+            "quote": "Wheel Size 29” only",
+            "where": "Product page, Technical data"
+          }
+        },
+        "stanchionMm": {
+          "value": 38,
+          "status": "verified",
+          "url": "https://www.intend-bc.com/products/flash-38/",
+          "retrieved": "2027-01-01",
+          "quote": "Stanchions Diameter 38 mm",
+          "where": "Product page, Technical data",
+          "verifiedBy": {
+            "url": "https://www.intend-bc.com/products/flash-38/",
+            "retrieved": "2027-01-01",
+            "quote": "Stanchions Diameter 38 mm",
+            "where": "Product page, Technical data"
+          }
+        },
+        "damper": {
+          "value": "Opt Damper + Smooth Operator",
+          "status": "verified",
+          "url": "https://www.intend-bc.com/products/flash-38/",
+          "retrieved": "2027-01-01",
+          "quote": "Opt Damper + Smooth Operator",
+          "where": "Product page, feature list",
+          "verifiedBy": {
+            "url": "https://www.intend-bc.com/products/flash-38/",
+            "retrieved": "2027-01-01",
+            "quote": "Damping Closed cartridge, selfbleeding",
+            "where": "Product page, Technical data"
+          }
+        },
+        "springType": {
+          "value": "air",
+          "status": "verified",
+          "url": "https://www.intend-bc.com/products/flash-38/",
+          "retrieved": "2027-01-01",
+          "quote": "Spring Type Air spring",
+          "where": "Product page, Description",
+          "verifiedBy": {
+            "url": "https://www.intend-bc.com/products/flash-38/",
+            "retrieved": "2027-01-01",
+            "quote": "Spring Type Air spring",
+            "where": "Product page, Technical data"
+          }
+        },
+        "lscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "Total click count not printed. Fork setup guide gives only zones: \"Clicks 1-6 (from fully closed)\" and \"Clicks 6 – Open (from fully closed)\". Also looked on product, shop and Smooth Operator pages."
+        },
+        "lscStart": {
+          "value": 6,
+          "status": "verified",
+          "url": "https://www.intend-bc.com/fork-setup/",
+          "retrieved": "2027-01-01",
+          "quote": "Start with click 6 and adjust to your liking.",
+          "where": "Fork setup guide, Damping > Low Speed Compression",
+          "note": "Counted from fully closed (\"Clicks 6 – Open (from fully closed)\"). The guide's damping section is common to all Intend forks and does not mention the Smooth Operator separately.",
+          "verifiedBy": {
+            "url": "https://www.intend-bc.com/fork-setup/",
+            "retrieved": "2027-01-01",
+            "quote": "Start with click 6 and adjust to your liking.",
+            "where": "Fork Setup Guide, Damping > Low Speed Compression: \"Clicks 6 – Open (from fully closed)\"; racers and comfort riders both start at 6"
+          }
+        },
+        "hscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "Product page lists the adjustments as \"Rebound / Compression / Air spring / Progression\"; no separate high-speed compression adjuster is mentioned, but its absence is not stated either."
+        },
+        "hscStart": {
+          "value": null,
+          "status": "missing",
+          "note": "See hscMax."
+        },
+        "reboundMode": {
+          "value": null,
+          "status": "missing",
+          "note": "Not stated explicitly. Product page lists one \"Rebound\" adjustment; the setup guide describes only \"Low-speed Rebound\"."
+        },
+        "reboundMax": {
+          "value": null,
+          "status": "missing",
+          "note": "Total click count not printed. Fork setup guide only: \"Low-speed Rebound: Start in the middle of the range\"."
+        },
+        "hsrMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No high-speed rebound adjuster mentioned; absence not stated explicitly (see reboundMode)."
+        },
+        "pressureTable": {
+          "value": null,
+          "status": "missing",
+          "note": "Ambiguous: the setup guide table row reads \"Hero, Edge, Flash 1,0 PSI/Kg rider weight\" and does not say whether \"Flash\" includes the Flash 38 (the same guide writes \"Flash 35/38\" in its oil table). https://www.intend-bc.com/fork-setup/"
+        },
+        "maxPressurePsi": {
+          "value": null,
+          "status": "missing",
+          "note": "No maximum fork pressure on product page, shop page, setup guide or Travel Ranger page."
+        },
+        "spacersStock": {
+          "value": null,
+          "status": "missing",
+          "note": "No token count: progression is set with interchangeable bottom volume caps. Setup guide image tut1.jpg \"Volume Cap Sizes\": -15 More progressive / 0 Default progression / +15 Less progressive."
+        },
+        "spacersMax": {
+          "value": null,
+          "status": "missing",
+          "note": "See spacersStock: volume caps instead of stackable spacers."
+        },
+        "sagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "No sag recommendation in the fork setup guide, product page or shop page."
+        },
+        "manualUrl": {
+          "value": "https://www.intend-bc.com/fork-setup/",
+          "status": "single",
+          "url": "https://www.intend-bc.com/fork-setup/",
+          "retrieved": "2027-01-01",
+          "quote": "Fork Setup Guide & Instructions",
+          "where": "Page heading; linked from /service/ as \"Fork Tech Sheet\""
+        }
+      }
+    },
+    {
+      "id": "intend-flash-35",
+      "name": "Intend Flash 35",
+      "type": "fork",
+      "modelYears": [],
+      "catalogId": null,
+      "fields": {
+        "modelYear": {
+          "value": null,
+          "status": "missing",
+          "note": "No model year printed on product page, shop page, fork chart or setup guide. Hint: /products/smooth-operator/ says \"As of December 2025 all new forks are fitted with the Smooth Operator except Samurai / Essential.\""
+        },
+        "travelMm": {
+          "value": [
+            160,
+            170,
+            180,
+            190
+          ],
+          "status": "verified",
+          "url": "https://www.intend-bc.com/shop/flash/",
+          "retrieved": "2027-01-01",
+          "quote": "Travel: 160 | 170 | 180 | 190mm",
+          "where": "Shop page, short description",
+          "verifiedBy": {
+            "url": "https://www.intend-bc.com/shop/flash/",
+            "retrieved": "2027-01-01",
+            "quote": "Travel: 160 | 170 | 180 | 190mm",
+            "where": "Shop page Flash 35, product description; product page prints the same range"
+          }
+        },
+        "wheelSize": {
+          "value": [
+            "29"
+          ],
+          "status": "verified",
+          "url": "https://www.intend-bc.com/products/intend-flash/",
+          "retrieved": "2027-01-01",
+          "quote": "Wheel Size 29” only",
+          "where": "Product page, Description",
+          "verifiedBy": {
+            "url": "https://www.intend-bc.com/products/intend-flash/",
+            "retrieved": "2027-01-01",
+            "quote": "Wheel Size 29” only",
+            "where": "Product page, Technical data"
+          }
+        },
+        "stanchionMm": {
+          "value": 35,
+          "status": "verified",
+          "url": "https://www.intend-bc.com/products/intend-flash/",
+          "retrieved": "2027-01-01",
+          "quote": "Stanchions Diameter 35 mm",
+          "where": "Product page, Technical data",
+          "verifiedBy": {
+            "url": "https://www.intend-bc.com/products/intend-flash/",
+            "retrieved": "2027-01-01",
+            "quote": "Stanchions Diameter 35 mm",
+            "where": "Product page, Technical data"
+          }
+        },
+        "damper": {
+          "value": "Opt Damper + Smooth Operator",
+          "status": "verified",
+          "url": "https://www.intend-bc.com/products/intend-flash/",
+          "retrieved": "2027-01-01",
+          "quote": "Opt Damper + Smooth Operator",
+          "where": "Product page, feature list",
+          "verifiedBy": {
+            "url": "https://www.intend-bc.com/products/intend-flash/",
+            "retrieved": "2027-01-01",
+            "quote": "Damping Closed cartridge, selfbleeding",
+            "where": "Product page, Technical data"
+          }
+        },
+        "springType": {
+          "value": "air",
+          "status": "verified",
+          "url": "https://www.intend-bc.com/products/intend-flash/",
+          "retrieved": "2027-01-01",
+          "quote": "Spring Type Air spring",
+          "where": "Product page, Description",
+          "verifiedBy": {
+            "url": "https://www.intend-bc.com/products/intend-flash/",
+            "retrieved": "2027-01-01",
+            "quote": "Spring Type Air spring",
+            "where": "Product page, Technical data"
+          }
+        },
+        "lscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "Total click count not printed. Fork setup guide gives only zones: \"Clicks 1-6 (from fully closed)\" and \"Clicks 6 – Open (from fully closed)\". Also looked on product, shop and Smooth Operator pages."
+        },
+        "lscStart": {
+          "value": 6,
+          "status": "verified",
+          "url": "https://www.intend-bc.com/fork-setup/",
+          "retrieved": "2027-01-01",
+          "quote": "Start with click 6 and adjust to your liking.",
+          "where": "Fork setup guide, Damping > Low Speed Compression",
+          "note": "Counted from fully closed (\"Clicks 6 – Open (from fully closed)\"). The guide's damping section is common to all Intend forks and does not mention the Smooth Operator separately.",
+          "verifiedBy": {
+            "url": "https://www.intend-bc.com/fork-setup/",
+            "retrieved": "2027-01-01",
+            "quote": "Start with click 6 and adjust to your liking.",
+            "where": "Fork Setup Guide, Damping > Low Speed Compression: \"Clicks 6 – Open (from fully closed)\"; racers and comfort riders both start at 6"
+          }
+        },
+        "hscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "Product page lists the adjustments as \"Rebound / Compression / Air spring / Progression\"; no separate high-speed compression adjuster is mentioned, but its absence is not stated either."
+        },
+        "hscStart": {
+          "value": null,
+          "status": "missing",
+          "note": "See hscMax."
+        },
+        "reboundMode": {
+          "value": null,
+          "status": "missing",
+          "note": "Not stated explicitly. Product page lists one \"Rebound\" adjustment; the setup guide describes only \"Low-speed Rebound\"."
+        },
+        "reboundMax": {
+          "value": null,
+          "status": "missing",
+          "note": "Total click count not printed. Fork setup guide only: \"Low-speed Rebound: Start in the middle of the range\"."
+        },
+        "hsrMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No high-speed rebound adjuster mentioned; absence not stated explicitly (see reboundMode)."
+        },
+        "pressureTable": {
+          "value": {
+            "unit": "psi",
+            "rows": [
+              {
+                "rider": "per kg rider weight",
+                "value": "1,0 PSI/Kg rider weight"
+              }
+            ]
+          },
+          "status": "verified",
+          "url": "https://www.intend-bc.com/fork-setup/",
+          "retrieved": "2027-01-01",
+          "quote": "Hero, Edge, Flash 1,0 PSI/Kg rider weight",
+          "where": "Fork setup guide, Air Spring table",
+          "note": "The maker prints a factor, not a table of weights. The row says \"Flash\" without 35 or 38.",
+          "verifiedBy": {
+            "url": "https://www.intend-bc.com/fork-setup/",
+            "retrieved": "2027-01-01",
+            "quote": "Hero, Edge, Flash 1,0 PSI/Kg rider weight",
+            "where": "Fork Setup Guide, Air Spring table (Fork Model / Pressure)"
+          }
+        },
+        "maxPressurePsi": {
+          "value": null,
+          "status": "missing",
+          "note": "No maximum fork pressure on product page, shop page, setup guide or Travel Ranger page."
+        },
+        "spacersStock": {
+          "value": null,
+          "status": "missing",
+          "note": "No token count: progression is set with interchangeable bottom volume caps. Setup guide image tut1.jpg \"Volume Cap Sizes\": -15 More progressive / 0 Default progression / +15 Less progressive."
+        },
+        "spacersMax": {
+          "value": null,
+          "status": "missing",
+          "note": "See spacersStock: volume caps instead of stackable spacers."
+        },
+        "sagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "No sag recommendation in the fork setup guide, product page or shop page."
+        },
+        "manualUrl": {
+          "value": "https://www.intend-bc.com/fork-setup/",
+          "status": "single",
+          "url": "https://www.intend-bc.com/fork-setup/",
+          "retrieved": "2027-01-01",
+          "quote": "Fork Setup Guide & Instructions",
+          "where": "Page heading; linked from /service/ as \"Fork Tech Sheet\""
+        }
+      }
+    },
+    {
+      "id": "intend-edge",
+      "name": "Intend Edge",
+      "type": "fork",
+      "modelYears": [],
+      "catalogId": null,
+      "fields": {
+        "modelYear": {
+          "value": null,
+          "status": "missing",
+          "note": "No model year printed on product page, shop page, fork chart or setup guide. Hint: /products/smooth-operator/ says \"As of December 2025 all new forks are fitted with the Smooth Operator except Samurai / Essential.\""
+        },
+        "travelMm": {
+          "value": [
+            150,
+            160,
+            170,
+            180
+          ],
+          "status": "verified",
+          "url": "https://www.intend-bc.com/shop/edge/",
+          "retrieved": "2027-01-01",
+          "quote": "Travel: 150 | 160 | 170 | 180mm",
+          "where": "Shop page, short description",
+          "verifiedBy": {
+            "url": "https://www.intend-bc.com/shop/edge/",
+            "retrieved": "2027-01-01",
+            "quote": "Travel: 150 | 160 | 170 | 180mm",
+            "where": "Shop page Edge, product description; product page prints the same range"
+          }
+        },
+        "wheelSize": {
+          "value": null,
+          "status": "missing",
+          "note": "Documents disagree: product page https://www.intend-bc.com/products/intend-edge/ \"Wheel Size 29” only\"; fork chart https://www.intend-bc.com/fork-chart/ lists \"29″/32″\" in the Edge column. Likely cause: the separate shop product \"Edge 32″\" (https://www.intend-bc.com/shop/edge-32/)."
+        },
+        "stanchionMm": {
+          "value": 35,
+          "status": "verified",
+          "url": "https://www.intend-bc.com/products/intend-edge/",
+          "retrieved": "2027-01-01",
+          "quote": "Stanchions Diameter 35mm",
+          "where": "Product page, Technical data",
+          "verifiedBy": {
+            "url": "https://www.intend-bc.com/products/intend-edge/",
+            "retrieved": "2027-01-01",
+            "quote": "Stanchions Diameter 35mm",
+            "where": "Product page, Technical data"
+          }
+        },
+        "damper": {
+          "value": "Opt Damper + Smooth Operator",
+          "status": "verified",
+          "url": "https://www.intend-bc.com/products/intend-edge/",
+          "retrieved": "2027-01-01",
+          "quote": "Opt Damper + Smooth Operator",
+          "where": "Product page, feature list",
+          "verifiedBy": {
+            "url": "https://www.intend-bc.com/products/intend-edge/",
+            "retrieved": "2027-01-01",
+            "quote": "Damping Closed cartridge, selfbleeding",
+            "where": "Product page, Technical data"
+          }
+        },
+        "springType": {
+          "value": "air",
+          "status": "verified",
+          "url": "https://www.intend-bc.com/products/intend-edge/",
+          "retrieved": "2027-01-01",
+          "quote": "Spring Type Air spring",
+          "where": "Product page, Description",
+          "verifiedBy": {
+            "url": "https://www.intend-bc.com/products/intend-edge/",
+            "retrieved": "2027-01-01",
+            "quote": "Spring Type Air spring",
+            "where": "Product page, Technical data"
+          }
+        },
+        "lscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "Total click count not printed. Fork setup guide gives only zones: \"Clicks 1-6 (from fully closed)\" and \"Clicks 6 – Open (from fully closed)\". Also looked on product, shop and Smooth Operator pages."
+        },
+        "lscStart": {
+          "value": 6,
+          "status": "verified",
+          "url": "https://www.intend-bc.com/fork-setup/",
+          "retrieved": "2027-01-01",
+          "quote": "Start with click 6 and adjust to your liking.",
+          "where": "Fork setup guide, Damping > Low Speed Compression",
+          "note": "Counted from fully closed (\"Clicks 6 – Open (from fully closed)\"). The guide's damping section is common to all Intend forks and does not mention the Smooth Operator separately.",
+          "verifiedBy": {
+            "url": "https://www.intend-bc.com/fork-setup/",
+            "retrieved": "2027-01-01",
+            "quote": "Start with click 6 and adjust to your liking.",
+            "where": "Fork Setup Guide, Damping > Low Speed Compression: \"Clicks 6 – Open (from fully closed)\"; racers and comfort riders both start at 6"
+          }
+        },
+        "hscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "Product page lists the adjustments as \"Rebound / Compression / Air spring / Progression\"; no separate high-speed compression adjuster is mentioned, but its absence is not stated either."
+        },
+        "hscStart": {
+          "value": null,
+          "status": "missing",
+          "note": "See hscMax."
+        },
+        "reboundMode": {
+          "value": null,
+          "status": "missing",
+          "note": "Not stated explicitly. Product page lists one \"Rebound\" adjustment; the setup guide describes only \"Low-speed Rebound\"."
+        },
+        "reboundMax": {
+          "value": null,
+          "status": "missing",
+          "note": "Total click count not printed. Fork setup guide only: \"Low-speed Rebound: Start in the middle of the range\"."
+        },
+        "hsrMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No high-speed rebound adjuster mentioned; absence not stated explicitly (see reboundMode)."
+        },
+        "pressureTable": {
+          "value": {
+            "unit": "psi",
+            "rows": [
+              {
+                "rider": "per kg rider weight",
+                "value": "1,0 PSI/Kg rider weight"
+              }
+            ]
+          },
+          "status": "verified",
+          "url": "https://www.intend-bc.com/fork-setup/",
+          "retrieved": "2027-01-01",
+          "quote": "Hero, Edge, Flash 1,0 PSI/Kg rider weight",
+          "where": "Fork setup guide, Air Spring table",
+          "note": "The maker prints a factor, not a table of weights.",
+          "verifiedBy": {
+            "url": "https://www.intend-bc.com/fork-setup/",
+            "retrieved": "2027-01-01",
+            "quote": "Hero, Edge, Flash 1,0 PSI/Kg rider weight",
+            "where": "Fork Setup Guide, Air Spring table (Fork Model / Pressure)"
+          }
+        },
+        "maxPressurePsi": {
+          "value": null,
+          "status": "missing",
+          "note": "No maximum fork pressure on product page, shop page, setup guide or Travel Ranger page."
+        },
+        "spacersStock": {
+          "value": null,
+          "status": "missing",
+          "note": "No token count: progression is set with interchangeable bottom volume caps. Setup guide image tut1.jpg \"Volume Cap Sizes\": -15 More progressive / 0 Default progression / +15 Less progressive."
+        },
+        "spacersMax": {
+          "value": null,
+          "status": "missing",
+          "note": "See spacersStock: volume caps instead of stackable spacers."
+        },
+        "sagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "No sag recommendation in the fork setup guide, product page or shop page."
+        },
+        "manualUrl": {
+          "value": "https://www.intend-bc.com/fork-setup/",
+          "status": "single",
+          "url": "https://www.intend-bc.com/fork-setup/",
+          "retrieved": "2027-01-01",
+          "quote": "Fork Setup Guide & Instructions",
+          "where": "Page heading; linked from /service/ as \"Fork Tech Sheet\""
+        }
+      }
+    },
+    {
+      "id": "intend-hero",
+      "name": "Intend Hero",
+      "type": "fork",
+      "modelYears": [],
+      "catalogId": null,
+      "fields": {
+        "modelYear": {
+          "value": null,
+          "status": "missing",
+          "note": "No model year printed on product page, shop page, fork chart or setup guide. Hint: /products/smooth-operator/ says \"As of December 2025 all new forks are fitted with the Smooth Operator except Samurai / Essential.\""
+        },
+        "travelMm": {
+          "value": [
+            140,
+            150,
+            160,
+            170
+          ],
+          "status": "verified",
+          "url": "https://www.intend-bc.com/shop/hero/",
+          "retrieved": "2027-01-01",
+          "quote": "Travel: 140 | 150 | 160 | 170mm",
+          "where": "Shop page, short description",
+          "verifiedBy": {
+            "url": "https://www.intend-bc.com/shop/hero/",
+            "retrieved": "2027-01-01",
+            "quote": "Travel: 140 | 150 | 160 | 170mm",
+            "where": "Shop page Hero, product description; product page prints the same range"
+          }
+        },
+        "wheelSize": {
+          "value": [
+            "29"
+          ],
+          "status": "verified",
+          "url": "https://www.intend-bc.com/products/intend-hero/",
+          "retrieved": "2027-01-01",
+          "quote": "Wheel Size 29” only",
+          "where": "Product page, Description",
+          "verifiedBy": {
+            "url": "https://www.intend-bc.com/products/intend-hero/",
+            "retrieved": "2027-01-01",
+            "quote": "Wheel Size 29” only",
+            "where": "Product page, Technical data"
+          }
+        },
+        "stanchionMm": {
+          "value": 35,
+          "status": "verified",
+          "url": "https://www.intend-bc.com/products/intend-hero/",
+          "retrieved": "2027-01-01",
+          "quote": "Stanchions Diameter upper 44mm / lower 35mm",
+          "where": "Product page, Technical data",
+          "note": "Printed as upper 44 mm / lower 35 mm; upside-down fork, the 35 mm lower tube is the sliding tube.",
+          "verifiedBy": {
+            "url": "https://www.intend-bc.com/products/intend-hero/",
+            "retrieved": "2027-01-01",
+            "quote": "Stanchions Diameter upper 44mm / lower 35mm",
+            "where": "Product page, Technical data; upside-down fork: two diameters printed, lower (sliding) tube 35, upper 44"
+          }
+        },
+        "damper": {
+          "value": "Opt Damper + Smooth Operator",
+          "status": "verified",
+          "url": "https://www.intend-bc.com/products/intend-hero/",
+          "retrieved": "2027-01-01",
+          "quote": "Opt Damper + Smooth Operator",
+          "where": "Product page, feature list",
+          "verifiedBy": {
+            "url": "https://www.intend-bc.com/products/intend-hero/",
+            "retrieved": "2027-01-01",
+            "quote": "Damping Closed cartridge, selfbleeding",
+            "where": "Product page, Technical data"
+          }
+        },
+        "springType": {
+          "value": "air",
+          "status": "verified",
+          "url": "https://www.intend-bc.com/products/intend-hero/",
+          "retrieved": "2027-01-01",
+          "quote": "Spring Type Air spring",
+          "where": "Product page, Description",
+          "verifiedBy": {
+            "url": "https://www.intend-bc.com/products/intend-hero/",
+            "retrieved": "2027-01-01",
+            "quote": "Spring Type Air spring",
+            "where": "Product page, Technical data"
+          }
+        },
+        "lscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "Total click count not printed. Fork setup guide gives only zones: \"Clicks 1-6 (from fully closed)\" and \"Clicks 6 – Open (from fully closed)\". Also looked on product, shop and Smooth Operator pages."
+        },
+        "lscStart": {
+          "value": 6,
+          "status": "verified",
+          "url": "https://www.intend-bc.com/fork-setup/",
+          "retrieved": "2027-01-01",
+          "quote": "Start with click 6 and adjust to your liking.",
+          "where": "Fork setup guide, Damping > Low Speed Compression",
+          "note": "Counted from fully closed (\"Clicks 6 – Open (from fully closed)\"). The guide's damping section is common to all Intend forks and does not mention the Smooth Operator separately.",
+          "verifiedBy": {
+            "url": "https://www.intend-bc.com/fork-setup/",
+            "retrieved": "2027-01-01",
+            "quote": "Start with click 6 and adjust to your liking.",
+            "where": "Fork Setup Guide, Damping > Low Speed Compression: \"Clicks 6 – Open (from fully closed)\"; racers and comfort riders both start at 6"
+          }
+        },
+        "hscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "Product page lists the adjustments as \"Rebound / Compression / Air spring / Progression\"; no separate high-speed compression adjuster is mentioned, but its absence is not stated either."
+        },
+        "hscStart": {
+          "value": null,
+          "status": "missing",
+          "note": "See hscMax."
+        },
+        "reboundMode": {
+          "value": null,
+          "status": "missing",
+          "note": "Not stated explicitly. Product page lists one \"Rebound\" adjustment; the setup guide describes only \"Low-speed Rebound\"."
+        },
+        "reboundMax": {
+          "value": null,
+          "status": "missing",
+          "note": "Total click count not printed. Fork setup guide only: \"Low-speed Rebound: Start in the middle of the range\"."
+        },
+        "hsrMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No high-speed rebound adjuster mentioned; absence not stated explicitly (see reboundMode)."
+        },
+        "pressureTable": {
+          "value": {
+            "unit": "psi",
+            "rows": [
+              {
+                "rider": "per kg rider weight",
+                "value": "1,0 PSI/Kg rider weight"
+              }
+            ]
+          },
+          "status": "verified",
+          "url": "https://www.intend-bc.com/fork-setup/",
+          "retrieved": "2027-01-01",
+          "quote": "Hero, Edge, Flash 1,0 PSI/Kg rider weight",
+          "where": "Fork setup guide, Air Spring table",
+          "note": "The maker prints a factor, not a table of weights.",
+          "verifiedBy": {
+            "url": "https://www.intend-bc.com/fork-setup/",
+            "retrieved": "2027-01-01",
+            "quote": "Hero, Edge, Flash 1,0 PSI/Kg rider weight",
+            "where": "Fork Setup Guide, Air Spring table (Fork Model / Pressure)"
+          }
+        },
+        "maxPressurePsi": {
+          "value": null,
+          "status": "missing",
+          "note": "No maximum fork pressure on product page, shop page, setup guide or Travel Ranger page."
+        },
+        "spacersStock": {
+          "value": null,
+          "status": "missing",
+          "note": "No token count: progression is set with interchangeable bottom volume caps. Setup guide image tut1.jpg \"Volume Cap Sizes\": -15 More progressive / 0 Default progression / +15 Less progressive."
+        },
+        "spacersMax": {
+          "value": null,
+          "status": "missing",
+          "note": "See spacersStock: volume caps instead of stackable spacers."
+        },
+        "sagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "No sag recommendation in the fork setup guide, product page or shop page."
+        },
+        "manualUrl": {
+          "value": "https://www.intend-bc.com/fork-setup/",
+          "status": "single",
+          "url": "https://www.intend-bc.com/fork-setup/",
+          "retrieved": "2027-01-01",
+          "quote": "Fork Setup Guide & Instructions",
+          "where": "Page heading; linked from /service/ as \"Fork Tech Sheet\""
+        }
+      }
+    },
+    {
+      "id": "intend-hover-monocoque",
+      "name": "Intend Hover Monocoque",
+      "type": "shock",
+      "modelYears": [],
+      "catalogId": null,
+      "fields": {
+        "modelYear": {
+          "value": null,
+          "status": "missing",
+          "note": "No model year printed on product page, shop page or setup guide."
+        },
+        "sizes": {
+          "value": [
+            "210x55",
+            "230x65",
+            "250x75",
+            "185x55",
+            "205x65",
+            "225x75"
+          ],
+          "status": "verified",
+          "url": "https://www.intend-bc.com/shop/hover-monocoque/",
+          "retrieved": "2027-01-01",
+          "quote": "210x55mm Metric 230x65mm Metric 250x75mm Metric 185x55mm Trunnion 205x65mm Trunnion 225x75mm Trunnion",
+          "where": "Shop page, option \"Eye-to-eye x Stroke\"",
+          "note": "First three metric, last three trunnion. Each stroke can be reduced, see strokeReductionMm.",
+          "verifiedBy": {
+            "url": "https://www.intend-bc.com/shop/hover-monocoque/",
+            "retrieved": "2027-01-01",
+            "quote": "Eye-to-eye x Stroke 210x55mm Metric 230x65mm Metric 250x75mm Metric 185x55mm Trunnion 205x65mm Trunnion 225x75mm Trunnion",
+            "where": "Shop page, size selector"
+          }
+        },
+        "strokeReductionMm": {
+          "value": [
+            2.5,
+            5,
+            7.5
+          ],
+          "status": "single",
+          "url": "https://www.intend-bc.com/products/hover-monocoque/",
+          "retrieved": "2027-01-01",
+          "quote": "All standard strokes can be reduced by 2.5/5/7.5 mm.",
+          "where": "Product page, Stroke reduction"
+        },
+        "mount": {
+          "value": [
+            "standard",
+            "trunnion"
+          ],
+          "status": "verified",
+          "url": "https://www.intend-bc.com/products/hover-monocoque/",
+          "retrieved": "2027-01-01",
+          "quote": "Mounting Standard Trunnion, Metric",
+          "where": "Product page, Specifications",
+          "verifiedBy": {
+            "url": "https://www.intend-bc.com/products/hover-monocoque/",
+            "retrieved": "2027-01-01",
+            "quote": "Mounting Standard Trunnion, Metric",
+            "where": "Product page, Specifications"
+          }
+        },
+        "springType": {
+          "value": "air",
+          "status": "verified",
+          "url": "https://www.intend-bc.com/products/hover-monocoque/",
+          "retrieved": "2027-01-01",
+          "quote": "Bigger negative chamber for optimized airspring-curve",
+          "where": "Product page, feature list",
+          "verifiedBy": {
+            "url": "https://www.intend-bc.com/hmc_instructions/",
+            "retrieved": "2027-01-01",
+            "quote": "Air Valve: Attach shock pump to inflate the shock.",
+            "where": "Setup guide, Overview"
+          }
+        },
+        "lscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "Setup guide: \"The outer dial sets lowspeed compression damping.\"; number of clicks not printed."
+        },
+        "hscMax": {
+          "value": null,
+          "status": "missing",
+          "note": "Setup guide overview names only the low-speed compression dial and the lockout lever; absence of an HSC adjuster is not stated explicitly."
+        },
+        "reboundMode": {
+          "value": null,
+          "status": "missing",
+          "note": "Not stated explicitly. Setup guide names one rebound dial: \"The inner dial sets the low speed rebound.\""
+        },
+        "reboundMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No click total exists in print: the setup guide says \"the rebound adjustment dial has no clicks.\" (https://www.intend-bc.com/hmc_instructions/). Start: \"Set both, compression and rebound adjustment to the middle of the range\"."
+        },
+        "hsrMax": {
+          "value": null,
+          "status": "missing",
+          "note": "No high-speed rebound adjuster mentioned; absence not stated explicitly."
+        },
+        "hasClimbLever": {
+          "value": true,
+          "status": "verified",
+          "url": "https://www.intend-bc.com/hmc_instructions/",
+          "retrieved": "2027-01-01",
+          "quote": "Gamechanger Lockout: 3-Position Lockout Lever",
+          "where": "Setup guide, Overview",
+          "note": "Modes: I DESCENT, II GRAVEL, III ROAD.",
+          "verifiedBy": {
+            "url": "https://www.intend-bc.com/hmc_instructions/",
+            "retrieved": "2027-01-01",
+            "quote": "Gamechanger Lockout: 3-Position Lockout Lever",
+            "where": "Setup guide, Overview; modes I DESCENT, II GRAVEL, III ROAD"
+          }
+        },
+        "maxPressurePsi": {
+          "value": 500,
+          "status": "verified",
+          "url": "https://www.intend-bc.com/hmc_instructions/",
+          "retrieved": "2027-01-01",
+          "quote": "The max. pressure of the Hover Monocoque is 500 psi!",
+          "where": "Setup guide, introduction",
+          "verifiedBy": {
+            "url": "https://www.intend-bc.com/hmc_instructions/",
+            "retrieved": "2027-01-01",
+            "quote": "The max. pressure of the Hover Monocoque is 500 psi!",
+            "where": "Setup guide, introduction; product page also 105kg / 500psi"
+          }
+        },
+        "maxRiderWeightKg": {
+          "value": 105,
+          "status": "single",
+          "url": "https://www.intend-bc.com/products/hover-monocoque/",
+          "retrieved": "2027-01-01",
+          "quote": "Hover Monocoque is suitable for max. riderweight of 105kg incl gear or 500 PSI",
+          "where": "Product page, feature list"
+        },
+        "spacersStock": {
+          "value": {
+            "0": 0,
+            "-2.5": 0,
+            "-5": 1,
+            "-7.5": 2
+          },
+          "status": "verified",
+          "url": "https://www.intend-bc.com/hmc_instructions/",
+          "retrieved": "2027-01-01",
+          "quote": "Stroke Reduction recommended volume spacers max. volume spacers 0mm 0 2 -2,5mm 0 2 -5mm 1 3 -7,5mm 2 3",
+          "where": "Image https://www.intend-bc.com/wp-content/uploads/2025/10/mc3.jpg embedded in the Hover Monocoque setup guide (quote transcribed from the image, not in the page text)",
+          "note": "Keys = stroke reduction in mm. The table is headed \"recommended\"; the guide text says \"Your shock comes pre-installd with volume spacers according to the specs of your shock (stroke and stroke reduction).\"",
+          "verifiedBy": {
+            "url": "https://www.intend-bc.com/wp-content/uploads/2025/10/mc3.jpg",
+            "retrieved": "2027-01-01",
+            "quote": "Stroke Reduction | recommended volume spacers | 0mm 0 | -2,5mm 0 | -5mm 1 | -7,5mm 2",
+            "where": "Table image on https://www.intend-bc.com/hmc_instructions/. Depends on stroke reduction: column \"recommended volume spacers\""
+          }
+        },
+        "spacersMax": {
+          "value": {
+            "0": 2,
+            "-2.5": 2,
+            "-5": 3,
+            "-7.5": 3
+          },
+          "status": "verified",
+          "url": "https://www.intend-bc.com/hmc_instructions/",
+          "retrieved": "2027-01-01",
+          "quote": "Stroke Reduction recommended volume spacers max. volume spacers 0mm 0 2 -2,5mm 0 2 -5mm 1 3 -7,5mm 2 3",
+          "where": "Image https://www.intend-bc.com/wp-content/uploads/2025/10/mc3.jpg embedded in the Hover Monocoque setup guide (quote transcribed from the image, not in the page text)",
+          "note": "Keys = stroke reduction in mm. Table columns: Stroke Reduction | recommended volume spacers | max. volume spacers.",
+          "verifiedBy": {
+            "url": "https://www.intend-bc.com/wp-content/uploads/2025/10/mc3.jpg",
+            "retrieved": "2027-01-01",
+            "quote": "Stroke Reduction | max. volume spacers | 0mm 2 | -2,5mm 2 | -5mm 3 | -7,5mm 3",
+            "where": "Table image on https://www.intend-bc.com/hmc_instructions/. Depends on stroke reduction: column \"max. volume spacers\""
+          }
+        },
+        "sagPercent": {
+          "value": null,
+          "status": "missing",
+          "note": "No sag value in the Hover Monocoque setup guide, product or shop page. No starting pressure either; the 4 psi/kg figure at /shock-setup/ is for the older Hover Opt. and was not carried over."
+        },
+        "manualUrl": {
+          "value": "https://www.intend-bc.com/hmc_instructions/",
+          "status": "single",
+          "url": "https://www.intend-bc.com/hmc_instructions/",
+          "retrieved": "2027-01-01",
+          "quote": "Hover Monocoque Setup Guide & Instructions",
+          "where": "Page heading; linked from /service/ as \"Hover Monocoque Tech Sheet\""
+        }
+      }
+    }
+  ]
+}

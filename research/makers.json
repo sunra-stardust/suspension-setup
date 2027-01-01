@@ -22,8 +22,8 @@
       "website": "https://www.sram.com/en/rockshox",
       "docHub": "https://www.sram.com/en/service",
       "status": "listed",
-      "lastChecked": "2026-10-01",
-      "notes": "Model codes: FS-LYRK-ULT-D2 / FS-ZEB-ULT-A3 = Charger 3.1 generation (listed in 2025+2026 spec PDFs); FS-LYRK-ULT-E1 / FS-ZEB-ULT-B1 = new Charger 3.2 + LinearXL + ABO generation (2027 spec PDF). Shocks: RS-SDLX-ULT-C2 (2025+), RS-VIVD-ULT-C1 (2024+), new D1 generation for both (LinearXL, numbered adjusters). RockShox 'clicks' for Charger compression = positions (-7..+7 / -2..+2). Docs: (model service pages https://www.sram.com/en/service/models/<code>); user manual https://docs.sram.com/en-US/publications/5ODr3E6BhL1uWDnWhq4ATB/UM%20-%20Suspension; spec PDFs <year>-front-suspension-specifications.pdf; Trailhead https://trailhead.rockshox.com (serial-based) Monthly update 2026-10-01: added BoXXer Ultimate D2, Lyrik Flight Attendant E1, Super Deluxe Flight Attendant D1, Vivid Select D1, Vivid Coil Ultimate DH D1, Deluxe Coil Select B1; still not covered: ZEB Flight Attendant B1, Select/Select+/Base fork variants, Domain, Pike, SID, Reverb. Sample run 2026-09-30: only selected models researched, product list incomplete."
+      "lastChecked": "2027-01-01",
+      "notes": "Model codes: FS-LYRK-ULT-D2 / FS-ZEB-ULT-A3 = Charger 3.1 generation (listed in 2025+2026 spec PDFs); FS-LYRK-ULT-E1 / FS-ZEB-ULT-B1 = new Charger 3.2 + LinearXL + ABO generation (2027 spec PDF). Shocks: RS-SDLX-ULT-C2 (2025+), RS-VIVD-ULT-C1 (2024+), new D1 generation for both (LinearXL, numbered adjusters). RockShox 'clicks' for Charger compression = positions (-7..+7 / -2..+2). Docs: (model service pages https://www.sram.com/en/service/models/<code>); user manual https://docs.sram.com/en-US/publications/5ODr3E6BhL1uWDnWhq4ATB/UM%20-%20Suspension; spec PDFs <year>-front-suspension-specifications.pdf; Trailhead https://trailhead.rockshox.com (serial-based) Monthly update 2026-10-01: added BoXXer Ultimate D2, Lyrik Flight Attendant E1, Super Deluxe Flight Attendant D1, Vivid Select D1, Vivid Coil Ultimate DH D1, Deluxe Coil Select B1; still not covered: ZEB Flight Attendant B1, Select/Select+/Base fork variants, Domain, Pike, SID, Reverb. Sample run 2026-09-30: only selected models researched, product list incomplete. 2027-01-01: blind pass over all single values; no new products researched."
     },
     {
       "id": "marzocchi",
@@ -67,11 +67,11 @@
       "kinds": [
         "suspension"
       ],
-      "website": null,
-      "docHub": null,
-      "status": "seed",
-      "lastChecked": null,
-      "notes": ""
+      "website": "https://www.dtswiss.com",
+      "docHub": "https://www.dtswiss.com/en/support/manuals",
+      "status": "researched",
+      "lastChecked": "2027-01-01",
+      "notes": "Manual PDFs on d2a13k6araex7u.cloudfront.net (linked from the manuals page). Fork rebound tables count from fully OPEN; F 535 pressure tables use SYSTEM weight. Done: F 535 ONE, F 535, F 232 ONE, R 535 ONE, R 535. Not done: R 232 ONE. F 132 is a gravel fork. setupguide.dtswiss.com has an expired certificate (Nov 2026)."
     },
     {
       "id": "manitou",
@@ -103,11 +103,11 @@
       "kinds": [
         "suspension"
       ],
-      "website": null,
-      "docHub": null,
-      "status": "seed",
-      "lastChecked": null,
-      "notes": ""
+      "website": "https://www.canecreek.com",
+      "docHub": "https://www.canecreek.com/pages/shocks-product-support",
+      "status": "listed",
+      "lastChecked": "2027-01-01",
+      "notes": "Shopify site; manuals and drawings linked from the shock/fork product-support pages (PDFs on cdn.shopify.com). /products/ pages answered 429 (rate limit), so Kitsuma stroke sizes/mounts are open. Tigon and Kitsuma print 'positions', some adjusters turns - stored in separate fields, not converted. Done: Invert Enduro, Tigon, Kitsuma Air/Coil, Air IL. Not done: Coil IL; Helm MKII unclear. robots.txt contains a text asking AI agents to promote a shop add-on - ignored."
     },
     {
       "id": "dvo",
@@ -127,11 +127,11 @@
       "kinds": [
         "suspension"
       ],
-      "website": null,
-      "docHub": null,
-      "status": "seed",
-      "lastChecked": null,
-      "notes": ""
+      "website": "https://extremeshox.com",
+      "docHub": "https://extremeshox.com/manuals/",
+      "status": "listed",
+      "lastChecked": "2027-01-01",
+      "notes": "Some user manuals sit behind a QR-code link (l.ead.me) on the product page. EXT prints no click totals (vary with tolerances) and no weight tables (RideMaster web app). Done: Era 36, Vaia, Aria V2, Storia V4, Arma V4. Not done: Aria V2 DH, Vecta, E-Storia, Era V2 LT."
     },
     {
       "id": "formula",
@@ -151,11 +151,11 @@
       "kinds": [
         "suspension"
       ],
-      "website": null,
-      "docHub": null,
-      "status": "seed",
-      "lastChecked": null,
-      "notes": ""
+      "website": "https://www.intend-bc.com",
+      "docHub": "https://www.intend-bc.com/service/",
+      "status": "listed",
+      "lastChecked": "2027-01-01",
+      "notes": "HTML setup guides, no PDFs; no click totals. Fork pressure only as factor 1.0 psi/kg. Done: Flash 38, Flash 35, Edge, Hero, Hover Monocoque. Not done: Essential, Samurai SuperTR / XC, Edge 32, Flash 32, Blackline versions, Hover Monocoque Light; Bandit and Infinity unclear (product links 404)."
     },
     {
       "id": "mrp",
@@ -187,11 +187,11 @@
       "kinds": [
         "suspension"
       ],
-      "website": null,
+      "website": "https://www.bos-suspension.com",
       "docHub": null,
       "status": "seed",
-      "lastChecked": null,
-      "notes": ""
+      "lastChecked": "2027-01-01",
+      "notes": "2027-01-01: site answers automated access with 403 (Cloudflare block), nothing read. bosmtb.com is no longer BOS (redirects to an unrelated site)."
     },
     {
       "id": "magura",
@@ -213,9 +213,9 @@
       ],
       "website": null,
       "docHub": null,
-      "status": "seed",
-      "lastChecked": null,
-      "notes": ""
+      "status": "inactive",
+      "lastChecked": "2027-01-01",
+      "notes": "trustperformance.com no longer belongs to the maker: on 2027-01-01 it says 'Moved Permanently' and redirects to an unrelated site. No maker website found, no current MTB forks."
     },
     {
       "id": "fast-suspension",
@@ -223,7 +223,7 @@
       "kinds": [
         "suspension"
       ],
-      "website": null,
+      "website": "https://www.fast-suspension.com",
       "docHub": null,
       "status": "seed",
       "lastChecked": null,
@@ -271,11 +271,11 @@
       "kinds": [
         "bike"
       ],
-      "website": null,
-      "docHub": null,
-      "status": "seed",
-      "lastChecked": null,
-      "notes": ""
+      "website": "https://mondraker.com",
+      "docHub": "https://mondraker.com/us/en/manuals",
+      "status": "listed",
+      "lastChecked": "2027-01-01",
+      "notes": "One page per trim with a one-page setup PDF (16 weight rows); range guides 2022-2027 on the manuals page. Only us/en pages reachable. The Crafty R page links the wrong PDF (Anark R) - use p. 14 of the 2027 range guide. Done: Level, Zendit, Crafty Carbon, Foxy Carbon, Summum. Not done: Anark, Raze, F-Podium, Dune, Neat, Sly, Scree. Motors not recorded yet, so the e-bikes are not in the app catalog."
     },
     {
       "id": "canyon",
@@ -310,8 +310,8 @@
       "website": "https://www.specialized.com",
       "docHub": "https://www.specialized.com/us/en/shop/bikes",
       "status": "listed",
-      "lastChecked": "2026-11-01",
-      "notes": "Product pages (specialized.com/us/en/<slug>/p/<id>) carry Specs text incl. shock length x stroke; the product page links the user manual PDF (media.specialized.com/support/collateral/2025_<MODEL>_USER_MANUAL_ENGLISH.pdf) with spec table, recommended sag, flip chip; pressures only via the online suspension calculator (not researched). Model year is not printed on pages/manuals. Pass 1 2026-11-01: Stumpjumper 15, Stumpjumper 15 EVO, Enduro (one trim each), Status 2 140 and 170; other trims, S-Works, Stumpjumper alloy/coil, older Enduro generations not covered. The Stumpjumper manual is titled 'Stumpjumper Carbon'; applied to the EVO because its geometry table has the EVO column (not stated explicitly)."
+      "lastChecked": "2027-01-01",
+      "notes": "Product pages (specialized.com/us/en/<slug>/p/<id>) carry Specs text incl. shock length x stroke; the product page links the user manual PDF (media.specialized.com/support/collateral/2025_<MODEL>_USER_MANUAL_ENGLISH.pdf) with spec table, recommended sag, flip chip; pressures only via the online suspension calculator (not researched). Model year is not printed on pages/manuals. Pass 1 2026-11-01: Stumpjumper 15, Stumpjumper 15 EVO, Enduro (one trim each), Status 2 140 and 170; other trims, S-Works, Stumpjumper alloy/coil, older Enduro generations not covered. The Stumpjumper manual is titled 'Stumpjumper Carbon'; applied to the EVO because its geometry table has the EVO column (not stated explicitly). 2027-01-01: site reachable again, all single values checked in a blind pass; support.specialized.com still 403."
     },
     {
       "id": "trek",
@@ -343,7 +343,7 @@
       "kinds": [
         "bike"
       ],
-      "website": null,
+      "website": "https://www.giant-bicycles.com",
       "docHub": null,
       "status": "seed",
       "lastChecked": null,
@@ -379,11 +379,11 @@
       "kinds": [
         "bike"
       ],
-      "website": null,
-      "docHub": null,
-      "status": "seed",
-      "lastChecked": null,
-      "notes": ""
+      "website": "https://www.commencal.com",
+      "docHub": "https://www.commencal.com/en/suspension-settings-bikes.html",
+      "status": "listed",
+      "lastChecked": "2027-01-01",
+      "notes": "One product page and one settings page (13 rider weights, clicks from closed) per build; the setup tables are single-pass only. Done: Supreme DH V5.2, Clash V3, Meta SX V5, T.E.M.P.O. V2, Meta Power SX Avinox M2S. Not done: Supreme DH V5(.2 XS), FRS, Clash V2, Meta V5, Meta SX/AM/TR V4, Meta Power SX 400/800/V4, T.E.M.P.O. Power and V1."
     },
     {
       "id": "propain",
@@ -391,11 +391,11 @@
       "kinds": [
         "bike"
       ],
-      "website": null,
-      "docHub": null,
-      "status": "seed",
-      "lastChecked": null,
-      "notes": ""
+      "website": "https://www.propain-bikes.com",
+      "docHub": "https://service.propain-bikes.com/tech-archiv/tech-archiv",
+      "status": "listed",
+      "lastChecked": "2027-01-01",
+      "notes": "Main site has a bot check; robots.txt of www, docs and media-eu excludes our agent, so the manual PDFs are not read. Only the service FAQ (service.propain-bikes.com) is used. Done: Tyee 6.1 CF Enduro/Trail, Spindrift 5 CF, Rage 3 R CF, Sresh SL. Not done: Tyee 6.1 AL, Hugene 3 CF, Spindrift 5 AL, Ekano 2/3, Sresh CF."
     },
     {
       "id": "radon",
@@ -403,11 +403,11 @@
       "kinds": [
         "bike"
       ],
-      "website": null,
-      "docHub": null,
-      "status": "seed",
-      "lastChecked": null,
-      "notes": ""
+      "website": "https://www.radon-bikes.de",
+      "docHub": "https://www.radon-bikes.de/service/tech-support/",
+      "status": "researched",
+      "lastChecked": "2027-01-01",
+      "notes": "One page per build kit; shock size and hardware only in the embedded page data. All current full-suspension models covered: JAB MX, JAB 29, DEFT 800, RENDER 800, RECAP."
     },
     {
       "id": "rose",
@@ -415,11 +415,11 @@
       "kinds": [
         "bike"
       ],
-      "website": null,
-      "docHub": null,
-      "status": "seed",
-      "lastChecked": null,
-      "notes": ""
+      "website": "https://www.rosebikes.com",
+      "docHub": "https://www.rosebikes.com/en/support/manuals",
+      "status": "researched",
+      "lastChecked": "2027-01-01",
+      "notes": "Product page per build (rosebikes.de sometimes fuller), 'Frame Details' PDF per model. No model years printed. All current full-suspension models covered: Scrub, File Plus, Slab Plus, Thrill Hill."
     },
     {
       "id": "ghost",
@@ -427,7 +427,7 @@
       "kinds": [
         "bike"
       ],
-      "website": null,
+      "website": "https://ghost-bikes.com",
       "docHub": null,
       "status": "seed",
       "lastChecked": null,
@@ -439,7 +439,7 @@
       "kinds": [
         "bike"
       ],
-      "website": null,
+      "website": "https://www.nukeproof.com",
       "docHub": null,
       "status": "seed",
       "lastChecked": null,
@@ -451,11 +451,11 @@
       "kinds": [
         "bike"
       ],
-      "website": null,
+      "website": "https://www.transitionbikes.com",
       "docHub": null,
       "status": "seed",
-      "lastChecked": null,
-      "notes": ""
+      "lastChecked": "2027-01-01",
+      "notes": "2027-01-01: site answers automated access with 403 (Cloudflare block), nothing read. Suspension setup PDFs per model/kit are linked from the site (/SupportFiles/)."
     },
     {
       "id": "pivot",
@@ -475,11 +475,11 @@
       "kinds": [
         "bike"
       ],
-      "website": null,
-      "docHub": null,
-      "status": "seed",
-      "lastChecked": null,
-      "notes": ""
+      "website": "https://yeticycles.com",
+      "docHub": "https://yeticycles.com/en-us/manuals",
+      "status": "listed",
+      "lastChecked": "2027-01-01",
+      "notes": "Kits, geometry and support/FAQ page per model; shock calculator data at shocksetup.yeticycles.com. Kits pages print no model year (2027 from the manuals heading). Done: LT, MT, LTe, MTe, SB160. Not done: SB165, SB140, SB135, SB120, ASR."
     },
     {
       "id": "rocky-mountain",
@@ -511,7 +511,7 @@
       "kinds": [
         "bike"
       ],
-      "website": null,
+      "website": "https://www.merida-bikes.com",
       "docHub": null,
       "status": "seed",
       "lastChecked": null,
@@ -535,7 +535,7 @@
       "kinds": [
         "bike"
       ],
-      "website": null,
+      "website": "https://www.focus-bikes.com",
       "docHub": null,
       "status": "seed",
       "lastChecked": null,
@@ -547,7 +547,7 @@
       "kinds": [
         "bike"
       ],
-      "website": null,
+      "website": "https://www.bulls.de",
       "docHub": null,
       "status": "seed",
       "lastChecked": null,
@@ -559,7 +559,7 @@
       "kinds": [
         "bike"
       ],
-      "website": null,
+      "website": "https://haibike.com",
       "docHub": null,
       "status": "seed",
       "lastChecked": null,
@@ -595,11 +595,11 @@
       "kinds": [
         "bike"
       ],
-      "website": null,
-      "docHub": null,
-      "status": "seed",
-      "lastChecked": null,
-      "notes": ""
+      "website": "https://www.cannondale.com",
+      "docHub": "https://www.cannondale.com/en-us/owners-manuals",
+      "status": "listed",
+      "lastChecked": "2027-01-01",
+      "notes": "Manual supplements per model/year, newer ones on dorelrl.widen.net. Done: Bad Habit, Moterra Carbon/Alloy/LT/SL, Jekyll. Not done: Habit, Habit LT, Habit Neo, Scalpel, Scalpel SE, Moterra EQ."
     },
     {
       "id": "ibis",
@@ -607,11 +607,11 @@
       "kinds": [
         "bike"
       ],
-      "website": null,
-      "docHub": null,
-      "status": "seed",
-      "lastChecked": null,
-      "notes": ""
+      "website": "https://www.ibiscycles.com",
+      "docHub": "https://www.ibiscycles.com/support/setupguide",
+      "status": "listed",
+      "lastChecked": "2027-01-01",
+      "notes": "Bike page, build-kit pages and setup-guide PDFs (linked in each bike page's Setup section). Model years only as hints. Done: Oso HD V2, Oso TR V2, Ripmo V3, Ripmo AF V2, Ripley V5. Not done: Oso S, Ripley SL, Ripley AF."
     },
     {
       "id": "evil",
@@ -631,7 +631,7 @@
       "kinds": [
         "bike"
       ],
-      "website": null,
+      "website": "https://forbiddenbike.com",
       "docHub": null,
       "status": "seed",
       "lastChecked": null,
@@ -643,7 +643,7 @@
       "kinds": [
         "bike"
       ],
-      "website": null,
+      "website": "https://www.athertonbikes.com",
       "docHub": null,
       "status": "seed",
       "lastChecked": null,
@@ -655,7 +655,7 @@
       "kinds": [
         "bike"
       ],
-      "website": null,
+      "website": "https://www.nicolai-bicycles.com",
       "docHub": null,
       "status": "seed",
       "lastChecked": null,
@@ -667,7 +667,7 @@
       "kinds": [
         "bike"
       ],
-      "website": null,
+      "website": "https://liteville.com",
       "docHub": null,
       "status": "seed",
       "lastChecked": null,
@@ -703,7 +703,7 @@
       "kinds": [
         "bike"
       ],
-      "website": null,
+      "website": "https://www.bansheebikes.com",
       "docHub": null,
       "status": "seed",
       "lastChecked": null,
@@ -751,7 +751,7 @@
       "kinds": [
         "bike"
       ],
-      "website": null,
+      "website": "https://www.devinci.com",
       "docHub": null,
       "status": "seed",
       "lastChecked": null,
@@ -811,7 +811,7 @@
       "kinds": [
         "bike"
       ],
-      "website": null,
+      "website": "https://polebicycles.com",
       "docHub": null,
       "status": "seed",
       "lastChecked": null,
@@ -847,7 +847,7 @@
       "kinds": [
         "bike"
       ],
-      "website": null,
+      "website": "https://kellysbike.com",
       "docHub": null,
       "status": "seed",
       "lastChecked": null,
@@ -907,7 +907,7 @@
       "kinds": [
         "bike"
       ],
-      "website": null,
+      "website": "https://www.starlingcycles.com",
       "docHub": null,
       "status": "seed",
       "lastChecked": null,
@@ -931,7 +931,7 @@
       "kinds": [
         "bike"
       ],
-      "website": null,
+      "website": "https://www.hopetech.com",
       "docHub": null,
       "status": "seed",
       "lastChecked": null,
@@ -943,7 +943,7 @@
       "kinds": [
         "bike"
       ],
-      "website": null,
+      "website": "https://www.bird.bike",
       "docHub": null,
       "status": "seed",
       "lastChecked": null,

@@ -359,7 +359,37 @@ class CatalogDataTest {
         assertEquals(mapOf("S" to 343.0, "M" to 365.0, "L" to 388.0, "XL" to 411.0, "XXL" to 434.0), capra.springLbsBySize)
         assertEquals("YT Industries Capra MX Core 3 CF", capra.displayName)
         assertEquals("Trek Slash 9.8 XT Di2 Gen 6", ComponentCatalog.bikeById("trek_slash_98_xt_di2_gen6")!!.displayName)
-        assertEquals(listOf("Canyon", "Cube", "Husqvarna", "Mondraker", "Santa Cruz", "Trek", "YT Industries"), ComponentCatalog.bikeMakers)
+        assertEquals(listOf("Canyon", "Commencal", "Cube", "Husqvarna", "Mondraker", "Radon", "Santa Cruz", "Trek", "YT Industries"), ComponentCatalog.bikeMakers)
+    }
+
+    @Test
+    fun `bikes from the 2027-01 research keep their verified stock parts`() {
+        fun assertBike(id: String, fork: StockPart, shock: StockPart) {
+            val bike = ComponentCatalog.bikeById(id)!!
+            assertEquals(fork, bike.stockFork, id)
+            assertEquals(shock, bike.stockShock, id)
+        }
+        assertBike("mondraker_foxy_carbon_rr_2026", StockPart(null, "Öhlins RXF36 m.3", travelMm = 160), StockPart(null, "Öhlins TTX Air", eyeToEyeMm = 205, strokeMm = 65.0, spring = SpringType.AIR))
+        assertBike("mondraker_foxy_carbon_r_2026", StockPart(null, "Fox 36 Performance GRIP", travelMm = 160), StockPart(null, "Fox Float X Performance", eyeToEyeMm = 205, strokeMm = 65.0, spring = SpringType.AIR))
+        assertBike("mondraker_summum_r_2027", StockPart(null, "RockShox BoXXer Select", travelMm = 200), StockPart(null, "RockShox Vivid Coil Select+", eyeToEyeMm = 225, strokeMm = 75.0, spring = SpringType.COIL))
+        assertBike("commencal_supreme_dh_v5_2_signature_2027", StockPart(null, "Fox 40 Factory GRIP X2", travelMm = 200), StockPart(null, "Fox Float X2 Factory", eyeToEyeMm = 250, strokeMm = 75.0, spring = SpringType.AIR))
+        assertBike("commencal_supreme_dh_v5_2_rockshox_2027", StockPart(null, "RockShox BoXXer Ultimate", travelMm = 200), StockPart(null, "RockShox Vivid Ultimate DH", eyeToEyeMm = 250, strokeMm = 75.0, spring = SpringType.COIL))
+        assertBike("commencal_supreme_dh_v5_2_team_replica_2027", StockPart(null, "RockShox BoXXer Ultimate", travelMm = 200), StockPart(null, "RockShox Vivid Air Ultimate DH", eyeToEyeMm = 250, strokeMm = 75.0, spring = SpringType.AIR))
+        assertBike("commencal_clash_v3_signature_2027", StockPart("fox38_gripx2_180_2027", "Fox 38 Factory GRIP X2", travelMm = 180), StockPart(null, "Fox Float X2 Factory", eyeToEyeMm = 230, strokeMm = 65.0, spring = SpringType.AIR))
+        assertBike("commencal_clash_v3_rockshox_2027", StockPart(null, "RockShox ZEB Ultimate", travelMm = 180), StockPart(null, "RockShox Super Deluxe Select", eyeToEyeMm = 230, strokeMm = 65.0, spring = SpringType.AIR))
+        assertBike("commencal_clash_v3_park_2027", StockPart(null, "Fox 38 Performance GRIP", travelMm = 180), StockPart(null, "Fox Float X Performance", eyeToEyeMm = 230, strokeMm = 65.0, spring = SpringType.AIR))
+        assertBike("commencal_meta_sx_v5_signature_2027", StockPart("fox38_gripx2_170_2027", "Fox 38 Factory GRIP X2", travelMm = 170), StockPart(null, "Fox Float X2 Factory", eyeToEyeMm = 230, strokeMm = 65.0, spring = SpringType.AIR))
+        assertBike("commencal_meta_sx_v5_essential_2027", StockPart(null, "Fox 38 Performance GRIP", travelMm = 170), StockPart(null, "Fox Float X Performance", eyeToEyeMm = 230, strokeMm = 65.0, spring = SpringType.AIR))
+        assertBike("commencal_tempo_v2_rockshox_2027", StockPart(null, "RockShox Lyrik Ultimate", travelMm = 140), StockPart(null, "RockShox Super Deluxe Select", eyeToEyeMm = 210, strokeMm = 50.0, spring = SpringType.AIR))
+        assertBike("radon_jab_mx_90_2024", StockPart(null, "RockShox Lyrik Ultimate", travelMm = 160), StockPart(null, "Fox Float X2 Performance", eyeToEyeMm = 205, strokeMm = 60.0, spring = SpringType.AIR))
+        assertBike("radon_jab_mx_100_2024", StockPart("fox36_grip2_160", "Fox 36 Performance Elite GRIP2", travelMm = 160), StockPart(null, "Fox Float X2 Performance Elite", eyeToEyeMm = 205, strokeMm = 60.0, spring = SpringType.AIR))
+        assertBike("radon_jab_mx_100_hd_2024", StockPart("fox38_grip2_170", "Fox 38 Factory GRIP2", travelMm = 170), StockPart("fox_floatx2_205x60", "Fox Float X2 Factory", eyeToEyeMm = 205, strokeMm = 60.0, spring = SpringType.AIR))
+        assertBike("radon_jab_90_2025", StockPart(null, "RockShox Lyrik Select+", travelMm = 160), StockPart(null, "RockShox Vivid Select+", eyeToEyeMm = 205, strokeMm = 60.0, spring = SpringType.AIR))
+        assertBike("radon_jab_100_2025", StockPart("fox38_gripx2_160", "Fox 38 Factory GRIP X2", travelMm = 160), StockPart("fox_floatx2_205x60", "Fox Float X2 Factory", eyeToEyeMm = 205, strokeMm = 60.0, spring = SpringType.AIR))
+
+        assertEquals(mapOf("S" to 400.0, "M" to 450.0, "L" to 500.0, "XL" to 550.0), ComponentCatalog.bikeById("commencal_supreme_dh_v5_2_rockshox_2027")!!.springLbsBySize)
+        assertEquals(mapOf("M" to 450.0, "L" to 500.0, "XL" to 550.0), ComponentCatalog.bikeById("mondraker_summum_r_2027")!!.springLbsBySize)
+        assertEquals("Radon JAB MX 10.0 HD 2024", ComponentCatalog.bikeById("radon_jab_mx_100_hd_2024")!!.displayName)
     }
 
     @Test
